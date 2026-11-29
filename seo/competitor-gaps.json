@@ -29,8 +29,8 @@
    "contest_score": 7100.0,
    "in_keyword_file": true,
    "in_our_catalogue": true,
-   "we_can_answer_better": 0.52,
-   "brand_term_is_theirs": 0.02,
+   "we_can_answer_better": 0.53,
+   "brand_term_is_theirs": 0.03,
    "worth_contesting": false
   },
   {
@@ -49,7 +49,7 @@
    "contest_score": 7090.7,
    "in_keyword_file": true,
    "in_our_catalogue": true,
-   "we_can_answer_better": 0.8,
+   "we_can_answer_better": 0.82,
    "brand_term_is_theirs": 0.02,
    "worth_contesting": true
   },
@@ -107,8 +107,8 @@
    "contest_score": 2550.0,
    "in_keyword_file": false,
    "in_our_catalogue": true,
-   "we_can_answer_better": 0.56,
-   "brand_term_is_theirs": 0.02,
+   "we_can_answer_better": 0.57,
+   "brand_term_is_theirs": 0.03,
    "worth_contesting": false
   },
   {
@@ -148,8 +148,8 @@
    "contest_score": 2530.0,
    "in_keyword_file": true,
    "in_our_catalogue": true,
-   "we_can_answer_better": 0.62,
-   "brand_term_is_theirs": 0.02,
+   "we_can_answer_better": 0.61,
+   "brand_term_is_theirs": 0.03,
    "worth_contesting": false
   },
   {
@@ -182,8 +182,8 @@
    "contest_score": 2231.0,
    "in_keyword_file": true,
    "in_our_catalogue": true,
-   "we_can_answer_better": 0.61,
-   "brand_term_is_theirs": 0.02,
+   "we_can_answer_better": 0.62,
+   "brand_term_is_theirs": 0.03,
    "worth_contesting": false
   },
   {
@@ -200,8 +200,8 @@
    "contest_score": 331.9,
    "in_keyword_file": false,
    "in_our_catalogue": false,
-   "we_can_answer_better": 0.37,
-   "brand_term_is_theirs": 0.05,
+   "we_can_answer_better": 0.43,
+   "brand_term_is_theirs": 0.04,
    "worth_contesting": false
   },
   {
@@ -218,7 +218,7 @@
    "contest_score": 190.0,
    "in_keyword_file": false,
    "in_our_catalogue": false,
-   "we_can_answer_better": 0.45,
+   "we_can_answer_better": 0.44,
    "brand_term_is_theirs": 0.03,
    "worth_contesting": false
   },
@@ -254,8 +254,8 @@
    "contest_score": 80.0,
    "in_keyword_file": false,
    "in_our_catalogue": false,
-   "we_can_answer_better": 0.5,
-   "brand_term_is_theirs": 0.07,
+   "we_can_answer_better": 0.46,
+   "brand_term_is_theirs": 0.08,
    "worth_contesting": false
   },
   {
@@ -293,7 +293,7 @@
    "contest_score": 37.9,
    "in_keyword_file": true,
    "in_our_catalogue": true,
-   "we_can_answer_better": 0.21,
+   "we_can_answer_better": 0.18,
    "brand_term_is_theirs": 0.03,
    "worth_contesting": false
   },
@@ -335,7 +335,7 @@
    "in_keyword_file": false,
    "in_our_catalogue": false,
    "we_can_answer_better": 0.71,
-   "brand_term_is_theirs": 0.04,
+   "brand_term_is_theirs": 0.03,
    "worth_contesting": false
   },
   {
