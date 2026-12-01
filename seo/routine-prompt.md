@@ -1,15 +1,12 @@
-# The prompt for the daily refresh Routine
+# The data pulls, step by step
 
-Create this at [claude.ai/settings/routines](https://claude.ai/settings/routines),
-not from a session. A Routine created programmatically cannot be given connector
-access, so the session it fires comes up with no Ahrefs tools and the run fails.
-Created from the Routines page, the connectors can be attached.
-
-Settings: run every day at 18:40 UTC, start a new session each time, and attach the
-**Ahrefs** and **Google Search Console** connectors. 18:40 is half an hour before
-the Daily SEO loop workflow fires, so the workflow ranks against today's figures.
-
-Paste everything below the line as the prompt.
+This was written as the prompt for a daily Routine that was never created. The
+schedule that does run is described in `seo/evergreen-plan.md`, and it uses
+steps 1, 3 and 6 below for its data refresh and its checks. Where the two
+disagree, the plan wins. In particular: the GitHub MCP tools named in step 7 are
+gone, so the workflow is started with `gh api` as the plan shows, new pages reuse
+a catalogue photograph and nothing is generated, and the commit trailer is
+whatever the session's own instructions give.
 
 ---
 

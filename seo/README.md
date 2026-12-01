@@ -39,18 +39,26 @@ than publishing nothing.
 
 ### Scheduling the connector route
 
-A connector needs a session, and a session on a schedule is a Routine, created from
-the Routines page on claude.ai. It has to be created there rather than from a
-session, because a Routine made programmatically cannot be given connector access
-and the session it fires would come up with no Ahrefs tools at all. The prompt for
-it is in `seo/routine-prompt.md`.
+A connector needs a session, and a session on a schedule is a scheduled task. One
+exists: **GP Supply: publish and optimise**, which starts a fresh session on
+Tuesday and Friday afternoons, Sydney time. It was created from a session in
+December 2026, and a task created that way stores no connectors: the tool refused
+the connector list for this account. So the Ahrefs and Search Console connectors
+have to be attached to it by hand, once, from the scheduled tasks page on
+claude.ai. Until they are, each run works from the data committed here and says
+so in its report. It still publishes, because writing a page does not need
+either connector. It cannot refresh the figures.
 
-The order is then: the Routine runs at 18:40 UTC, pulls Ahrefs and Search Console
-through the connectors, commits the data, and triggers this workflow. The workflow
-does the TypeSafe judging, the deciding and the language gate. That split is not
-arbitrary: `api.typesafe.ai` is not reachable from the session sandbox, and a
-connector is not reachable from CI, so each half runs where it can actually get to
-what it needs.
+What a run does is in `seo/evergreen-plan.md`: refresh the data, then either
+publish the next guide in the backlog or improve pages that already exist, then
+push and start this workflow. The plan holds the backlog and a log, so each fresh
+session can see what the last one did. `seo/routine-prompt.md` is the older,
+longer description of the data pulls, and the plan refers to it for those steps.
+
+The workflow still does the TypeSafe judging, the deciding and the language gate.
+That split is not arbitrary: `api.typesafe.ai` is not reachable from the session
+sandbox, and a connector is not reachable from CI, so each half runs where it can
+actually get to what it needs.
 
 ## Why two tools and not one
 

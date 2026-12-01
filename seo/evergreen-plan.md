@@ -1,0 +1,135 @@
+# The evergreen publishing plan
+
+This is the standing brief for the scheduled publishing session. It runs twice a
+week, unattended, and each run does one thing well: it publishes one guide, or it
+improves pages that already exist. It never does both, and a run that finds
+nothing worth doing says so and commits nothing.
+
+The owner has approved unattended publishing on these terms. The terms are the
+rules below. A run that cannot keep to them stops and reports.
+
+## Why this exists
+
+In the three months to the end of November 2026 the site earned 9 clicks from
+search. Eleven guides, all about injecting, no backlinks. The searches with real
+volume and almost no competition are plainer: what a product is, what the types
+are, how two similar things differ. Every topic in the backlog has an Australian
+difficulty score of 5 or less unless noted.
+
+## Rules that do not bend
+
+1. Consumables only. Never imply the business supplies a peptide, a hormone or
+   any prescription medicine.
+2. Never target a medicine by name. No page, title, heading, description or
+   search synonym is written to rank for a drug, a peptide or a brand of
+   medicine. Search Console already shows the site for a medicine name it never
+   mentions. That is a watch item, never an opportunity. If a query in the data
+   names a medicine, leave it alone.
+3. Describe the product, never the treatment. What it is made of, how it holds,
+   what it absorbs, what sizes it comes in. Which one a wound, a joint or a
+   patient needs is said to be a clinician's decision, every time.
+4. No dose, no site for a named drug, no frequency, no therapeutic outcome
+   claim. No ARTG or TGA claim about goods without a real per-product value.
+5. Nothing untrue about the business. Ordering is not open.
+6. Australian spelling, no em dashes, no emoji. "Always Stocked" and "Gauge
+   Finder" capitalised.
+7. Read `.claude/skills/gps-guide/SKILL.md`, `.claude/skills/gps-compliance/SKILL.md`
+   and `.claude/skills/gps-preflight/SKILL.md` before writing. They win over this
+   file on anything they cover.
+8. Push only to `claude/live-link-publishing-7zujix`. No pull request. No email,
+   no outreach, no spend: do not generate images or call any paid generation
+   tool. Reuse a photograph already in `I` in `gen/catalogue.py`.
+9. The repository is public. Nothing about suppliers, prices paid, margins or
+   legal drafts goes into it.
+
+## Which kind of run this is
+
+Look at the log at the bottom of this file.
+
+- If the last three entries are all `publish`, this run is an `optimise` run.
+- Otherwise it is a `publish` run.
+
+## A publish run
+
+1. Refresh the data first, as steps 1 and 3 of `seo/routine-prompt.md` describe:
+   Ahrefs figures through `seo/refresh.py --apply`, the Search Console snapshot
+   through `seo/performance.py --from-file`. If a connector is missing, carry on
+   with the committed data and say so in the report.
+2. Take the first backlog item not marked done. Check it against Search Console:
+   if an existing page already earns impressions for the term, expand that page
+   instead of writing a new one.
+3. Write it in `gen/guidecontent.py`. Give it a card in `SECTIONS` in
+   `gen/learnindex.py`, a photograph in `PHOTO` in `gen/guides.py`, a featured
+   product in `FEATURED` in `gen/feature.py`, and a line in `GUIDE_SYNONYMS` in
+   `gen/searchindex.py`. The build fails if the first three are missing.
+4. Link to it from one page that already ranks or already has a reason to
+   mention it: a category intro in `gen/catalogue.py`, or a related guide. Link
+   out from it to the product pages it describes.
+5. The page title plus " | Good Practice Supply" has to fit in 75 characters.
+6. Rebuild in the order in `gen/README.md`, run every check, confirm a second
+   rebuild changes nothing. Then commit, push, and start the Daily SEO loop
+   workflow, which runs the compliance gate:
+
+       gh api -X POST repos/slaythedawn/goodpracticesupply/actions/workflows/daily-seo.yml/dispatches -f ref=claude/live-link-publishing-7zujix
+
+   Check the run. If the gate reports a finding on the new page, fix the copy
+   and push again. A page is not done until the gate has passed.
+7. Mark the item done below, add a log line, and commit that with the page.
+
+## An optimise run
+
+1. Refresh the data as above.
+2. For each guide published by this plan, inspect its URL in Search Console.
+   Record whether it is indexed. A page Google has not fetched cannot be fixed by
+   writing, so do not rewrite it: list it in the report as waiting on indexing.
+3. From the Search Console rows, find pages with impressions at an average
+   position between 5 and 20. For each, read the queries it is shown for. If the
+   page does not answer one plainly, add the answer: a paragraph, a table row or
+   a real FAQ entry. If the title or description does not contain the words
+   people use, change it. Three pages at most in one run.
+4. Find queries with impressions that no page answers. Add each to the backlog
+   below with its volume, unless rule 2 excludes it.
+5. Rebuild, check, commit, push, start the workflow, add a log line.
+
+## The report
+
+End every run with a short message to the owner: what was published or changed,
+with the live URL, what the checks returned, anything waiting on him (the
+indexing requests below are the usual one), and anything that looked wrong.
+Plain language, under 150 words.
+
+Search Console access through the connector is read only. It cannot submit a
+sitemap or request indexing. When a new page is published, the report asks the
+owner to paste its URL into the inspection bar in Search Console and press
+Request indexing.
+
+## Backlog
+
+Volumes are Australian monthly searches from Ahrefs, pulled 1 December 2026.
+
+| Done | Topic | Slug | Terms and volume |
+| --- | --- | --- | --- |
+| done | Wound dressing types | `wound-dressing-types` | wound dressing types 200, hydrocolloid dressing 3,000, island dressing 800, foam dressing 700, non adherent dressing 700 |
+| done | Alcohol swabs and wipes | `alcohol-swabs-and-wipes` | alcohol wipes 5,300, alcohol swabs 1,300 |
+| done | Medical tape types | `medical-tape-types` | kinesiology tape 3,400, micropore tape 2,700, zinc oxide tape 450 |
+| done | Bandage types | `bandage-types` | crepe bandage 2,200, cohesive bandage 800, gauze bandage 800, conforming bandage 500, triangular bandage 500 |
+| | Sharps disposal near you, state by state. Expand the existing guide, do not write a second one | `sharps-disposal-australia` | sharps disposal near me 450 (potential 1,400), sharps container disposal 450, sharps bin disposal 200 |
+| | How to look a product up on the ARTG. Expand the existing guide with the steps for the public search | `artg-explained` | artg search 300 (potential 1,800, difficulty 25) |
+| | Surgical mask levels 1, 2 and 3 under the Australian standard | `surgical-mask-levels` | surgical mask 900 |
+| | Nitrile, latex and vinyl gloves compared | `glove-types` | nitrile disposable gloves 250, plus the glove terms in `seo/keywords-au.json` |
+| | Gauze swabs: sterile and non-sterile, woven and non-woven, ply and size | `gauze-swabs-explained` | gauze swabs 800, sterile gauze 450 |
+| | Luer lock and luer slip: the difference | `luer-lock-and-luer-slip` | luer lock 300 |
+| | What a hydrocolloid dressing is. Only if `wound-dressing-types` is indexed and is not already earning this term | `hydrocolloid-dressings` | hydrocolloid dressing 3,000 |
+| | What kinesiology tape is. Same condition against `medical-tape-types`. The tape, never what it is claimed to do | `kinesiology-tape-explained` | kinesiology tape 3,400 |
+| | What goes in a workplace first aid kit, from the model code of practice | `first-aid-kit-contents` | first aid kit checklist 200 |
+| | Cotton wool: balls, rolls and what each is for | `cotton-wool-explained` | cotton balls 1,800 |
+| | Tongue depressors: sizes, sterile and non-sterile | `tongue-depressors-explained` | tongue depressor 600 |
+
+When the backlog is empty, an optimise run adds to it from step 4. Do not invent
+topics the data does not support.
+
+## Log
+
+One line per run: date, kind, what happened.
+
+- 2026-12-01 publish: wound-dressing-types, alcohol-swabs-and-wipes, medical-tape-types, bandage-types. Written in a working session, not by the schedule.
