@@ -1,6 +1,17 @@
 {
  "entries": [
   {
+   "date": "2026-12-01",
+   "cluster": "topic:glove",
+   "target": "glove size chart",
+   "action": "new",
+   "page": "/",
+   "brief": "seo/briefs/2026-12-01-glove-size-chart.md",
+   "page_hash": "1bf53664fb67148f",
+   "prose_hash": "d62c4e81f8f6d6a9",
+   "score_when_chosen": 147.0
+  },
+  {
    "date": "2026-11-27",
    "cluster": "page:/learn/reading-a-syringe",
    "target": "syringe",

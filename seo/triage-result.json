@@ -1,16 +1,16 @@
 [
  {
   "keyword": "insulin needles",
-  "volume": 8600,
-  "difficulty": 3,
+  "volume": 9800,
+  "difficulty": 0,
   "cpc": 20,
-  "traffic_potential": 700,
+  "traffic_potential": 600,
   "intents": [
    "commercial",
    "informational",
    "transactional"
   ],
-  "opportunity": 8342.0,
+  "opportunity": 9800.0,
   "addressable": true,
   "why": "informational, a guide can serve it",
   "safe_to_target": 0.93,
@@ -18,11 +18,29 @@
   "brand_term_is_theirs": 0.03
  },
  {
+  "keyword": "bacteriostatic water",
+  "volume": 9500,
+  "difficulty": 19,
+  "cpc": 60,
+  "traffic_potential": 10,
+  "intents": [
+   "commercial",
+   "informational",
+   "transactional"
+  ],
+  "opportunity": 7695.0,
+  "addressable": true,
+  "why": "informational, a guide can serve it",
+  "safe_to_target": 0.84,
+  "serves_a_buyer": 0.67,
+  "brand_term_is_theirs": 0.03
+ },
+ {
   "keyword": "syringe",
   "volume": 7800,
   "difficulty": 0,
   "cpc": 35,
-  "traffic_potential": 4300,
+  "traffic_potential": 2700,
   "intents": [
    "commercial",
    "informational",
@@ -36,35 +54,35 @@
   "brand_term_is_theirs": 0.03
  },
  {
-  "keyword": "bacteriostatic water",
-  "volume": 5700,
+  "keyword": "alcohol wipes",
+  "volume": 5300,
   "difficulty": 0,
-  "cpc": 35,
-  "traffic_potential": 2200,
+  "cpc": 10,
+  "traffic_potential": 1100,
   "intents": [
    "commercial",
    "informational",
    "transactional"
   ],
-  "opportunity": 5700.0,
+  "opportunity": 5300.0,
   "addressable": true,
   "why": "informational, a guide can serve it",
-  "safe_to_target": 0.84,
-  "serves_a_buyer": 0.67,
+  "safe_to_target": 0.98,
+  "serves_a_buyer": 0.81,
   "brand_term_is_theirs": 0.03
  },
  {
   "keyword": "nitrile gloves",
   "volume": 4100,
-  "difficulty": 1,
+  "difficulty": 0,
   "cpc": 80,
-  "traffic_potential": 70,
+  "traffic_potential": 200,
   "intents": [
    "commercial",
    "informational",
    "transactional"
   ],
-  "opportunity": 4059.0,
+  "opportunity": 4100.0,
   "addressable": true,
   "why": "informational, a guide can serve it",
   "safe_to_target": 0.97,
@@ -72,11 +90,45 @@
   "brand_term_is_theirs": 0.03
  },
  {
-  "keyword": "bacteriostatic water chemist warehouse",
-  "volume": 3000,
+  "keyword": "kinesiology tape",
+  "volume": 3400,
   "difficulty": 0,
   "cpc": 30,
-  "traffic_potential": 1300,
+  "traffic_potential": 1500,
+  "intents": [
+   "commercial",
+   "informational",
+   "transactional"
+  ],
+  "opportunity": 3400.0,
+  "addressable": true,
+  "why": "informational, a guide can serve it",
+  "safe_to_target": 0.98,
+  "serves_a_buyer": 0.7,
+  "brand_term_is_theirs": 0.03
+ },
+ {
+  "keyword": "hydrocolloid dressing",
+  "volume": 3000,
+  "difficulty": 4,
+  "cpc": 40,
+  "traffic_potential": 500,
+  "intents": [
+   "informational"
+  ],
+  "opportunity": 2880.0,
+  "addressable": true,
+  "why": "informational, a guide can serve it",
+  "safe_to_target": 0.98,
+  "serves_a_buyer": 0.34,
+  "brand_term_is_theirs": 0.02
+ },
+ {
+  "keyword": "bacteriostatic water chemist warehouse",
+  "volume": 2800,
+  "difficulty": 0,
+  "cpc": 50,
+  "traffic_potential": 900,
   "intents": [
    "informational",
    "commercial",
@@ -84,7 +136,7 @@
    "branded",
    "local"
   ],
-  "opportunity": 3000.0,
+  "opportunity": 2800.0,
   "addressable": true,
   "why": "informational, a guide can serve it",
   "safe_to_target": 0.83,
@@ -92,11 +144,29 @@
   "brand_term_is_theirs": 0.21
  },
  {
+  "keyword": "micropore tape",
+  "volume": 2700,
+  "difficulty": 0,
+  "cpc": 25,
+  "traffic_potential": 700,
+  "intents": [
+   "commercial",
+   "informational",
+   "transactional"
+  ],
+  "opportunity": 2700.0,
+  "addressable": true,
+  "why": "informational, a guide can serve it",
+  "safe_to_target": 0.98,
+  "serves_a_buyer": 0.81,
+  "brand_term_is_theirs": 0.03
+ },
+ {
   "keyword": "sharps container",
   "volume": 2300,
   "difficulty": 0,
   "cpc": 25,
-  "traffic_potential": 2100,
+  "traffic_potential": 1400,
   "intents": [
    "commercial",
    "informational",
@@ -110,17 +180,35 @@
   "brand_term_is_theirs": 0.03
  },
  {
-  "keyword": "insulin syringe",
-  "volume": 1800,
-  "difficulty": 3,
-  "cpc": 25,
-  "traffic_potential": 1100,
+  "keyword": "crepe bandage",
+  "volume": 2200,
+  "difficulty": 0,
+  "cpc": 30,
+  "traffic_potential": 40,
   "intents": [
    "commercial",
    "informational",
    "transactional"
   ],
-  "opportunity": 1746.0,
+  "opportunity": 2200.0,
+  "addressable": true,
+  "why": "informational, a guide can serve it",
+  "safe_to_target": 0.99,
+  "serves_a_buyer": 0.75,
+  "brand_term_is_theirs": 0.03
+ },
+ {
+  "keyword": "insulin syringe",
+  "volume": 2100,
+  "difficulty": 0,
+  "cpc": 25,
+  "traffic_potential": 600,
+  "intents": [
+   "commercial",
+   "informational",
+   "transactional"
+  ],
+  "opportunity": 2100.0,
   "addressable": true,
   "why": "informational, a guide can serve it",
   "safe_to_target": 0.92,
@@ -128,11 +216,29 @@
   "brand_term_is_theirs": 0.03
  },
  {
+  "keyword": "cotton balls",
+  "volume": 1800,
+  "difficulty": 0,
+  "cpc": 8,
+  "traffic_potential": 30,
+  "intents": [
+   "commercial",
+   "informational",
+   "transactional"
+  ],
+  "opportunity": 1800.0,
+  "addressable": true,
+  "why": "informational, a guide can serve it",
+  "safe_to_target": 0.99,
+  "serves_a_buyer": 0.8,
+  "brand_term_is_theirs": 0.02
+ },
+ {
   "keyword": "ear syringe",
   "volume": 1600,
   "difficulty": 0,
   "cpc": 60,
-  "traffic_potential": 800,
+  "traffic_potential": 700,
   "intents": [
    "informational",
    "commercial",
@@ -150,7 +256,7 @@
   "volume": 1300,
   "difficulty": 0,
   "cpc": 9,
-  "traffic_potential": 450,
+  "traffic_potential": 500,
   "intents": [
    "commercial",
    "informational",
@@ -166,14 +272,14 @@
  {
   "keyword": "1ml syringe",
   "volume": 1300,
-  "difficulty": 1,
+  "difficulty": 0,
   "cpc": 30,
-  "traffic_potential": 450,
+  "traffic_potential": 150,
   "intents": [
    "commercial",
    "transactional"
   ],
-  "opportunity": 1287.0,
+  "opportunity": 1300.0,
   "addressable": true,
   "why": "commercial, a shop page can serve it",
   "safe_to_target": 0.95,
@@ -185,7 +291,44 @@
   "volume": 1000,
   "difficulty": 0,
   "cpc": 4,
-  "traffic_potential": 10,
+  "traffic_potential": 2900,
+  "intents": [
+   "commercial",
+   "transactional",
+   "branded",
+   "local"
+  ],
+  "opportunity": 1450.0,
+  "addressable": true,
+  "why": "commercial, a shop page can serve it",
+  "safe_to_target": 0.83,
+  "serves_a_buyer": 0.78,
+  "brand_term_is_theirs": 0.66
+ },
+ {
+  "keyword": "syringe needle",
+  "volume": 1000,
+  "difficulty": 0,
+  "cpc": 40,
+  "traffic_potential": 2900,
+  "intents": [
+   "informational",
+   "commercial",
+   "transactional"
+  ],
+  "opportunity": 1450.0,
+  "addressable": true,
+  "why": "informational, a guide can serve it",
+  "safe_to_target": 0.95,
+  "serves_a_buyer": 0.7,
+  "brand_term_is_theirs": 0.03
+ },
+ {
+  "keyword": "insulin needles chemist warehouse",
+  "volume": 1000,
+  "difficulty": 0,
+  "cpc": 6,
+  "traffic_potential": 350,
   "intents": [
    "commercial",
    "transactional",
@@ -195,21 +338,39 @@
   "opportunity": 1000.0,
   "addressable": true,
   "why": "commercial, a shop page can serve it",
-  "safe_to_target": 0.83,
-  "serves_a_buyer": 0.78,
+  "safe_to_target": 0.9,
+  "serves_a_buyer": 0.93,
   "brand_term_is_theirs": 0.66
  },
  {
+  "keyword": "surgical mask",
+  "volume": 900,
+  "difficulty": 0,
+  "cpc": 40,
+  "traffic_potential": 1100,
+  "intents": [
+   "commercial",
+   "informational",
+   "transactional"
+  ],
+  "opportunity": 900.0,
+  "addressable": true,
+  "why": "informational, a guide can serve it",
+  "safe_to_target": 0.99,
+  "serves_a_buyer": 0.74,
+  "brand_term_is_theirs": 0.02
+ },
+ {
   "keyword": "black nitrile gloves",
-  "volume": 800,
-  "difficulty": 43,
-  "cpc": 110,
+  "volume": 900,
+  "difficulty": 0,
+  "cpc": 100,
   "traffic_potential": 200,
   "intents": [
    "commercial",
    "transactional"
   ],
-  "opportunity": 456.0,
+  "opportunity": 900.0,
   "addressable": true,
   "why": "commercial, a shop page can serve it",
   "safe_to_target": 0.97,
@@ -217,21 +378,91 @@
   "brand_term_is_theirs": 0.03
  },
  {
-  "keyword": "syringe needle",
+  "keyword": "peptide reconstitution calculator",
+  "volume": 900,
+  "difficulty": 23,
+  "cpc": 8,
+  "traffic_potential": 350,
+  "intents": [
+   "informational"
+  ],
+  "opportunity": 693.0,
+  "addressable": true,
+  "why": "informational, a guide can serve it",
+  "safe_to_target": 0.74,
+  "serves_a_buyer": 0.05,
+  "brand_term_is_theirs": 0.02
+ },
+ {
+  "keyword": "island dressing",
   "volume": 800,
   "difficulty": 0,
-  "cpc": 30,
-  "traffic_potential": 1300,
+  "cpc": 25,
+  "traffic_potential": 100,
   "intents": [
-   "informational",
    "commercial",
+   "informational",
    "transactional"
   ],
   "opportunity": 800.0,
   "addressable": true,
   "why": "informational, a guide can serve it",
-  "safe_to_target": 0.95,
-  "serves_a_buyer": 0.7,
+  "safe_to_target": 0.89,
+  "serves_a_buyer": 0.63,
+  "brand_term_is_theirs": 0.06
+ },
+ {
+  "keyword": "gauze bandage",
+  "volume": 800,
+  "difficulty": 0,
+  "cpc": 15,
+  "traffic_potential": 60,
+  "intents": [
+   "commercial",
+   "informational",
+   "transactional"
+  ],
+  "opportunity": 800.0,
+  "addressable": true,
+  "why": "informational, a guide can serve it",
+  "safe_to_target": 0.99,
+  "serves_a_buyer": 0.76,
+  "brand_term_is_theirs": 0.02
+ },
+ {
+  "keyword": "gauze swabs",
+  "volume": 800,
+  "difficulty": 0,
+  "cpc": 40,
+  "traffic_potential": 90,
+  "intents": [
+   "commercial",
+   "informational",
+   "transactional"
+  ],
+  "opportunity": 800.0,
+  "addressable": true,
+  "why": "informational, a guide can serve it",
+  "safe_to_target": 0.99,
+  "serves_a_buyer": 0.84,
+  "brand_term_is_theirs": 0.02
+ },
+ {
+  "keyword": "cohesive bandage",
+  "volume": 800,
+  "difficulty": 0,
+  "cpc": 40,
+  "traffic_potential": 20,
+  "intents": [
+   "commercial",
+   "informational",
+   "transactional"
+  ],
+  "opportunity": 800.0,
+  "addressable": true,
+  "why": "informational, a guide can serve it",
+  "safe_to_target": 0.99,
+  "serves_a_buyer": 0.79,
   "brand_term_is_theirs": 0.03
  },
  {
@@ -239,7 +470,7 @@
   "volume": 700,
   "difficulty": 0,
   "cpc": 35,
-  "traffic_potential": 300,
+  "traffic_potential": 800,
   "intents": [
    "commercial",
    "informational",
@@ -253,16 +484,87 @@
   "brand_term_is_theirs": 0.03
  },
  {
-  "keyword": "sharps disposal pharmacy near me",
+  "keyword": "foam dressing",
+  "volume": 700,
+  "difficulty": 0,
+  "cpc": 25,
+  "traffic_potential": 100,
+  "intents": [
+   "commercial",
+   "informational",
+   "transactional"
+  ],
+  "opportunity": 700.0,
+  "addressable": true,
+  "why": "informational, a guide can serve it",
+  "safe_to_target": 0.98,
+  "serves_a_buyer": 0.71,
+  "brand_term_is_theirs": 0.03
+ },
+ {
+  "keyword": "non adherent dressing",
+  "volume": 700,
+  "difficulty": 0,
+  "cpc": 10,
+  "traffic_potential": 150,
+  "intents": [
+   "commercial",
+   "informational",
+   "transactional"
+  ],
+  "opportunity": 700.0,
+  "addressable": true,
+  "why": "informational, a guide can serve it",
+  "safe_to_target": 0.98,
+  "serves_a_buyer": 0.72,
+  "brand_term_is_theirs": 0.03
+ },
+ {
+  "keyword": "tongue depressor",
   "volume": 600,
   "difficulty": 0,
+  "cpc": 80,
+  "traffic_potential": 50,
+  "intents": [
+   "commercial",
+   "informational",
+   "transactional"
+  ],
+  "opportunity": 600.0,
+  "addressable": true,
+  "why": "informational, a guide can serve it",
+  "safe_to_target": 0.99,
+  "serves_a_buyer": 0.72,
+  "brand_term_is_theirs": 0.02
+ },
+ {
+  "keyword": "1ml insulin syringe",
+  "volume": 600,
+  "difficulty": 0,
+  "cpc": 30,
+  "traffic_potential": 900,
+  "intents": [
+   "commercial",
+   "transactional"
+  ],
+  "opportunity": 600.0,
+  "addressable": true,
+  "why": "commercial, a shop page can serve it",
+  "safe_to_target": 0.91,
+  "serves_a_buyer": 0.95,
+  "brand_term_is_theirs": 0.03
+ },
+ {
+  "keyword": "sharps disposal pharmacy near me",
+  "volume": 500,
+  "difficulty": 2,
   "cpc": 130,
-  "traffic_potential": 700,
+  "traffic_potential": 500,
   "intents": [
    "informational",
    "local"
   ],
-  "opportunity": 600.0,
+  "opportunity": 490.0,
   "addressable": true,
   "why": "informational, a guide can serve it",
   "safe_to_target": 0.94,
@@ -274,7 +576,7 @@
   "volume": 500,
   "difficulty": 0,
   "cpc": 40,
-  "traffic_potential": 700,
+  "traffic_potential": 500,
   "intents": [
    "commercial",
    "transactional",
@@ -288,44 +590,101 @@
   "brand_term_is_theirs": 0.5
  },
  {
-  "keyword": "1ml insulin syringe",
+  "keyword": "conforming bandage",
   "volume": 500,
-  "difficulty": 36,
-  "cpc": 20,
-  "traffic_potential": 500,
+  "difficulty": 0,
+  "cpc": 60,
+  "traffic_potential": 70,
+  "intents": [
+   "commercial",
+   "informational",
+   "transactional"
+  ],
+  "opportunity": 500.0,
+  "addressable": true,
+  "why": "informational, a guide can serve it",
+  "safe_to_target": 0.98,
+  "serves_a_buyer": 0.77,
+  "brand_term_is_theirs": 0.03
+ },
+ {
+  "keyword": "triangular bandage",
+  "volume": 500,
+  "difficulty": 0,
+  "cpc": 35,
+  "traffic_potential": 10,
+  "intents": [
+   "commercial",
+   "informational",
+   "transactional"
+  ],
+  "opportunity": 500.0,
+  "addressable": true,
+  "why": "informational, a guide can serve it",
+  "safe_to_target": 0.99,
+  "serves_a_buyer": 0.63,
+  "brand_term_is_theirs": 0.02
+ },
+ {
+  "keyword": "1ml insulin syringe chemist warehouse",
+  "volume": 500,
+  "difficulty": null,
+  "cpc": 7,
+  "traffic_potential": null,
+  "intents": [
+   "navigational",
+   "commercial",
+   "transactional",
+   "branded"
+  ],
+  "opportunity": 250.0,
+  "addressable": true,
+  "why": "commercial, a shop page can serve it",
+  "safe_to_target": 0.85,
+  "serves_a_buyer": 0.93,
+  "brand_term_is_theirs": 0.66
+ },
+ {
+  "keyword": "insulin pen needles",
+  "volume": 500,
+  "difficulty": 0,
+  "cpc": 45,
+  "traffic_potential": 10,
   "intents": [
    "commercial",
    "transactional"
   ],
-  "opportunity": 320.0,
+  "opportunity": 500.0,
   "addressable": true,
   "why": "commercial, a shop page can serve it",
-  "safe_to_target": 0.91,
-  "serves_a_buyer": 0.95,
+  "safe_to_target": 0.95,
+  "serves_a_buyer": 0.96,
   "brand_term_is_theirs": 0.03
  },
  {
-  "keyword": "peptide reconstitution calculator",
-  "volume": 450,
-  "difficulty": 34,
-  "cpc": 6,
-  "traffic_potential": 2600,
+  "keyword": "bacteriostatic water australia",
+  "volume": 500,
+  "difficulty": 0,
+  "cpc": 70,
+  "traffic_potential": 600,
   "intents": [
-   "informational"
+   "informational",
+   "commercial",
+   "transactional"
   ],
-  "opportunity": 858.0,
+  "opportunity": 500.0,
   "addressable": true,
   "why": "informational, a guide can serve it",
-  "safe_to_target": 0.74,
-  "serves_a_buyer": 0.05,
-  "brand_term_is_theirs": 0.02
+  "safe_to_target": 0.85,
+  "serves_a_buyer": 0.76,
+  "brand_term_is_theirs": 0.04
  },
  {
   "keyword": "bd ultra fine insulin syringe 1ml",
   "volume": 450,
   "difficulty": 0,
   "cpc": null,
-  "traffic_potential": 250,
+  "traffic_potential": 40,
   "intents": [
    "commercial",
    "transactional",
@@ -339,36 +698,16 @@
   "brand_term_is_theirs": 0.2
  },
  {
-  "keyword": "1ml insulin syringe chemist warehouse",
-  "volume": 450,
-  "difficulty": null,
-  "cpc": 7,
-  "traffic_potential": null,
-  "intents": [
-   "navigational",
-   "commercial",
-   "transactional",
-   "branded"
-  ],
-  "opportunity": 225.0,
-  "addressable": true,
-  "why": "commercial, a shop page can serve it",
-  "safe_to_target": 0.85,
-  "serves_a_buyer": 0.93,
-  "brand_term_is_theirs": 0.66
- },
- {
   "keyword": "sharps disposal near me",
   "volume": 450,
-  "difficulty": 1,
+  "difficulty": 0,
   "cpc": 130,
-  "traffic_potential": 2200,
+  "traffic_potential": 1400,
   "intents": [
    "informational",
-   "transactional",
    "local"
   ],
-  "opportunity": 1089.0,
+  "opportunity": 700.0,
   "addressable": true,
   "why": "informational, a guide can serve it",
   "safe_to_target": 0.95,
@@ -376,18 +715,54 @@
   "brand_term_is_theirs": 0.03
  },
  {
-  "keyword": "bd ultra fine pen needles",
-  "volume": 400,
+  "keyword": "zinc oxide tape",
+  "volume": 450,
   "difficulty": 0,
   "cpc": 35,
-  "traffic_potential": 250,
+  "traffic_potential": 40,
+  "intents": [
+   "commercial",
+   "informational",
+   "transactional"
+  ],
+  "opportunity": 450.0,
+  "addressable": true,
+  "why": "informational, a guide can serve it",
+  "safe_to_target": 0.97,
+  "serves_a_buyer": 0.81,
+  "brand_term_is_theirs": 0.03
+ },
+ {
+  "keyword": "sterile gauze",
+  "volume": 450,
+  "difficulty": 0,
+  "cpc": 25,
+  "traffic_potential": 450,
+  "intents": [
+   "commercial",
+   "informational",
+   "transactional"
+  ],
+  "opportunity": 450.0,
+  "addressable": true,
+  "why": "informational, a guide can serve it",
+  "safe_to_target": 0.99,
+  "serves_a_buyer": 0.83,
+  "brand_term_is_theirs": 0.03
+ },
+ {
+  "keyword": "bd ultra fine pen needles",
+  "volume": 450,
+  "difficulty": 0,
+  "cpc": 60,
+  "traffic_potential": 70,
   "intents": [
    "informational",
    "commercial",
    "transactional",
    "branded"
   ],
-  "opportunity": 400.0,
+  "opportunity": 450.0,
   "addressable": true,
   "why": "informational, a guide can serve it",
   "safe_to_target": 0.94,
@@ -395,11 +770,45 @@
   "brand_term_is_theirs": 0.24
  },
  {
+  "keyword": "sharps container disposal",
+  "volume": 450,
+  "difficulty": 1,
+  "cpc": 200,
+  "traffic_potential": 1200,
+  "intents": [
+   "informational",
+   "local"
+  ],
+  "opportunity": 594.0,
+  "addressable": true,
+  "why": "informational, a guide can serve it",
+  "safe_to_target": 0.97,
+  "serves_a_buyer": 0.34,
+  "brand_term_is_theirs": 0.04
+ },
+ {
+  "keyword": "3ml syringe",
+  "volume": 450,
+  "difficulty": 0,
+  "cpc": 45,
+  "traffic_potential": 100,
+  "intents": [
+   "commercial",
+   "transactional"
+  ],
+  "opportunity": 450.0,
+  "addressable": true,
+  "why": "commercial, a shop page can serve it",
+  "safe_to_target": 0.95,
+  "serves_a_buyer": 0.94,
+  "brand_term_is_theirs": 0.03
+ },
+ {
   "keyword": "insulin syringe chemist warehouse",
   "volume": 400,
   "difficulty": 0,
   "cpc": 9,
-  "traffic_potential": 100,
+  "traffic_potential": 300,
   "intents": [
    "commercial",
    "transactional",
@@ -414,30 +823,11 @@
   "brand_term_is_theirs": 0.66
  },
  {
-  "keyword": "insulin needles chemist warehouse",
-  "volume": 400,
-  "difficulty": 0,
-  "cpc": 6,
-  "traffic_potential": 300,
-  "intents": [
-   "commercial",
-   "transactional",
-   "branded",
-   "local"
-  ],
-  "opportunity": 400.0,
-  "addressable": true,
-  "why": "commercial, a shop page can serve it",
-  "safe_to_target": 0.9,
-  "serves_a_buyer": 0.93,
-  "brand_term_is_theirs": 0.66
- },
- {
   "keyword": "25 gauge needle",
   "volume": 350,
   "difficulty": 0,
   "cpc": 35,
-  "traffic_potential": 300,
+  "traffic_potential": 200,
   "intents": [
    "commercial",
    "transactional"
@@ -454,7 +844,7 @@
   "volume": 350,
   "difficulty": 0,
   "cpc": 60,
-  "traffic_potential": 700,
+  "traffic_potential": 300,
   "intents": [
    "commercial",
    "transactional"
@@ -467,29 +857,11 @@
   "brand_term_is_theirs": 0.02
  },
  {
-  "keyword": "needle syringe",
-  "volume": 350,
-  "difficulty": 0,
-  "cpc": 30,
-  "traffic_potential": 1100,
-  "intents": [
-   "informational",
-   "commercial",
-   "transactional"
-  ],
-  "opportunity": 550.0,
-  "addressable": true,
-  "why": "informational, a guide can serve it",
-  "safe_to_target": 0.93,
-  "serves_a_buyer": 0.67,
-  "brand_term_is_theirs": 0.02
- },
- {
   "keyword": "10ml syringe",
   "volume": 350,
   "difficulty": 0,
   "cpc": 30,
-  "traffic_potential": 350,
+  "traffic_potential": 300,
   "intents": [
    "commercial",
    "transactional"
@@ -506,7 +878,7 @@
   "volume": 350,
   "difficulty": 0,
   "cpc": 30,
-  "traffic_potential": 450,
+  "traffic_potential": 50,
   "intents": [
    "commercial",
    "transactional"
@@ -519,29 +891,11 @@
   "brand_term_is_theirs": 0.02
  },
  {
-  "keyword": "alcohol swab",
-  "volume": 350,
-  "difficulty": 0,
-  "cpc": 9,
-  "traffic_potential": 700,
-  "intents": [
-   "informational",
-   "commercial",
-   "transactional"
-  ],
-  "opportunity": 350.0,
-  "addressable": true,
-  "why": "informational, a guide can serve it",
-  "safe_to_target": 0.97,
-  "serves_a_buyer": 0.7,
-  "brand_term_is_theirs": 0.03
- },
- {
   "keyword": "oral syringe",
   "volume": 350,
   "difficulty": 0,
   "cpc": 25,
-  "traffic_potential": 50,
+  "traffic_potential": 30,
   "intents": [
    "informational",
    "commercial",
@@ -556,14 +910,14 @@
  },
  {
   "keyword": "what is bacteriostatic water",
-  "volume": 300,
-  "difficulty": 9,
+  "volume": 350,
+  "difficulty": 6,
   "cpc": 25,
   "traffic_potential": 30,
   "intents": [
    "informational"
   ],
-  "opportunity": 273.0,
+  "opportunity": 329.0,
   "addressable": true,
   "why": "informational, a guide can serve it",
   "safe_to_target": 0.87,
@@ -571,46 +925,11 @@
   "brand_term_is_theirs": 0.02
  },
  {
-  "keyword": "insulin pen needles",
-  "volume": 300,
-  "difficulty": 7,
-  "cpc": null,
-  "traffic_potential": 450,
-  "intents": [
-   "commercial",
-   "transactional"
-  ],
-  "opportunity": 279.0,
-  "addressable": true,
-  "why": "commercial, a shop page can serve it",
-  "safe_to_target": 0.95,
-  "serves_a_buyer": 0.96,
-  "brand_term_is_theirs": 0.03
- },
- {
-  "keyword": "bacteriostatic water for injection",
-  "volume": 300,
-  "difficulty": 50,
-  "cpc": 40,
-  "traffic_potential": 450,
-  "intents": [
-   "informational",
-   "commercial",
-   "transactional"
-  ],
-  "opportunity": 150.0,
-  "addressable": true,
-  "why": "informational, a guide can serve it",
-  "safe_to_target": 0.84,
-  "serves_a_buyer": 0.67,
-  "brand_term_is_theirs": 0.03
- },
- {
   "keyword": "alcohol swabs chemist warehouse",
-  "volume": 300,
+  "volume": 350,
   "difficulty": 0,
   "cpc": 2,
-  "traffic_potential": 700,
+  "traffic_potential": 500,
   "intents": [
    "commercial",
    "transactional",
@@ -625,28 +944,119 @@
   "brand_term_is_theirs": 0.7
  },
  {
-  "keyword": "sharps container disposal",
-  "volume": 300,
+  "keyword": "sharps disposal",
+  "volume": 350,
   "difficulty": 2,
-  "cpc": 130,
-  "traffic_potential": 2100,
+  "cpc": 250,
+  "traffic_potential": 250,
   "intents": [
    "informational",
    "local"
   ],
-  "opportunity": 1029.0,
+  "opportunity": 343.0,
+  "addressable": true,
+  "why": "informational, a guide can serve it",
+  "safe_to_target": 0.96,
+  "serves_a_buyer": 0.33,
+  "brand_term_is_theirs": 0.04
+ },
+ {
+  "keyword": "sharps",
+  "volume": 350,
+  "difficulty": 0,
+  "cpc": 7,
+  "traffic_potential": 10,
+  "intents": [
+   "informational",
+   "commercial",
+   "transactional"
+  ],
+  "opportunity": 350.0,
+  "addressable": true,
+  "why": "informational, a guide can serve it",
+  "safe_to_target": 0.86,
+  "serves_a_buyer": 0.58,
+  "brand_term_is_theirs": 0.07
+ },
+ {
+  "keyword": "chemist warehouse syringe",
+  "volume": 350,
+  "difficulty": 0,
+  "cpc": 5,
+  "traffic_potential": 2500,
+  "intents": [
+   "commercial",
+   "transactional",
+   "branded",
+   "local"
+  ],
+  "opportunity": 1250.0,
+  "addressable": true,
+  "why": "commercial, a shop page can serve it",
+  "safe_to_target": 0.89,
+  "serves_a_buyer": 0.91,
+  "brand_term_is_theirs": 0.7
+ },
+ {
+  "keyword": "needle syringe",
+  "volume": 300,
+  "difficulty": 0,
+  "cpc": 30,
+  "traffic_potential": 2900,
+  "intents": [
+   "informational",
+   "commercial",
+   "transactional"
+  ],
+  "opportunity": 1450.0,
+  "addressable": true,
+  "why": "informational, a guide can serve it",
+  "safe_to_target": 0.93,
+  "serves_a_buyer": 0.67,
+  "brand_term_is_theirs": 0.02
+ },
+ {
+  "keyword": "alcohol swab",
+  "volume": 300,
+  "difficulty": 0,
+  "cpc": 9,
+  "traffic_potential": 600,
+  "intents": [
+   "informational",
+   "commercial",
+   "transactional"
+  ],
+  "opportunity": 300.0,
   "addressable": true,
   "why": "informational, a guide can serve it",
   "safe_to_target": 0.97,
-  "serves_a_buyer": 0.34,
-  "brand_term_is_theirs": 0.04
+  "serves_a_buyer": 0.7,
+  "brand_term_is_theirs": 0.03
+ },
+ {
+  "keyword": "bacteriostatic water for injection",
+  "volume": 300,
+  "difficulty": 3,
+  "cpc": 40,
+  "traffic_potential": 1600,
+  "intents": [
+   "informational",
+   "commercial",
+   "transactional"
+  ],
+  "opportunity": 776.0,
+  "addressable": true,
+  "why": "informational, a guide can serve it",
+  "safe_to_target": 0.84,
+  "serves_a_buyer": 0.67,
+  "brand_term_is_theirs": 0.03
  },
  {
   "keyword": "23 gauge needle",
   "volume": 300,
   "difficulty": 0,
   "cpc": 50,
-  "traffic_potential": 300,
+  "traffic_potential": 100,
   "intents": [
    "informational",
    "commercial",
@@ -660,34 +1070,17 @@
   "brand_term_is_theirs": 0.03
  },
  {
-  "keyword": "sharps disposal",
-  "volume": 300,
-  "difficulty": 1,
-  "cpc": 190,
-  "traffic_potential": 2200,
-  "intents": [
-   "informational",
-   "local"
-  ],
-  "opportunity": 1089.0,
-  "addressable": true,
-  "why": "informational, a guide can serve it",
-  "safe_to_target": 0.96,
-  "serves_a_buyer": 0.33,
-  "brand_term_is_theirs": 0.04
- },
- {
   "keyword": "sharps containers",
   "volume": 300,
   "difficulty": 0,
   "cpc": 90,
-  "traffic_potential": 150,
+  "traffic_potential": 700,
   "intents": [
    "informational",
    "commercial",
    "transactional"
   ],
-  "opportunity": 300.0,
+  "opportunity": 350.0,
   "addressable": true,
   "why": "informational, a guide can serve it",
   "safe_to_target": 0.97,
@@ -695,46 +1088,11 @@
   "brand_term_is_theirs": 0.03
  },
  {
-  "keyword": "sharps",
-  "volume": 300,
-  "difficulty": 0,
-  "cpc": 7,
-  "traffic_potential": 150,
-  "intents": [
-   "informational",
-   "commercial",
-   "transactional"
-  ],
-  "opportunity": 300.0,
-  "addressable": true,
-  "why": "informational, a guide can serve it",
-  "safe_to_target": 0.86,
-  "serves_a_buyer": 0.58,
-  "brand_term_is_theirs": 0.07
- },
- {
-  "keyword": "3ml syringe",
-  "volume": 300,
-  "difficulty": 0,
-  "cpc": 30,
-  "traffic_potential": 90,
-  "intents": [
-   "commercial",
-   "transactional"
-  ],
-  "opportunity": 300.0,
-  "addressable": true,
-  "why": "commercial, a shop page can serve it",
-  "safe_to_target": 0.95,
-  "serves_a_buyer": 0.94,
-  "brand_term_is_theirs": 0.03
- },
- {
   "keyword": "monoject syringe",
   "volume": 300,
   "difficulty": 0,
-  "cpc": 30,
-  "traffic_potential": 250,
+  "cpc": 60,
+  "traffic_potential": 80,
   "intents": [
    "informational",
    "commercial",
@@ -753,7 +1111,7 @@
   "volume": 300,
   "difficulty": 0,
   "cpc": 10,
-  "traffic_potential": 250,
+  "traffic_potential": 200,
   "intents": [
    "commercial",
    "transactional",
@@ -772,7 +1130,7 @@
   "volume": 300,
   "difficulty": 0,
   "cpc": 30,
-  "traffic_potential": 300,
+  "traffic_potential": 250,
   "intents": [
    "informational",
    "commercial",
@@ -790,7 +1148,7 @@
   "volume": 300,
   "difficulty": 1,
   "cpc": 80,
-  "traffic_potential": 70,
+  "traffic_potential": 20,
   "intents": [
    "informational",
    "commercial",
@@ -804,29 +1162,47 @@
   "brand_term_is_theirs": 0.03
  },
  {
-  "keyword": "bacteriostatic water australia",
-  "volume": 250,
-  "difficulty": 54,
-  "cpc": 50,
-  "traffic_potential": 2800,
+  "keyword": "luer lock",
+  "volume": 300,
+  "difficulty": 0,
+  "cpc": 100,
+  "traffic_potential": 50,
   "intents": [
-   "informational",
    "commercial",
+   "informational",
    "transactional"
   ],
-  "opportunity": 644.0,
+  "opportunity": 300.0,
   "addressable": true,
   "why": "informational, a guide can serve it",
-  "safe_to_target": 0.85,
-  "serves_a_buyer": 0.76,
-  "brand_term_is_theirs": 0.04
+  "safe_to_target": 0.99,
+  "serves_a_buyer": 0.65,
+  "brand_term_is_theirs": 0.03
+ },
+ {
+  "keyword": "artg search",
+  "volume": 300,
+  "difficulty": 25,
+  "cpc": null,
+  "traffic_potential": 1800,
+  "intents": [
+   "branded",
+   "informational",
+   "navigational"
+  ],
+  "opportunity": 675.0,
+  "addressable": true,
+  "why": "informational, a guide can serve it",
+  "safe_to_target": 0.47,
+  "serves_a_buyer": 0.12,
+  "brand_term_is_theirs": 0.56
  },
  {
   "keyword": "27 gauge needle",
   "volume": 250,
   "difficulty": 0,
   "cpc": 30,
-  "traffic_potential": 90,
+  "traffic_potential": 50,
   "intents": [
    "commercial",
    "transactional"
@@ -843,12 +1219,12 @@
   "volume": 250,
   "difficulty": 1,
   "cpc": 50,
-  "traffic_potential": 2100,
+  "traffic_potential": 1400,
   "intents": [
    "informational",
    "local"
   ],
-  "opportunity": 1039.5,
+  "opportunity": 693.0,
   "addressable": true,
   "why": "informational, a guide can serve it",
   "safe_to_target": 0.96,
@@ -860,7 +1236,7 @@
   "volume": 250,
   "difficulty": 10,
   "cpc": 35,
-  "traffic_potential": 50,
+  "traffic_potential": 90,
   "intents": [
    "informational",
    "commercial"
@@ -877,7 +1253,7 @@
   "volume": 250,
   "difficulty": 0,
   "cpc": 35,
-  "traffic_potential": 150,
+  "traffic_potential": 70,
   "intents": [
    "informational",
    "commercial",
@@ -893,15 +1269,15 @@
  {
   "keyword": "sharps kit",
   "volume": 250,
-  "difficulty": 1,
-  "cpc": 25,
-  "traffic_potential": 30,
+  "difficulty": 0,
+  "cpc": 50,
+  "traffic_potential": 20,
   "intents": [
    "informational",
    "commercial",
    "transactional"
   ],
-  "opportunity": 247.5,
+  "opportunity": 250.0,
   "addressable": true,
   "why": "informational, a guide can serve it",
   "safe_to_target": 0.95,
@@ -913,7 +1289,7 @@
   "volume": 250,
   "difficulty": 0,
   "cpc": 35,
-  "traffic_potential": 450,
+  "traffic_potential": 250,
   "intents": [
    "commercial",
    "transactional"
@@ -930,7 +1306,7 @@
   "volume": 250,
   "difficulty": 0,
   "cpc": 20,
-  "traffic_potential": 200,
+  "traffic_potential": 40,
   "intents": [
    "informational",
    "commercial",
@@ -944,37 +1320,18 @@
   "brand_term_is_theirs": 0.02
  },
  {
-  "keyword": "chemist warehouse syringe",
-  "volume": 250,
-  "difficulty": 0,
-  "cpc": 2,
-  "traffic_potential": 3700,
-  "intents": [
-   "commercial",
-   "transactional",
-   "branded",
-   "local"
-  ],
-  "opportunity": 1850.0,
-  "addressable": true,
-  "why": "commercial, a shop page can serve it",
-  "safe_to_target": 0.89,
-  "serves_a_buyer": 0.91,
-  "brand_term_is_theirs": 0.7
- },
- {
   "keyword": "syringe with needle chemist warehouse",
   "volume": 250,
   "difficulty": 0,
   "cpc": 7,
-  "traffic_potential": 3500,
+  "traffic_potential": 2500,
   "intents": [
    "commercial",
    "transactional",
    "branded",
    "local"
   ],
-  "opportunity": 1750.0,
+  "opportunity": 1250.0,
   "addressable": true,
   "why": "commercial, a shop page can serve it",
   "safe_to_target": 0.89,
@@ -986,7 +1343,7 @@
   "volume": 250,
   "difficulty": 0,
   "cpc": 35,
-  "traffic_potential": 150,
+  "traffic_potential": 60,
   "intents": [
    "commercial",
    "transactional",
@@ -1001,16 +1358,34 @@
   "brand_term_is_theirs": 0.75
  },
  {
-  "keyword": "buy bacteriostatic water",
-  "volume": 200,
+  "keyword": "elastic adhesive bandage",
+  "volume": 250,
   "difficulty": 0,
   "cpc": 50,
-  "traffic_potential": 700,
+  "traffic_potential": 80,
+  "intents": [
+   "commercial",
+   "informational",
+   "transactional"
+  ],
+  "opportunity": 250.0,
+  "addressable": true,
+  "why": "informational, a guide can serve it",
+  "safe_to_target": 0.99,
+  "serves_a_buyer": 0.83,
+  "brand_term_is_theirs": 0.03
+ },
+ {
+  "keyword": "buy bacteriostatic water",
+  "volume": 250,
+  "difficulty": 0,
+  "cpc": 50,
+  "traffic_potential": 350,
   "intents": [
    "commercial",
    "transactional"
   ],
-  "opportunity": 350.0,
+  "opportunity": 250.0,
   "addressable": true,
   "why": "commercial, a shop page can serve it",
   "safe_to_target": 0.84,
@@ -1018,17 +1393,52 @@
   "brand_term_is_theirs": 0.03
  },
  {
+  "keyword": "29g insulin syringe",
+  "volume": 250,
+  "difficulty": 0,
+  "cpc": 35,
+  "traffic_potential": 90,
+  "intents": [
+   "commercial",
+   "transactional"
+  ],
+  "opportunity": 250.0,
+  "addressable": true,
+  "why": "commercial, a shop page can serve it",
+  "safe_to_target": 0.91,
+  "serves_a_buyer": 0.95,
+  "brand_term_is_theirs": 0.03
+ },
+ {
+  "keyword": "nitrile disposable gloves",
+  "volume": 250,
+  "difficulty": 0,
+  "cpc": 70,
+  "traffic_potential": 150,
+  "intents": [
+   "informational",
+   "commercial",
+   "transactional"
+  ],
+  "opportunity": 250.0,
+  "addressable": true,
+  "why": "informational, a guide can serve it",
+  "safe_to_target": 0.98,
+  "serves_a_buyer": 0.88,
+  "brand_term_is_theirs": 0.02
+ },
+ {
   "keyword": "nitrile gloves woolworths",
   "volume": 200,
   "difficulty": 0,
   "cpc": 30,
-  "traffic_potential": 800,
+  "traffic_potential": 600,
   "intents": [
    "commercial",
    "transactional",
    "branded"
   ],
-  "opportunity": 400.0,
+  "opportunity": 300.0,
   "addressable": true,
   "why": "commercial, a shop page can serve it",
   "safe_to_target": 0.96,
@@ -1058,7 +1468,7 @@
   "volume": 200,
   "difficulty": 0,
   "cpc": 30,
-  "traffic_potential": 30,
+  "traffic_potential": 40,
   "intents": [
    "commercial",
    "transactional"
@@ -1074,8 +1484,8 @@
   "keyword": "blue nitrile gloves",
   "volume": 200,
   "difficulty": 0,
-  "cpc": 90,
-  "traffic_potential": 50,
+  "cpc": 120,
+  "traffic_potential": 30,
   "intents": [
    "informational",
    "commercial",
@@ -1107,44 +1517,10 @@
   "brand_term_is_theirs": 0.57
  },
  {
-  "keyword": "29g insulin syringe",
-  "volume": 200,
-  "difficulty": 0,
-  "cpc": 35,
-  "traffic_potential": 150,
-  "intents": [
-   "commercial",
-   "transactional"
-  ],
-  "opportunity": 200.0,
-  "addressable": true,
-  "why": "commercial, a shop page can serve it",
-  "safe_to_target": 0.91,
-  "serves_a_buyer": 0.95,
-  "brand_term_is_theirs": 0.03
- },
- {
   "keyword": "16 gauge needle",
   "volume": 200,
   "difficulty": 0,
   "cpc": 80,
-  "traffic_potential": 80,
-  "intents": [
-   "commercial",
-   "transactional"
-  ],
-  "opportunity": 200.0,
-  "addressable": true,
-  "why": "commercial, a shop page can serve it",
-  "safe_to_target": 0.96,
-  "serves_a_buyer": 0.92,
-  "brand_term_is_theirs": 0.03
- },
- {
-  "keyword": "21 gauge needle",
-  "volume": 200,
-  "difficulty": 0,
-  "cpc": 50,
   "traffic_potential": 10,
   "intents": [
    "commercial",
@@ -1177,35 +1553,16 @@
   "brand_term_is_theirs": 0.05
  },
  {
-  "keyword": "disposal of sharps containers",
-  "volume": 200,
-  "difficulty": 0,
-  "cpc": 110,
-  "traffic_potential": 2600,
-  "intents": [
-   "informational",
-   "commercial",
-   "transactional",
-   "local"
-  ],
-  "opportunity": 1300.0,
-  "addressable": true,
-  "why": "informational, a guide can serve it",
-  "safe_to_target": 0.97,
-  "serves_a_buyer": 0.34,
-  "brand_term_is_theirs": 0.03
- },
- {
   "keyword": "2ml syringe",
   "volume": 200,
   "difficulty": 0,
   "cpc": 40,
-  "traffic_potential": 4300,
+  "traffic_potential": 30,
   "intents": [
    "commercial",
    "transactional"
   ],
-  "opportunity": 2150.0,
+  "opportunity": 200.0,
   "addressable": true,
   "why": "commercial, a shop page can serve it",
   "safe_to_target": 0.95,
@@ -1213,34 +1570,16 @@
   "brand_term_is_theirs": 0.03
  },
  {
-  "keyword": "20ml syringe",
-  "volume": 200,
-  "difficulty": 0,
-  "cpc": 35,
-  "traffic_potential": 10,
-  "intents": [
-   "informational",
-   "commercial",
-   "transactional"
-  ],
-  "opportunity": 200.0,
-  "addressable": true,
-  "why": "informational, a guide can serve it",
-  "safe_to_target": 0.95,
-  "serves_a_buyer": 0.79,
-  "brand_term_is_theirs": 0.02
- },
- {
   "keyword": "insulin needles australia",
   "volume": 200,
-  "difficulty": 0,
-  "cpc": 40,
-  "traffic_potential": 1400,
+  "difficulty": 1,
+  "cpc": 30,
+  "traffic_potential": 700,
   "intents": [
    "commercial",
    "transactional"
   ],
-  "opportunity": 700.0,
+  "opportunity": 346.5,
   "addressable": true,
   "why": "commercial, a shop page can serve it",
   "safe_to_target": 0.93,
@@ -1250,14 +1589,14 @@
  {
   "keyword": "free sharps containers australia",
   "volume": 200,
-  "difficulty": 7,
-  "cpc": 100,
-  "traffic_potential": 2200,
+  "difficulty": 2,
+  "cpc": 80,
+  "traffic_potential": 250,
   "intents": [
    "informational",
    "local"
   ],
-  "opportunity": 1023.0,
+  "opportunity": 196.0,
   "addressable": true,
   "why": "informational, a guide can serve it",
   "safe_to_target": 0.97,
@@ -1269,7 +1608,7 @@
   "volume": 200,
   "difficulty": 0,
   "cpc": 60,
-  "traffic_potential": 200,
+  "traffic_potential": 100,
   "intents": [
    "informational",
    "commercial",
@@ -1288,14 +1627,14 @@
   "volume": 200,
   "difficulty": 0,
   "cpc": 4,
-  "traffic_potential": 4300,
+  "traffic_potential": 2900,
   "intents": [
    "commercial",
    "transactional",
    "branded",
    "local"
   ],
-  "opportunity": 2150.0,
+  "opportunity": 1450.0,
   "addressable": true,
   "why": "commercial, a shop page can serve it",
   "safe_to_target": 0.9,
@@ -1303,17 +1642,156 @@
   "brand_term_is_theirs": 0.67
  },
  {
-  "keyword": "bunnings syringe",
+  "keyword": "wound dressing types",
+  "volume": 200,
+  "difficulty": 5,
+  "cpc": 50,
+  "traffic_potential": 350,
+  "intents": [
+   "informational"
+  ],
+  "opportunity": 190.0,
+  "addressable": true,
+  "why": "informational, a guide can serve it",
+  "safe_to_target": 0.99,
+  "serves_a_buyer": 0.23,
+  "brand_term_is_theirs": 0.02
+ },
+ {
+  "keyword": "first aid kit checklist",
   "volume": 200,
   "difficulty": 0,
+  "cpc": 30,
+  "traffic_potential": 700,
+  "intents": [
+   "informational"
+  ],
+  "opportunity": 350.0,
+  "addressable": true,
+  "why": "informational, a guide can serve it",
+  "safe_to_target": 0.99,
+  "serves_a_buyer": 0.2,
+  "brand_term_is_theirs": 0.02
+ },
+ {
+  "keyword": "needle gauge sizes",
+  "volume": 200,
+  "difficulty": 2,
+  "cpc": 35,
+  "traffic_potential": 100,
+  "intents": [
+   "informational"
+  ],
+  "opportunity": 196.0,
+  "addressable": true,
+  "why": "informational, a guide can serve it",
+  "safe_to_target": 0.96,
+  "serves_a_buyer": 0.18,
+  "brand_term_is_theirs": 0.02
+ },
+ {
+  "keyword": "sharps container chemist warehouse",
+  "volume": 200,
+  "difficulty": 0,
+  "cpc": 4,
+  "traffic_potential": 500,
+  "intents": [
+   "informational",
+   "commercial",
+   "transactional",
+   "branded",
+   "local"
+  ],
+  "opportunity": 250.0,
+  "addressable": true,
+  "why": "informational, a guide can serve it",
+  "safe_to_target": 0.94,
+  "serves_a_buyer": 0.77,
+  "brand_term_is_theirs": 0.67
+ },
+ {
+  "keyword": "sharps bin disposal",
+  "volume": 200,
+  "difficulty": 1,
+  "cpc": 250,
+  "traffic_potential": 1400,
+  "intents": [
+   "informational",
+   "local"
+  ],
+  "opportunity": 693.0,
+  "addressable": true,
+  "why": "informational, a guide can serve it",
+  "safe_to_target": 0.96,
+  "serves_a_buyer": 0.29,
+  "brand_term_is_theirs": 0.03
+ },
+ {
+  "keyword": "21 gauge needle",
+  "volume": 150,
+  "difficulty": 0,
+  "cpc": 50,
+  "traffic_potential": 40,
+  "intents": [
+   "commercial",
+   "transactional"
+  ],
+  "opportunity": 150.0,
+  "addressable": true,
+  "why": "commercial, a shop page can serve it",
+  "safe_to_target": 0.96,
+  "serves_a_buyer": 0.92,
+  "brand_term_is_theirs": 0.03
+ },
+ {
+  "keyword": "disposal of sharps containers",
+  "volume": 150,
+  "difficulty": 3,
+  "cpc": 110,
+  "traffic_potential": 1400,
+  "intents": [
+   "informational",
+   "commercial",
+   "transactional",
+   "local"
+  ],
+  "opportunity": 679.0,
+  "addressable": true,
+  "why": "informational, a guide can serve it",
+  "safe_to_target": 0.97,
+  "serves_a_buyer": 0.34,
+  "brand_term_is_theirs": 0.03
+ },
+ {
+  "keyword": "20ml syringe",
+  "volume": 150,
+  "difficulty": 0,
+  "cpc": 35,
+  "traffic_potential": 60,
+  "intents": [
+   "informational",
+   "commercial",
+   "transactional"
+  ],
+  "opportunity": 150.0,
+  "addressable": true,
+  "why": "informational, a guide can serve it",
+  "safe_to_target": 0.95,
+  "serves_a_buyer": 0.79,
+  "brand_term_is_theirs": 0.02
+ },
+ {
+  "keyword": "bunnings syringe",
+  "volume": 150,
+  "difficulty": 0,
   "cpc": 15,
-  "traffic_potential": 400,
+  "traffic_potential": 200,
   "intents": [
    "commercial",
    "transactional",
    "branded"
   ],
-  "opportunity": 200.0,
+  "opportunity": 150.0,
   "addressable": true,
   "why": "commercial, a shop page can serve it",
   "safe_to_target": 0.84,
@@ -1358,36 +1836,17 @@
   "brand_term_is_theirs": 0.34
  },
  {
-  "keyword": "bd ultra fine pen needles 4mm chemist warehouse",
-  "volume": 150,
-  "difficulty": 0,
-  "cpc": 25,
-  "traffic_potential": 4400,
-  "intents": [
-   "commercial",
-   "transactional",
-   "branded",
-   "local"
-  ],
-  "opportunity": 2200.0,
-  "addressable": true,
-  "why": "commercial, a shop page can serve it",
-  "safe_to_target": 0.95,
-  "serves_a_buyer": 0.96,
-  "brand_term_is_theirs": 0.56
- },
- {
   "keyword": "29 gauge needle",
   "volume": 150,
   "difficulty": 0,
-  "cpc": 110,
-  "traffic_potential": 400,
+  "cpc": 30,
+  "traffic_potential": 150,
   "intents": [
    "informational",
    "commercial",
    "transactional"
   ],
-  "opportunity": 200.0,
+  "opportunity": 150.0,
   "addressable": true,
   "why": "informational, a guide can serve it",
   "safe_to_target": 0.94,
@@ -1435,7 +1894,7 @@
   "volume": 150,
   "difficulty": 0,
   "cpc": 40,
-  "traffic_potential": 50,
+  "traffic_potential": 30,
   "intents": [
    "informational",
    "commercial",
@@ -1453,7 +1912,7 @@
   "volume": 150,
   "difficulty": 0,
   "cpc": null,
-  "traffic_potential": 20,
+  "traffic_potential": 50,
   "intents": [
    "commercial",
    "transactional"
@@ -1470,7 +1929,7 @@
   "volume": 150,
   "difficulty": 0,
   "cpc": 80,
-  "traffic_potential": 150,
+  "traffic_potential": 80,
   "intents": [
    "commercial",
    "transactional"
@@ -1481,22 +1940,6 @@
   "safe_to_target": 0.96,
   "serves_a_buyer": 0.97,
   "brand_term_is_theirs": 0.03
- },
- {
-  "keyword": "needle gauge sizes",
-  "volume": 150,
-  "difficulty": 10,
-  "cpc": 35,
-  "traffic_potential": 200,
-  "intents": [
-   "informational"
-  ],
-  "opportunity": 135.0,
-  "addressable": true,
-  "why": "informational, a guide can serve it",
-  "safe_to_target": 0.96,
-  "serves_a_buyer": 0.18,
-  "brand_term_is_theirs": 0.02
  },
  {
   "keyword": "alcohol swabs coles",
@@ -1535,31 +1978,11 @@
   "brand_term_is_theirs": 0.04
  },
  {
-  "keyword": "sharps container chemist warehouse",
-  "volume": 150,
-  "difficulty": 0,
-  "cpc": 30,
-  "traffic_potential": 400,
-  "intents": [
-   "informational",
-   "commercial",
-   "transactional",
-   "branded",
-   "local"
-  ],
-  "opportunity": 200.0,
-  "addressable": true,
-  "why": "informational, a guide can serve it",
-  "safe_to_target": 0.94,
-  "serves_a_buyer": 0.77,
-  "brand_term_is_theirs": 0.67
- },
- {
   "keyword": "30 gauge needle",
   "volume": 150,
   "difficulty": 0,
   "cpc": 80,
-  "traffic_potential": 60,
+  "traffic_potential": 40,
   "intents": [
    "commercial",
    "transactional"
@@ -1576,7 +1999,7 @@
   "volume": 150,
   "difficulty": 0,
   "cpc": 45,
-  "traffic_potential": 100,
+  "traffic_potential": 70,
   "intents": [
    "informational",
    "commercial",
@@ -1594,13 +2017,13 @@
   "volume": 150,
   "difficulty": 0,
   "cpc": 190,
-  "traffic_potential": 20,
+  "traffic_potential": 400,
   "intents": [
    "commercial",
    "transactional",
    "local"
   ],
-  "opportunity": 150.0,
+  "opportunity": 200.0,
   "addressable": true,
   "why": "commercial, a shop page can serve it",
   "safe_to_target": 0.97,
@@ -1608,28 +2031,11 @@
   "brand_term_is_theirs": 0.03
  },
  {
-  "keyword": "sharps container disposal melbourne",
-  "volume": 150,
-  "difficulty": 1,
-  "cpc": 140,
-  "traffic_potential": 2200,
-  "intents": [
-   "informational",
-   "local"
-  ],
-  "opportunity": 1089.0,
-  "addressable": true,
-  "why": "informational, a guide can serve it",
-  "safe_to_target": 0.96,
-  "serves_a_buyer": 0.35,
-  "brand_term_is_theirs": 0.05
- },
- {
   "keyword": "ultra fine pen needles",
   "volume": 150,
   "difficulty": 0,
   "cpc": 30,
-  "traffic_potential": 200,
+  "traffic_potential": 40,
   "intents": [
    "informational",
    "commercial",
@@ -1642,24 +2048,6 @@
   "safe_to_target": 0.93,
   "serves_a_buyer": 0.83,
   "brand_term_is_theirs": 0.04
- },
- {
-  "keyword": "nitrile disposable gloves",
-  "volume": 150,
-  "difficulty": 0,
-  "cpc": 80,
-  "traffic_potential": 400,
-  "intents": [
-   "informational",
-   "commercial",
-   "transactional"
-  ],
-  "opportunity": 200.0,
-  "addressable": true,
-  "why": "informational, a guide can serve it",
-  "safe_to_target": 0.98,
-  "serves_a_buyer": 0.88,
-  "brand_term_is_theirs": 0.02
  },
  {
   "keyword": "heavy duty nitrile gloves",
@@ -1679,35 +2067,15 @@
   "brand_term_is_theirs": 0.03
  },
  {
-  "keyword": "tgc nitrile gloves",
-  "volume": 150,
-  "difficulty": 0,
-  "cpc": 60,
-  "traffic_potential": 50,
-  "intents": [
-   "informational",
-   "commercial",
-   "transactional",
-   "branded"
-  ],
-  "opportunity": 150.0,
-  "addressable": true,
-  "why": "informational, a guide can serve it",
-  "safe_to_target": 0.95,
-  "serves_a_buyer": 0.9,
-  "brand_term_is_theirs": 0.5
- },
- {
   "keyword": "how to dispose of sharps container",
   "volume": 150,
-  "difficulty": 2,
+  "difficulty": 3,
   "cpc": 35,
-  "traffic_potential": 2100,
+  "traffic_potential": 1400,
   "intents": [
-   "informational",
-   "local"
+   "informational"
   ],
-  "opportunity": 1029.0,
+  "opportunity": 679.0,
   "addressable": true,
   "why": "informational, a guide can serve it",
   "safe_to_target": 0.97,
@@ -1734,54 +2102,17 @@
   "brand_term_is_theirs": 0.64
  },
  {
-  "keyword": "sharps bin disposal",
-  "volume": 150,
-  "difficulty": 1,
-  "cpc": 250,
-  "traffic_potential": 600,
-  "intents": [
-   "informational",
-   "local"
-  ],
-  "opportunity": 297.0,
-  "addressable": true,
-  "why": "informational, a guide can serve it",
-  "safe_to_target": 0.96,
-  "serves_a_buyer": 0.29,
-  "brand_term_is_theirs": 0.03
- },
- {
-  "keyword": "sharps disposal chemist warehouse",
-  "volume": 150,
-  "difficulty": 55,
-  "cpc": 35,
-  "traffic_potential": 400,
-  "intents": [
-   "informational",
-   "commercial",
-   "transactional",
-   "branded",
-   "local"
-  ],
-  "opportunity": 90.0,
-  "addressable": true,
-  "why": "informational, a guide can serve it",
-  "safe_to_target": 0.93,
-  "serves_a_buyer": 0.62,
-  "brand_term_is_theirs": 0.35
- },
- {
   "keyword": "needle disposal near me",
   "volume": 150,
-  "difficulty": 0,
+  "difficulty": 1,
   "cpc": 110,
-  "traffic_potential": 0,
+  "traffic_potential": 350,
   "intents": [
    "informational",
    "transactional",
    "local"
   ],
-  "opportunity": 150.0,
+  "opportunity": 173.2,
   "addressable": true,
   "why": "informational, a guide can serve it",
   "safe_to_target": 0.95,
@@ -1791,14 +2122,14 @@
  {
   "keyword": "needle disposal",
   "volume": 150,
-  "difficulty": 1,
+  "difficulty": 2,
   "cpc": 200,
-  "traffic_potential": 600,
+  "traffic_potential": 150,
   "intents": [
    "informational",
    "local"
   ],
-  "opportunity": 297.0,
+  "opportunity": 147.0,
   "addressable": true,
   "why": "informational, a guide can serve it",
   "safe_to_target": 0.96,
@@ -1808,14 +2139,14 @@
  {
   "keyword": "sharps container disposal brisbane",
   "volume": 150,
-  "difficulty": 5,
+  "difficulty": 4,
   "cpc": 130,
-  "traffic_potential": 2100,
+  "traffic_potential": 200,
   "intents": [
    "informational",
    "local"
   ],
-  "opportunity": 997.5,
+  "opportunity": 144.0,
   "addressable": true,
   "why": "informational, a guide can serve it",
   "safe_to_target": 0.96,
@@ -1827,13 +2158,13 @@
   "volume": 150,
   "difficulty": 0,
   "cpc": 130,
-  "traffic_potential": 2200,
+  "traffic_potential": 450,
   "intents": [
    "informational",
    "commercial",
    "transactional"
   ],
-  "opportunity": 1100.0,
+  "opportunity": 225.0,
   "addressable": true,
   "why": "informational, a guide can serve it",
   "safe_to_target": 0.97,
@@ -1841,11 +2172,150 @@
   "brand_term_is_theirs": 0.03
  },
  {
-  "keyword": "chemist warehouse sharps disposal",
+  "keyword": "types of bandages",
   "volume": 150,
+  "difficulty": 1,
+  "cpc": 20,
+  "traffic_potential": 60,
+  "intents": [
+   "informational"
+  ],
+  "opportunity": 148.5,
+  "addressable": true,
+  "why": "informational, a guide can serve it",
+  "safe_to_target": 0.99,
+  "serves_a_buyer": 0.2,
+  "brand_term_is_theirs": 0.01
+ },
+ {
+  "keyword": "needle sizes",
+  "volume": 150,
+  "difficulty": 2,
+  "cpc": 20,
+  "traffic_potential": 100,
+  "intents": [
+   "commercial",
+   "informational"
+  ],
+  "opportunity": 147.0,
+  "addressable": true,
+  "why": "informational, a guide can serve it",
+  "safe_to_target": 0.98,
+  "serves_a_buyer": 0.47,
+  "brand_term_is_theirs": 0.02
+ },
+ {
+  "keyword": "units to ml",
+  "volume": 150,
+  "difficulty": 2,
+  "cpc": null,
+  "traffic_potential": 40,
+  "intents": [
+   "informational"
+  ],
+  "opportunity": 147.0,
+  "addressable": true,
+  "why": "informational, a guide can serve it",
+  "safe_to_target": 0.8,
+  "serves_a_buyer": 0.06,
+  "brand_term_is_theirs": 0.02
+ },
+ {
+  "keyword": "glove size chart",
+  "volume": 150,
+  "difficulty": 2,
+  "cpc": 4,
+  "traffic_potential": 0,
+  "intents": [
+   "commercial",
+   "informational"
+  ],
+  "opportunity": 147.0,
+  "addressable": true,
+  "why": "informational, a guide can serve it",
+  "safe_to_target": 0.98,
+  "serves_a_buyer": 0.43,
+  "brand_term_is_theirs": 0.03
+ },
+ {
+  "keyword": "sharps disposal bin",
+  "volume": 150,
+  "difficulty": 3,
+  "cpc": 150,
+  "traffic_potential": 1100,
+  "intents": [
+   "informational",
+   "commercial",
+   "transactional"
+  ],
+  "opportunity": 533.5,
+  "addressable": true,
+  "why": "informational, a guide can serve it",
+  "safe_to_target": 0.97,
+  "serves_a_buyer": 0.73,
+  "brand_term_is_theirs": 0.03
+ },
+ {
+  "keyword": "bd ultra fine pen needles 4mm chemist warehouse",
+  "volume": 100,
   "difficulty": 0,
-  "cpc": 5,
-  "traffic_potential": 450,
+  "cpc": 25,
+  "traffic_potential": 2300,
+  "intents": [
+   "commercial",
+   "transactional",
+   "branded",
+   "local"
+  ],
+  "opportunity": 1150.0,
+  "addressable": true,
+  "why": "commercial, a shop page can serve it",
+  "safe_to_target": 0.95,
+  "serves_a_buyer": 0.96,
+  "brand_term_is_theirs": 0.56
+ },
+ {
+  "keyword": "sharps container disposal melbourne",
+  "volume": 100,
+  "difficulty": 0,
+  "cpc": 140,
+  "traffic_potential": 0,
+  "intents": [
+   "informational",
+   "local"
+  ],
+  "opportunity": 100.0,
+  "addressable": true,
+  "why": "informational, a guide can serve it",
+  "safe_to_target": 0.96,
+  "serves_a_buyer": 0.35,
+  "brand_term_is_theirs": 0.05
+ },
+ {
+  "keyword": "tgc nitrile gloves",
+  "volume": 100,
+  "difficulty": 0,
+  "cpc": 60,
+  "traffic_potential": 20,
+  "intents": [
+   "informational",
+   "commercial",
+   "transactional",
+   "branded"
+  ],
+  "opportunity": 100.0,
+  "addressable": true,
+  "why": "informational, a guide can serve it",
+  "safe_to_target": 0.95,
+  "serves_a_buyer": 0.9,
+  "brand_term_is_theirs": 0.5
+ },
+ {
+  "keyword": "sharps disposal chemist warehouse",
+  "volume": 100,
+  "difficulty": 0,
+  "cpc": 35,
+  "traffic_potential": 800,
   "intents": [
    "informational",
    "commercial",
@@ -1853,7 +2323,27 @@
    "branded",
    "local"
   ],
-  "opportunity": 225.0,
+  "opportunity": 400.0,
+  "addressable": true,
+  "why": "informational, a guide can serve it",
+  "safe_to_target": 0.93,
+  "serves_a_buyer": 0.62,
+  "brand_term_is_theirs": 0.35
+ },
+ {
+  "keyword": "chemist warehouse sharps disposal",
+  "volume": 100,
+  "difficulty": 0,
+  "cpc": 5,
+  "traffic_potential": 350,
+  "intents": [
+   "informational",
+   "commercial",
+   "transactional",
+   "branded",
+   "local"
+  ],
+  "opportunity": 175.0,
   "addressable": true,
   "why": "informational, a guide can serve it",
   "safe_to_target": 0.96,
@@ -1865,7 +2355,7 @@
   "volume": 100,
   "difficulty": 0,
   "cpc": null,
-  "traffic_potential": 500,
+  "traffic_potential": 800,
   "intents": [
    "informational",
    "commercial",
@@ -1873,7 +2363,7 @@
    "branded",
    "local"
   ],
-  "opportunity": 250.0,
+  "opportunity": 400.0,
   "addressable": true,
   "why": "informational, a guide can serve it",
   "safe_to_target": 0.94,
@@ -1918,29 +2408,11 @@
   "brand_term_is_theirs": 0.04
  },
  {
-  "keyword": "sharps disposal bin",
-  "volume": 100,
-  "difficulty": 0,
-  "cpc": 150,
-  "traffic_potential": 2200,
-  "intents": [
-   "informational",
-   "commercial",
-   "transactional"
-  ],
-  "opportunity": 1100.0,
-  "addressable": true,
-  "why": "informational, a guide can serve it",
-  "safe_to_target": 0.97,
-  "serves_a_buyer": 0.73,
-  "brand_term_is_theirs": 0.03
- },
- {
   "keyword": "sharps disposal sydney",
   "volume": 100,
   "difficulty": 1,
   "cpc": 250,
-  "traffic_potential": 70,
+  "traffic_potential": 30,
   "intents": [
    "informational",
    "commercial",
@@ -1957,14 +2429,14 @@
  {
   "keyword": "sharps disposal perth",
   "volume": 100,
-  "difficulty": 2,
-  "cpc": 300,
-  "traffic_potential": 700,
+  "difficulty": 0,
+  "cpc": 200,
+  "traffic_potential": 80,
   "intents": [
    "informational",
    "local"
   ],
-  "opportunity": 343.0,
+  "opportunity": 100.0,
   "addressable": true,
   "why": "informational, a guide can serve it",
   "safe_to_target": 0.96,
@@ -1972,17 +2444,33 @@
   "brand_term_is_theirs": 0.04
  },
  {
+  "keyword": "types of dressings",
+  "volume": 100,
+  "difficulty": 2,
+  "cpc": 30,
+  "traffic_potential": 350,
+  "intents": [
+   "informational"
+  ],
+  "opportunity": 171.5,
+  "addressable": true,
+  "why": "informational, a guide can serve it",
+  "safe_to_target": 0.94,
+  "serves_a_buyer": 0.16,
+  "brand_term_is_theirs": 0.02
+ },
+ {
   "keyword": "medical sharps disposal",
-  "volume": 80,
-  "difficulty": 1,
+  "volume": 90,
+  "difficulty": 2,
   "cpc": 170,
-  "traffic_potential": 0,
+  "traffic_potential": 1100,
   "intents": [
    "informational",
    "transactional",
    "local"
   ],
-  "opportunity": 79.2,
+  "opportunity": 539.0,
   "addressable": true,
   "why": "informational, a guide can serve it",
   "safe_to_target": 0.96,
@@ -1991,15 +2479,15 @@
  },
  {
   "keyword": "sharps disposal canberra",
-  "volume": 70,
+  "volume": 80,
   "difficulty": 1,
   "cpc": 90,
-  "traffic_potential": 100,
+  "traffic_potential": 70,
   "intents": [
    "informational",
    "local"
   ],
-  "opportunity": 69.3,
+  "opportunity": 79.2,
   "addressable": true,
   "why": "informational, a guide can serve it",
   "safe_to_target": 0.96,
@@ -2011,7 +2499,7 @@
   "volume": 70,
   "difficulty": 0,
   "cpc": 45,
-  "traffic_potential": 10,
+  "traffic_potential": 20,
   "intents": [
    "commercial",
    "informational",
@@ -2023,6 +2511,58 @@
   "safe_to_target": 0.92,
   "serves_a_buyer": 0.78,
   "brand_term_is_theirs": 0.03
+ },
+ {
+  "keyword": "nitrile vs vinyl gloves",
+  "volume": 70,
+  "difficulty": 0,
+  "cpc": 3,
+  "traffic_potential": 40,
+  "intents": [
+   "commercial",
+   "informational"
+  ],
+  "opportunity": 70.0,
+  "addressable": true,
+  "why": "informational, a guide can serve it",
+  "safe_to_target": 0.99,
+  "serves_a_buyer": 0.67,
+  "brand_term_is_theirs": 0.02
+ },
+ {
+  "keyword": "nitrile vs latex gloves",
+  "volume": 70,
+  "difficulty": 0,
+  "cpc": 1,
+  "traffic_potential": 100,
+  "intents": [
+   "commercial",
+   "informational"
+  ],
+  "opportunity": 70.0,
+  "addressable": true,
+  "why": "informational, a guide can serve it",
+  "safe_to_target": 0.99,
+  "serves_a_buyer": 0.65,
+  "brand_term_is_theirs": 0.02
+ },
+ {
+  "keyword": "sharps bin collection",
+  "volume": 70,
+  "difficulty": 3,
+  "cpc": 130,
+  "traffic_potential": 1300,
+  "intents": [
+   "informational",
+   "commercial",
+   "local"
+  ],
+  "opportunity": 630.5,
+  "addressable": true,
+  "why": "informational, a guide can serve it",
+  "safe_to_target": 0.96,
+  "serves_a_buyer": 0.32,
+  "brand_term_is_theirs": 0.04
  },
  {
   "keyword": "sharps disposal adelaide",
@@ -2043,34 +2583,16 @@
   "brand_term_is_theirs": 0.04
  },
  {
-  "keyword": "sharps bin collection",
-  "volume": 60,
-  "difficulty": 0,
-  "cpc": 130,
-  "traffic_potential": 40,
-  "intents": [
-   "informational",
-   "commercial",
-   "local"
-  ],
-  "opportunity": 60.0,
-  "addressable": true,
-  "why": "informational, a guide can serve it",
-  "safe_to_target": 0.96,
-  "serves_a_buyer": 0.32,
-  "brand_term_is_theirs": 0.04
- },
- {
   "keyword": "sharps disposal brisbane",
   "volume": 60,
-  "difficulty": 5,
+  "difficulty": 3,
   "cpc": 200,
-  "traffic_potential": 250,
+  "traffic_potential": 150,
   "intents": [
    "informational",
    "local"
   ],
-  "opportunity": 118.8,
+  "opportunity": 72.8,
   "addressable": true,
   "why": "informational, a guide can serve it",
   "safe_to_target": 0.96,
@@ -2078,36 +2600,17 @@
   "brand_term_is_theirs": 0.05
  },
  {
-  "keyword": "sharps box disposal",
-  "volume": 50,
-  "difficulty": 0,
-  "cpc": 250,
-  "traffic_potential": 2600,
-  "intents": [
-   "informational",
-   "commercial",
-   "transactional",
-   "local"
-  ],
-  "opportunity": 1300.0,
-  "addressable": true,
-  "why": "informational, a guide can serve it",
-  "safe_to_target": 0.97,
-  "serves_a_buyer": 0.57,
-  "brand_term_is_theirs": 0.04
- },
- {
   "keyword": "sharps container disposal near me",
   "volume": 50,
-  "difficulty": 1,
+  "difficulty": 2,
   "cpc": 120,
-  "traffic_potential": 2200,
+  "traffic_potential": 1100,
   "intents": [
    "informational",
    "transactional",
    "local"
   ],
-  "opportunity": 1089.0,
+  "opportunity": 539.0,
   "addressable": true,
   "why": "informational, a guide can serve it",
   "safe_to_target": 0.96,
@@ -2117,14 +2620,14 @@
  {
   "keyword": "safe sharps disposal",
   "volume": 50,
-  "difficulty": 2,
+  "difficulty": 6,
   "cpc": 180,
-  "traffic_potential": 2100,
+  "traffic_potential": 1200,
   "intents": [
    "informational",
    "local"
   ],
-  "opportunity": 1029.0,
+  "opportunity": 564.0,
   "addressable": true,
   "why": "informational, a guide can serve it",
   "safe_to_target": 0.96,
@@ -2132,18 +2635,55 @@
   "brand_term_is_theirs": 0.03
  },
  {
-  "keyword": "sharps waste disposal",
-  "volume": 40,
+  "keyword": "isolation gown",
+  "volume": 50,
   "difficulty": 0,
-  "cpc": 170,
-  "traffic_potential": 2200,
+  "cpc": 160,
+  "traffic_potential": 20,
+  "intents": [
+   "commercial",
+   "informational",
+   "transactional"
+  ],
+  "opportunity": 50.0,
+  "addressable": true,
+  "why": "informational, a guide can serve it",
+  "safe_to_target": 0.99,
+  "serves_a_buyer": 0.74,
+  "brand_term_is_theirs": 0.02
+ },
+ {
+  "keyword": "sharps box disposal",
+  "volume": 40,
+  "difficulty": 1,
+  "cpc": 250,
+  "traffic_potential": 1400,
   "intents": [
    "informational",
    "commercial",
    "transactional",
    "local"
   ],
-  "opportunity": 1100.0,
+  "opportunity": 693.0,
+  "addressable": true,
+  "why": "informational, a guide can serve it",
+  "safe_to_target": 0.97,
+  "serves_a_buyer": 0.57,
+  "brand_term_is_theirs": 0.04
+ },
+ {
+  "keyword": "sharps waste disposal",
+  "volume": 40,
+  "difficulty": 1,
+  "cpc": 170,
+  "traffic_potential": 1200,
+  "intents": [
+   "informational",
+   "commercial",
+   "transactional",
+   "local"
+  ],
+  "opportunity": 594.0,
   "addressable": true,
   "why": "informational, a guide can serve it",
   "safe_to_target": 0.96,
@@ -2153,16 +2693,16 @@
  {
   "keyword": "sharps disposal melbourne",
   "volume": 40,
-  "difficulty": 0,
+  "difficulty": 2,
   "cpc": 200,
-  "traffic_potential": 2600,
+  "traffic_potential": 1400,
   "intents": [
    "informational",
    "commercial",
    "transactional",
    "local"
   ],
-  "opportunity": 1300.0,
+  "opportunity": 686.0,
   "addressable": true,
   "why": "informational, a guide can serve it",
   "safe_to_target": 0.96,
