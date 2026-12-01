@@ -52,8 +52,16 @@
    "hash": "cc709efee8d949a5",
    "threshold": 0.75
   },
+  "/learn/alcohol-swabs-and-wipes.html": {
+   "hash": "55f5ce4cf8f37644",
+   "threshold": 0.75
+  },
   "/learn/artg-explained.html": {
    "hash": "1ddea824932a635e",
+   "threshold": 0.75
+  },
+  "/learn/bandage-types.html": {
+   "hash": "58449d8f3080b7da",
    "threshold": 0.75
   },
   "/learn/first-injection.html": {
@@ -66,6 +74,10 @@
   },
   "/learn/intramuscular-technique.html": {
    "hash": "eb1c105ef64df0c1",
+   "threshold": 0.75
+  },
+  "/learn/medical-tape-types.html": {
+   "hash": "af57702113b60b0a",
    "threshold": 0.75
   },
   "/learn/needle-gauge-chart.html": {
@@ -94,6 +106,10 @@
   },
   "/learn/subcutaneous-technique.html": {
    "hash": "b2729c62e6b94eb2",
+   "threshold": 0.75
+  },
+  "/learn/wound-dressing-types.html": {
+   "hash": "952b6a4ecf5e1ee8",
    "threshold": 0.75
   },
   "/shop.html": {
@@ -177,7 +193,7 @@
    "threshold": 0.75
   },
   "/shop/diluents-swabs.html": {
-   "hash": "a512dda28df62156",
+   "hash": "b5f951915babfeca",
    "threshold": 0.75
   },
   "/shop/diluents-swabs/alcohol-swabs.html": {
@@ -289,7 +305,7 @@
    "threshold": 0.75
   },
   "/shop/taping-supports.html": {
-   "hash": "6e4ee74fad6eace7",
+   "hash": "be24bf4ddedc00fb",
    "threshold": 0.75
   },
   "/shop/taping-supports/compression-stockings.html": {
@@ -309,7 +325,7 @@
    "threshold": 0.75
   },
   "/shop/wound-care.html": {
-   "hash": "0191851b54829858",
+   "hash": "8bdf15d788cce9e4",
    "threshold": 0.75
   },
   "/shop/wound-care/adhesive-plasters.html": {
@@ -368,6 +384,10 @@
    "hash": "ff78cc192cef9b8d",
    "threshold": 0.75
   },
+  "chrome, on all 95 pages": {
+   "hash": "ff78cc192cef9b8d",
+   "threshold": 0.75
+  },
   "description of /about.html": {
    "hash": "ec98679f30a0b0b4",
    "threshold": 0.75
@@ -420,8 +440,16 @@
    "hash": "67453d17897d741e",
    "threshold": 0.75
   },
+  "description of /learn/alcohol-swabs-and-wipes.html": {
+   "hash": "8fabcc1a30407035",
+   "threshold": 0.75
+  },
   "description of /learn/artg-explained.html": {
    "hash": "b580cbb5aa76db3f",
+   "threshold": 0.75
+  },
+  "description of /learn/bandage-types.html": {
+   "hash": "b543be9345f05130",
    "threshold": 0.75
   },
   "description of /learn/first-injection.html": {
@@ -434,6 +462,10 @@
   },
   "description of /learn/intramuscular-technique.html": {
    "hash": "53bd8c77a1f7a12f",
+   "threshold": 0.75
+  },
+  "description of /learn/medical-tape-types.html": {
+   "hash": "5e5e41b505e1d64b",
    "threshold": 0.75
   },
   "description of /learn/needle-gauge-chart.html": {
@@ -462,6 +494,10 @@
   },
   "description of /learn/subcutaneous-technique.html": {
    "hash": "d76ec2e4de218b02",
+   "threshold": 0.75
+  },
+  "description of /learn/wound-dressing-types.html": {
+   "hash": "dffce46d2120867b",
    "threshold": 0.75
   },
   "description of /shop.html": {
@@ -784,8 +820,16 @@
    "hash": "31185f01f5953a72",
    "threshold": 0.75
   },
+  "title of /learn/alcohol-swabs-and-wipes.html": {
+   "hash": "2e64ebab2118a09b",
+   "threshold": 0.75
+  },
   "title of /learn/artg-explained.html": {
    "hash": "5835d932091333b3",
+   "threshold": 0.75
+  },
+  "title of /learn/bandage-types.html": {
+   "hash": "95f3bf24779f327c",
    "threshold": 0.75
   },
   "title of /learn/first-injection.html": {
@@ -798,6 +842,10 @@
   },
   "title of /learn/intramuscular-technique.html": {
    "hash": "f8d9e8410539ebc7",
+   "threshold": 0.75
+  },
+  "title of /learn/medical-tape-types.html": {
+   "hash": "f5199f78049a4ca0",
    "threshold": 0.75
   },
   "title of /learn/needle-gauge-chart.html": {
@@ -826,6 +874,10 @@
   },
   "title of /learn/subcutaneous-technique.html": {
    "hash": "83e0c7447787d58c",
+   "threshold": 0.75
+  },
+  "title of /learn/wound-dressing-types.html": {
+   "hash": "d6b7dd653b9560e2",
    "threshold": 0.75
   },
   "title of /shop.html": {

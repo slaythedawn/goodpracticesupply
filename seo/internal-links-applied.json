@@ -18,5 +18,65 @@
   "source": "/for/trt-injections.html",
   "target": "/shop/clinic-disposal/sharps-container-wall-mount.html",
   "anchor": "sharps container"
+ },
+ {
+  "source": "/shop/syringes-needles/drawing-up-needles.html",
+  "target": "/shop/syringes-needles/vial-access-devices.html",
+  "anchor": "vial access"
+ },
+ {
+  "source": "/shop/syringes-needles/hypodermic-needles.html",
+  "target": "/learn/subcutaneous-technique.html",
+  "anchor": "under the skin"
+ },
+ {
+  "source": "/shop/syringes-needles/u-100-insulin-syringes.html",
+  "target": "/learn/subcutaneous-technique.html",
+  "anchor": "under the skin"
+ },
+ {
+  "source": "/for/trt-injections.html",
+  "target": "/learn/subcutaneous-technique.html",
+  "anchor": "under the skin"
+ },
+ {
+  "source": "/for/peptide-reconstitution.html",
+  "target": "/shop/diluents-swabs/bacteriostatic-water.html",
+  "anchor": "Bacteriostatic water"
+ },
+ {
+  "source": "/for/diabetes-at-home.html",
+  "target": "/shop/syringes-needles/pen-needles.html",
+  "anchor": "pen needles"
+ },
+ {
+  "source": "/for/glp-1-injections.html",
+  "target": "/shop/syringes-needles/pen-needles.html",
+  "anchor": "Pen needles"
+ },
+ {
+  "source": "/for/glp-1-injections.html",
+  "target": "/shop/clinic-disposal/sharps-container-bench.html",
+  "anchor": "sharps container"
+ },
+ {
+  "source": "/shop/syringes-needles.html",
+  "target": "/learn/intramuscular-technique.html",
+  "anchor": "Into muscle"
+ },
+ {
+  "source": "/shop/syringes-needles.html",
+  "target": "/learn/subcutaneous-technique.html",
+  "anchor": "under the skin"
+ },
+ {
+  "source": "/for/trt-injections.html",
+  "target": "/shop/diluents-swabs/alcohol-swabs.html",
+  "anchor": "alcohol swabs"
+ },
+ {
+  "source": "/for/diabetes-at-home.html",
+  "target": "/shop/clinic-disposal/sharps-container-bench.html",
+  "anchor": "sharps container"
  }
 ]
