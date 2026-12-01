@@ -101,3 +101,32 @@ attaching a product to the answer.
 - Do not offer anything in exchange for a link.
 - Do not send a second follow-up.
 - Do not send to a page that has nowhere to put a link.
+
+---
+
+## Sent
+
+One line per email, so nobody is written to twice. One follow-up at most, and
+not before three weeks.
+
+| Date | Organisation | Their page | Draft |
+| --- | --- | --- | --- |
+| 2026-12-01 | Wagga Wagga City Council | sharps education and disposal | 1 |
+| 2026-12-01 | City of Canterbury Bankstown | community sharps disposal | 1 |
+| 2026-12-01 | Randwick City Council | medical waste | 1 |
+
+What was sent differs from draft 1 in three ways, and the next batch should
+keep all three. It opens by asking for the message to be passed to whoever
+maintains the named page, because the only published address is a general
+inbox. It describes the guide as it is: what goes in a container, where a full
+one goes, how states differ, travelling. And it says plainly that the guide sits
+on the site of a medical consumables business. A council officer will look at
+the site before linking to it, and finding that out for themselves is worse
+than being told.
+
+Looked at and not written to: City of Newcastle (good page, links to Diabetes
+NSW and pharmacies, but contact is a web form), City of Burnside (sells its own
+containers), Diabetes Australia (publishes its own state by state guide).
+Roughly forty council pages were read to find three with any link to an
+outside organisation, so this channel is thin. The pages that do link out
+almost all link to Safe Sharps.
