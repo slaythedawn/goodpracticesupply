@@ -1,7 +1,5 @@
 {
  "date": "2026-12-01",
- "job": "topic:glove",
- "brief": "seo/briefs/2026-12-01-glove-size-chart.md",
  "clusters": [
   {
    "key": "page:/learn/sharps-disposal-australia",
@@ -1263,7 +1261,7 @@
    "action": "new",
    "action_kind": "new",
    "target": "sharps kit",
-   "page": "/for/glp-1-injections",
+   "page": "/for/trt-injections",
    "score": 945.0,
    "lead_score": 250.0,
    "volume": 1200,
@@ -1301,7 +1299,7 @@
      "rival_lane": null,
      "our_position": null,
      "our_page": null,
-     "best_home": "/for/glp-1-injections",
+     "best_home": "/for/trt-injections",
      "home_fit": 0.375,
      "safe_to_target": 0.95,
      "brand_term_is_theirs": 0.03,
@@ -5327,7 +5325,5 @@
    ]
   }
  ],
- "actionable": [
-  "topic:glove"
- ]
+ "actionable": []
 }

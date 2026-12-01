@@ -78,5 +78,15 @@
   "source": "/for/diabetes-at-home.html",
   "target": "/shop/clinic-disposal/sharps-container-bench.html",
   "anchor": "sharps container"
+ },
+ {
+  "source": "/learn/medical-tape-types.html",
+  "target": "/shop/taping-supports/elastic-adhesive-bandage.html",
+  "anchor": "elastic adhesive bandage"
+ },
+ {
+  "source": "/for/wound-care-at-home.html",
+  "target": "/shop/wound-care/fixation-tape.html",
+  "anchor": "fixation tape"
  }
 ]
