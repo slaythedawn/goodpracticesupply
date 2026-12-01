@@ -125,6 +125,16 @@ not before three weeks.
 | 2026-12-02 | Trail Hiking Australia | hiking first aid kit guide | bandage types |
 | 2026-12-02 | Perth Football League | Sports Trainers page | tape types |
 | 2026-12-02 | Coast and Mountain Walkers of NSW | Guide to Bushwalking, first aid | bandage types |
+| 2026-12-02 | Feeding Tube Aware (ausEE) | Links, supplies section | tape types |
+| 2026-12-02 | Hunter Diabetes Centre | patient Resources page | sharps disposal |
+| 2026-12-02 | Vital Home Health Services | dressings for senior wound care article | dressing types |
+| 2026-12-02 | Wound Care Solutions | Wound Care Resources page | dressing types |
+| 2026-12-02 | Parenteral Nutrition Down Under | Helpful Links | ARTG explained |
+| 2026-12-02 | Good Wound Care | Resources and Links | dressing types |
+| 2026-12-02 | OzNurseHub | nursing study resources | gauge chart, needle numbers |
+| 2026-12-02 | AustDecon Specialised Cleaning WA | sharps clean up article | sharps disposal |
+| 2026-12-02 | OneBookPlus | skin penetration permits by state | sharps disposal |
+| 2026-12-02 | Lynbrook Vet | Useful Websites, diabetes in dogs and cats | reading a syringe, sharps disposal |
 
 What was sent differs from draft 1 in three ways, and the next batch should
 keep all three. It opens by asking for the message to be passed to whoever
@@ -166,3 +176,23 @@ three in anything sent later. About twenty a day at most.
 
 Sites that show a sponsorship or advertising route (several hiking blogs and
 magazines do) may answer with a rate card. Nothing is to be paid for a link.
+
+What the three broad searches of 2 December found, for whoever runs the next
+one. Sixty two prospects from about 200 pages read. The pages that work are
+links and resources pages kept by an identifiable person: walking clubs and
+their state bodies, hiking writers, patient support groups, private wound
+nurses, home nursing providers, vets with a diabetes links list, a nursing
+student hub. Ordinary small business blog posts almost never link out and are
+not worth reading. Tattoo, piercing, acupuncture, IVF, sports clubs and first
+aid course providers came up nearly empty. Community pharmacies all sell
+dressings or sharps containers and count as competitors.
+
+Still to do by hand, because the only route is a web form: Bushwalking NSW
+(Bushwalker Health), 13th Beach Health Services (tape types article), The Type
+1 Foundation (products and devices post), Adelaide Bushwalkers (first aid kit
+lists). And GP Nurse Training in Adelaide has the best fitting page found, a
+clinical resources list that already names equipment suppliers, with no
+contact route on the site at all.
+
+Two other suppliers are after the same links: one publishes a state by state
+syringe disposal guide and another a needle and cannula gauge guide.
