@@ -40,14 +40,18 @@ than publishing nothing.
 ### Scheduling the connector route
 
 A connector needs a session, and a session on a schedule is a scheduled task. One
-exists: **GP Supply: publish and optimise**, which starts a fresh session on
-Tuesday and Friday afternoons, Sydney time. It was created from a session in
-December 2026, and a task created that way stores no connectors: the tool refused
-the connector list for this account. So the Ahrefs and Search Console connectors
-have to be attached to it by hand, once, from the scheduled tasks page on
-claude.ai. Until they are, each run works from the data committed here and says
-so in its report. It still publishes, because writing a page does not need
-either connector. It cannot refresh the figures.
+exists: **GP Supply: publish and optimise (this session)**, which fires on Tuesday
+and Friday afternoons, Sydney time, into the long running working session that
+already holds the Ahrefs and Search Console connectors, the repository and push
+access.
+
+It is bound to that session on purpose. The first version started a fresh session
+each time, and a task created from a session cannot be given connectors on this
+account: the tool refuses the list. Its one run came up with no connectors,
+published nothing, and left no report anywhere it could be read. That version is
+still there, disabled. If the working session is ever archived the schedule stops
+with it, and the replacement has to be created from the scheduled tasks page on
+claude.ai with both connectors attached by hand.
 
 What a run does is in `seo/evergreen-plan.md`: refresh the data, then either
 publish the next guide in the backlog or improve pages that already exist, then
