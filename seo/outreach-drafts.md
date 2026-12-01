@@ -115,6 +115,16 @@ not before three weeks.
 | 2026-12-01 | City of Canterbury Bankstown | community sharps disposal | 1 |
 | 2026-12-01 | Randwick City Council | medical waste | 1 |
 | 2026-12-02 | Keep Australia Beautiful | Recycling Superstar Guide, Syringes entry | 1 |
+| 2026-12-02 | HikeWest | External Links, safety table | bandage types |
+| 2026-12-02 | Bushwalking Victoria | Links, First Aid/Safety | bandage types |
+| 2026-12-02 | Australian Hiker | First Aid on the Trail | tape types |
+| 2026-12-02 | Great Walks magazine | wilderness first aid kit article | dressings, bandages, tape |
+| 2026-12-02 | Southern Highlands Bushwalkers | club Links page | bandage types |
+| 2026-12-02 | Clarence Valley Bushwalkers | club Useful Links page | bandage types |
+| 2026-12-02 | Bicycle NSW | bicycle first aid kit article | bandage types |
+| 2026-12-02 | Trail Hiking Australia | hiking first aid kit guide | bandage types |
+| 2026-12-02 | Perth Football League | Sports Trainers page | tape types |
+| 2026-12-02 | Coast and Mountain Walkers of NSW | Guide to Bushwalking, first aid | bandage types |
 
 What was sent differs from draft 1 in three ways, and the next batch should
 keep all three. It opens by asking for the message to be passed to whoever
@@ -145,3 +155,14 @@ September. Many councils send residents there. If it is down, each of those
 pages has a broken link and a working guide is a real offer. Check it in a
 browser first, and never tell a council its link is broken on the strength of a
 failed automated fetch.
+
+From 2 December the list moved away from councils and official bodies to
+independent sites: walking clubs and peak bodies, hiking writers, sports
+leagues, magazines. The last column above names the guide offered where it was
+not the sharps one. Each of these emails names the page and the exact place a
+link would sit, says the sender runs a medical consumables business, and ends
+with a line that a reply of "no thanks" means no further contact. Keep all
+three in anything sent later. About twenty a day at most.
+
+Sites that show a sponsorship or advertising route (several hiking blogs and
+magazines do) may answer with a rate card. Nothing is to be paid for a link.
