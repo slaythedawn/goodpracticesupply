@@ -1,6 +1,6 @@
 {
  "country": "au",
- "pulled": "2026-09-28",
+ "pulled": "2026-12-01",
  "source": "ahrefs keywords-explorer-matching-terms",
  "seeds": [
   "insulin syringe",
@@ -22,10 +22,22 @@
  "keywords": [
   {
    "keyword": "insulin needles",
-   "volume": 8600,
-   "difficulty": 3,
+   "volume": 9800,
+   "difficulty": 0,
    "cpc": 20,
-   "traffic_potential": 700,
+   "traffic_potential": 600,
+   "intents": [
+    "commercial",
+    "informational",
+    "transactional"
+   ]
+  },
+  {
+   "keyword": "bacteriostatic water",
+   "volume": 9500,
+   "difficulty": 19,
+   "cpc": 60,
+   "traffic_potential": 10,
    "intents": [
     "commercial",
     "informational",
@@ -37,7 +49,7 @@
    "volume": 7800,
    "difficulty": 0,
    "cpc": 35,
-   "traffic_potential": 4300,
+   "traffic_potential": 2700,
    "intents": [
     "commercial",
     "informational",
@@ -45,11 +57,11 @@
    ]
   },
   {
-   "keyword": "bacteriostatic water",
-   "volume": 5700,
+   "keyword": "alcohol wipes",
+   "volume": 5300,
    "difficulty": 0,
-   "cpc": 35,
-   "traffic_potential": 2200,
+   "cpc": 10,
+   "traffic_potential": 1100,
    "intents": [
     "commercial",
     "informational",
@@ -59,9 +71,9 @@
   {
    "keyword": "nitrile gloves",
    "volume": 4100,
-   "difficulty": 1,
+   "difficulty": 0,
    "cpc": 80,
-   "traffic_potential": 70,
+   "traffic_potential": 200,
    "intents": [
     "commercial",
     "informational",
@@ -69,11 +81,33 @@
    ]
   },
   {
-   "keyword": "bacteriostatic water chemist warehouse",
-   "volume": 3000,
+   "keyword": "kinesiology tape",
+   "volume": 3400,
    "difficulty": 0,
    "cpc": 30,
-   "traffic_potential": 1300,
+   "traffic_potential": 1500,
+   "intents": [
+    "commercial",
+    "informational",
+    "transactional"
+   ]
+  },
+  {
+   "keyword": "hydrocolloid dressing",
+   "volume": 3000,
+   "difficulty": 4,
+   "cpc": 40,
+   "traffic_potential": 500,
+   "intents": [
+    "informational"
+   ]
+  },
+  {
+   "keyword": "bacteriostatic water chemist warehouse",
+   "volume": 2800,
+   "difficulty": 0,
+   "cpc": 50,
+   "traffic_potential": 900,
    "intents": [
     "informational",
     "commercial",
@@ -83,11 +117,35 @@
    ]
   },
   {
+   "keyword": "micropore tape",
+   "volume": 2700,
+   "difficulty": 0,
+   "cpc": 25,
+   "traffic_potential": 700,
+   "intents": [
+    "commercial",
+    "informational",
+    "transactional"
+   ]
+  },
+  {
    "keyword": "sharps container",
    "volume": 2300,
    "difficulty": 0,
    "cpc": 25,
-   "traffic_potential": 2100,
+   "traffic_potential": 1400,
+   "intents": [
+    "commercial",
+    "informational",
+    "transactional"
+   ]
+  },
+  {
+   "keyword": "crepe bandage",
+   "volume": 2200,
+   "difficulty": 0,
+   "cpc": 30,
+   "traffic_potential": 40,
    "intents": [
     "commercial",
     "informational",
@@ -96,10 +154,22 @@
   },
   {
    "keyword": "insulin syringe",
-   "volume": 1800,
-   "difficulty": 3,
+   "volume": 2100,
+   "difficulty": 0,
    "cpc": 25,
-   "traffic_potential": 1100,
+   "traffic_potential": 600,
+   "intents": [
+    "commercial",
+    "informational",
+    "transactional"
+   ]
+  },
+  {
+   "keyword": "cotton balls",
+   "volume": 1800,
+   "difficulty": 0,
+   "cpc": 8,
+   "traffic_potential": 30,
    "intents": [
     "commercial",
     "informational",
@@ -111,7 +181,7 @@
    "volume": 1600,
    "difficulty": 0,
    "cpc": 60,
-   "traffic_potential": 800,
+   "traffic_potential": 700,
    "intents": [
     "informational",
     "commercial",
@@ -123,7 +193,7 @@
    "volume": 1300,
    "difficulty": 0,
    "cpc": 9,
-   "traffic_potential": 450,
+   "traffic_potential": 500,
    "intents": [
     "commercial",
     "informational",
@@ -133,9 +203,9 @@
   {
    "keyword": "1ml syringe",
    "volume": 1300,
-   "difficulty": 1,
+   "difficulty": 0,
    "cpc": 30,
-   "traffic_potential": 450,
+   "traffic_potential": 150,
    "intents": [
     "commercial",
     "transactional"
@@ -146,7 +216,7 @@
    "volume": 1000,
    "difficulty": 0,
    "cpc": 4,
-   "traffic_potential": 10,
+   "traffic_potential": 2900,
    "intents": [
     "commercial",
     "transactional",
@@ -155,10 +225,47 @@
    ]
   },
   {
+   "keyword": "syringe needle",
+   "volume": 1000,
+   "difficulty": 0,
+   "cpc": 40,
+   "traffic_potential": 2900,
+   "intents": [
+    "informational",
+    "commercial",
+    "transactional"
+   ]
+  },
+  {
+   "keyword": "insulin needles chemist warehouse",
+   "volume": 1000,
+   "difficulty": 0,
+   "cpc": 6,
+   "traffic_potential": 350,
+   "intents": [
+    "commercial",
+    "transactional",
+    "branded",
+    "local"
+   ]
+  },
+  {
+   "keyword": "surgical mask",
+   "volume": 900,
+   "difficulty": 0,
+   "cpc": 40,
+   "traffic_potential": 1100,
+   "intents": [
+    "commercial",
+    "informational",
+    "transactional"
+   ]
+  },
+  {
    "keyword": "black nitrile gloves",
-   "volume": 800,
-   "difficulty": 43,
-   "cpc": 110,
+   "volume": 900,
+   "difficulty": 0,
+   "cpc": 100,
    "traffic_potential": 200,
    "intents": [
     "commercial",
@@ -166,14 +273,60 @@
    ]
   },
   {
-   "keyword": "syringe needle",
+   "keyword": "peptide reconstitution calculator",
+   "volume": 900,
+   "difficulty": 23,
+   "cpc": 8,
+   "traffic_potential": 350,
+   "intents": [
+    "informational"
+   ]
+  },
+  {
+   "keyword": "island dressing",
    "volume": 800,
    "difficulty": 0,
-   "cpc": 30,
-   "traffic_potential": 1300,
+   "cpc": 25,
+   "traffic_potential": 100,
    "intents": [
-    "informational",
     "commercial",
+    "informational",
+    "transactional"
+   ]
+  },
+  {
+   "keyword": "gauze bandage",
+   "volume": 800,
+   "difficulty": 0,
+   "cpc": 15,
+   "traffic_potential": 60,
+   "intents": [
+    "commercial",
+    "informational",
+    "transactional"
+   ]
+  },
+  {
+   "keyword": "gauze swabs",
+   "volume": 800,
+   "difficulty": 0,
+   "cpc": 40,
+   "traffic_potential": 90,
+   "intents": [
+    "commercial",
+    "informational",
+    "transactional"
+   ]
+  },
+  {
+   "keyword": "cohesive bandage",
+   "volume": 800,
+   "difficulty": 0,
+   "cpc": 40,
+   "traffic_potential": 20,
+   "intents": [
+    "commercial",
+    "informational",
     "transactional"
    ]
   },
@@ -182,7 +335,7 @@
    "volume": 700,
    "difficulty": 0,
    "cpc": 35,
-   "traffic_potential": 300,
+   "traffic_potential": 800,
    "intents": [
     "commercial",
     "informational",
@@ -190,11 +343,58 @@
    ]
   },
   {
-   "keyword": "sharps disposal pharmacy near me",
+   "keyword": "foam dressing",
+   "volume": 700,
+   "difficulty": 0,
+   "cpc": 25,
+   "traffic_potential": 100,
+   "intents": [
+    "commercial",
+    "informational",
+    "transactional"
+   ]
+  },
+  {
+   "keyword": "non adherent dressing",
+   "volume": 700,
+   "difficulty": 0,
+   "cpc": 10,
+   "traffic_potential": 150,
+   "intents": [
+    "commercial",
+    "informational",
+    "transactional"
+   ]
+  },
+  {
+   "keyword": "tongue depressor",
    "volume": 600,
    "difficulty": 0,
+   "cpc": 80,
+   "traffic_potential": 50,
+   "intents": [
+    "commercial",
+    "informational",
+    "transactional"
+   ]
+  },
+  {
+   "keyword": "1ml insulin syringe",
+   "volume": 600,
+   "difficulty": 0,
+   "cpc": 30,
+   "traffic_potential": 900,
+   "intents": [
+    "commercial",
+    "transactional"
+   ]
+  },
+  {
+   "keyword": "sharps disposal pharmacy near me",
+   "volume": 500,
+   "difficulty": 2,
    "cpc": 130,
-   "traffic_potential": 700,
+   "traffic_potential": 500,
    "intents": [
     "informational",
     "local"
@@ -205,7 +405,7 @@
    "volume": 500,
    "difficulty": 0,
    "cpc": 40,
-   "traffic_potential": 700,
+   "traffic_potential": 500,
    "intents": [
     "commercial",
     "transactional",
@@ -213,41 +413,32 @@
    ]
   },
   {
-   "keyword": "1ml insulin syringe",
+   "keyword": "conforming bandage",
    "volume": 500,
-   "difficulty": 36,
-   "cpc": 20,
-   "traffic_potential": 500,
+   "difficulty": 0,
+   "cpc": 60,
+   "traffic_potential": 70,
    "intents": [
     "commercial",
+    "informational",
     "transactional"
    ]
   },
   {
-   "keyword": "peptide reconstitution calculator",
-   "volume": 450,
-   "difficulty": 34,
-   "cpc": 6,
-   "traffic_potential": 2600,
-   "intents": [
-    "informational"
-   ]
-  },
-  {
-   "keyword": "bd ultra fine insulin syringe 1ml",
-   "volume": 450,
+   "keyword": "triangular bandage",
+   "volume": 500,
    "difficulty": 0,
-   "cpc": null,
-   "traffic_potential": 250,
+   "cpc": 35,
+   "traffic_potential": 10,
    "intents": [
     "commercial",
-    "transactional",
-    "branded"
+    "informational",
+    "transactional"
    ]
   },
   {
    "keyword": "1ml insulin syringe chemist warehouse",
-   "volume": 450,
+   "volume": 500,
    "difficulty": null,
    "cpc": 7,
    "traffic_potential": null,
@@ -259,23 +450,81 @@
    ]
   },
   {
-   "keyword": "sharps disposal near me",
-   "volume": 450,
-   "difficulty": 1,
-   "cpc": 130,
-   "traffic_potential": 2200,
+   "keyword": "insulin pen needles",
+   "volume": 500,
+   "difficulty": 0,
+   "cpc": 45,
+   "traffic_potential": 10,
+   "intents": [
+    "commercial",
+    "transactional"
+   ]
+  },
+  {
+   "keyword": "bacteriostatic water australia",
+   "volume": 500,
+   "difficulty": 0,
+   "cpc": 70,
+   "traffic_potential": 600,
    "intents": [
     "informational",
+    "commercial",
+    "transactional"
+   ]
+  },
+  {
+   "keyword": "bd ultra fine insulin syringe 1ml",
+   "volume": 450,
+   "difficulty": 0,
+   "cpc": null,
+   "traffic_potential": 40,
+   "intents": [
+    "commercial",
     "transactional",
+    "branded"
+   ]
+  },
+  {
+   "keyword": "sharps disposal near me",
+   "volume": 450,
+   "difficulty": 0,
+   "cpc": 130,
+   "traffic_potential": 1400,
+   "intents": [
+    "informational",
     "local"
    ]
   },
   {
-   "keyword": "bd ultra fine pen needles",
-   "volume": 400,
+   "keyword": "zinc oxide tape",
+   "volume": 450,
    "difficulty": 0,
    "cpc": 35,
-   "traffic_potential": 250,
+   "traffic_potential": 40,
+   "intents": [
+    "commercial",
+    "informational",
+    "transactional"
+   ]
+  },
+  {
+   "keyword": "sterile gauze",
+   "volume": 450,
+   "difficulty": 0,
+   "cpc": 25,
+   "traffic_potential": 450,
+   "intents": [
+    "commercial",
+    "informational",
+    "transactional"
+   ]
+  },
+  {
+   "keyword": "bd ultra fine pen needles",
+   "volume": 450,
+   "difficulty": 0,
+   "cpc": 60,
+   "traffic_potential": 70,
    "intents": [
     "informational",
     "commercial",
@@ -284,23 +533,32 @@
    ]
   },
   {
-   "keyword": "insulin syringe chemist warehouse",
-   "volume": 400,
-   "difficulty": 0,
-   "cpc": 9,
-   "traffic_potential": 100,
+   "keyword": "sharps container disposal",
+   "volume": 450,
+   "difficulty": 1,
+   "cpc": 200,
+   "traffic_potential": 1200,
    "intents": [
-    "commercial",
-    "transactional",
-    "branded",
+    "informational",
     "local"
    ]
   },
   {
-   "keyword": "insulin needles chemist warehouse",
+   "keyword": "3ml syringe",
+   "volume": 450,
+   "difficulty": 0,
+   "cpc": 45,
+   "traffic_potential": 100,
+   "intents": [
+    "commercial",
+    "transactional"
+   ]
+  },
+  {
+   "keyword": "insulin syringe chemist warehouse",
    "volume": 400,
    "difficulty": 0,
-   "cpc": 6,
+   "cpc": 9,
    "traffic_potential": 300,
    "intents": [
     "commercial",
@@ -314,7 +572,7 @@
    "volume": 350,
    "difficulty": 0,
    "cpc": 35,
-   "traffic_potential": 300,
+   "traffic_potential": 200,
    "intents": [
     "commercial",
     "transactional"
@@ -325,20 +583,8 @@
    "volume": 350,
    "difficulty": 0,
    "cpc": 60,
-   "traffic_potential": 700,
+   "traffic_potential": 300,
    "intents": [
-    "commercial",
-    "transactional"
-   ]
-  },
-  {
-   "keyword": "needle syringe",
-   "volume": 350,
-   "difficulty": 0,
-   "cpc": 30,
-   "traffic_potential": 1100,
-   "intents": [
-    "informational",
     "commercial",
     "transactional"
    ]
@@ -348,7 +594,7 @@
    "volume": 350,
    "difficulty": 0,
    "cpc": 30,
-   "traffic_potential": 350,
+   "traffic_potential": 300,
    "intents": [
     "commercial",
     "transactional"
@@ -359,20 +605,8 @@
    "volume": 350,
    "difficulty": 0,
    "cpc": 30,
-   "traffic_potential": 450,
+   "traffic_potential": 50,
    "intents": [
-    "commercial",
-    "transactional"
-   ]
-  },
-  {
-   "keyword": "alcohol swab",
-   "volume": 350,
-   "difficulty": 0,
-   "cpc": 9,
-   "traffic_potential": 700,
-   "intents": [
-    "informational",
     "commercial",
     "transactional"
    ]
@@ -382,7 +616,7 @@
    "volume": 350,
    "difficulty": 0,
    "cpc": 25,
-   "traffic_potential": 50,
+   "traffic_potential": 30,
    "intents": [
     "informational",
     "commercial",
@@ -391,8 +625,8 @@
   },
   {
    "keyword": "what is bacteriostatic water",
-   "volume": 300,
-   "difficulty": 9,
+   "volume": 350,
+   "difficulty": 6,
    "cpc": 25,
    "traffic_potential": 30,
    "intents": [
@@ -400,34 +634,11 @@
    ]
   },
   {
-   "keyword": "insulin pen needles",
-   "volume": 300,
-   "difficulty": 7,
-   "cpc": null,
-   "traffic_potential": 450,
-   "intents": [
-    "commercial",
-    "transactional"
-   ]
-  },
-  {
-   "keyword": "bacteriostatic water for injection",
-   "volume": 300,
-   "difficulty": 50,
-   "cpc": 40,
-   "traffic_potential": 450,
-   "intents": [
-    "informational",
-    "commercial",
-    "transactional"
-   ]
-  },
-  {
    "keyword": "alcohol swabs chemist warehouse",
-   "volume": 300,
+   "volume": 350,
    "difficulty": 0,
    "cpc": 2,
-   "traffic_potential": 700,
+   "traffic_potential": 500,
    "intents": [
     "commercial",
     "transactional",
@@ -436,14 +647,75 @@
    ]
   },
   {
-   "keyword": "sharps container disposal",
-   "volume": 300,
+   "keyword": "sharps disposal",
+   "volume": 350,
    "difficulty": 2,
-   "cpc": 130,
-   "traffic_potential": 2100,
+   "cpc": 250,
+   "traffic_potential": 250,
    "intents": [
     "informational",
     "local"
+   ]
+  },
+  {
+   "keyword": "sharps",
+   "volume": 350,
+   "difficulty": 0,
+   "cpc": 7,
+   "traffic_potential": 10,
+   "intents": [
+    "informational",
+    "commercial",
+    "transactional"
+   ]
+  },
+  {
+   "keyword": "chemist warehouse syringe",
+   "volume": 350,
+   "difficulty": 0,
+   "cpc": 5,
+   "traffic_potential": 2500,
+   "intents": [
+    "commercial",
+    "transactional",
+    "branded",
+    "local"
+   ]
+  },
+  {
+   "keyword": "needle syringe",
+   "volume": 300,
+   "difficulty": 0,
+   "cpc": 30,
+   "traffic_potential": 2900,
+   "intents": [
+    "informational",
+    "commercial",
+    "transactional"
+   ]
+  },
+  {
+   "keyword": "alcohol swab",
+   "volume": 300,
+   "difficulty": 0,
+   "cpc": 9,
+   "traffic_potential": 600,
+   "intents": [
+    "informational",
+    "commercial",
+    "transactional"
+   ]
+  },
+  {
+   "keyword": "bacteriostatic water for injection",
+   "volume": 300,
+   "difficulty": 3,
+   "cpc": 40,
+   "traffic_potential": 1600,
+   "intents": [
+    "informational",
+    "commercial",
+    "transactional"
    ]
   },
   {
@@ -451,22 +723,11 @@
    "volume": 300,
    "difficulty": 0,
    "cpc": 50,
-   "traffic_potential": 300,
+   "traffic_potential": 100,
    "intents": [
     "informational",
     "commercial",
     "transactional"
-   ]
-  },
-  {
-   "keyword": "sharps disposal",
-   "volume": 300,
-   "difficulty": 1,
-   "cpc": 190,
-   "traffic_potential": 2200,
-   "intents": [
-    "informational",
-    "local"
    ]
   },
   {
@@ -474,32 +735,9 @@
    "volume": 300,
    "difficulty": 0,
    "cpc": 90,
-   "traffic_potential": 150,
+   "traffic_potential": 700,
    "intents": [
     "informational",
-    "commercial",
-    "transactional"
-   ]
-  },
-  {
-   "keyword": "sharps",
-   "volume": 300,
-   "difficulty": 0,
-   "cpc": 7,
-   "traffic_potential": 150,
-   "intents": [
-    "informational",
-    "commercial",
-    "transactional"
-   ]
-  },
-  {
-   "keyword": "3ml syringe",
-   "volume": 300,
-   "difficulty": 0,
-   "cpc": 30,
-   "traffic_potential": 90,
-   "intents": [
     "commercial",
     "transactional"
    ]
@@ -508,8 +746,8 @@
    "keyword": "monoject syringe",
    "volume": 300,
    "difficulty": 0,
-   "cpc": 30,
-   "traffic_potential": 250,
+   "cpc": 60,
+   "traffic_potential": 80,
    "intents": [
     "informational",
     "commercial",
@@ -522,7 +760,7 @@
    "volume": 300,
    "difficulty": 0,
    "cpc": 10,
-   "traffic_potential": 250,
+   "traffic_potential": 200,
    "intents": [
     "commercial",
     "transactional",
@@ -535,7 +773,7 @@
    "volume": 300,
    "difficulty": 0,
    "cpc": 30,
-   "traffic_potential": 300,
+   "traffic_potential": 250,
    "intents": [
     "informational",
     "commercial",
@@ -547,7 +785,7 @@
    "volume": 300,
    "difficulty": 1,
    "cpc": 80,
-   "traffic_potential": 70,
+   "traffic_potential": 20,
    "intents": [
     "informational",
     "commercial",
@@ -555,15 +793,27 @@
    ]
   },
   {
-   "keyword": "bacteriostatic water australia",
-   "volume": 250,
-   "difficulty": 54,
-   "cpc": 50,
-   "traffic_potential": 2800,
+   "keyword": "luer lock",
+   "volume": 300,
+   "difficulty": 0,
+   "cpc": 100,
+   "traffic_potential": 50,
    "intents": [
-    "informational",
     "commercial",
+    "informational",
     "transactional"
+   ]
+  },
+  {
+   "keyword": "artg search",
+   "volume": 300,
+   "difficulty": 25,
+   "cpc": null,
+   "traffic_potential": 1800,
+   "intents": [
+    "branded",
+    "informational",
+    "navigational"
    ]
   },
   {
@@ -571,7 +821,7 @@
    "volume": 250,
    "difficulty": 0,
    "cpc": 30,
-   "traffic_potential": 90,
+   "traffic_potential": 50,
    "intents": [
     "commercial",
     "transactional"
@@ -582,7 +832,7 @@
    "volume": 250,
    "difficulty": 1,
    "cpc": 50,
-   "traffic_potential": 2100,
+   "traffic_potential": 1400,
    "intents": [
     "informational",
     "local"
@@ -593,7 +843,7 @@
    "volume": 250,
    "difficulty": 10,
    "cpc": 35,
-   "traffic_potential": 50,
+   "traffic_potential": 90,
    "intents": [
     "informational",
     "commercial"
@@ -604,7 +854,7 @@
    "volume": 250,
    "difficulty": 0,
    "cpc": 35,
-   "traffic_potential": 150,
+   "traffic_potential": 70,
    "intents": [
     "informational",
     "commercial",
@@ -614,9 +864,9 @@
   {
    "keyword": "sharps kit",
    "volume": 250,
-   "difficulty": 1,
-   "cpc": 25,
-   "traffic_potential": 30,
+   "difficulty": 0,
+   "cpc": 50,
+   "traffic_potential": 20,
    "intents": [
     "informational",
     "commercial",
@@ -628,7 +878,7 @@
    "volume": 250,
    "difficulty": 0,
    "cpc": 35,
-   "traffic_potential": 450,
+   "traffic_potential": 250,
    "intents": [
     "commercial",
     "transactional"
@@ -639,7 +889,7 @@
    "volume": 250,
    "difficulty": 0,
    "cpc": 20,
-   "traffic_potential": 200,
+   "traffic_potential": 40,
    "intents": [
     "informational",
     "commercial",
@@ -647,24 +897,11 @@
    ]
   },
   {
-   "keyword": "chemist warehouse syringe",
-   "volume": 250,
-   "difficulty": 0,
-   "cpc": 2,
-   "traffic_potential": 3700,
-   "intents": [
-    "commercial",
-    "transactional",
-    "branded",
-    "local"
-   ]
-  },
-  {
    "keyword": "syringe with needle chemist warehouse",
    "volume": 250,
    "difficulty": 0,
    "cpc": 7,
-   "traffic_potential": 3500,
+   "traffic_potential": 2500,
    "intents": [
     "commercial",
     "transactional",
@@ -677,7 +914,7 @@
    "volume": 250,
    "difficulty": 0,
    "cpc": 35,
-   "traffic_potential": 150,
+   "traffic_potential": 60,
    "intents": [
     "commercial",
     "transactional",
@@ -686,12 +923,47 @@
    ]
   },
   {
-   "keyword": "buy bacteriostatic water",
-   "volume": 200,
+   "keyword": "elastic adhesive bandage",
+   "volume": 250,
    "difficulty": 0,
    "cpc": 50,
-   "traffic_potential": 700,
+   "traffic_potential": 80,
    "intents": [
+    "commercial",
+    "informational",
+    "transactional"
+   ]
+  },
+  {
+   "keyword": "buy bacteriostatic water",
+   "volume": 250,
+   "difficulty": 0,
+   "cpc": 50,
+   "traffic_potential": 350,
+   "intents": [
+    "commercial",
+    "transactional"
+   ]
+  },
+  {
+   "keyword": "29g insulin syringe",
+   "volume": 250,
+   "difficulty": 0,
+   "cpc": 35,
+   "traffic_potential": 90,
+   "intents": [
+    "commercial",
+    "transactional"
+   ]
+  },
+  {
+   "keyword": "nitrile disposable gloves",
+   "volume": 250,
+   "difficulty": 0,
+   "cpc": 70,
+   "traffic_potential": 150,
+   "intents": [
+    "informational",
     "commercial",
     "transactional"
    ]
@@ -701,7 +973,7 @@
    "volume": 200,
    "difficulty": 0,
    "cpc": 30,
-   "traffic_potential": 800,
+   "traffic_potential": 600,
    "intents": [
     "commercial",
     "transactional",
@@ -725,7 +997,7 @@
    "volume": 200,
    "difficulty": 0,
    "cpc": 30,
-   "traffic_potential": 30,
+   "traffic_potential": 40,
    "intents": [
     "commercial",
     "transactional"
@@ -735,8 +1007,8 @@
    "keyword": "blue nitrile gloves",
    "volume": 200,
    "difficulty": 0,
-   "cpc": 90,
-   "traffic_potential": 50,
+   "cpc": 120,
+   "traffic_potential": 30,
    "intents": [
     "informational",
     "commercial",
@@ -756,32 +1028,10 @@
    ]
   },
   {
-   "keyword": "29g insulin syringe",
-   "volume": 200,
-   "difficulty": 0,
-   "cpc": 35,
-   "traffic_potential": 150,
-   "intents": [
-    "commercial",
-    "transactional"
-   ]
-  },
-  {
    "keyword": "16 gauge needle",
    "volume": 200,
    "difficulty": 0,
    "cpc": 80,
-   "traffic_potential": 80,
-   "intents": [
-    "commercial",
-    "transactional"
-   ]
-  },
-  {
-   "keyword": "21 gauge needle",
-   "volume": 200,
-   "difficulty": 0,
-   "cpc": 50,
    "traffic_potential": 10,
    "intents": [
     "commercial",
@@ -802,37 +1052,12 @@
    ]
   },
   {
-   "keyword": "disposal of sharps containers",
-   "volume": 200,
-   "difficulty": 0,
-   "cpc": 110,
-   "traffic_potential": 2600,
-   "intents": [
-    "informational",
-    "commercial",
-    "transactional",
-    "local"
-   ]
-  },
-  {
    "keyword": "2ml syringe",
    "volume": 200,
    "difficulty": 0,
    "cpc": 40,
-   "traffic_potential": 4300,
+   "traffic_potential": 30,
    "intents": [
-    "commercial",
-    "transactional"
-   ]
-  },
-  {
-   "keyword": "20ml syringe",
-   "volume": 200,
-   "difficulty": 0,
-   "cpc": 35,
-   "traffic_potential": 10,
-   "intents": [
-    "informational",
     "commercial",
     "transactional"
    ]
@@ -840,9 +1065,9 @@
   {
    "keyword": "insulin needles australia",
    "volume": 200,
-   "difficulty": 0,
-   "cpc": 40,
-   "traffic_potential": 1400,
+   "difficulty": 1,
+   "cpc": 30,
+   "traffic_potential": 700,
    "intents": [
     "commercial",
     "transactional"
@@ -851,9 +1076,9 @@
   {
    "keyword": "free sharps containers australia",
    "volume": 200,
-   "difficulty": 7,
-   "cpc": 100,
-   "traffic_potential": 2200,
+   "difficulty": 2,
+   "cpc": 80,
+   "traffic_potential": 250,
    "intents": [
     "informational",
     "local"
@@ -864,7 +1089,7 @@
    "volume": 200,
    "difficulty": 0,
    "cpc": 60,
-   "traffic_potential": 200,
+   "traffic_potential": 100,
    "intents": [
     "informational",
     "commercial",
@@ -877,7 +1102,7 @@
    "volume": 200,
    "difficulty": 0,
    "cpc": 4,
-   "traffic_potential": 4300,
+   "traffic_potential": 2900,
    "intents": [
     "commercial",
     "transactional",
@@ -886,11 +1111,102 @@
    ]
   },
   {
-   "keyword": "bunnings syringe",
+   "keyword": "wound dressing types",
+   "volume": 200,
+   "difficulty": 5,
+   "cpc": 50,
+   "traffic_potential": 350,
+   "intents": [
+    "informational"
+   ]
+  },
+  {
+   "keyword": "first aid kit checklist",
    "volume": 200,
    "difficulty": 0,
+   "cpc": 30,
+   "traffic_potential": 700,
+   "intents": [
+    "informational"
+   ]
+  },
+  {
+   "keyword": "needle gauge sizes",
+   "volume": 200,
+   "difficulty": 2,
+   "cpc": 35,
+   "traffic_potential": 100,
+   "intents": [
+    "informational"
+   ]
+  },
+  {
+   "keyword": "sharps container chemist warehouse",
+   "volume": 200,
+   "difficulty": 0,
+   "cpc": 4,
+   "traffic_potential": 500,
+   "intents": [
+    "informational",
+    "commercial",
+    "transactional",
+    "branded",
+    "local"
+   ]
+  },
+  {
+   "keyword": "sharps bin disposal",
+   "volume": 200,
+   "difficulty": 1,
+   "cpc": 250,
+   "traffic_potential": 1400,
+   "intents": [
+    "informational",
+    "local"
+   ]
+  },
+  {
+   "keyword": "21 gauge needle",
+   "volume": 150,
+   "difficulty": 0,
+   "cpc": 50,
+   "traffic_potential": 40,
+   "intents": [
+    "commercial",
+    "transactional"
+   ]
+  },
+  {
+   "keyword": "disposal of sharps containers",
+   "volume": 150,
+   "difficulty": 3,
+   "cpc": 110,
+   "traffic_potential": 1400,
+   "intents": [
+    "informational",
+    "commercial",
+    "transactional",
+    "local"
+   ]
+  },
+  {
+   "keyword": "20ml syringe",
+   "volume": 150,
+   "difficulty": 0,
+   "cpc": 35,
+   "traffic_potential": 60,
+   "intents": [
+    "informational",
+    "commercial",
+    "transactional"
+   ]
+  },
+  {
+   "keyword": "bunnings syringe",
+   "volume": 150,
+   "difficulty": 0,
    "cpc": 15,
-   "traffic_potential": 400,
+   "traffic_potential": 200,
    "intents": [
     "commercial",
     "transactional",
@@ -923,24 +1239,11 @@
    ]
   },
   {
-   "keyword": "bd ultra fine pen needles 4mm chemist warehouse",
-   "volume": 150,
-   "difficulty": 0,
-   "cpc": 25,
-   "traffic_potential": 4400,
-   "intents": [
-    "commercial",
-    "transactional",
-    "branded",
-    "local"
-   ]
-  },
-  {
    "keyword": "29 gauge needle",
    "volume": 150,
    "difficulty": 0,
-   "cpc": 110,
-   "traffic_potential": 400,
+   "cpc": 30,
+   "traffic_potential": 150,
    "intents": [
     "informational",
     "commercial",
@@ -976,7 +1279,7 @@
    "volume": 150,
    "difficulty": 0,
    "cpc": 40,
-   "traffic_potential": 50,
+   "traffic_potential": 30,
    "intents": [
     "informational",
     "commercial",
@@ -988,7 +1291,7 @@
    "volume": 150,
    "difficulty": 0,
    "cpc": null,
-   "traffic_potential": 20,
+   "traffic_potential": 50,
    "intents": [
     "commercial",
     "transactional"
@@ -999,20 +1302,10 @@
    "volume": 150,
    "difficulty": 0,
    "cpc": 80,
-   "traffic_potential": 150,
+   "traffic_potential": 80,
    "intents": [
     "commercial",
     "transactional"
-   ]
-  },
-  {
-   "keyword": "needle gauge sizes",
-   "volume": 150,
-   "difficulty": 10,
-   "cpc": 35,
-   "traffic_potential": 200,
-   "intents": [
-    "informational"
    ]
   },
   {
@@ -1040,25 +1333,11 @@
    ]
   },
   {
-   "keyword": "sharps container chemist warehouse",
-   "volume": 150,
-   "difficulty": 0,
-   "cpc": 30,
-   "traffic_potential": 400,
-   "intents": [
-    "informational",
-    "commercial",
-    "transactional",
-    "branded",
-    "local"
-   ]
-  },
-  {
    "keyword": "30 gauge needle",
    "volume": 150,
    "difficulty": 0,
    "cpc": 80,
-   "traffic_potential": 60,
+   "traffic_potential": 40,
    "intents": [
     "commercial",
     "transactional"
@@ -1069,7 +1348,7 @@
    "volume": 150,
    "difficulty": 0,
    "cpc": 45,
-   "traffic_potential": 100,
+   "traffic_potential": 70,
    "intents": [
     "informational",
     "commercial",
@@ -1081,21 +1360,10 @@
    "volume": 150,
    "difficulty": 0,
    "cpc": 190,
-   "traffic_potential": 20,
+   "traffic_potential": 400,
    "intents": [
     "commercial",
     "transactional",
-    "local"
-   ]
-  },
-  {
-   "keyword": "sharps container disposal melbourne",
-   "volume": 150,
-   "difficulty": 1,
-   "cpc": 140,
-   "traffic_potential": 2200,
-   "intents": [
-    "informational",
     "local"
    ]
   },
@@ -1104,24 +1372,12 @@
    "volume": 150,
    "difficulty": 0,
    "cpc": 30,
-   "traffic_potential": 200,
+   "traffic_potential": 40,
    "intents": [
     "informational",
     "commercial",
     "transactional",
     "branded"
-   ]
-  },
-  {
-   "keyword": "nitrile disposable gloves",
-   "volume": 150,
-   "difficulty": 0,
-   "cpc": 80,
-   "traffic_potential": 400,
-   "intents": [
-    "informational",
-    "commercial",
-    "transactional"
    ]
   },
   {
@@ -1136,27 +1392,13 @@
    ]
   },
   {
-   "keyword": "tgc nitrile gloves",
-   "volume": 150,
-   "difficulty": 0,
-   "cpc": 60,
-   "traffic_potential": 50,
-   "intents": [
-    "informational",
-    "commercial",
-    "transactional",
-    "branded"
-   ]
-  },
-  {
    "keyword": "how to dispose of sharps container",
    "volume": 150,
-   "difficulty": 2,
+   "difficulty": 3,
    "cpc": 35,
-   "traffic_potential": 2100,
+   "traffic_potential": 1400,
    "intents": [
-    "informational",
-    "local"
+    "informational"
    ]
   },
   {
@@ -1173,36 +1415,11 @@
    ]
   },
   {
-   "keyword": "sharps bin disposal",
-   "volume": 150,
-   "difficulty": 1,
-   "cpc": 250,
-   "traffic_potential": 600,
-   "intents": [
-    "informational",
-    "local"
-   ]
-  },
-  {
-   "keyword": "sharps disposal chemist warehouse",
-   "volume": 150,
-   "difficulty": 55,
-   "cpc": 35,
-   "traffic_potential": 400,
-   "intents": [
-    "informational",
-    "commercial",
-    "transactional",
-    "branded",
-    "local"
-   ]
-  },
-  {
    "keyword": "needle disposal near me",
    "volume": 150,
-   "difficulty": 0,
+   "difficulty": 1,
    "cpc": 110,
-   "traffic_potential": 0,
+   "traffic_potential": 350,
    "intents": [
     "informational",
     "transactional",
@@ -1212,9 +1429,9 @@
   {
    "keyword": "needle disposal",
    "volume": 150,
-   "difficulty": 1,
+   "difficulty": 2,
    "cpc": 200,
-   "traffic_potential": 600,
+   "traffic_potential": 150,
    "intents": [
     "informational",
     "local"
@@ -1223,9 +1440,9 @@
   {
    "keyword": "sharps container disposal brisbane",
    "volume": 150,
-   "difficulty": 5,
+   "difficulty": 4,
    "cpc": 130,
-   "traffic_potential": 2100,
+   "traffic_potential": 200,
    "intents": [
     "informational",
     "local"
@@ -1236,7 +1453,7 @@
    "volume": 150,
    "difficulty": 0,
    "cpc": 130,
-   "traffic_potential": 2200,
+   "traffic_potential": 450,
    "intents": [
     "informational",
     "commercial",
@@ -1244,11 +1461,116 @@
    ]
   },
   {
-   "keyword": "chemist warehouse sharps disposal",
+   "keyword": "types of bandages",
    "volume": 150,
+   "difficulty": 1,
+   "cpc": 20,
+   "traffic_potential": 60,
+   "intents": [
+    "informational"
+   ]
+  },
+  {
+   "keyword": "needle sizes",
+   "volume": 150,
+   "difficulty": 2,
+   "cpc": 20,
+   "traffic_potential": 100,
+   "intents": [
+    "commercial",
+    "informational"
+   ]
+  },
+  {
+   "keyword": "units to ml",
+   "volume": 150,
+   "difficulty": 2,
+   "cpc": null,
+   "traffic_potential": 40,
+   "intents": [
+    "informational"
+   ]
+  },
+  {
+   "keyword": "glove size chart",
+   "volume": 150,
+   "difficulty": 2,
+   "cpc": 4,
+   "traffic_potential": 0,
+   "intents": [
+    "commercial",
+    "informational"
+   ]
+  },
+  {
+   "keyword": "sharps disposal bin",
+   "volume": 150,
+   "difficulty": 3,
+   "cpc": 150,
+   "traffic_potential": 1100,
+   "intents": [
+    "informational",
+    "commercial",
+    "transactional"
+   ]
+  },
+  {
+   "keyword": "bd ultra fine pen needles 4mm chemist warehouse",
+   "volume": 100,
+   "difficulty": 0,
+   "cpc": 25,
+   "traffic_potential": 2300,
+   "intents": [
+    "commercial",
+    "transactional",
+    "branded",
+    "local"
+   ]
+  },
+  {
+   "keyword": "sharps container disposal melbourne",
+   "volume": 100,
+   "difficulty": 0,
+   "cpc": 140,
+   "traffic_potential": 0,
+   "intents": [
+    "informational",
+    "local"
+   ]
+  },
+  {
+   "keyword": "tgc nitrile gloves",
+   "volume": 100,
+   "difficulty": 0,
+   "cpc": 60,
+   "traffic_potential": 20,
+   "intents": [
+    "informational",
+    "commercial",
+    "transactional",
+    "branded"
+   ]
+  },
+  {
+   "keyword": "sharps disposal chemist warehouse",
+   "volume": 100,
+   "difficulty": 0,
+   "cpc": 35,
+   "traffic_potential": 800,
+   "intents": [
+    "informational",
+    "commercial",
+    "transactional",
+    "branded",
+    "local"
+   ]
+  },
+  {
+   "keyword": "chemist warehouse sharps disposal",
+   "volume": 100,
    "difficulty": 0,
    "cpc": 5,
-   "traffic_potential": 450,
+   "traffic_potential": 350,
    "intents": [
     "informational",
     "commercial",
@@ -1262,7 +1584,7 @@
    "volume": 100,
    "difficulty": 0,
    "cpc": null,
-   "traffic_potential": 500,
+   "traffic_potential": 800,
    "intents": [
     "informational",
     "commercial",
@@ -1297,23 +1619,11 @@
    ]
   },
   {
-   "keyword": "sharps disposal bin",
-   "volume": 100,
-   "difficulty": 0,
-   "cpc": 150,
-   "traffic_potential": 2200,
-   "intents": [
-    "informational",
-    "commercial",
-    "transactional"
-   ]
-  },
-  {
    "keyword": "sharps disposal sydney",
    "volume": 100,
    "difficulty": 1,
    "cpc": 250,
-   "traffic_potential": 70,
+   "traffic_potential": 30,
    "intents": [
     "informational",
     "commercial",
@@ -1324,20 +1634,30 @@
   {
    "keyword": "sharps disposal perth",
    "volume": 100,
-   "difficulty": 2,
-   "cpc": 300,
-   "traffic_potential": 700,
+   "difficulty": 0,
+   "cpc": 200,
+   "traffic_potential": 80,
    "intents": [
     "informational",
     "local"
    ]
   },
   {
+   "keyword": "types of dressings",
+   "volume": 100,
+   "difficulty": 2,
+   "cpc": 30,
+   "traffic_potential": 350,
+   "intents": [
+    "informational"
+   ]
+  },
+  {
    "keyword": "medical sharps disposal",
-   "volume": 80,
-   "difficulty": 1,
+   "volume": 90,
+   "difficulty": 2,
    "cpc": 170,
-   "traffic_potential": 0,
+   "traffic_potential": 1100,
    "intents": [
     "informational",
     "transactional",
@@ -1346,10 +1666,10 @@
   },
   {
    "keyword": "sharps disposal canberra",
-   "volume": 70,
+   "volume": 80,
    "difficulty": 1,
    "cpc": 90,
-   "traffic_potential": 100,
+   "traffic_potential": 70,
    "intents": [
     "informational",
     "local"
@@ -1360,11 +1680,45 @@
    "volume": 70,
    "difficulty": 0,
    "cpc": 45,
-   "traffic_potential": 10,
+   "traffic_potential": 20,
    "intents": [
     "commercial",
     "informational",
     "transactional"
+   ]
+  },
+  {
+   "keyword": "nitrile vs vinyl gloves",
+   "volume": 70,
+   "difficulty": 0,
+   "cpc": 3,
+   "traffic_potential": 40,
+   "intents": [
+    "commercial",
+    "informational"
+   ]
+  },
+  {
+   "keyword": "nitrile vs latex gloves",
+   "volume": 70,
+   "difficulty": 0,
+   "cpc": 1,
+   "traffic_potential": 100,
+   "intents": [
+    "commercial",
+    "informational"
+   ]
+  },
+  {
+   "keyword": "sharps bin collection",
+   "volume": 70,
+   "difficulty": 3,
+   "cpc": 130,
+   "traffic_potential": 1300,
+   "intents": [
+    "informational",
+    "commercial",
+    "local"
    ]
   },
   {
@@ -1380,47 +1734,22 @@
    ]
   },
   {
-   "keyword": "sharps bin collection",
-   "volume": 60,
-   "difficulty": 0,
-   "cpc": 130,
-   "traffic_potential": 40,
-   "intents": [
-    "informational",
-    "commercial",
-    "local"
-   ]
-  },
-  {
    "keyword": "sharps disposal brisbane",
    "volume": 60,
-   "difficulty": 5,
+   "difficulty": 3,
    "cpc": 200,
-   "traffic_potential": 250,
+   "traffic_potential": 150,
    "intents": [
     "informational",
-    "local"
-   ]
-  },
-  {
-   "keyword": "sharps box disposal",
-   "volume": 50,
-   "difficulty": 0,
-   "cpc": 250,
-   "traffic_potential": 2600,
-   "intents": [
-    "informational",
-    "commercial",
-    "transactional",
     "local"
    ]
   },
   {
    "keyword": "sharps container disposal near me",
    "volume": 50,
-   "difficulty": 1,
+   "difficulty": 2,
    "cpc": 120,
-   "traffic_potential": 2200,
+   "traffic_potential": 1100,
    "intents": [
     "informational",
     "transactional",
@@ -1430,20 +1759,45 @@
   {
    "keyword": "safe sharps disposal",
    "volume": 50,
-   "difficulty": 2,
+   "difficulty": 6,
    "cpc": 180,
-   "traffic_potential": 2100,
+   "traffic_potential": 1200,
    "intents": [
     "informational",
     "local"
    ]
   },
   {
+   "keyword": "isolation gown",
+   "volume": 50,
+   "difficulty": 0,
+   "cpc": 160,
+   "traffic_potential": 20,
+   "intents": [
+    "commercial",
+    "informational",
+    "transactional"
+   ]
+  },
+  {
+   "keyword": "sharps box disposal",
+   "volume": 40,
+   "difficulty": 1,
+   "cpc": 250,
+   "traffic_potential": 1400,
+   "intents": [
+    "informational",
+    "commercial",
+    "transactional",
+    "local"
+   ]
+  },
+  {
    "keyword": "sharps waste disposal",
    "volume": 40,
-   "difficulty": 0,
+   "difficulty": 1,
    "cpc": 170,
-   "traffic_potential": 2200,
+   "traffic_potential": 1200,
    "intents": [
     "informational",
     "commercial",
@@ -1454,9 +1808,9 @@
   {
    "keyword": "sharps disposal melbourne",
    "volume": 40,
-   "difficulty": 0,
+   "difficulty": 2,
    "cpc": 200,
-   "traffic_potential": 2600,
+   "traffic_potential": 1400,
    "intents": [
     "informational",
     "commercial",
