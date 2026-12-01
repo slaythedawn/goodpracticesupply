@@ -24,7 +24,7 @@ the fifty-eight pages come out of these scripts, so a change made by hand in
 | `sitemap.py` | `sitemap.xml`, `robots.txt`, `gen/lastmod.json` | run it last, after every page is written |
 | `llms.py` | `llms.txt` | plain-text site map for language models |
 | `shopify_export.py` | `export/shopify-products.csv`, `export/variant-map.json` | the catalogue in Shopify import format |
-| `guidecontent.py` | nothing | the copy for the ten guides under /learn |
+| `guidecontent.py` | nothing | the copy for the guides under /learn |
 | `guides.py` | 10 `/learn/*` pages | builds them, with a photograph, one featured product or tool, and an email sign-up on each |
 | `capture.py` | nothing | the email sign-up block. Self contained HTML and one script, so it works on a static page as well as a streaming component. Posts to `/api/subscribe` |
 | `feature.py` | nothing | the one product or tool a page points at. `FEATURED` is the table; a page asking for a key that is not in it fails the build |
@@ -169,7 +169,7 @@ browser and fatal in a search console.
 
     python3 gen/build.py        # shop + /for/, imports shop.py
     python3 gen/tools.py        # calculator, gauge chart
-    python3 gen/guides.py       # the ten /learn/ guides
+    python3 gen/guides.py       # the /learn/ guides     
     python3 gen/learnindex.py   # the Learn index cards, from the same data
     python3 gen/legal.py        # the 6 legal pages, only when LEGAL_LIVE is on
     python3 gen/signup.py       # the sign-up on the 5 hand-written pages

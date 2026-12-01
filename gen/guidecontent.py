@@ -900,6 +900,382 @@ GUIDES = [
  'related': ['artg-explained', 'reconstitution-basics', 'sharps-disposal-australia'],
 },
 
+# The four below are the first of the evergreen product guides. The searches
+# behind them are large and plain (alcohol wipes, hydrocolloid dressing, crepe
+# bandage, micropore tape) and the people making them want to know what a thing
+# is, not which wound to put it on. So each page describes the product type:
+# what it is made of, how it holds, what it absorbs. Which one a particular
+# wound or joint needs is said, each time, to be somebody else's decision.
+
+{
+ 'slug': 'wound-dressing-types',
+ 'title': 'Wound dressing types, and what each one is',
+ 'meta': 'Guide · 5 min',
+ 'blurb': 'Gauze, non-adherent, island, hydrocolloid and foam, by the job each one does.',
+ 'desc': ('The main types of wound dressing in plain terms: gauze, non-adherent '
+          'pads, island dressings, hydrocolloid and foam, and what each is built '
+          'to do.'),
+ 'answer': ('Most dressings do one of three jobs. Gauze and non-adherent pads cover '
+            'and absorb, and need something to hold them on. Island dressings add '
+            'an adhesive border so they hold themselves. Hydrocolloid and foam '
+            'dressings manage moisture and are made to stay on for longer.'),
+ 'body': [
+  ('Three jobs, not thirty products', [
+   'A dressing aisle looks like thirty different things. It is mostly three '
+   'jobs: covering and absorbing, holding itself in place, and managing how wet '
+   'the surface underneath stays. Knowing which job a dressing does tells you '
+   'more than the name on the box.',
+   'Which dressing a particular wound needs is a clinical decision, and it '
+   'changes as the wound changes. This page describes what each type is, so the '
+   'name on a care plan or a first aid list means something.',
+  ]),
+  ('Gauze and non-adherent pads', [
+   'Gauze swabs are squares of woven cotton or non-woven fabric. They clean, '
+   'they pad and they absorb. Sterile ones come individually wrapped for use on '
+   'broken skin, and non-sterile ones come in bulk packs for everything else. '
+   'Plain gauze left to dry on a wound surface can stick to it, which is why it '
+   'is more often the cleaning cloth or the padding than the layer that touches '
+   'the wound.',
+   'A non-adherent pad is an absorbent pad with a smooth perforated film on its '
+   'face. Fluid passes through the film into the pad and the film does not bond '
+   'to the surface, so the pad lifts off rather than pulling. It has no adhesive '
+   'of its own and needs [tape](/learn/medical-tape-types) or '
+   '[a bandage](/learn/bandage-types) to hold it.',
+  ]),
+  ('Island dressings', [
+   'An island dressing is a low adherent pad sitting in the middle of an '
+   'adhesive sheet, like an island. Pad and fixing arrive in one piece, which is '
+   'why it is the usual cover for a closed surgical wound or a clean cut. The '
+   'backing is either a breathable non-woven fabric or a thin waterproof film, '
+   'and the film ones are the ones sold for showering.',
+   'Size is chosen by the pad, not the outside edge. The pad covers the wound '
+   'with room to spare, and the border needs intact, dry skin to stick to.',
+  ]),
+  ('Hydrocolloid and foam', [
+   'A hydrocolloid dressing is a flexible wafer containing gel forming '
+   'particles, usually on a waterproof film backing. In contact with wound fluid '
+   'the inside turns to a soft gel, which keeps the surface moist and can show '
+   'as a pale bubble under the dressing. It sticks by itself, it is waterproof, '
+   'and it handles only light fluid. Blister plasters are the small version of '
+   'the same material.',
+   'A foam dressing is a pad of soft polyurethane foam that soaks up more fluid '
+   'than a hydrocolloid and cushions the area as well. It comes plain, to be '
+   'held with tape or a bandage, or with an adhesive border, often silicone, so '
+   'that it holds itself and comes away gently.',
+   'Both are made to stay in place for several days. The wear time printed in '
+   'the instructions is a maximum, and whoever is managing the wound sets the '
+   'real schedule.',
+  ]),
+  ('What stays out of the cupboard', [
+   'Film dressings, alginates, hydrogels and antimicrobial dressings exist too. '
+   'They are chosen by a nurse or doctor for a specific wound rather than kept '
+   'on a shelf on the off chance.',
+   'Every sterile dressing is sterile only while its pouch is sealed, dry and in '
+   'date. [Storing supplies correctly](/learn/storing-supplies) covers that, and '
+   'it matters more for dressings than for almost anything else in the '
+   'cupboard.',
+  ]),
+ ],
+ 'table': ('The common types side by side',
+           ['Type', 'What it is', 'Holds itself on', 'Fluid it handles'],
+           [['Gauze swab', 'Woven or non-woven square', 'No', 'Light to moderate'],
+            ['Non-adherent pad', 'Absorbent pad with a perforated film face', 'No',
+             'Light to moderate'],
+            ['Island dressing', 'Low adherent pad with an adhesive border', 'Yes',
+             'Light'],
+            ['Hydrocolloid', 'Gel forming wafer with a waterproof back', 'Yes',
+             'Light'],
+            ['Foam', 'Polyurethane foam pad, with or without a border',
+             'With a border', 'Moderate to heavy']]),
+ 'faq': [
+  ('What is the difference between a hydrocolloid and a foam dressing?',
+   'A hydrocolloid turns to gel against the wound and handles light fluid. A '
+   'foam is a pad that soaks up more and cushions. Which one a wound needs is a '
+   'decision for whoever is looking after it.'),
+  ('What is a non-adherent dressing?',
+   'An absorbent pad with a smooth perforated face that does not bond to the '
+   'wound surface, so it lifts off without pulling. It needs tape or a bandage '
+   'to hold it on.'),
+  ('Are island dressings waterproof?',
+   'Only the ones with a film backing. Fabric backed island dressings breathe '
+   'well and are not waterproof. The box says which it is.'),
+  ('Does a dressing need to be sterile?',
+   'Anything placed on broken skin is supplied sterile in its own pouch. The '
+   'pouch has to be intact, dry and in date for that to still be true.'),
+ ],
+ 'related': ['bandage-types', 'medical-tape-types', 'storing-supplies'],
+},
+
+{
+ 'slug': 'alcohol-swabs-and-wipes',
+ 'title': 'Alcohol swabs and alcohol wipes: the difference',
+ 'meta': 'Guide · 4 min',
+ 'blurb': 'What is in the sachet, why it is 70 per cent, and why a surface wipe is a different product.',
+ 'desc': ('Alcohol swabs and alcohol wipes are not the same product. What 70% '
+          'isopropyl means, why swabs come in foil sachets, how they expire and '
+          'what each is for.'),
+ 'answer': ('An alcohol swab is a small pad soaked in 70% isopropyl alcohol and '
+            'sealed in its own foil sachet, made for skin or the top of a vial. An '
+            'alcohol wipe usually means a larger sheet from a tub or flat pack, '
+            'made for hands or hard surfaces. The label says which job a product '
+            'was made for.'),
+ 'body': [
+  ('What an alcohol swab is', [
+   'A folded pad of non-woven fabric, usually about 65 by 30 millimetres, '
+   'saturated with 70% isopropyl alcohol and sealed in a foil sachet. One '
+   'sachet, one use. They are also sold as prep pads or alcohol prep swabs, and '
+   'those are the same thing.',
+   'The foil is doing real work. Alcohol evaporates quickly, and a pad in an '
+   'open packet is dry within minutes. Sealing each one separately means the two '
+   'hundredth swab in the box is as wet as the first.',
+   'Pads come in one ply and two ply, and in a larger size for covering more '
+   'skin. Two ply holds more alcohol and feels less scratchy. That is the whole '
+   'difference.',
+  ]),
+  ('Why 70 per cent and not stronger', [
+   'Stronger sounds better and is not. Alcohol needs some water to act on '
+   'microbes, and the water also slows evaporation so the alcohol stays on the '
+   'surface long enough to work. Close to pure alcohol flashes off too fast. '
+   'Seventy per cent is the concentration nearly every prep pad settles on for '
+   'that reason.',
+   'It also explains the instruction on every box: let it dry. The drying time '
+   'is the working time, and alcohol that is still wet stings under a needle. '
+   '[Your first injection](/learn/first-injection) covers where a swab fits in '
+   'the routine, and whether to swab at all is your prescriber’s call.',
+  ]),
+  ('What an alcohol wipe is', [
+   'Wipe is a looser word. It usually means a bigger sheet pulled from a tub, a '
+   'canister or a resealable flat pack, and it covers three different products: '
+   'hand wipes, wipes for hard surfaces and equipment, and large skin wipes.',
+   'They are not interchangeable with swabs. A surface wipe can carry detergents '
+   'and other ingredients that were never meant for skin, and a tub that has '
+   'been opened is not a sealed single use item. A swab, for its part, is too '
+   'small to clean a bench with.',
+   'The claim on the label matters as well. In Australia a product sold to '
+   'clean skin, one sold as a skin antiseptic and one sold to disinfect surfaces '
+   'sit under different rules, and the label is where the manufacturer says '
+   'which it is. [What ARTG listing actually means](/learn/artg-explained) '
+   'explains how to check a claim.',
+  ]),
+  ('Storage and expiry', [
+   'Swabs carry an expiry date because a foil seal is good, not perfect, and '
+   'alcohol slowly escapes through it. A pad that comes out of its sachet dry is '
+   'finished, whatever the date says.',
+   'Isopropyl alcohol is flammable. Boxes belong away from heat and flame, and '
+   'not in a hot car. [Storing supplies correctly](/learn/storing-supplies) has '
+   'the rest.',
+  ]),
+ ],
+ 'faq': [
+  ('Are alcohol swabs and alcohol wipes the same thing?',
+   'No. A swab is a small single use pad in a sealed sachet, made for skin or a '
+   'vial stopper. A wipe is usually a larger sheet from a multi use pack, made '
+   'for hands or surfaces.'),
+  ('Do alcohol swabs expire?',
+   'Yes. The sachet slowly loses alcohol through its seal, so the box carries an '
+   'expiry date. A pad that is dry when the sachet is opened should not be '
+   'used.'),
+  ('Is 99% alcohol better than 70%?',
+   'Not for this. Seventy per cent stays wet long enough to work and contains '
+   'the water alcohol needs to act. Stronger alcohol evaporates too quickly.'),
+  ('Can I use an alcohol swab on a phone or a bench?',
+   'It is made and labelled for skin, and it is very small. Follow the device '
+   'maker’s cleaning instructions, and use a product labelled for surfaces on '
+   'surfaces.'),
+  ('What is the difference between an alcohol swab and a chlorhexidine swab?',
+   'A chlorhexidine swab adds chlorhexidine to the alcohol. It is a different '
+   'product with its own directions, and which one is used is decided by the '
+   'clinic or the prescriber.'),
+ ],
+ 'related': ['first-injection', 'storing-supplies', 'artg-explained'],
+},
+
+{
+ 'slug': 'medical-tape-types',
+ 'title': 'Medical tape types: paper, zinc oxide, kinesiology',
+ 'meta': 'Guide · 5 min',
+ 'blurb': 'Which tape holds a dressing, which straps a joint, and why they are not the same roll.',
+ 'desc': ('Paper tape, fixation tape, zinc oxide strapping tape, elastic adhesive '
+          'bandage and kinesiology tape compared by backing, stretch, adhesive '
+          'and job.'),
+ 'answer': ('Medical tapes split into two families. Dressing tapes, such as paper '
+            'tape and non-woven fixation tape, are gentle and made to hold a '
+            'dressing on skin. Strapping tapes, such as rigid zinc oxide tape and '
+            'elastic adhesive bandage, are strong and made to support a joint. '
+            'Kinesiology tape is a third thing: elastic, light and worn for days.'),
+ 'body': [
+  ('Tape for holding a dressing', [
+   'Paper tape is the light, white, slightly papery roll found in every first '
+   'aid kit. The backing is a porous non-woven fabric and the adhesive is a '
+   'gentle acrylic. It breathes, it tears by hand, and it comes off without much '
+   'argument, which is why it is used on thin or fragile skin. Many people ask '
+   'for it as Micropore, which is one manufacturer’s brand name for it.',
+   'Non-woven [fixation tape](/shop/wound-care/fixation-tape) is the next step '
+   'up. It is softer and gives a little across its width, so it follows a body '
+   'part that moves instead of lifting at the edges. It comes in narrow rolls '
+   'for securing an edge and in wide rolls that cover a whole dressing.',
+   'Both are judged on two things that pull against each other: how well they '
+   'hold and how kindly they come off. A tape that holds like strapping tape is '
+   'the wrong tape for skin that tears easily.',
+  ]),
+  ('Tape for strapping a joint', [
+   '[Rigid strapping tape](/shop/taping-supports/rigid-strapping-tape) is a '
+   'woven cotton or rayon tape with a strong zinc oxide adhesive. It does not '
+   'stretch at all, and that is the point of it: it limits how far a joint can '
+   'move. It tears straight across by hand. Sports trainers and physiotherapists '
+   'get through it by the carton.',
+   'Elastic adhesive bandage, usually shortened to EAB, has the same sort of '
+   'adhesive on a backing that stretches lengthwise. It goes over rigid tape to '
+   'lock it down, or on its own where some give is wanted. It is cut with '
+   'scissors rather than torn.',
+   'Strapping adhesive is aggressive by design. An underwrap or a layer of '
+   'hypoallergenic fixation tape often goes on first, so the strong tape sticks '
+   'to that and not to skin.',
+  ]),
+  ('Kinesiology tape', [
+   'Kinesiology tape is a thin cotton elastic tape with an acrylic adhesive laid '
+   'down in a wave pattern. It stretches along its length, breathes, survives a '
+   'shower and is made to be worn for several days. Unlike rigid tape it does '
+   'not hold a joint still.',
+   'It is sold in rolls to cut to length and in pre-cut strips. How it is '
+   'applied, and what it is meant to achieve, is a question for a '
+   'physiotherapist. This page is only about what the tape is.',
+  ]),
+  ('Widths, and looking after the roll', [
+   'Dressing tapes run from 1.25cm to 10cm or more. Narrow suits fingers, 2.5cm '
+   'is the general purpose roll, and wide rolls cover a whole dressing. '
+   'Strapping tape is usually 25mm for fingers and thumbs, 38mm for most jobs '
+   'and 50mm for larger joints.',
+   'Adhesive is the most heat sensitive thing in a supply cupboard. A roll that '
+   'has sat in a hot car goes gummy or stops sticking, and it does not recover. '
+   '[Storing supplies correctly](/learn/storing-supplies) covers where to keep '
+   'it.',
+  ]),
+ ],
+ 'table': ('The common tapes side by side',
+           ['Tape', 'Backing', 'Stretch', 'Tears by hand', 'Made for'],
+           [['Paper tape', 'Porous non-woven', 'None', 'Yes',
+             'Light dressings, fragile skin'],
+            ['Fixation tape', 'Soft non-woven', 'A little, across the width', 'Yes',
+             'Dressings on areas that move'],
+            ['Rigid strapping tape', 'Woven cotton or rayon', 'None', 'Yes',
+             'Limiting joint movement'],
+            ['Elastic adhesive bandage', 'Woven elastic cotton', 'Lengthwise', 'No',
+             'Over rigid tape, or flexible support'],
+            ['Kinesiology tape', 'Thin cotton elastic', 'Lengthwise', 'No',
+             'Days of wear without restricting a joint']]),
+ 'faq': [
+  ('What is Micropore tape?',
+   'A brand name for paper tape: a light, breathable, hypoallergenic tape that '
+   'tears by hand and holds light dressings. Other manufacturers make equivalent '
+   'paper tapes.'),
+  ('What is zinc oxide tape used for?',
+   'Rigid strapping. It is a non-stretch tape with a strong zinc oxide adhesive, '
+   'used to limit joint movement, mostly in sport and physiotherapy.'),
+  ('Is kinesiology tape the same as strapping tape?',
+   'No. Strapping tape is rigid and restricts movement. Kinesiology tape is '
+   'elastic and does not. They are different products for different jobs.'),
+  ('Which tape is gentlest on skin?',
+   'Of the common ones, paper tape. Skin that is very fragile or reacts to '
+   'adhesive is worth raising with a nurse or pharmacist before choosing.'),
+ ],
+ 'related': ['wound-dressing-types', 'bandage-types', 'storing-supplies'],
+},
+
+{
+ 'slug': 'bandage-types',
+ 'title': 'Bandage types: crepe, conforming and cohesive',
+ 'meta': 'Guide · 5 min',
+ 'blurb': 'What each roll is made of, how it stays on, and which one belongs in a first aid kit.',
+ 'desc': ('Crepe, conforming, cohesive, elasticised and triangular bandages '
+          'explained: what each is made of, how it stays on, the widths and what '
+          'each is made to do.'),
+ 'answer': ('A bandage holds a dressing, gives support, or both. Conforming '
+            'bandages are light and only hold a dressing. Crepe bandages hold and '
+            'give light support. Cohesive bandages stick to themselves and need no '
+            'fastening. Triangular bandages are cloth, used mostly as slings.'),
+ 'body': [
+  ('A bandage is not a dressing', [
+   'The dressing is the layer against the wound. The bandage is what goes around '
+   'it. Most confusion about which bandage to buy clears up once those are kept '
+   'separate: the [dressing](/learn/wound-dressing-types) is chosen for the '
+   'wound, and the bandage is chosen for the body part and for how much support '
+   'is wanted.',
+  ]),
+  ('Conforming and gauze bandages', [
+   'A conforming bandage is a light, open weave roll that stretches and moulds '
+   'to whatever it is wrapped around. It is the modern version of the plain '
+   'gauze bandage and is often still called one. It holds a dressing in place '
+   'and gives almost no support.',
+   'Most need a strip of tape or a clip at the end. Some are made lightly '
+   'cohesive, so the layers grip each other and the end stays down by itself.',
+  ]),
+  ('Crepe bandages', [
+   '[Crepe](/shop/wound-care/crepe-bandages) is cotton, or a cotton blend, woven '
+   'with crimped threads so that it stretches along its length. It holds a '
+   'dressing down and gives light support and gentle pressure, which makes it '
+   'the general purpose roll in a first aid kit.',
+   'Cotton crepe relaxes as it warms and as it is worn, so a wrap that felt firm '
+   'in the morning is looser by the afternoon. It can be washed, and it loses '
+   'some stretch each time.',
+   'Elasticised bandages are a different thing. They have elastic threads '
+   'running through them and keep their pressure, where crepe lets go of it. '
+   'Australian first aid guidance for pressure immobilisation after a snake bite '
+   'asks for a broad elasticised bandage in preference to crepe, and a first aid '
+   'course is the place to learn how one is put on.',
+  ]),
+  ('Cohesive bandages', [
+   'A cohesive bandage sticks to itself and to nothing else. It needs no tape or '
+   'clip, it does not pull hair or skin when it comes off, and it tears by hand. '
+   'It suits awkward shapes such as fingers, elbows and heels, and it is often '
+   'what holds the cotton wool on after a blood test.',
+   'It does not relax the way crepe does. The tension it goes on with is the '
+   'tension it keeps, which is why it is unrolled first and laid on rather than '
+   'pulled tight off the roll. Latex free versions are the norm now, and the box '
+   'says so.',
+  ]),
+  ('Triangular bandages, and widths', [
+   'A triangular bandage is a large triangle of cotton or non-woven cloth, '
+   'roughly a metre along each short side. Open, it is a sling. Folded, it is a '
+   'broad or narrow bandage, or a pad. It is on the contents list of nearly '
+   'every workplace first aid kit.',
+   'Roll bandages are sold by width. As a rough guide, 2.5 to 5cm fits fingers '
+   'and hands, 7.5cm fits wrists, forearms and ankles, 10cm fits knees and lower '
+   'legs, and 15cm fits thighs and the trunk.',
+   'Compression bandaging for a diagnosed condition is a separate matter. It is '
+   'prescribed, measured and applied by a clinician, and it is not something to '
+   'improvise from a first aid kit.',
+  ]),
+ ],
+ 'table': ('The common bandages side by side',
+           ['Bandage', 'Made of', 'How it stays on', 'Support'],
+           [['Conforming or gauze', 'Light open weave that stretches',
+             'Tape or clip, some grip themselves', 'Very little'],
+            ['Crepe', 'Cotton crepe weave', 'Clip, tape or a tucked end', 'Light'],
+            ['Cohesive', 'Elastic fabric that grips itself', 'Sticks to itself',
+             'Light to moderate'],
+            ['Elasticised', 'Fabric with elastic threads', 'Clip or tape',
+             'Firm, and it holds its pressure'],
+            ['Triangular', 'Cotton or non-woven cloth', 'Tied or pinned',
+             'As a sling']]),
+ 'faq': [
+  ('What is a crepe bandage used for?',
+   'Holding a dressing in place and giving light support. It stretches along its '
+   'length and loosens as it is worn, so it needs checking and rewrapping rather '
+   'than being left.'),
+  ('What is the difference between a crepe and a conforming bandage?',
+   'A conforming bandage is lighter and only holds a dressing on. A crepe '
+   'bandage is heavier and gives light support as well.'),
+  ('Do cohesive bandages stick to skin?',
+   'No. They grip their own layers and nothing else, which is why they come off '
+   'without pulling hair.'),
+  ('What size is a triangular bandage?',
+   'Sizes vary by maker. Most are around 110cm along the two short sides and '
+   'about 155cm along the long one.'),
+ ],
+ 'related': ['wound-dressing-types', 'medical-tape-types', 'storing-supplies'],
+},
+
 ]
 
 BY_SLUG = {g['slug']: g for g in GUIDES}

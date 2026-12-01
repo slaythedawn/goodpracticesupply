@@ -1,4 +1,4 @@
-# The ten guides under /learn/.
+# The guides under /learn/.
 #
 # The Learn index has been advertising nine of them as cards linking to "#",
 # and the nav promised a tenth, on a page open to search. This builds them.
@@ -35,6 +35,10 @@ PHOTO = {
  'sharps-disposal-australia': ('sharps', 'A yellow sharps container with the lid closed'),
  'artg-explained': ('carton', 'An opened carton of consumables'),
  'storing-supplies': ('tray', 'Consumables laid out flat in a tray'),
+ 'wound-dressing-types': ('dressings', 'Sterile dressing pouches beside gauze squares'),
+ 'alcohol-swabs-and-wipes': ('vial_swabs', 'Foil swab sachets laid out beside a vial'),
+ 'medical-tape-types': ('rigid_tape', 'Three rolls of strapping tape'),
+ 'bandage-types': ('crepe', 'A crepe bandage rolled, out of its pack'),
 }
 
 

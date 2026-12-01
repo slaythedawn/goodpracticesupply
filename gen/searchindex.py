@@ -10,6 +10,7 @@
 import io, json, os, pathlib, sys
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from catalogue import CATEGORIES
+from guidecontent import GUIDES
 
 DOCS = str(pathlib.Path(__file__).resolve().parent.parent / 'docs')
 
@@ -94,6 +95,26 @@ PAGES = [
 ]
 
 
+# The same idea for the guides: the words somebody types that the title does
+# not use.
+GUIDE_SYNONYMS = {
+    'needle-numbers-explained': 'gauge length units needle size meaning',
+    'gauge-comparison':         '29g 30g 31g which gauge pen needle',
+    'reading-a-syringe':        'units ml markings barrel u-100 lines',
+    'first-injection':          'first time injecting checklist what you need',
+    'subcutaneous-technique':   'subcut sub q under the skin 45 90 degrees',
+    'intramuscular-technique':  'im into muscle needle length',
+    'reconstitution-basics':    'mixing powder diluent bac water sterile water',
+    'sharps-disposal-australia': 'sharps bin needle disposal council pharmacy full container',
+    'artg-explained':           'tga artg number listed registered aust l aust r',
+    'storing-supplies':         'storage expiry batch lot temperature',
+    'wound-dressing-types':     'hydrocolloid foam island non adherent gauze dressing kinds',
+    'alcohol-swabs-and-wipes':  'alcohol wipes prep pads isopropyl 70 swab',
+    'medical-tape-types':       'micropore paper tape zinc oxide strapping kinesiology kt eab fixation',
+    'bandage-types':            'crepe conforming cohesive triangular gauze bandage sling',
+}
+
+
 def build():
     rows = []
     for c in CATEGORIES:
@@ -108,6 +129,14 @@ def build():
                                         SYNONYMS.get(p['slug'], '')]).strip()})
     for t, s, u, g, k in PAGES:
         rows.append({'t': t, 's': s, 'u': u, 'g': g, 'k': (t + ' ' + s + ' ' + k).lower()})
+    # The guides were never in here. A search for "sharps" found the two
+    # containers and not the page that says what to do with a full one.
+    for gd in GUIDES:
+        rows.append({'t': gd['title'], 's': gd['blurb'], 'u': '/learn/' + gd['slug'],
+                     'g': 'Guides',
+                     'k': ' '.join([gd['title'], gd['blurb'],
+                                    gd['slug'].replace('-', ' '),
+                                    GUIDE_SYNONYMS.get(gd['slug'], '')]).lower().strip()})
     return rows
 
 

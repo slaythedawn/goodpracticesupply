@@ -48,12 +48,20 @@
   "hash": "5edc08c7e3e70f89"
  },
  "/learn": {
-  "date": "2026-11-02",
-  "hash": "2afc20bee9365181"
+  "date": "2026-12-01",
+  "hash": "4bc291022f1d16e8"
+ },
+ "/learn/alcohol-swabs-and-wipes": {
+  "date": "2026-12-01",
+  "hash": "b15cfea91ccf9821"
  },
  "/learn/artg-explained": {
   "date": "2026-11-02",
   "hash": "bd4f6b94bef6d4eb"
+ },
+ "/learn/bandage-types": {
+  "date": "2026-12-01",
+  "hash": "b6f30fd0e6b13896"
  },
  "/learn/first-injection": {
   "date": "2026-11-02",
@@ -66,6 +74,10 @@
  "/learn/intramuscular-technique": {
   "date": "2026-11-02",
   "hash": "4b91bea72de0f766"
+ },
+ "/learn/medical-tape-types": {
+  "date": "2026-12-01",
+  "hash": "da88d772f039a99a"
  },
  "/learn/needle-gauge-chart": {
   "date": "2026-11-02",
@@ -94,6 +106,10 @@
  "/learn/subcutaneous-technique": {
   "date": "2026-11-02",
   "hash": "145bd462ab762364"
+ },
+ "/learn/wound-dressing-types": {
+  "date": "2026-12-01",
+  "hash": "449737e6840e1624"
  },
  "/shop": {
   "date": "2026-11-02",
@@ -176,8 +192,8 @@
   "hash": "3ef7c70c96770897"
  },
  "/shop/diluents-swabs": {
-  "date": "2026-11-02",
-  "hash": "1f1245c855a2545f"
+  "date": "2026-12-01",
+  "hash": "13a6fa0440d4b4bf"
  },
  "/shop/diluents-swabs/alcohol-swabs": {
   "date": "2026-11-02",
@@ -288,8 +304,8 @@
   "hash": "c0ef4901e4a4a293"
  },
  "/shop/taping-supports": {
-  "date": "2026-11-02",
-  "hash": "8e427acfc4643153"
+  "date": "2026-12-01",
+  "hash": "55997ea603c15eac"
  },
  "/shop/taping-supports/compression-stockings": {
   "date": "2026-11-02",
@@ -308,8 +324,8 @@
   "hash": "ea1cd3b4b96c459b"
  },
  "/shop/wound-care": {
-  "date": "2026-11-02",
-  "hash": "7b35a2153f4a533c"
+  "date": "2026-12-01",
+  "hash": "51b842d170392f84"
  },
  "/shop/wound-care/adhesive-plasters": {
   "date": "2026-11-02",

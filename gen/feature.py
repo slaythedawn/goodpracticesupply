@@ -84,6 +84,11 @@ PRODUCTS = {
                     'vial_swabs',
                     'Single use sodium chloride, so a sachet is opened for the job and '
                     'then finished with.'),
+ 'fixation-tape': ('Fixation tape, 2.5cm', '/shop/wound-care/fixation-tape', 'dressings',
+                   'Non woven and hypoallergenic, and it tears across by hand.'),
+ 'crepe-bandages': ('Crepe bandages, 7.5cm', '/shop/wound-care/crepe-bandages', 'crepe',
+                    'Cotton crepe in four widths, for holding a dressing and for '
+                    'light support.'),
  'safety-lancets': ('Safety lancets, 28G', '/shop/diagnostics/safety-lancets', 'diagnostic',
                     'The needle retracts once it has fired, so the used end is never '
                     'exposed.'),
@@ -114,6 +119,10 @@ FEATURED = {
  '/learn/sharps-disposal-australia': 'product:sharps-container-bench',
  '/learn/artg-explained': 'product:nitrile-gloves',
  '/learn/storing-supplies': 'product:sharps-container-wall',
+ '/learn/wound-dressing-types': 'product:non-adherent-dressings',
+ '/learn/alcohol-swabs-and-wipes': 'product:alcohol-swabs',
+ '/learn/medical-tape-types': 'product:fixation-tape',
+ '/learn/bandage-types': 'product:crepe-bandages',
 }
 
 
