@@ -114,6 +114,7 @@ not before three weeks.
 | 2026-12-01 | Wagga Wagga City Council | sharps education and disposal | 1 |
 | 2026-12-01 | City of Canterbury Bankstown | community sharps disposal | 1 |
 | 2026-12-01 | Randwick City Council | medical waste | 1 |
+| 2026-12-02 | Keep Australia Beautiful | Recycling Superstar Guide, Syringes entry | 1 |
 
 What was sent differs from draft 1 in three ways, and the next batch should
 keep all three. It opens by asking for the message to be passed to whoever
@@ -130,3 +131,17 @@ containers), Diabetes Australia (publishes its own state by state guide).
 Roughly forty council pages were read to find three with any link to an
 outside organisation, so this channel is thin. The pages that do link out
 almost all link to Safe Sharps.
+
+A second round on 2 December started from Ahrefs instead: the pages that
+already link to a comparable guide. It is cheaper and the evidence is better,
+and it showed how small the market is. Supplier guides in Australia have almost
+no organic links. Only sharps disposal has any, and they go to Diabetes
+Australia and to the Safe Sharps finder. Keep Australia Beautiful came from that
+round.
+
+Open question before any more are sent: safesharps.org.au would not load on
+2 December, and Ahrefs recorded a gambling page title on its http address in
+September. Many councils send residents there. If it is down, each of those
+pages has a broken link and a working guide is a real offer. Check it in a
+browser first, and never tell a council its link is broken on the strength of a
+failed automated fetch.
