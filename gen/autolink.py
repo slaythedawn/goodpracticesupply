@@ -25,6 +25,20 @@ Rules it will not break:
 
 Idempotent. A page that already links to the target is skipped, so running it
 twice changes nothing and the build stays reproducible.
+
+Links are applied from a ledger, seo/internal-links-applied.json, and not from
+the day's suggestions. Applying straight from the suggestions made every link
+flip on alternate days. The suggester does not suggest a link a page already
+has, so the day after a link went in it dropped out of the suggestions, the
+rebuild regenerated the page without it, and nothing put it back. The day after
+that it was suggested again. Ten pages changed every night for a fortnight with
+no change to their copy, and the sitemap stamped each of them as updated each
+time. A date that moves when nothing has changed is a date Google learns to
+ignore.
+
+So a suggestion is approved once and then stays. Today's suggestions are added
+to the ledger if they are new, the ledger is applied in the order it was built,
+and a row leaves it only when its page or its anchor text no longer exists.
 """
 
 import html
@@ -41,6 +55,7 @@ from inline import LINKSTYLE
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 DOCS = ROOT / 'docs'
 SUGGESTED = ROOT / 'seo' / 'internal-links-suggested.json'
+LEDGER = ROOT / 'seo' / 'internal-links-applied.json'
 
 # Only links the model was confident about. The suggester's own default is 0.75
 # and four suggestions once landed at exactly the threshold, so this sits above
@@ -141,22 +156,56 @@ def link_once(main_html, anchor, href):
     return (out, True) if done[0] else (main_html, False)
 
 
+def load_ledger():
+    if not LEDGER.exists():
+        return []
+    rows = json.loads(LEDGER.read_text(encoding='utf-8'))
+    return [r for r in rows
+            if r.get('source') and r.get('target') and r.get('anchor')]
+
+
+def merge(ledger, rows):
+    """Add today's suggestions to the ledger, strongest first, never twice.
+
+    A pair is one source and one target. If the suggester comes back tomorrow
+    with a different anchor for a pair that is already in, the first anchor
+    stays: changing it would move the link, which is the flapping this ledger
+    exists to stop.
+    """
+    known = set((r['source'], r['target']) for r in ledger)
+    added = 0
+    for r in sorted(rows, key=lambda r: (-(r.get('score') or 0),
+                                         r['source'], r['target'])):
+        key = (r['source'], r['target'])
+        if key in known:
+            continue
+        known.add(key)
+        ledger.append({'source': r['source'], 'target': r['target'],
+                       'anchor': r['anchor']})
+        added += 1
+    return added
+
+
 def main():
-    rows = load()
-    if not rows:
-        print('autolink: no suggestions at or above %.2f, nothing to apply' % THRESHOLD)
+    ledger = load_ledger()
+    added = merge(ledger, load())
+    if not ledger:
+        print('autolink: no suggestions at or above %.2f and nothing in the '
+              'ledger, nothing to apply' % THRESHOLD)
         return 0
 
     by_source = {}
-    for r in rows:
+    for r in ledger:
         by_source.setdefault(r['source'], []).append(r)
 
-    applied = skipped = missed = 0
+    applied = skipped = waiting = 0
     touched = 0
+    dead = set()
     for source, items in sorted(by_source.items()):
         path = DOCS / source.lstrip('/')
         if not path.exists():
-            print('  no such page: %s' % source)
+            print('  no such page, dropped from the ledger: %s' % source)
+            dead.update((r['source'], r['target']) for r in items)
             continue
         doc = io.open(path, encoding='utf-8').read()
         span = main_span(doc)
@@ -165,28 +214,45 @@ def main():
         head, main_html, tail = doc[:span[0]], doc[span[0]:span[1]], doc[span[1]:]
         before = main_html
         placed = 0
-        for r in sorted(items, key=lambda r: -(r.get('score') or 0)):
-            if placed >= MAX_PER_PAGE:
-                break
+        # Ledger order, which is the order the links were approved in. Sorting
+        # by today's score here would let a new suggestion push an old link off
+        # a full page, and the page would change with no change to its copy.
+        for r in items:
             href = as_path(r['target'])
+            if not (DOCS / (r['target'].lstrip('/'))).exists() \
+                    and not (DOCS / (r['target'].lstrip('/') + '.html')).exists():
+                dead.add((r['source'], r['target']))
+                continue
             if 'href="%s"' % href in main_html:
                 skipped += 1
+                continue
+            if placed >= MAX_PER_PAGE:
+                waiting += 1
                 continue
             main_html, ok = link_once(main_html, r['anchor'], href)
             if ok:
                 applied += 1
                 placed += 1
             else:
-                missed += 1
+                # The words are no longer in the copy, or an earlier link on
+                # this page already covers them. Either way it cannot be
+                # placed, and keeping it would only be counted every night.
+                dead.add((r['source'], r['target']))
         if main_html != before:
             io.open(path, 'w', encoding='utf-8').write(head + main_html + tail)
             touched += 1
 
+    kept = [r for r in ledger if (r['source'], r['target']) not in dead]
+    text = json.dumps(kept, indent=1) + '\n'
+    if not LEDGER.exists() or LEDGER.read_text(encoding='utf-8') != text:
+        LEDGER.write_text(text, encoding='utf-8')
+
     print('autolink: %d link%s applied across %d page%s, %d already present, '
-          '%d anchor%s not found in the rendered copy'
+          '%d waiting on a full page, %d new in the ledger today, %d dropped, '
+          '%d in the ledger'
           % (applied, '' if applied == 1 else 's', touched,
-             '' if touched == 1 else 's', skipped, missed,
-             '' if missed == 1 else 's'))
+             '' if touched == 1 else 's', skipped, waiting, added, len(dead),
+             len(kept)))
     return 0
 
 

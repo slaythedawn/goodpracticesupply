@@ -393,15 +393,33 @@ def main():
     history = {'snapshots': []}
     if HISTORY.exists():
         history = json.loads(HISTORY.read_text(encoding='utf-8'))
-    history['snapshots'] = ([{
-        'date': today, 'start': snapshot.get('start'), 'end': snapshot.get('end'),
-        'queries': len(records), 'impressions': impressions, 'clicks': clicks,
-        'pages': pages,
-    }] + history.get('snapshots', []))[:90]
-    HISTORY.write_text(json.dumps(history, indent=1) + '\n', encoding='utf-8')
+    # One snapshot per data window, not one per run. Without credentials this
+    # falls back to the committed snapshot, and for two months that meant the
+    # same September fortnight was recorded again every night as if it were
+    # new. Seventy copies of one measurement is not a history, and it hid how
+    # stale the measurement was.
+    past = history.get('snapshots', [])
+    latest = past[0] if past else {}
+    same_window = (latest.get('start') == snapshot.get('start')
+                   and latest.get('end') == snapshot.get('end')
+                   and latest.get('impressions') == impressions
+                   and latest.get('clicks') == clicks)
+    if same_window:
+        print('\nSame data window as the last snapshot (%s to %s), so no new '
+              'snapshot was recorded.' % (snapshot.get('start'), snapshot.get('end')))
+    else:
+        history['snapshots'] = ([{
+            'date': today, 'start': snapshot.get('start'), 'end': snapshot.get('end'),
+            'queries': len(records), 'impressions': impressions, 'clicks': clicks,
+            'pages': pages,
+        }] + past)[:90]
+        HISTORY.write_text(json.dumps(history, indent=1) + '\n', encoding='utf-8')
     WEIGHTS.write_text(json.dumps(weights, indent=1) + '\n', encoding='utf-8')
-    print('\nWritten to %s and %s'
-          % (HISTORY.relative_to(ROOT), WEIGHTS.relative_to(ROOT)))
+    if same_window:
+        print('\nWritten to %s' % WEIGHTS.relative_to(ROOT))
+    else:
+        print('\nWritten to %s and %s'
+              % (HISTORY.relative_to(ROOT), WEIGHTS.relative_to(ROOT)))
     return 0
 
 

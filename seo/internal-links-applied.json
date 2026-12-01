@@ -1,0 +1,22 @@
+[
+ {
+  "source": "/shop/diagnostics/safety-lancets.html",
+  "target": "/shop/clinic-disposal/sharps-container-wall-mount.html",
+  "anchor": "sharps container"
+ },
+ {
+  "source": "/for/glp-1-injections.html",
+  "target": "/shop/diluents-swabs/alcohol-swabs.html",
+  "anchor": "alcohol swabs"
+ },
+ {
+  "source": "/for/diabetes-at-home.html",
+  "target": "/shop/diagnostics/blood-glucose-test-strips.html",
+  "anchor": "Test strips"
+ },
+ {
+  "source": "/for/trt-injections.html",
+  "target": "/shop/clinic-disposal/sharps-container-wall-mount.html",
+  "anchor": "sharps container"
+ }
+]
