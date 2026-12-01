@@ -133,3 +133,4 @@ topics the data does not support.
 One line per run: date, kind, what happened.
 
 - 2026-12-01 publish: wound-dressing-types, alcohol-swabs-and-wipes, medical-tape-types, bandage-types. Written in a working session, not by the schedule.
+- 2026-12-01 optimise: home page title now says what the business is, /for/trt-injections title, description and one FAQ answer the "TRT supplies" and "TRT kit" searches it is shown for, /for/wound-care-at-home links to the two new guides. Also a working session.

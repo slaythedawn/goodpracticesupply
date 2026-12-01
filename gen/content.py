@@ -63,7 +63,7 @@ PAGES = [
   'answer': 'A drawing-up needle, a separate injecting needle, a luer-lock syringe, alcohol swabs, gauze and a sharps container. The testosterone is a prescription medicine and comes from your pharmacy.',
  "scene": FIXED + "7f9a2187-56bf-4b60-81ea-59230329df49.png",
  "scene_alt": 'Two capped needles, two swabs and a vial laid out in a row on a bathroom counter',
- "title": "Supplies for testosterone injections at home",
+ "title": "TRT injection supplies: needles, syringes, swabs",
  "eyebrow": "For TRT",
  "h1": "Supplies for injecting testosterone at home.",
  "lead": [
@@ -91,6 +91,8 @@ PAGES = [
    ("Length follows the route", "Into muscle needs to reach muscle, so 25mm or 38mm depending on where you inject and your build. Under the skin needs the opposite. Your prescriber will have told you which route."),
  ],
  "faq": [
+   ("What goes in a TRT injection kit?",
+    "A luer-lock syringe, a wide drawing-up needle, a finer injecting needle, alcohol swabs, gauze and a sharps container. That is the list on this page, sized by how often you inject. The testosterone is not part of it. It is a prescription medicine and it comes from your pharmacy."),
    ("Do you sell testosterone?",
     "No. We supply consumables only. We do not stock peptides, hormones or any prescription medicine, and we never will. Your script is filled at a pharmacy."),
    ("Intramuscular or subcutaneous?",
@@ -211,7 +213,7 @@ PAGES = [
  "h1": "Dressing a wound at home, properly.",
  "lead": [
    "After a procedure, a burn or a slow healing graze, the chemist aisle gives you plasters and not much else.",
-   "This is what a treatment room would actually use, in quantities that make sense for one person. [Storing supplies correctly](/learn/storing-supplies) matters more here than most people expect, because a dressing that has been opened or kept badly is no longer sterile."
+   "This is what a treatment room would actually use, in quantities that make sense for one person. [Storing supplies correctly](/learn/storing-supplies) matters more here than most people expect, because a dressing that has been opened or kept badly is no longer sterile. [Wound dressing types](/learn/wound-dressing-types) is the guide to what each kind of dressing is, and [bandage types](/learn/bandage-types) covers what holds one on."
  ],
  "img": IMG + "hf_20260912_014655_fc63b5f4-f8cb-41c5-9e1d-bb51f3eb6a8a.png",
  "alt": "Surgical tape, gauze squares and sterile pouches",

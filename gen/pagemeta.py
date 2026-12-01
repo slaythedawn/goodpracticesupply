@@ -19,7 +19,7 @@ HERO = ('https://d8j0ntlcm91z4.cloudfront.net/user_302vtY04kC9nbtUjJJAhLoDVMFw/'
 # path -> title, description, schema kind, image
 FIXED = {
  '/': dict(
-   title='Medical supplies for clinics and home',
+   title='Medical supplies for GP clinics and home',
    desc=('Syringes, needles, gloves, dressings and diagnostics, with every price '
          'on the page and no account needed. Sydney based, Australia wide.'),
    kind='home', image=HERO),
@@ -95,8 +95,9 @@ GUIDE_DESC = {
    'Pen needles or syringes, swabs and a sharps container, and how to tell which '
    'you need. The medicine comes from your pharmacy; this is everything else.',
  'trt-injections':
-   'Drawing needles, injecting needles and the gauges that suit an oil. Why you '
-   'draw with one needle and inject with another, and what length to use.',
+   'TRT supplies in one list: drawing-up needles, injecting needles, luer-lock '
+   'syringes, swabs and a sharps container. Why you draw with one needle and '
+   'inject with another.',
  'peptide-reconstitution':
    'Mixing, storing and drawing up, including how much water to add and what the '
    'number on the barrel means afterwards. With a calculator that does the maths.',
