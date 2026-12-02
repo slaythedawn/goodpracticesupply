@@ -1,0 +1,221 @@
+{
+ "checked": "2 December 2026",
+ "checked_iso": "2026-12-02",
+ "government": [
+  {
+   "name": "Home Affairs: people with special circumstances",
+   "url": "https://www.homeaffairs.gov.au/about-us/what-we-do/travelsecure/people-with-special-circumstances",
+   "quote": [
+    "Medically-required hypodermic needles are exempt from the prohibited item restrictions that apply for domestic and international travel. You must present the needles and supporting medical documentation to screening officers at the security screening checkpoint and to cabin crew as you board the plane."
+   ],
+   "applies_to": "the prohibited item restrictions that apply for domestic and international travel"
+  },
+  {
+   "name": "Home Affairs: what you can and cannot bring",
+   "url": "https://www.homeaffairs.gov.au/about-us/what-we-do/travelsecure/security-screening-at-airports/what-you-can-and-cant-bring",
+   "quote": [
+    "Special requirements apply if you are travelling with hypodermic needles. If travelling with hypodermic needles you must have a doctor’s letter with you."
+   ],
+   "applies_to": "The following restrictions on how much medicine or how many medical items you can bring with you apply if you are: on an international flight; connecting to an international flight; on a domestic flight departing from an international terminal."
+  }
+ ],
+ "airlines": [
+  {
+   "name": "Air New Zealand",
+   "url": "https://www.airnewzealand.com.au/special-assistance-flying-with-medical-conditions",
+   "section": "Medications",
+   "quote": [
+    "Syringes and sharps: If you are carrying syringes for medical use, we recommend you also carry a letter from your doctor saying you need them. All our aircraft have sharps containers for safe disposal of needles, syringes and vials. Please ask cabin crew if you need to dispose of these items."
+   ],
+   "proof": "A doctor’s letter is recommended",
+   "used": "Sharps containers on all aircraft. Ask the crew",
+   "note": null
+  },
+  {
+   "name": "AirAsia X",
+   "url": "https://www.airasia.com/aa/about-us/en/gb/terms-and-conditions-d7.html",
+   "section": "8.5.3 Medication",
+   "quote": [
+    "Passengers with medical conditions/illnesses including those that may require administering or carrying medication/ syringes on board are requested to contact us at least forty-eight (48) hours prior to the scheduled time of departure to make arrangements for the type of special assistance required."
+   ],
+   "proof": "Not stated. Contact the airline 48 hours ahead",
+   "used": "Not stated",
+   "note": "This is a clause from the AirAsia X terms of carriage for D7 flights. Other AirAsia carriers were not checked."
+  },
+  {
+   "name": "British Airways",
+   "url": "https://www.britishairways.com/content/information/travel-assistance/medical-conditions-and-pregnancy",
+   "section": "Epipens and hypodermic needles and Disposal of used medical supplies",
+   "quote": [
+    "You can take epipens and hypodermic needles in your hand baggage (with a doctor's note/prescription) or in your checked baggage.",
+    "If you need to dispose of needles, lancets, syringes or empty insulin cartridges on board please ask the cabin crew for the sharps box. Please do not leave the items in the toilets or seat pockets."
+   ],
+   "proof": "A doctor’s note or prescription",
+   "used": "Ask the crew for the sharps box",
+   "note": "This is the airline’s global page, written around screening in the United Kingdom."
+  },
+  {
+   "name": "Cathay Pacific",
+   "url": "https://www.cathaypacific.com/cx/en_AU/prepare-trip/help-for-passengers/medical-assistance/medications-and-needles.html",
+   "section": "Needles and syringes",
+   "quote": [
+    "Used syringes should be disposed of in the ‘sharps box’, which is carried onboard all of our flights. Please ask the cabin crew for assistance. For flights departing from Australia, hypodermic needles can be packed in carry-on bags but passengers must have proof that they are medically necessary."
+   ],
+   "proof": "Proof of medical need. Labelled medication with the syringes, or a doctor’s letter, is recommended",
+   "used": "A sharps box on all flights. Ask the crew",
+   "note": null
+  },
+  {
+   "name": "Delta",
+   "url": "https://www.delta.com/us/en/accessible-travel-services/assistive-devices-medication",
+   "section": "IV Devices and Other Medications Requiring Needles",
+   "quote": [
+    "If you use needles or syringes to take medication, you are permitted to carry on your medication and syringes in your carry-on baggage as long as you also have medication that has a prescription label identifying the medication and a manufacturer's name or pharmaceutical label.",
+    "Please alert the cabin crew if you have used any needles during flight so they may provide you with a medical sharps disposal container."
+   ],
+   "proof": "Medication with a prescription label",
+   "used": "Tell the crew, who may provide a container",
+   "note": "This is the airline’s United States page, written around screening there."
+  },
+  {
+   "name": "Etihad Airways",
+   "url": "https://www.etihad.com/en-au/help/faq/special-assistance",
+   "section": "Diabetes",
+   "quote": [
+    "Always carry medication, including insulin, appropriately packaged in your cabin baggage with a prescription or letter from your doctor.",
+    "Please always dispose of needles and syringes responsibly by informing a member of our cabin crew."
+   ],
+   "proof": "A prescription or doctor’s letter",
+   "used": "Tell the crew",
+   "note": null
+  },
+  {
+   "name": "Japan Airlines",
+   "url": "https://www.jal.co.jp/jp/en/jalpri/support/disease.html",
+   "section": "Medicine and self-injections",
+   "quote": [
+    "Please do not leave used self-injection syringes in cabin such as seat pocket. Also, do not dispose of them in the trash cans in the cabin restroom, and make sure to take them with you and dispose of them in the prescribed manner. We prepare syringes disposal case on board."
+   ],
+   "proof": "None required by the airline",
+   "used": "Take them with you. A disposal case is available on board",
+   "note": "This is the airline’s Japan site."
+  },
+  {
+   "name": "Jetstar",
+   "url": "https://www.jetstar.com/au/en/help/travelling-with-medication",
+   "section": "Travelling with medication",
+   "quote": [
+    "If you need to carry hypodermic needles on board, please ensure you declare this at the screening point and, where possible, provide documentation or identification to confirm your medical condition."
+   ],
+   "proof": "Documentation or identification, where possible",
+   "used": "Not stated",
+   "note": null
+  },
+  {
+   "name": "Malaysia Airlines",
+   "url": "https://www.malaysiaairlines.com/au/en/travel-info/mhguardian.html",
+   "section": "Diabetics",
+   "quote": [
+    "If you are diabetic, you are advised to have additional supplies of insulin or tablet medication, spare needles or syringes readily available in your hand baggage in case of breakages or delays en route. You will need to have a doctor’s authorization to confirm you are insulin dependent to avoid problems with Security at the airport."
+   ],
+   "proof": "A doctor’s authorisation, written about insulin",
+   "used": "Not stated",
+   "note": "The wording sits under a label for diabetic passengers and does not address other conditions."
+  },
+  {
+   "name": "Qantas",
+   "url": "https://www.qantas.com/en-au/travel-information/specific-needs-assistance/medical-equipment-medications-onboard",
+   "section": "Hypodermic needles",
+   "quote": [
+    "If you are carrying hypodermic needles you will need to declare them at the screening point. Under Australian law (and in accordance with international practices) hypodermic needles are classified as prohibited items within an aircraft cabin unless you can demonstrate a bona fide need to have them in your possession. You are therefore required to carry documentation and identification to confirm that the needles are required for a medical condition."
+   ],
+   "proof": "Documentation and identification confirming the medical need",
+   "used": "Not stated",
+   "note": "The page has a separate section on taking medication overseas, which asks for more."
+  },
+  {
+   "name": "Rex",
+   "url": "https://www.rex.com.au/FlightInfo/COC.aspx",
+   "section": "Carry-on baggage rules",
+   "quote": [
+    "Your personal medication or prescriptions should not be placed in checked baggage as they may be offloaded or otherwise not be available when you need them.",
+    "Please note that passengers carrying hypodermic needles will need to declare them at the time of check-in."
+   ],
+   "proof": "Not stated. Declare at check-in",
+   "used": "Not stated",
+   "note": "The sentence asks for needles to be declared. It does not say what proof to carry."
+  },
+  {
+   "name": "Scoot",
+   "url": "https://cdn.flyscoot.com/prod/docs/default-source/doc-coc/scoot_conditions_of_carriage_final.pdf",
+   "section": "6.3 Cabin baggage restrictions",
+   "quote": [
+    "Guests carrying hypodermic needles must declare them at the security screening point. Where possible, documentation or identification to confirm the Guest’s medical condition must be produced. Medication must have a professionally printed label identifying the medication or a manufacturer’s name or pharmaceutical label affixed."
+   ],
+   "proof": "Documentation or identification, where possible",
+   "used": "Not stated",
+   "note": null
+  },
+  {
+   "name": "Singapore Airlines",
+   "url": "https://www.singaporeair.com/en_UK/au/travel-info/special-assistance/medical-information/",
+   "section": "Syringes and hypodermic needles",
+   "quote": [
+    "You are required to carry a prescription or note from a registered physician to carry syringes or hypodermic needles on board. Please do not dispose of used syringes or needles in the seat pockets or without the protective caps. If you need to use them during the flight, please approach our cabin crew for safe disposal."
+   ],
+   "proof": "A prescription or a note from a registered physician",
+   "used": "Ask the crew",
+   "note": null
+  },
+  {
+   "name": "Virgin Australia",
+   "url": "https://www.virginaustralia.com/au/en/travel-info/specific-travel/specific-needs-assistance/medical-conditions/",
+   "section": "Medical Sharps and Medication",
+   "quote": [
+    "You cannot take empty syringes in your carry-on baggage unless you are also carrying medication for use on board. If you require a sharp item to be taken onto our aircraft for medical purposes (e.g. a syringe for diabetes) you will need to provide at least one of the following for inspection at check-in, security screening and on board the aircraft:"
+   ],
+   "proof": "One of four: labelled medication, a doctor’s letter, an NDSS card or a prescription",
+   "used": "Not stated",
+   "note": "The page then lists the four kinds of proof it accepts."
+  }
+ ],
+ "silent": [
+  {
+   "name": "Emirates",
+   "url": "https://www.emirates.com/au/english/before-you-fly/health/before-you-leave/"
+  },
+  {
+   "name": "Fiji Airways",
+   "url": "https://www.fijiairways.com/media/830023/fiji-airways-terms-and-conditions-of-carriage.pdf"
+  },
+  {
+   "name": "Qatar Airways",
+   "url": "https://www.qatarairways.com/content/dam/documents/mobility-and-medical/australia-disability-access-facilitation-plan.pdf"
+  }
+ ],
+ "airports": [
+  {
+   "name": "Adelaide Airport",
+   "url": "https://adelaideairport.com.au/accessibility/travelling-with-medical-items/",
+   "quote": [
+    "Let security staff know you have them as needles and syringes must be accompanied by medical documentation and declared to security staff before screening, ideally in their original sealed packaging."
+   ]
+  },
+  {
+   "name": "Perth Airport",
+   "url": "https://www.perthairport.com.au/passenger-guide/security/Travellers-with-specific-needs",
+   "quote": [
+    "Obtain supporting documentation, such as a letter from your GP. The letter should itemise any prescription and non-prescription powder, liquid, aerosol or gel medication (e.g. ice or gel packs used to regulate temperatures), or the need for hypodermic needles."
+   ]
+  }
+ ],
+ "airports_silent": [
+  "Brisbane",
+  "Canberra",
+  "Darwin",
+  "Gold Coast",
+  "Hobart",
+  "Melbourne",
+  "Sydney"
+ ]
+}

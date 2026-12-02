@@ -324,12 +324,151 @@ def support_page(data, slug):
                                                [('Home', '/'), ('Directory', '/directory'), (title, path)])
 
 
+# --------------------------------------------------- flying with needles and sharps
+
+def quote_block(parts):
+    return ''.join(
+        '            <blockquote style="margin:4px 0 12px;padding:2px 0 2px 16px;'
+        'border-left:3px solid #C4C4C2;font-size:15.5px;line-height:1.55;color:#3A3A38">%s</blockquote>\n'
+        % E(q) for q in parts)
+
+
+def travel_page(data, slug):
+    air = data['airlines']
+    path = '/directory/' + slug
+    title = 'Flying with needles: what each airline says'
+    desc = ('What %d airlines flying to and within Australia publish about carrying needles '
+            'and syringes on board, in their own words, with the government rule.' % len(air))
+    answer = ('Australian screening rules exempt medically required hypodermic needles from '
+              'the ban on sharp objects in the cabin, if you show them and supporting medical '
+              'documentation at the checkpoint. None of the %d airline pages below that '
+              'mention needles bans them for medical use. They differ on what proof to '
+              'carry, where to declare them and what to do with a used one.' % len(air))
+    trail = [('Home', '/'), ('Directory', '/directory'), ('Flying with needles', None)]
+    m = ['<main>\n']
+    a = m.append
+    a(page_head(trail, 'Directory · %d airlines · checked %s' % (len(air), data['checked']),
+                title, answer,
+                'General information, not advice. Each quote is copied from the page linked '
+                'beside it. Policies change and screening officers have the final say, so '
+                'read your airline’s page before you fly.'))
+
+    a('    <section style="border-bottom:1px solid #E3E3E1">\n      <div style="%s">\n' % WRAP)
+    a('        <h2 style="%s">The rule at Australian checkpoints</h2>\n' % H2)
+    a('        <p style="%s">%s</p>\n' % (P, E(
+        'Security screening in Australia is set by the Department of Home Affairs, not by '
+        'the airline. Two of its pages cover needles, and they are worded differently, so '
+        'both are here with the flights each says it applies to.')))
+    a('        <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(min(420px,100%),1fr));'
+      'gap:14px;margin-top:clamp(18px,2vw,28px);align-items:start">\n')
+    for g in data['government']:
+        a('          <article style="%s">\n' % CARD)
+        a('            <h3 style="%s">%s</h3>\n' % (H3, E(g['name'])))
+        a(quote_block(g['quote']))
+        a('            <div style="margin:0 0 14px">\n              <div style="%s">What the page says it applies to</div>\n'
+          '              <div style="font-size:15.5px;line-height:1.5;color:#0E0E0E">&ldquo;%s&rdquo;</div>\n'
+          '            </div>\n' % (LABEL, E(g['applies_to'])))
+        a('            <p style="margin:0 0 6px;font-size:16px">%s</p>\n' % out_link(g['url'], 'Read the page'))
+        a('            <p style="margin:0;%s">Checked %s.</p>\n' % (SMALL, E(data['checked'])))
+        a('          </article>\n')
+    a('        </div>\n      </div>\n    </section>\n\n')
+
+    cell = 'padding:12px 14px;border-bottom:1px solid #E3E3E1;font-size:15px;line-height:1.45;vertical-align:top'
+    a('    <section style="border-bottom:1px solid #E3E3E1">\n      <div style="%s">\n' % WRAP)
+    a('        <h2 style="%s">Airlines at a glance</h2>\n' % H2)
+    a('        <div style="overflow-x:auto;margin-top:clamp(20px,3vw,32px)">\n')
+    a('          <table style="border-collapse:collapse;width:100%;min-width:680px;text-align:left">\n')
+    a('            <thead>\n              <tr>\n')
+    for h in ('Airline', 'Proof its page asks for', 'Used needles on board', 'Airline page'):
+        a('                <th scope="col" style="%s;%s;font-size:11px;letter-spacing:.14em;'
+          'text-transform:uppercase;color:#59595A">%s</th>\n' % (cell, MONO, h))
+    a('              </tr>\n            </thead>\n            <tbody>\n')
+    for r in air:
+        a('              <tr>\n')
+        a('                <th scope="row" style="%s;font-weight:600"><a href="#%s" style="%s">%s</a></th>\n'
+          % (cell, anchor(r['name']), LINKSTYLE, E(r['name'])))
+        a('                <td style="%s">%s</td>\n' % (cell, E(r['proof'])))
+        a('                <td style="%s">%s</td>\n' % (cell, E(r['used'])))
+        a('                <td style="%s">%s</td>\n' % (cell, out_link(r['url'], 'Open')))
+        a('              </tr>\n')
+    a('            </tbody>\n          </table>\n        </div>\n')
+    a('        <p style="margin:18px 0 0;%s">The two middle columns are our short summary. '
+      'The airline’s own words are below.</p>\n' % SMALL)
+    a('      </div>\n    </section>\n\n')
+
+    a('    <section style="border-bottom:1px solid #E3E3E1;background:#F2F2F1">\n      <div style="%s">\n' % WRAP)
+    a('        <h2 style="%s">In each airline’s own words</h2>\n' % H2)
+    a('        <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(min(420px,100%),1fr));'
+      'gap:14px;margin-top:clamp(24px,3vw,36px);align-items:start">\n')
+    for r in air:
+        a('          <article id="%s" style="%s;scroll-margin-top:140px">\n' % (anchor(r['name']), CARD))
+        a('            <h3 style="%s">%s</h3>\n' % (H3, E(r['name'])))
+        if r.get('section'):
+            a('            <div style="%s;margin-bottom:10px">From the section headed %s</div>\n'
+              % (LABEL, E(r['section'])))
+        a(quote_block(r['quote']))
+        if r.get('note'):
+            a('            <p style="%s">%s</p>\n' % (P, E(r['note'])))
+        a('            <p style="margin:0 0 6px;font-size:16px">%s</p>\n'
+          % out_link(r['url'], 'Read it on the airline’s page'))
+        a('            <p style="margin:0;%s">Checked %s.</p>\n' % (SMALL, E(data['checked'])))
+        a('          </article>\n')
+    a('        </div>\n      </div>\n    </section>\n\n')
+
+    a('    <section style="border-bottom:1px solid #E3E3E1">\n      <div style="%s">\n' % WRAP)
+    a('        <h2 style="%s">Pages that say nothing about needles</h2>\n' % H2)
+    names = [out_link(x['url'], x['name']) for x in data['silent']]
+    a('        <p style="%s">The pages we read for %s and %s do not mention needles, syringes or '
+      'sharps at all. That is not the same as a ban. It means the airline has to be asked.</p>\n'
+      % (P, ', '.join(names[:-1]), names[-1]))
+    a('        <h2 style="%s;margin-top:clamp(36px,5vw,56px)">Airports</h2>\n' % H2)
+    a('        <p style="%s">%s</p>\n' % (P, E(
+        'Two airports publish their own wording on needles at screening. We found nothing '
+        'about sharps disposal bins on the website of any of the ten major airports. That '
+        'tells you what the websites say, not what is in the terminals.')))
+    a('        <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(min(420px,100%),1fr));'
+      'gap:14px;margin-top:clamp(18px,2vw,28px);align-items:start">\n')
+    for r in data['airports']:
+        a('          <article style="%s">\n            <h3 style="%s">%s</h3>\n' % (CARD, H3, E(r['name'])))
+        a(quote_block(r['quote']))
+        a('            <p style="margin:0 0 6px;font-size:16px">%s</p>\n' % out_link(r['url'], 'Read the page'))
+        a('            <p style="margin:0;%s">Checked %s.</p>\n          </article>\n' % (SMALL, E(data['checked'])))
+    a('        </div>\n')
+    a('        <p style="margin:18px 0 0;%s">%s</p>\n' % (P, E(
+        'The pages we read for %s and %s airports do not mention needles.'
+        % (', '.join(data['airports_silent'][:-1]), data['airports_silent'][-1]))))
+    a('      </div>\n    </section>\n\n')
+
+    a('    <section style="border-bottom:1px solid #E3E3E1;background:#F2F2F1">\n      <div style="%s">\n' % WRAP)
+    a('        <h2 style="%s">How to read this</h2>\n' % H2)
+    for para in (
+        'An airline’s page and the screening rule are two different things. The checkpoint '
+        'applies the government rule whatever the airline says, and the airline’s conditions '
+        'apply once you are on board. Overseas airports apply their own rules, which this page '
+        'does not cover.',
+        'Where a page is silent on something, the table says not stated. Not stated does '
+        'not mean not allowed. No page we read covers a passenger’s own sharps container '
+        'on board, and only one names lancets.',
+        'What a sharps container is, and where a full one goes once you are home, is in '
+        '[Sharps disposal, state by state](/learn/sharps-disposal-australia). What to carry '
+        'and how much is a question for your prescriber. If a quote here no longer matches '
+        'the airline’s page, [tell us](/contact) and we will correct it.'):
+        a('        <p style="%s">%s</p>\n' % (P, EL(para)))
+    a('        <p style="margin:0;%s">Compiled by Good Practice Supply, an Australian supplier of '
+      'medical consumables. We are not affiliated with any airline or airport.</p>\n' % SMALL)
+    a('      </div>\n    </section>\n\n')
+    a('  </main>')
+    return path, title, desc, ''.join(m), head(path, title, desc,
+                                               [('Home', '/'), ('Directory', '/directory'), (title, path)])
+
+
 # ----------------------------------------------------------------------- the hub
 
 # Every directory that is live: path, name, one line, and the count shown on its card.
 def listing():
     sharps = load('sharps-sydney.json')
     support = load('support-organisations.json')
+    travel = load('flying-with-needles.json')
     return [
         ('/directory/sharps-disposal-sydney', 'Sharps disposal in Sydney, council by council',
          'Where household sharps go in each Greater Sydney council area, from each '
@@ -339,6 +478,10 @@ def listing():
          'Australian support organisations for people who manage treatment at home, '
          'grouped by condition.',
          '%d organisations' % len(support['organisations']), support['checked']),
+        ('/directory/flying-with-needles', 'Flying with needles: what each airline says',
+         'What airlines and Australian screening rules say about needles and syringes in '
+         'the cabin, in their own words.',
+         '%d airlines' % len(travel['airlines']), travel['checked']),
     ]
 
 
@@ -414,7 +557,8 @@ def main():
     script = SCRIPT % (SCRIPT_OPEN, REVEAL, HEADER_VALS, LEARNCOLS, MENUCOLS)
     built = [hub_page(),
              sharps_page(load('sharps-sydney.json'), 'sharps-disposal-sydney'),
-             support_page(load('support-organisations.json'), 'support-organisations')]
+             support_page(load('support-organisations.json'), 'support-organisations'),
+             travel_page(load('flying-with-needles.json'), 'flying-with-needles')]
     for path, title, desc, body, extra in built:
         assert 70 <= len(desc) <= 170, (path, len(desc))
         doc = page(title, body, script, extra, path)

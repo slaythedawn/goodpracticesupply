@@ -61,6 +61,7 @@ https://goodpracticesupply.com.au/llms-full.txt
 - [Directory](https://goodpracticesupply.com.au/directory): Plain reference lists: who does what, and where, from each organisation’s own page.
 - [Sharps disposal in Sydney, council by council](https://goodpracticesupply.com.au/directory/sharps-disposal-sydney): Where household sharps go in each Greater Sydney council area, from each council’s own page.
 - [Patient and carer support organisations](https://goodpracticesupply.com.au/directory/support-organisations): Australian support organisations for people who manage treatment at home, grouped by condition.
+- [Flying with needles: what each airline says](https://goodpracticesupply.com.au/directory/flying-with-needles): What airlines and Australian screening rules say about needles and syringes in the cabin, in their own words.
 
 ## What the catalogue covers
 
