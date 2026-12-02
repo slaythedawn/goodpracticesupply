@@ -1093,6 +1093,26 @@ def pages():
     return out
 
 
+# The person who agrees to link is rarely the person who edits the website.
+# This is the part of the page they forward: the address, the words, and one
+# line of code, with nothing to work out.
+def link_note(path, title):
+    url = SEO.ORIGIN + path
+    name = 'The Good Practice Supply directory' if path == '/directory' else title
+    code = '<a href="%s">%s</a>' % (url, name)
+    box = ('display:block;margin:6px 0 14px;padding:10px 12px;background:#EDEDEB;border-radius:10px;'
+           '%s;font-size:13.5px;line-height:1.5;color:#0E0E0E;overflow-wrap:anywhere' % MONO)
+    return ('    <section style="border-bottom:1px solid #E3E3E1">\n      <div style="%s">\n'
+            '        <h2 style="%s">Linking to this page</h2>\n'
+            '        <p style="%s">You are welcome to link here from your own website, and you do not '
+            'need to ask. If somebody else looks after your site, send them this.</p>\n'
+            '        <div style="%s">The address</div>\n        <code style="%s">%s</code>\n'
+            '        <div style="%s">Suggested words for the link</div>\n        <code style="%s">%s</code>\n'
+            '        <div style="%s">Or as one line of code</div>\n        <code style="%s">%s</code>\n'
+            '      </div>\n    </section>\n\n'
+            % (WRAP, H3, P, LABEL, box, E(url), LABEL, box, E(name), LABEL, box, E(code)))
+
+
 def main():
     out = DOCS + '/directory'
     if not os.path.isdir(out):
@@ -1109,6 +1129,7 @@ def main():
              rules_page(load('sharps-rules-by-state.json'), 'sharps-rules-by-state')]
     for path, title, desc, body, extra in built:
         assert 70 <= len(desc) <= 170, (path, len(desc))
+        body = body.replace('  </main>', link_note(path, title) + '  </main>')
         doc = page(title, body, script, extra, path)
         target = DOCS + ('/directory.html' if path == '/directory' else path + '.html')
         io.open(target, 'w', encoding='utf-8').write(doc)

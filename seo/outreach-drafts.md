@@ -228,6 +228,43 @@ syringe disposal guide and another a needle and cannula gauge guide.
 
 ---
 
+## How every email is sent
+
+Two things were learned the hard way on 2 December 2026.
+
+**The mail connector rewrites links.** Any web address in a message sent through
+the Gmail connector goes out as a long `google.com/url?q=...` redirect that
+expires after about a day. In a plain text body the recipient sees that long
+address itself, and a person who copies it onto their website links to Google,
+not to us. Every email sent on 1 and 2 December before this was noticed went out
+that way. So:
+
+- Send with `htmlBody` only. Never put a web address in the plain `body`.
+- Write each address as text that the connector does not recognise as a link,
+  by wrapping the colon and the dots of the domain in empty spans:
+  `https<span>:</span>//goodpracticesupply<span>.</span>com<span>.</span>au/learn/...`.
+  It reads and copies as a normal address, and the recipient's own mail program
+  makes it clickable.
+- Do not use an `<a href>` in an email. The connector rewrites the href.
+- After sending, read the message back with `get_thread` and check that no
+  `google.com/url` appears in it.
+
+**People say yes and then do not know what to do.** The person who answers a
+general inbox is rarely the person who edits the website. A reply that agrees
+to link gets these five things, numbered, in an email they can forward as it is:
+
+1. The page to edit, by its title.
+2. Where on that page, by the heading or step.
+3. The sentence or words to show.
+4. Which words become the link.
+5. The address the link goes to, on a line of its own.
+
+Then one line of HTML that does all of it, inside `<pre>`, for whoever edits the
+site. Say they may word it differently or place it elsewhere. First emails get
+the same treatment in short: the address on its own line, and the suggested
+words. Every directory page also carries a "Linking to this page" note at the
+bottom with its address and suggested wording, so the email can point there.
+
 ## Replies, and links still owed
 
 The daily reply check reads this section and keeps it current.
@@ -236,6 +273,10 @@ The daily reply check reads this section and keeps it current.
 | --- | --- | --- | --- | --- |
 | 2026-12-02 | Wound Care Solutions (Wonthaggi, Vic) | Asked for a link each way | Done 2 Dec: linked from /learn/wound-dressing-types, last section | Pending: asked for a link to the dressing guide on woundcaresolutions.com.au/resources |
 | 2026-12-02 | Bicycle NSW | Automatic acknowledgement only | n/a | n/a |
+| 2026-12-02 | AustDecon Specialised Cleaning WA | Yes. Does not know how to add a link and will pass it to an IT person | n/a | Pending: sent the five steps and the one line of code for Step 2 of the sharps clean up article, linking to /learn/sharps-disposal-australia |
+| 2026-12-02 | Bushwalking Victoria | Does not link to commercial sites. Offered paid advertising in its monthly bulletin | n/a | Closed. Declined the advertising and said we will not write again |
+| 2026-12-02 | Australian Pituitary Foundation | Automatic reply only | n/a | n/a |
+| 2026-12-02 | Wound Care Solutions (Wonthaggi, Vic) | No further reply yet | Also listed in /directory/wound-care-services | Sent the five steps again with a plain address, because the first email's links were broken |
 
 Rules for a link each way. One link per site, to a site that is Australian,
 relevant to a guide, not a competitor and nowhere near the medicine trade. It
