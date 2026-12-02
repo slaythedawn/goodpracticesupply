@@ -31,8 +31,11 @@ jobs:
         with:
           node-version: '22'
 
+      # npm ci, not npm i. Installing "playwright@1" rewrote package.json every
+      # time Playwright shipped a release, and the idempotence step below then
+      # failed on a diff nobody made. The lockfile decides the version.
       - name: Install a browser
-        run: npm i -D playwright@1 && npx playwright install --with-deps chromium
+        run: npm ci && npx playwright install --with-deps chromium
 
       - name: vercel.json, and what its header rules actually match
         run: node checks/config.mjs

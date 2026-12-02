@@ -115,7 +115,7 @@ jobs:
       - name: Install
         run: |
           pip install -r requirements.txt
-          npm i -D playwright@1 && npx playwright install --with-deps chromium
+          npm ci && npx playwright install --with-deps chromium
 
       # Checked before anything is spent, and the message has to be readable in an
       # email, because that is where it is actually read.
