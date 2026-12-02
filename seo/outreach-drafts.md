@@ -135,6 +135,34 @@ not before three weeks.
 | 2026-12-02 | AustDecon Specialised Cleaning WA | sharps clean up article | sharps disposal |
 | 2026-12-02 | OneBookPlus | skin penetration permits by state | sharps disposal |
 | 2026-12-02 | Lynbrook Vet | Useful Websites, diabetes in dogs and cats | reading a syringe, sharps disposal |
+| 2026-12-02 | Wound Wise | listed in /directory/wound-care-services | listing notice |
+| 2026-12-02 | Port Macquarie Wound Care Clinic | listed in /directory/wound-care-services | listing notice |
+| 2026-12-02 | WoundRescue | listed in /directory/wound-care-services | listing notice |
+| 2026-12-02 | Total Wound Solutions | listed in /directory/wound-care-services | listing notice |
+| 2026-12-02 | Far North Coast Wound Services | listed in /directory/wound-care-services | listing notice |
+| 2026-12-02 | Down South Lymphoedema | listed in /directory/wound-care-services | listing notice |
+| 2026-12-02 | Haemophilia Foundation Australia | listed in /directory/support-organisations | listing notice |
+| 2026-12-02 | Palliative Care Australia | listed in /directory/support-organisations | listing notice |
+| 2026-12-02 | Australian Pituitary Foundation | listed in /directory/support-organisations | listing notice |
+| 2026-12-02 | IN Group (Victoria) | listed in /directory/support-organisations | listing notice |
+| 2026-12-02 | CF Together | listed in /directory/support-organisations | listing notice |
+| 2026-12-02 | PKD Australia | listed in /directory/support-organisations | listing notice |
+
+### Listing notices
+
+A listing notice tells an organisation it is in the directory, repeats its entry
+word for word, says where the entry came from and on what date, and offers to
+change or remove it on reply. It says the listing is free and does not depend on
+a link. It goes only to an address printed on the organisation's own site, and
+never to an appointments, referral, helpline or hospital clinic inbox, or to an
+address the site has hidden from copying. Not sent for those reasons: Skin and
+Wound Care Consultancy, Holistic Nursing Solutions, Angel Wound Care and Nursing,
+Sydney Adventist Hospital, Knox Private Hospital, Kidney Health Australia.
+
+A reply that corrects an entry is applied to the file in `gen/data/` the same
+day, and the site is rebuilt. A reply that asks for removal is honoured without
+argument and the organisation is added here so it is never listed again.
+
 
 What was sent differs from draft 1 in three ways, and the next batch should
 keep all three. It opens by asking for the message to be passed to whoever
