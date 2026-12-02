@@ -970,6 +970,11 @@ GUIDES = [
    'Film dressings, alginates, hydrogels and antimicrobial dressings exist too. '
    'They are chosen by a nurse or doctor for a specific wound rather than kept '
    'on a shelf on the off chance.',
+   'When a wound is slow to heal, the answer is an assessment and not a '
+   'different box. That is the work of a wound nurse practitioner. '
+   '[Wound Care Solutions](ext:wound-care-solutions) in Wonthaggi, Victoria, is '
+   'one such practice, with clinic appointments, home visits across Gippsland '
+   'and telehealth.',
    'Every sterile dressing is sterile only while its pouch is sealed, dry and in '
    'date. [Storing supplies correctly](/learn/storing-supplies) covers that, and '
    'it matters more for dressings than for almost anything else in the '
