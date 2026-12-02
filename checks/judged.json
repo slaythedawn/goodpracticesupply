@@ -16,6 +16,50 @@
    "hash": "d5d6753f0e18db3f",
    "threshold": 0.75
   },
+  "/directory.html": {
+   "hash": "d2019c693d24a3c6",
+   "threshold": 0.75
+  },
+  "/directory/clinical-waste-collectors.html": {
+   "hash": "01d95ad1d04d81a4",
+   "threshold": 0.75
+  },
+  "/directory/consumables-schemes.html": {
+   "hash": "e273829e2b94a399",
+   "threshold": 0.75
+  },
+  "/directory/donate-medical-supplies.html": {
+   "hash": "0eabf75d579ea920",
+   "threshold": 0.75
+  },
+  "/directory/flying-with-needles.html": {
+   "hash": "701ef8d4d4c271b4",
+   "threshold": 0.75
+  },
+  "/directory/sharps-disposal-brisbane.html": {
+   "hash": "808ed867a2c0a0c2",
+   "threshold": 0.75
+  },
+  "/directory/sharps-disposal-melbourne.html": {
+   "hash": "d62de46a5613b739",
+   "threshold": 0.75
+  },
+  "/directory/sharps-disposal-sydney.html": {
+   "hash": "2140e54cc1c00791",
+   "threshold": 0.75
+  },
+  "/directory/sharps-rules-by-state.html": {
+   "hash": "824518f393e5d793",
+   "threshold": 0.75
+  },
+  "/directory/support-organisations.html": {
+   "hash": "b5e7ec6d25b5a136",
+   "threshold": 0.75
+  },
+  "/directory/wound-care-services.html": {
+   "hash": "b80670b3dd8e0065",
+   "threshold": 0.75
+  },
   "/for/clinic-fit-out.html": {
    "hash": "43a773642bb933a3",
    "threshold": 0.75
@@ -97,7 +141,7 @@
    "threshold": 0.75
   },
   "/learn/sharps-disposal-australia.html": {
-   "hash": "235a29417c0c32f0",
+   "hash": "ada0c5e2b0df7ce7",
    "threshold": 0.75
   },
   "/learn/storing-supplies.html": {
@@ -109,7 +153,7 @@
    "threshold": 0.75
   },
   "/learn/wound-dressing-types.html": {
-   "hash": "952b6a4ecf5e1ee8",
+   "hash": "d1a20dd64818d1fb",
    "threshold": 0.75
   },
   "/shop.html": {
@@ -380,6 +424,10 @@
    "hash": "b47750e17b0b5f20",
    "threshold": 0.75
   },
+  "chrome, on all 106 pages": {
+   "hash": "0e345a6faee4dc4f",
+   "threshold": 0.75
+  },
   "chrome, on all 91 pages": {
    "hash": "ff78cc192cef9b8d",
    "threshold": 0.75
@@ -402,6 +450,50 @@
   },
   "description of /contact.html": {
    "hash": "a42bbc21c9031f8d",
+   "threshold": 0.75
+  },
+  "description of /directory.html": {
+   "hash": "def2d27336c63b9f",
+   "threshold": 0.75
+  },
+  "description of /directory/clinical-waste-collectors.html": {
+   "hash": "c698431dd5da0a6f",
+   "threshold": 0.75
+  },
+  "description of /directory/consumables-schemes.html": {
+   "hash": "19ab3f3caa0c62f9",
+   "threshold": 0.75
+  },
+  "description of /directory/donate-medical-supplies.html": {
+   "hash": "1637ff7c564f971c",
+   "threshold": 0.75
+  },
+  "description of /directory/flying-with-needles.html": {
+   "hash": "b54fbef8e0265a25",
+   "threshold": 0.75
+  },
+  "description of /directory/sharps-disposal-brisbane.html": {
+   "hash": "21c7c6c35ac63d65",
+   "threshold": 0.75
+  },
+  "description of /directory/sharps-disposal-melbourne.html": {
+   "hash": "b7e0e8a2d4ccc367",
+   "threshold": 0.75
+  },
+  "description of /directory/sharps-disposal-sydney.html": {
+   "hash": "06c6d9155351bf3f",
+   "threshold": 0.75
+  },
+  "description of /directory/sharps-rules-by-state.html": {
+   "hash": "e82b4f6229f8d8eb",
+   "threshold": 0.75
+  },
+  "description of /directory/support-organisations.html": {
+   "hash": "dbabcb310fd1c333",
+   "threshold": 0.75
+  },
+  "description of /directory/wound-care-services.html": {
+   "hash": "58c6c311d9ed1c52",
    "threshold": 0.75
   },
   "description of /for/clinic-fit-out.html": {
@@ -782,6 +874,50 @@
   },
   "title of /contact.html": {
    "hash": "8ef1fcbc95d9a27d",
+   "threshold": 0.75
+  },
+  "title of /directory.html": {
+   "hash": "6f0324ad6b3d60ef",
+   "threshold": 0.75
+  },
+  "title of /directory/clinical-waste-collectors.html": {
+   "hash": "7ce7ca53222288bd",
+   "threshold": 0.75
+  },
+  "title of /directory/consumables-schemes.html": {
+   "hash": "f9f8ed2d2a49b296",
+   "threshold": 0.75
+  },
+  "title of /directory/donate-medical-supplies.html": {
+   "hash": "f5964b97b950b2ee",
+   "threshold": 0.75
+  },
+  "title of /directory/flying-with-needles.html": {
+   "hash": "60531c7162f6567b",
+   "threshold": 0.75
+  },
+  "title of /directory/sharps-disposal-brisbane.html": {
+   "hash": "396c0e5963196353",
+   "threshold": 0.75
+  },
+  "title of /directory/sharps-disposal-melbourne.html": {
+   "hash": "c8d1d8e43e3c041d",
+   "threshold": 0.75
+  },
+  "title of /directory/sharps-disposal-sydney.html": {
+   "hash": "d513a5ff7f39136d",
+   "threshold": 0.75
+  },
+  "title of /directory/sharps-rules-by-state.html": {
+   "hash": "c1f3ea3d73901d6c",
+   "threshold": 0.75
+  },
+  "title of /directory/support-organisations.html": {
+   "hash": "c427646e1be57e49",
+   "threshold": 0.75
+  },
+  "title of /directory/wound-care-services.html": {
+   "hash": "e1af5096fa1fe072",
    "threshold": 0.75
   },
   "title of /for/clinic-fit-out.html": {

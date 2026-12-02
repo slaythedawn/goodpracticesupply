@@ -1,6 +1,17 @@
 {
  "entries": [
   {
+   "date": "2026-12-02",
+   "cluster": "page:/learn/sharps-disposal-australia",
+   "target": "sharps bin",
+   "action": "expand",
+   "page": "/learn/sharps-disposal-australia",
+   "brief": "seo/briefs/2026-12-02-sharps-bin.md",
+   "page_hash": "0b8fe2ad9cc01f0e",
+   "prose_hash": "3d9c7f19bc8fcd13",
+   "score_when_chosen": 3092.7
+  },
+  {
    "date": "2026-12-01",
    "cluster": "topic:glove",
    "target": "glove size chart",

@@ -88,5 +88,20 @@
   "source": "/for/wound-care-at-home.html",
   "target": "/shop/wound-care/fixation-tape.html",
   "anchor": "fixation tape"
+ },
+ {
+  "source": "/directory/support-organisations.html",
+  "target": "/directory/consumables-schemes.html",
+  "anchor": "medical consumables"
+ },
+ {
+  "source": "/learn/medical-tape-types.html",
+  "target": "/shop/taping-supports/kinesiology-tape.html",
+  "anchor": "Kinesiology tape"
+ },
+ {
+  "source": "/learn/reconstitution-basics.html",
+  "target": "/shop/diluents-swabs/bacteriostatic-water.html",
+  "anchor": "bacteriostatic water"
  }
 ]
