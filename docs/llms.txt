@@ -59,11 +59,16 @@ https://goodpracticesupply.com.au/llms-full.txt
 ## Directory
 
 - [Directory](https://goodpracticesupply.com.au/directory): Plain reference lists: who does what, and where, from each organisation’s own page.
-- [Sharps disposal in Sydney, council by council](https://goodpracticesupply.com.au/directory/sharps-disposal-sydney): Where household sharps go in each Greater Sydney council area, from each council’s own page.
+- [Sharps disposal in Sydney, council by council](https://goodpracticesupply.com.au/directory/sharps-disposal-sydney): Where household sharps go in each Sydney council area, from each council’s own page.
+- [Sharps disposal in Melbourne, council by council](https://goodpracticesupply.com.au/directory/sharps-disposal-melbourne): Where household sharps go in each Melbourne council area, from each council’s own page.
+- [Sharps disposal in Brisbane, council by council](https://goodpracticesupply.com.au/directory/sharps-disposal-brisbane): Where household sharps go in each Brisbane and South East Queensland council area, from each council’s own page.
 - [Patient and carer support organisations](https://goodpracticesupply.com.au/directory/support-organisations): Australian support organisations for people who manage treatment at home, grouped by condition.
 - [Flying with needles: what each airline says](https://goodpracticesupply.com.au/directory/flying-with-needles): What airlines and Australian screening rules say about needles and syringes in the cabin, in their own words.
 - [Private wound care services in Australia](https://goodpracticesupply.com.au/directory/wound-care-services): Private wound nurses, nurse practitioners and wound clinics that can be contacted directly, by state.
 - [Clinical waste and sharps collectors for clinics](https://goodpracticesupply.com.au/directory/clinical-waste-collectors): Companies that collect sharps and clinical waste from small clinics, by state.
+- [Where to donate unused medical supplies](https://goodpracticesupply.com.au/directory/donate-medical-supplies): Organisations that take unused dressings, syringes, gloves and other supplies, and what each will accept.
+- [Schemes that help pay for medical consumables](https://goodpracticesupply.com.au/directory/consumables-schemes): Government schemes that subsidise or supply consumables used at home, and how to apply for each.
+- [Rules for premises that use sharps, state by state](https://goodpracticesupply.com.au/directory/sharps-rules-by-state): The official pages on skin penetration, clinical waste and sharps for businesses in each state and territory.
 
 ## What the catalogue covers
 

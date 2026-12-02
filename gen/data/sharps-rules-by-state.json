@@ -1,0 +1,375 @@
+{
+ "checked": "2 December 2026",
+ "checked_iso": "2026-12-02",
+ "groups": [
+  "New South Wales",
+  "Victoria",
+  "Queensland",
+  "South Australia",
+  "Western Australia",
+  "Tasmania",
+  "ACT",
+  "Northern Territory"
+ ],
+ "national": [
+  {
+   "name": "Australian Guidelines for the Prevention and Control of Infection in Healthcare",
+   "publisher": "National Health and Medical Research Council",
+   "url": "https://www.nhmrc.gov.au/about-us/publications/australian-guidelines-prevention-and-control-infection-healthcare-2019",
+   "covers": "The national infection control guidelines. They are written for healthcare settings, and the page sends community settings elsewhere."
+  },
+  {
+   "name": "Biological hazards, health care and social assistance",
+   "publisher": "Safe Work Australia",
+   "url": "https://www.safeworkaustralia.gov.au/book/health-care-and-social-assistance/hazards-risks-and-controls/biological-hazards",
+   "covers": "Guidance on biological hazards at work, which lists sharps injury among the ways workers are exposed."
+  },
+  {
+   "name": "Model Code of Practice: Managing the risks of biological hazards at work",
+   "publisher": "Safe Work Australia",
+   "url": "https://www.safeworkaustralia.gov.au/sites/default/files/2026-03/modelcop_managing_risks_biological_hazards_mar2026.pdf",
+   "covers": "A model code, dated March 2026, with guidance on contaminated sharps, penetrating injuries and clinical waste. A model code applies in a state only once that state adopts it."
+  }
+ ],
+ "pages": [
+  {
+   "name": "Beauty, body art and skin penetration industries",
+   "url": "https://www.health.nsw.gov.au/environment/factsheets/Pages/cont-skin-pen-procedures.aspx",
+   "group": "New South Wales",
+   "kind": "Businesses that pierce the skin",
+   "publisher": "NSW Health",
+   "covers": "A fact sheet on the rules for skin penetration procedures and who they apply to. Procedures by a registered health practitioner providing a health service are outside it.",
+   "names": [
+    "Public Health Act 2010",
+    "Public Health Regulation 2022"
+   ],
+   "registration": "Businesses carrying out skin penetration must be registered with the local council, meet all necessary planning and building standards, and have all necessary approvals before opening.",
+   "sharps": null,
+   "dated": "21 November 2025",
+   "note": "The page says authorised officers from local councils can inspect these businesses, and check that needles are sterile and sharps are disposed of properly."
+  },
+  {
+   "name": "Clinical and related waste",
+   "url": "https://www.epa.nsw.gov.au/Your-environment/Waste/industrial-waste/clinical-and-related-waste",
+   "group": "New South Wales",
+   "kind": "Clinical waste",
+   "publisher": "NSW Environment Protection Authority",
+   "covers": "A short page that classes clinical and related waste as special waste and points to the Act and Regulation for licensing, storage, transport and disposal.",
+   "names": [
+    "Protection of the Environment Operations Act 1997",
+    "Protection of the Environment Operations (Waste) Regulation 2014"
+   ],
+   "registration": null,
+   "sharps": "The definition of 'clinical and related waste' under Schedule 1 of the Protection of the Environment Operations Act 1997 includes clinical waste, cytotoxic waste, pharmaceutical, drug or medicine waste, and sharps waste.",
+   "dated": "14 July 2021",
+   "note": null
+  },
+  {
+   "name": "Sharps waste",
+   "url": "https://www.epa.nsw.gov.au/Your-environment/Waste/industrial-waste/clinical-and-related-waste/sharps-waste",
+   "group": "New South Wales",
+   "kind": "Sharps",
+   "publisher": "NSW Environment Protection Authority",
+   "covers": "What is and is not sharps waste, and how individuals, councils, health professionals and businesses should dispose of sharps.",
+   "names": [
+    "Protection of the Environment Operations Act 1997",
+    "Waste Classification Guidelines"
+   ],
+   "registration": null,
+   "sharps": "If your community organisation or business provides a sharps disposal and collection service, you must comply with the same requirements as health professionals, and implement a Clinical and Related Waste Management Plan in accordance with NSW Health: Clinical and Related Waste Management for Health Services.",
+   "dated": "28 November 2025",
+   "note": null
+  },
+  {
+   "name": "Information for registered premises and environmental health officers",
+   "url": "https://www.health.vic.gov.au/infectious-diseases/information-for-registered-premises-and-environmental-health-officers",
+   "group": "Victoria",
+   "kind": "Businesses that pierce the skin",
+   "publisher": "Victorian Department of Health",
+   "covers": "Says which businesses must be registered and summarises the continuing requirements under the 2019 regulations.",
+   "names": [
+    "Public Health and Wellbeing Act 2008",
+    "Public Health and Wellbeing Regulations 2019"
+   ],
+   "registration": "Businesses conducting beauty therapy, cosmetic applications, colonic irrigation, hairdressing, skin penetration or tattooing must be registered under the Public Health and Wellbeing Act 2008.",
+   "sharps": "Skin penetration articles must be disposed of or destroyed after use or approved sterilisation methods must be used.",
+   "dated": "22 May 2026",
+   "note": null
+  },
+  {
+   "name": "Hair, beauty, tattooing and skin penetration industries",
+   "url": "https://www.health.vic.gov.au/infectious-diseases/hair-beauty-tattooing-and-skin-penetration-industries",
+   "group": "Victoria",
+   "kind": "Businesses that pierce the skin",
+   "publisher": "Victorian Department of Health",
+   "covers": "The starting page for infection prevention in these industries, with the 2019 guidelines and pages for each type of business.",
+   "names": [
+    "Infection prevention and control guidelines for hair, beauty, tattooing and skin penetration industries (2019)"
+   ],
+   "registration": null,
+   "sharps": null,
+   "dated": "26 October 2026",
+   "note": null
+  },
+  {
+   "name": "Manage clinical and related industrial waste",
+   "url": "https://www.epa.vic.gov.au/manage-clinical-and-related-industrial-waste",
+   "group": "Victoria",
+   "kind": "Clinical waste",
+   "publisher": "Environment Protection Authority Victoria",
+   "covers": "How to identify, segregate, label, package, store and transport clinical and related waste.",
+   "names": [
+    "Environment Protection Act 2017"
+   ],
+   "registration": null,
+   "sharps": "Ask your waste contractor for specific requirements about container types, colours and wording. All sharps and other waste containers should meet the specific Australian Standards requirements.",
+   "dated": "21 May 2025",
+   "note": "The page says containers should meet Australian Standards without naming one."
+  },
+  {
+   "name": "Cleaning and waste disposal procedures, infection control",
+   "url": "https://www.health.vic.gov.au/infectious-diseases/cleaning-and-waste-disposal-procedures-infection-control",
+   "group": "Victoria",
+   "kind": "Sharps",
+   "publisher": "Victorian Department of Health",
+   "covers": "Recommended cleaning and waste procedures. It is written for healthcare and childcare centres, not for studios or salons.",
+   "names": [],
+   "registration": null,
+   "sharps": "Single-use sharps should be placed (by the user) into a sharps container that meets the Australian and New Zealand Standards AS 4031:1992 and AS/NZS 4261:1994.",
+   "dated": "14 December 2023",
+   "note": null
+  },
+  {
+   "name": "Legislation, personal appearance services",
+   "url": "https://www.health.qld.gov.au/public-health/industry-environment/personal-appearance/services/legislation",
+   "group": "Queensland",
+   "kind": "Businesses that pierce the skin",
+   "publisher": "Queensland Health",
+   "covers": "Names the Act, Regulation and guidelines for hairdressers, nail salons, beauty therapists and tattooists, and says which services are higher risk and need a licence.",
+   "names": [
+    "Public Health (Infection Control For Personal Appearance Services) Act 2003",
+    "Public Health (Infection Control for Personal Appearance Services) Regulation 2016",
+    "Infection Control Guidelines for Personal Appearance Services 2024"
+   ],
+   "registration": "Businesses that offer higher risk services, need to have a ‘higher risk personal appearance service’ licence",
+   "sharps": null,
+   "dated": "23 December 2025",
+   "note": "Higher risk services include tattooing, most body piercing and cosmetic tattooing. The page does not say who issues the licence."
+  },
+  {
+   "name": "Guideline: Clinical and related waste",
+   "url": "https://environment.des.qld.gov.au/__data/assets/pdf_file/0029/89147/pr-gl-clinical-and-related-waste.pdf",
+   "group": "Queensland",
+   "kind": "Clinical waste",
+   "publisher": "Queensland Department of the Environment, Tourism, Science and Innovation",
+   "covers": "A guideline, published as a PDF, on how clinical and related waste is segregated, stored, packaged, transported and disposed of. It has sections for tattooists, piercers, waxing and first aid rooms.",
+   "names": [
+    "Waste Reduction and Recycling Act 2011",
+    "Waste Reduction and Recycling Regulation 2023",
+    "Environmental Protection Regulation 2019"
+   ],
+   "registration": null,
+   "sharps": "Sharps produced by premises generating clinical or related waste must be placed into a rigid-walled, puncture-resistant container that meets the relevant Australian Standard for the type of container, and is the appropriate colour for the type of sharp.",
+   "dated": "12 February 2026",
+   "note": null
+  },
+  {
+   "name": "Queensland needle and syringe program",
+   "url": "https://www.health.qld.gov.au/public-health/topics/mhaod/for-healthcare-providers/programs-and-services/queensland-needle-and-syringe-program",
+   "group": "Queensland",
+   "kind": "Sharps",
+   "publisher": "Queensland Health",
+   "covers": "Mainly about the needle and syringe program. Its disposal section has a sentence for businesses that generate sharps.",
+   "names": [],
+   "registration": null,
+   "sharps": "If a service or business, such as a cosmetic injectable clinic or massage clinic is a generator of sharps, they must have an arrangement with a commercial waste service provider to dispose of their sharps appropriately.",
+   "dated": "24 June 2026",
+   "note": null
+  },
+  {
+   "name": "Skin penetration guidelines",
+   "url": "https://www.sahealth.sa.gov.au/wps/wcm/connect/public+content/sa+health+internet/public+health/hairdressing+body+art+and+piercing/skin+penetration+guidelines",
+   "group": "South Australia",
+   "kind": "Businesses that pierce the skin",
+   "publisher": "SA Health",
+   "covers": "Introduces the Guidelines on the Safe and Hygienic Practice of Skin Penetration, for premises doing acupuncture, tattooing, micropigmentation, piercing, waxing and electrolysis.",
+   "names": [
+    "Guidelines on the Safe and Hygienic Practice of Skin Penetration"
+   ],
+   "registration": null,
+   "sharps": "Pre-sterilised disposable needles should be used for all skin penetration procedures. In procedures where reusable needles are necessary, proper sterilisation procedures must be employed.",
+   "dated": "14 May 2026",
+   "note": "The page describes no registration step. It says authorised officers can enter and inspect premises. Sharps storage is in section 9 of the guidelines."
+  },
+  {
+   "name": "Medical waste: storage, transport and disposal",
+   "url": "https://www.epa.sa.gov.au/files/16138_4771338_guide_medical.pdf",
+   "group": "South Australia",
+   "kind": "Clinical waste",
+   "publisher": "Environment Protection Authority South Australia",
+   "covers": "A four-page guideline on storing, collecting, transporting and disposing of medical waste, written for medical, dental and veterinary practice.",
+   "names": [
+    "Environment Protection Act 1993"
+   ],
+   "registration": null,
+   "sharps": null,
+   "dated": "September 2003",
+   "note": "An old document that the regulator still publishes. It says readers should check with the regulator that it is current."
+  },
+  {
+   "name": "Sharps disposal related legislation, South Australia",
+   "url": "https://www.sahealth.sa.gov.au/wps/wcm/connect/public+content/sa+health+internet/services/mental+health+and+drug+and+alcohol+services/drug+and+alcohol+services/drug+and+alcohol+information/sharps+disposal+related+legislation+-+south+australia",
+   "group": "South Australia",
+   "kind": "Sharps",
+   "publisher": "SA Health",
+   "covers": "The law on disposing of needles and syringes from homes. It does not address businesses.",
+   "names": [
+    "Environment Protection (Waste to Resources) Policy 2010",
+    "Local Nuisance and Litter Control Act 2016"
+   ],
+   "registration": null,
+   "sharps": "In South Australia, the disposal of medical sharps (including used injecting equipment) in household waste and recycling bins is prohibited under section 18 of the Environment Protection (Waste to Resources) Policy 2010.",
+   "dated": "10 November 2025",
+   "note": null
+  },
+  {
+   "name": "Skin penetration procedures and the law",
+   "url": "https://www.health.wa.gov.au/articles/s_t/skin-penetration-procedures-and-the-law",
+   "group": "Western Australia",
+   "kind": "Businesses that pierce the skin",
+   "publisher": "WA Department of Health",
+   "covers": "The law and code of practice for tattooists, body piercers, beauty therapists and acupuncturists, including notifying the local government, premises design and inspections.",
+   "names": [
+    "Health (Skin Penetration Procedures) Regulations 1998",
+    "Code of Practice for Skin Penetration Procedures"
+   ],
+   "registration": null,
+   "sharps": null,
+   "dated": "24 June 2026",
+   "note": "The page says establishments must notify their local government of their trading name, address and procedures. Sharps are covered in the code of practice it links to."
+  },
+  {
+   "name": "Code of practice for clinical and related waste management",
+   "url": "https://www.health.wa.gov.au/Articles/A_E/Code-of-practice-for-clinical-and-related-waste-management",
+   "group": "Western Australia",
+   "kind": "Clinical waste",
+   "publisher": "WA Department of Health",
+   "covers": "Introduces the code of practice that sets minimum requirements for clinical and related waste. As worded it applies to WA Health facilities and service providers.",
+   "names": [
+    "Code of Practice for Clinical and Related Waste Management"
+   ],
+   "registration": null,
+   "sharps": null,
+   "dated": "31 March 2021",
+   "note": "We found no Western Australian page on clinical waste written for private businesses."
+  },
+  {
+   "name": "Guidelines for tattooing",
+   "url": "https://www.health.tas.gov.au/publications/guidelines-tattooing",
+   "group": "Tasmania",
+   "kind": "Businesses that pierce the skin",
+   "publisher": "Tasmanian Department of Health",
+   "covers": "The legally enforceable requirements for tattooing, including cosmetic tattooing: council registration and licensing, infection control, sharps and clinical waste.",
+   "names": [
+    "Public Health Act 1997",
+    "Guidelines for Tattooing (2026)"
+   ],
+   "registration": "A person conducting a business of tattooing must register with the local council any premises in which that business is conducted.",
+   "sharps": "Dispose of used sharps immediately after use into a sharps container that complies with AS 23907:2023 Sharps injury protection - Requirements and test methods - Sharps containers.",
+   "dated": "16 October 2026",
+   "note": "The guidelines were reissued in October 2026. Ear and body piercing has a separate guideline, on the page below."
+  },
+  {
+   "name": "Public Health Act and associated guidelines",
+   "url": "https://www.health.tas.gov.au/about/public-health-services/public-health-act-and-associated-guidelines",
+   "group": "Tasmania",
+   "kind": "Businesses that pierce the skin",
+   "publisher": "Tasmanian Department of Health",
+   "covers": "The list of compulsory guidelines under the Act, including those for ear and body piercing.",
+   "names": [
+    "Public Health Act 1997"
+   ],
+   "registration": null,
+   "sharps": null,
+   "dated": "7 July 2026",
+   "note": null
+  },
+  {
+   "name": "Clinical and related waste",
+   "url": "https://epa.tas.gov.au/business-industry/regulation/waste-management/controlled-waste/handling-controlled-waste-in-tasmania/required-approvals-authorisations-for-controlled-waste-management/approved-management-methods/clinical-and-related-waste",
+   "group": "Tasmania",
+   "kind": "Clinical waste",
+   "publisher": "EPA Tasmania",
+   "covers": "The approved management method for clinical and related waste: minimum standards for classifying, packaging, storing, transporting and disposing of it.",
+   "names": [
+    "Environmental Management and Pollution Control (Waste Management) Regulations 2020"
+   ],
+   "registration": null,
+   "sharps": "Clinical and related waste includes discarded sharps, infectious or potentially infectious waste, cytotoxic drugs, chemical, pharmaceutical and radioactive materials, and animal tissue or carcasses used in research.",
+   "dated": null,
+   "note": "The detail is in two documents from 2007 linked from the page, which the page itself says may be out of date in places."
+  },
+  {
+   "name": "Skin penetration procedures",
+   "url": "https://www.act.gov.au/health/businesses/licences-permits-and-registration/infection-prevention-and-control/skin-penetration-procedures",
+   "group": "ACT",
+   "kind": "Businesses that pierce the skin",
+   "publisher": "ACT Government",
+   "covers": "Licence and infection control information for businesses that perform skin penetration procedures. Its list includes dental, podiatry, acupuncture and dry needling practices as well as cosmetic clinics, tattoo and piercing studios.",
+   "names": [
+    "ACT Health Infection Control for office practices and other community-based services Code of Practice 2005"
+   ],
+   "registration": "If your business performs skin penetration procedures, you must be licensed",
+   "sharps": null,
+   "dated": "30 June 2026",
+   "note": null
+  },
+  {
+   "name": "Clinical and hazardous waste",
+   "url": "https://www.accesscanberra.act.gov.au/city-services/clinical-and-hazardous-waste",
+   "group": "ACT",
+   "kind": "Clinical waste",
+   "publisher": "Access Canberra",
+   "covers": "Mostly about hazardous waste, with a short clinical waste section naming the manual to follow.",
+   "names": [
+    "Clinical Waste Act 1990",
+    "Clinical Waste Manual 1991"
+   ],
+   "registration": "If you’re a business in the ACT, you must have a licence to transport clinical waste.",
+   "sharps": null,
+   "dated": null,
+   "note": null
+  },
+  {
+   "name": "Disposal of clinical waste: sharps and needles",
+   "url": "https://www.worksafe.act.gov.au/health-and-safety-portal/safety-alerts/disposal-of-clinical-waste-sharps-and-needles",
+   "group": "ACT",
+   "kind": "Sharps",
+   "publisher": "WorkSafe ACT",
+   "covers": "A safety alert on who is responsible for disposing of sharps and needles, addressed to all premises, workplaces and businesses.",
+   "names": [
+    "Clinical Waste Act 1990",
+    "Work Health and Safety Act 2011"
+   ],
+   "registration": null,
+   "sharps": "An approved sharps bin meeting Australian Standards AS: 4031, AS: 4261 should be used for needle collection. Premises requiring disposal of used sharps and infectious waste, can purchase sharps containers from medical suppliers and an arrangement can be made with an approved company for the regular disposal. Used sharps and infectious waste cannot be placed into general rubbish or recycling material.",
+   "dated": "December 2010",
+   "note": "The alert is from 2010 and says it may not be up to date."
+  },
+  {
+   "name": "Register a hairdressing, beauty therapy or body art business",
+   "url": "https://nt.gov.au/industry/licences/register-a-hairdressing-beauty-therapy-or-body-art-business",
+   "group": "Northern Territory",
+   "kind": "Businesses that pierce the skin",
+   "publisher": "Northern Territory Government",
+   "covers": "Who must register, when and how. The health guidelines themselves are in a separate document it links to.",
+   "names": [
+    "Public and Environmental Health Regulations 2014"
+   ],
+   "registration": "Every hairdressing, beauty therapy and body art business operating in the Northern Territory (NT) are required to be registered.",
+   "sharps": null,
+   "dated": null,
+   "note": "We found no Northern Territory page on how a business stores and disposes of clinical waste or sharps."
+  }
+ ]
+}

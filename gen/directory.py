@@ -100,6 +100,9 @@ def sharps_counts(rows):
         total=len(rows), found=len(found),
         pharmacy=sum(1 for r in found if 'Participating pharmacies' in r['routes']),
         free=sum(1 for r in found if r['cost'] == 'Free'),
+        centre=sum(1 for r in found if 'A council service centre' in r['routes']),
+        declines=sum(1 for r in found if r.get('declines')),
+        bin=sum(1 for r in found if r.get('bin')),
         gaps=len(rows) - len(found))
 
 
@@ -132,15 +135,18 @@ def sharps_table(rows):
     return ''.join(o)
 
 
-def sharps_entry(r, checked):
+GAP_ADVICE = ('Ring the council, or ask a local pharmacy whether it takes sharps. '
+              'The council’s waste page is')
+
+
+def sharps_entry(r, checked, gap_advice=GAP_ADVICE):
     o = []
     a = o.append
     a('          <article id="%s" style="%s;scroll-margin-top:140px">\n' % (r['slug'], CARD))
     a('            <h3 style="%s">%s</h3>\n' % (H3, E(r['council'])))
     if r['status'] != 'found':
         a('            <p style="%s">%s</p>\n' % (P, E(r['note'])))
-        a('            <p style="%s">Ring the council, or ask a local pharmacy whether it takes '
-          'sharps. The council’s waste page is %s.</p>\n' % (P, out_link(r['url'], 'here')))
+        a('            <p style="%s">%s %s.</p>\n' % (P, E(gap_advice), out_link(r['url'], 'here')))
         a('            <p style="margin:0;%s">Checked %s.</p>\n' % (SMALL, E(checked)))
         a('          </article>\n')
         return ''.join(o)
@@ -189,6 +195,34 @@ def _sydney_answer(n, rows):
             % (n['pharmacy'], n['found'], n['free'], n['gaps']))
 
 
+def _melbourne_answer(n, rows):
+    return ('Most Melbourne councils hand out sharps containers at a council service centre '
+            'and take them back full: %d of the %d councils with a published answer do, and '
+            '%d say the service is free. %s say the council takes no sharps and name health '
+            'services and pharmacies instead. None tells residents to use a household bin. '
+            'For %d councils we could find no usable instructions.'
+            % (n['centre'], n['found'], n['free'], {2: 'Two'}.get(n['declines'], str(n['declines'])),
+               n['gaps']))
+
+
+def _seq_answer(n, rows):
+    return ('In South East Queensland the answer is often the household bin. %d of the %d '
+            'councils with a published answer say a sealed, rigid container of sharps can go '
+            'in the general waste bin, which Queensland Health says is legal in some council '
+            'areas. Others name waste facilities, hospitals or public sharps bins. For %d of '
+            'the %d councils we could find no usable instructions.'
+            % (n['bin'], n['found'], n['gaps'], n['total']))
+
+
+def _state_page(data):
+    sp = data['state_page']
+    return ('        <blockquote style="margin:18px 0 6px;padding:2px 0 2px 16px;border-left:3px solid #C4C4C2;'
+            'font-size:15.5px;line-height:1.55;color:#3A3A38;max-width:68ch">%s</blockquote>\n'
+            '        <p style="margin:0 0 14px;%s">%s, %s. The page is dated %s.</p>\n'
+            % (' '.join(E(q) for q in sp['quote']), SMALL, E(sp['publisher']),
+               out_link(sp['url'], sp['name']), E(sp['updated'])))
+
+
 SHARPS_REGIONS = {
     'sharps-disposal-sydney': dict(
         file='sharps-sydney.json', short='Sydney',
@@ -207,6 +241,57 @@ SHARPS_REGIONS = {
              'bin, and two say they may in some circumstances. Some accept any puncture proof '
              'container and others only a medical grade one. Follow your own council. What a '
              'sharps container is, and what goes in it, is covered in '
+             '[Sharps disposal, state by state](/learn/sharps-disposal-australia).')),
+    'sharps-disposal-melbourne': dict(
+        file='sharps-melbourne.json', short='Melbourne',
+        title='Sharps disposal in Melbourne, council by council',
+        desc=('Where household sharps go in each of the %d Greater Melbourne council areas, '
+              'from each council’s own page, checked %s.'),
+        answer=_melbourne_answer,
+        gap_advice='Ring the council and ask. The page we read is',
+        how=('Sharps means used needles, syringes, pen needles and lancets. In Victoria most '
+             'councils run their own exchange: a resident collects a sharps container from a '
+             'council service centre and brings it back full. This page sets out what each '
+             'Greater Melbourne council’s own website said on %(checked)s.',
+             'We record the kinds of place each council names, what it says about the container '
+             'and the cost, and a sentence or two in its own words. Lists of pharmacies and '
+             'public bins are counted, not copied, because they change.',
+             'The councils do not agree with each other. Some accept only a container that the '
+             'council or a pharmacy issued, and one accepts a rigid household container. Limits '
+             'on size and number differ. Two take no sharps at all and name health services and '
+             'pharmacies instead. None tells residents to put sharps in a household bin. Most '
+             'exclude businesses, which arrange their own collection: see '
+             '[clinical waste and sharps collectors](/directory/clinical-waste-collectors).',
+             'Several pages print a state syringe disposal helpline, and they do not all print '
+             'the same number for it. Take the number from your own council’s page. What a '
+             'sharps container is, and what goes in it, is covered in '
+             '[Sharps disposal, state by state](/learn/sharps-disposal-australia).')),
+    'sharps-disposal-brisbane': dict(
+        file='sharps-south-east-queensland.json', short='Brisbane and South East Queensland',
+        title='Sharps disposal in Brisbane, council by council',
+        desc=('Where household sharps go in %d Brisbane and South East Queensland council areas, '
+              'from each council’s own page, checked %s.'),
+        answer=_seq_answer,
+        gap_advice='Ring the council and ask. The page we read is',
+        state_pages=(_state_page,),
+        how=('Sharps means used needles, syringes, pen needles and lancets. Queensland differs '
+             'from New South Wales and Victoria. Its health department says that in some council '
+             'areas a sealed container of used sharps can legally go in the household rubbish '
+             'bin, and tells people to check with their council first. This page is that check '
+             'for Brisbane and the councils around it: what each one’s own website said on '
+             '%(checked)s.',
+             'We record where each council says sharps go, what it says about the container, and '
+             'a sentence or two in its own words. Lists of sites are counted, not copied.',
+             'Where a council allows the household bin, it is for a sealed, rigid, puncture '
+             'resistant container. Loose sharps never go in a bin, and nothing goes in the '
+             'recycling bin. The councils differ on what counts as a suitable container. '
+             'Businesses are outside all of this and arrange their own collection: see '
+             '[clinical waste and sharps collectors](/directory/clinical-waste-collectors).',
+             'Pharmacies are less certain here than in Sydney. Queensland Health’s page says '
+             'pharmacy disposal bins under its needle and syringe program are for that '
+             'program’s equipment only, while one council says participating pharmacies accept '
+             'household sharps. Ask the pharmacy before you take a container in. What a sharps '
+             'container is, and what goes in it, is covered in '
              '[Sharps disposal, state by state](/learn/sharps-disposal-australia).')),
 }
 
@@ -241,7 +326,7 @@ def sharps_page(slug):
     a('        <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(min(420px,100%),1fr));'
       'gap:14px;margin-top:clamp(24px,3vw,36px);align-items:start">\n')
     for r in rows:
-        a(sharps_entry(r, data['checked']))
+        a(sharps_entry(r, data['checked'], copy.get('gap_advice', GAP_ADVICE)))
     a('        </div>\n      </div>\n    </section>\n\n')
 
     others = ['[%s](/directory/%s)' % (c['short'], k) for k, c in SHARPS_REGIONS.items() if k != slug]
@@ -491,7 +576,7 @@ def detail(label, value):
 
 
 def grouped_page(*, path, title, desc, answer, note, meta, crumb, groups, rows, entry,
-                 intro, closing):
+                 intro, closing, after='', sort_key=None):
     used = [g for g in groups if any(r['group'] == g for r in rows)]
     trail = [('Home', '/'), ('Directory', '/directory'), (crumb, None)]
     m = ['<main>\n']
@@ -507,7 +592,7 @@ def grouped_page(*, path, title, desc, answer, note, meta, crumb, groups, rows, 
           'border-radius:1000px;color:#0E0E0E">%s</a>\n' % (anchor(g), E(g)))
     a('        </div>\n      </div>\n    </section>\n\n')
     for i, g in enumerate(used):
-        mine = sorted([r for r in rows if r['group'] == g], key=lambda r: r['name'].lower())
+        mine = sorted([r for r in rows if r['group'] == g], key=sort_key or (lambda r: r['name'].lower()))
         bg = 'background:#F2F2F1;' if i % 2 == 0 else ''
         a('    <section id="%s" style="border-bottom:1px solid #E3E3E1;%sscroll-margin-top:130px">\n'
           '      <div style="%s">\n' % (anchor(g), bg, WRAP))
@@ -519,6 +604,7 @@ def grouped_page(*, path, title, desc, answer, note, meta, crumb, groups, rows, 
             a(entry(r))
             a('          </article>\n')
         a('        </div>\n      </div>\n    </section>\n\n')
+    a(after)
     a('    <section style="border-bottom:1px solid #E3E3E1">\n      <div style="%s">\n' % WRAP)
     a('        <h2 style="%s">%s</h2>\n' % (H2, E(closing[0])))
     for para in closing[1:-1]:
@@ -630,10 +716,264 @@ def waste_page(data, slug):
                  'Local and regional operators are the hardest to find, and we expect many '
                  'are missing. If you run a collection service that should be here, or your '
                  'entry is wrong, [tell us](/contact) and we will add or correct it.',
-                 'For households, the council by council answer for Greater Sydney is in '
-                 '[sharps disposal in Sydney](/directory/sharps-disposal-sydney), and the '
-                 'rest of the country is covered state by state in '
-                 '[the sharps disposal guide](/learn/sharps-disposal-australia).',
+                 'For households, the council by council answers are in the sharps lists '
+                 'for %s, and the rest of the country is covered state by state in '
+                 '[the sharps disposal guide](/learn/sharps-disposal-australia).'
+                 % ', '.join('[%s](/directory/%s)' % (c['short'], k)
+                             for k, c in SHARPS_REGIONS.items()),
+                 'Compiled by Good Practice Supply, an Australian supplier of medical '
+                 'consumables. Checked %s.' % data['checked']))
+
+
+def prose_section(heading, paras, shaded=False):
+    o = ['    <section style="border-bottom:1px solid #E3E3E1;%s">\n      <div style="%s">\n'
+         % ('background:#F2F2F1' if shaded else '', WRAP),
+         '        <h2 style="%s">%s</h2>\n' % (H2, E(heading))]
+    for para in paras:
+        o.append('        <p style="%s">%s</p>\n' % (P, para if para.startswith('<') else EL(para)))
+    o.append('      </div>\n    </section>\n\n')
+    return ''.join(o)
+
+
+# ------------------------------------------------------ where unused supplies can go
+
+def donate_entry(r):
+    o = ['            <h3 style="%s;margin-bottom:6px">%s</h3>\n' % (H3, out_link(r['url'], r['name'])),
+         '            <div style="font-size:15.5px;color:#0E0E0E">%s · %s</div>\n' % (E(r['where']), E(r['kind']))]
+    o.append(detail('What its page says it takes', r['takes']))
+    if r.get('wont'):
+        o.append(detail('What it will not take', r['wont']))
+    o.append(detail('Expiry dates', r['expiry']))
+    o.append(detail('How to offer something', r['how']))
+    o.append(detail('Where it goes', r['goes']))
+    if r.get('note'):
+        o.append('            <div style="margin-top:10px;%s">%s</div>\n' % (SMALL, E(r['note'])))
+    return ''.join(o)
+
+
+def donate_page(data, slug):
+    rows = data['organisations']
+    public = sum(1 for r in rows if r['group'] == data['groups'][0])
+    med = data['medicines']
+    skipped = data['not_listed']
+    after = prose_section('What none of them will take', [
+        'Medicines. Every organisation here that publishes a list rules them out. Unwanted and '
+        'out of date medicines go back to a pharmacy, through the Return Unwanted Medicines '
+        'scheme, whose site says:',
+        '<span style="display:block;padding-left:16px;border-left:3px solid #C4C4C2">&ldquo;%s&rdquo; %s</span>'
+        % (E(med['quote']), out_link(med['url'], med['name'])),
+        'Used sharps. A needle or lancet that has been used is waste, not a donation. Where a '
+        'full sharps container goes depends on where you live: see '
+        '[sharps disposal, state by state](/learn/sharps-disposal-australia), or the council '
+        'lists for %s.' % ', '.join('[%s](/directory/%s)' % (c['short'], k)
+                                    for k, c in SHARPS_REGIONS.items()),
+        'Opened single-use items. A dressing or syringe out of its wrapper is no longer '
+        'sterile, and nobody here will take one. Tape is the exception at one organisation, '
+        'which accepts part rolls.',
+        'Stoma bags are the hard one. We found no organisation whose site says it takes back '
+        'unused stoma bags. The one place that takes stoma hygiene supplies lists two-piece '
+        'bags among the things it does not want. If you have unused appliances, your stoma '
+        'association is the place to ask.'])
+    after += prose_section('The rules on expiry dates do not agree', [
+        'One organisation says most of what it receives is past its date and takes it anyway. '
+        'Another takes nothing more than six months past. A third wants at least six months '
+        'left. A wildlife organisation takes expired supplies because an animal carer can '
+        'still use them. Each entry above gives that organisation’s own rule. Check the '
+        'dates on what you have before you fill in a form.',
+        'Nearly all of them want to be asked first, through a form, an email or a call. Send '
+        'nothing unannounced. An unsuitable parcel costs a volunteer organisation money to '
+        'throw away.'], shaded=True)
+    return grouped_page(
+        path='/directory/' + slug,
+        title='Where to donate unused medical supplies in Australia',
+        desc=('%d Australian organisations whose own websites say they take unused medical '
+              'supplies, what each will and will not accept, and how to offer them.' % len(rows)),
+        answer=('There are %d organisations here, and %d say plainly that an individual can '
+                'donate. The rest take supplies from clinics and businesses, or do not say. '
+                'Almost all want an offer form first, none takes medicines, and their rules on '
+                'expiry dates differ.' % (len(rows), public)),
+        note=('General information, not advice or a recommendation. We have no affiliation '
+              'with any organisation listed. Each one decides what it can use, so ask before '
+              'you send anything.'),
+        meta='Directory · %d organisations · checked %s' % (len(rows), data['checked']),
+        crumb='Donating unused supplies', groups=data['groups'], rows=rows, entry=donate_entry,
+        intro=('Who these are',
+               'A treatment ends, or somebody dies, and there is a cupboard of unopened '
+               'dressings, syringes, gloves and pads that nobody in the house needs. A clinic '
+               'changes supplier and has boxes it will never open. Most of it goes in the bin, '
+               'because finding somebody who wants it takes longer than throwing it out.',
+               'These are Australian organisations whose own websites say they accept unused '
+               'medical supplies. Each entry gives what that organisation’s page says it '
+               'takes, what it refuses, its rule on expiry dates, how to offer something and '
+               'where the goods end up. They are grouped by who the site says can donate, '
+               'because that is the first thing a person with one box needs to know.',
+               'It is a short list. We read more sites than this and left out those that take '
+               'money but not goods.'),
+        after=after,
+        closing=('Looked at and not listed',
+                 'We read the sites of %s and %s and found nothing on them saying they accept '
+                 'donated medical supplies, so they are not listed. Two other organisations '
+                 'could not be read on the day.' % (', '.join(skipped[:-1]), skipped[-1]),
+                 'If you run an organisation that takes unused supplies and should be here, or '
+                 'your entry is wrong, [tell us](/contact) and we will add or correct it.',
+                 'Compiled by Good Practice Supply, an Australian supplier of medical '
+                 'consumables. Checked %s.' % data['checked']))
+
+
+# ------------------------------------------------ schemes that help pay for consumables
+
+def quoted(label, text):
+    return ('            <div style="margin-top:10px;padding-left:14px;border-left:3px solid #C4C4C2;'
+            'font-size:15px;line-height:1.5;color:#3A3A38"><span style="color:#59595A">%s:</span> '
+            '&ldquo;%s&rdquo;</div>\n' % (label, E(text)))
+
+
+def scheme_entry(r):
+    o = ['            <h3 style="%s;margin-bottom:6px">%s</h3>\n' % (H3, out_link(r['url'], r['name'])),
+         '            <div style="font-size:15.5px;color:#0E0E0E">%s</div>\n' % E(r['run_by']),
+         detail('What it covers', r['covers']),
+         detail('Who can get it', r['who']),
+         detail('How it works', r['how']),
+         detail('How to apply', r['apply'])]
+    if r.get('amount'):
+        o.append(quoted('In its own words', r['amount']))
+    if r.get('phone'):
+        o.append(detail('Phone, as published', r['phone']))
+    if r.get('note'):
+        o.append('            <div style="margin-top:10px;%s">%s</div>\n' % (SMALL, E(r['note'])))
+    return ''.join(o)
+
+
+def schemes_page(data, slug):
+    rows = data['schemes']
+    national = sum(1 for r in rows if r['group'] == 'Australia wide')
+    gone = data['none_found']
+    left = data['left_out']
+    after = prose_section('Checked and left out', [
+        'Five schemes that are often listed beside these do not pay for consumables on the '
+        'pages we read, so they are not above: '
+        + '; '.join('%s, which is %s' % (x['name'], x['why']) for x in left) + '.',
+        'We found no state scheme for consumables in %s. South Australia’s own continence '
+        'page points only to the Commonwealth payment and the NDIS.' % ' or '.join(gone)], shaded=True)
+    return grouped_page(
+        path='/directory/' + slug,
+        title='Schemes that help pay for medical consumables',
+        desc=('%d Australian government schemes that subsidise or supply consumables used at '
+              'home: who each one is for, what it covers and how to apply.' % len(rows)),
+        answer=('There are %d schemes here, %d of them national. Between them they cover '
+                'diabetes consumables, stoma appliances, continence products, dressings for '
+                'one skin condition and supplies for veterans. Most need a health professional '
+                'to sign or apply, and most will not pay for something another scheme already '
+                'covers.' % (len(rows), national)),
+        note=('General information, not advice. We have no connection with any scheme. '
+              'Eligibility is summarised here and the scheme’s own page, linked from each '
+              'entry, is the authority. Amounts are quoted as the page printed them on the '
+              'date shown and change from year to year.'),
+        meta='Directory · %d schemes · checked %s' % (len(rows), data['checked']),
+        crumb='Schemes for consumables', groups=data['groups'], rows=rows, entry=scheme_entry,
+        intro=('What these are',
+               'Somebody who uses consumables every day, for years, can spend a great deal on '
+               'them. Several government schemes meet part of the cost, and they are run by '
+               'different departments on different websites, each with its own form. People '
+               'often learn that a scheme exists from another patient, long after they became '
+               'eligible.',
+               'Each entry is taken from the scheme’s own official page: who runs it, what it '
+               'covers, who can get it, how it works and how to apply. Where the page prints an '
+               'amount, the sentence is quoted. Where a page says nothing, the entry says so.',
+               'The schemes overlap, and most exclude a person who is funded for the same '
+               'product elsewhere. If you might qualify for more than one, ask the health '
+               'professional who would sign the form which one to use.'),
+        after=after,
+        closing=('Missing, or out of date?',
+                 'Rules and rates change, usually on 1 July or 1 January. If something here is '
+                 'out of date, or a scheme is missing, [tell us](/contact) and we will correct it.',
+                 'For people who would rather talk to somebody who has been through it, the '
+                 '[support organisations](/directory/support-organisations) list has a group '
+                 'for most of the conditions these schemes cover.',
+                 'Compiled by Good Practice Supply, an Australian supplier of medical '
+                 'consumables. Checked %s.' % data['checked']))
+
+
+# ---------------------------------------------- rules for premises that use sharps
+
+def rule_entry(r):
+    o = ['            <div style="%s">%s</div>\n' % (LABEL, E(r['kind'])),
+         '            <h3 style="%s;margin-bottom:6px">%s</h3>\n' % (H3, out_link(r['url'], r['name'])),
+         '            <div style="font-size:15.5px;color:#0E0E0E">%s</div>\n' % E(r['publisher']),
+         '            <div style="margin-top:8px;font-size:15px;line-height:1.5;color:#3A3A38">%s</div>\n'
+         % E(r['covers'])]
+    if r.get('names'):
+        o.append(detail('It names', '; '.join(r['names'])))
+    if r.get('registration'):
+        o.append(quoted('On registering', r['registration']))
+    if r.get('sharps'):
+        o.append(quoted('On sharps', r['sharps']))
+    if r.get('note'):
+        o.append('            <div style="margin-top:10px;%s">%s</div>\n' % (SMALL, E(r['note'])))
+    if r.get('dated'):
+        o.append('            <div style="margin-top:10px;%s">The page is dated %s.</div>\n' % (SMALL, E(r['dated'])))
+    return ''.join(o)
+
+
+def rules_page(data, slug):
+    rows = data['pages']
+    order = {'Businesses that pierce the skin': 0, 'Clinical waste': 1, 'Sharps': 2}
+    for i, r in enumerate(rows):
+        r['sort'] = '%d %02d' % (order[r['kind']], i)
+    nat = ''.join(
+        '        <p style="%s">%s, %s. %s</p>\n' % (P, out_link(n['url'], n['name']), E(n['publisher']), E(n['covers']))
+        for n in data['national'])
+    after = ('    <section style="border-bottom:1px solid #E3E3E1">\n      <div style="%s">\n'
+             '        <h2 style="%s">National documents</h2>\n%s      </div>\n    </section>\n\n' % (WRAP, H2, nat))
+    after += prose_section('The pages do not agree on the container standard', [
+        'Three of the official pages above name the Australian standards for sharps containers '
+        'as AS 4031 and AS/NZS 4261. Tasmania’s tattooing guidelines, reissued in October 2026, '
+        'name AS 23907:2023 instead. We could not read the Standards Australia catalogue to '
+        'confirm which is current, so we do not say. If your state’s rules name a standard, '
+        'ask whoever supplies your containers which one they are certified to.',
+        'Registration is not uniform either. New South Wales and Tasmania say a business '
+        'registers with its local council. Western Australia says it notifies the local '
+        'government. The ACT and the Northern Territory license or register through the '
+        'territory government. Victoria and Queensland state a requirement without saying on '
+        'the page who issues it, and South Australia’s page describes no registration step.'],
+        shaded=True)
+    return grouped_page(
+        path='/directory/' + slug,
+        title='Rules for premises that use sharps, state by state',
+        desc=('The official pages in each state and territory for businesses that use needles: '
+              'skin penetration rules, clinical waste and sharps. %d pages.' % len(rows)),
+        answer=('Every state and territory has rules for businesses that pierce the skin, and '
+                'separate rules for the clinical waste they produce, and they sit on different '
+                'websites run by different agencies. This page links the %d official pages we '
+                'could find and read, with what each covers. It is a signpost, not a summary of '
+                'the law.' % len(rows)),
+        note=('General information, not legal advice. Each page linked here is the authority '
+              'and this page is not. Rules change, and some of the official pages are old. '
+              'Your council’s environmental health officer or your state health department '
+              'can tell you what applies to your premises.'),
+        meta='Directory · %d official pages · checked %s' % (len(rows), data['checked']),
+        crumb='Rules for premises that use sharps', groups=data['groups'], rows=rows, entry=rule_entry,
+        sort_key=lambda r: r['sort'],
+        intro=('Who this is for',
+               'A tattoo or piercing studio, a cosmetic or beauty practice, an acupuncture or '
+               'dry needling practice, a small clinic. Anybody who opens premises where a needle '
+               'goes into skin has two sets of rules to find: the health rules on infection '
+               'control, and the environment rules on the waste. Neither set is national.',
+               'For each state and territory we looked for the health department’s page for '
+               'businesses that pierce the skin, the page on clinical waste, and any separate '
+               'page on sharps. Each entry says who publishes the page, what it covers, the '
+               'laws and guidelines it names, and a sentence in its own words.',
+               'Some of these pages are written for hospitals or for households, not for small '
+               'businesses, and the entry says so. Where we found nothing, that is said too. '
+               'Who collects the waste is a separate list: '
+               '[clinical waste and sharps collectors](/directory/clinical-waste-collectors).'),
+        after=after,
+        closing=('Missing, or out of date?',
+                 'If a page here has moved or been replaced, or you know of an official page we '
+                 'missed, [tell us](/contact) and we will correct it.',
+                 'What a sharps container is and what goes in one is covered in '
+                 '[Sharps disposal, state by state](/learn/sharps-disposal-australia), which is '
+                 'written for households.',
                  'Compiled by Good Practice Supply, an Australian supplier of medical '
                  'consumables. Checked %s.' % data['checked']))
 
@@ -642,16 +982,21 @@ def waste_page(data, slug):
 
 # Every directory that is live: path, name, one line, and the count shown on its card.
 def listing():
-    sharps = load('sharps-sydney.json')
     support = load('support-organisations.json')
     travel = load('flying-with-needles.json')
     wound = load('wound-care-services.json')
     waste = load('clinical-waste-collectors.json')
-    return [
-        ('/directory/sharps-disposal-sydney', 'Sharps disposal in Sydney, council by council',
-         'Where household sharps go in each Greater Sydney council area, from each '
-         'council’s own page.',
-         '%d councils' % len(sharps['councils']), sharps['checked']),
+    donate = load('donate-medical-supplies.json')
+    schemes = load('consumables-schemes.json')
+    rules = load('sharps-rules-by-state.json')
+    out = [
+    ]
+    for slug, c in SHARPS_REGIONS.items():
+        d = load(c['file'])
+        out.append(('/directory/' + slug, c['title'],
+                    'Where household sharps go in each %s council area, from each council’s own page.'
+                    % c['short'], '%d councils' % len(d['councils']), d['checked']))
+    out += [
         ('/directory/support-organisations', 'Patient and carer support organisations',
          'Australian support organisations for people who manage treatment at home, '
          'grouped by condition.',
@@ -667,7 +1012,20 @@ def listing():
         ('/directory/clinical-waste-collectors', 'Clinical waste and sharps collectors for clinics',
          'Companies that collect sharps and clinical waste from small clinics, by state.',
          '%d companies' % len(waste['companies']), waste['checked']),
+        ('/directory/donate-medical-supplies', 'Where to donate unused medical supplies',
+         'Organisations that take unused dressings, syringes, gloves and other supplies, '
+         'and what each will accept.',
+         '%d organisations' % len(donate['organisations']), donate['checked']),
+        ('/directory/consumables-schemes', 'Schemes that help pay for medical consumables',
+         'Government schemes that subsidise or supply consumables used at home, and how to '
+         'apply for each.',
+         '%d schemes' % len(schemes['schemes']), schemes['checked']),
+        ('/directory/sharps-rules-by-state', 'Rules for premises that use sharps, state by state',
+         'The official pages on skin penetration, clinical waste and sharps for businesses in '
+         'each state and territory.',
+         '%d official pages' % len(rules['pages']), rules['checked']),
     ]
+    return out
 
 
 def hub_page():
@@ -741,11 +1099,14 @@ def main():
         os.makedirs(out)
     script = SCRIPT % (SCRIPT_OPEN, REVEAL, HEADER_VALS, LEARNCOLS, MENUCOLS)
     built = [hub_page(),
-             sharps_page('sharps-disposal-sydney'),
+             *[sharps_page(k) for k in SHARPS_REGIONS],
              support_page(load('support-organisations.json'), 'support-organisations'),
              travel_page(load('flying-with-needles.json'), 'flying-with-needles'),
              wound_page(load('wound-care-services.json'), 'wound-care-services'),
-             waste_page(load('clinical-waste-collectors.json'), 'clinical-waste-collectors')]
+             waste_page(load('clinical-waste-collectors.json'), 'clinical-waste-collectors'),
+             donate_page(load('donate-medical-supplies.json'), 'donate-medical-supplies'),
+             schemes_page(load('consumables-schemes.json'), 'consumables-schemes'),
+             rules_page(load('sharps-rules-by-state.json'), 'sharps-rules-by-state')]
     for path, title, desc, body, extra in built:
         assert 70 <= len(desc) <= 170, (path, len(desc))
         doc = page(title, body, script, extra, path)

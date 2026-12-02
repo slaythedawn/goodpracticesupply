@@ -1,0 +1,173 @@
+{
+ "checked": "2 December 2026",
+ "checked_iso": "2026-12-02",
+ "groups": [
+  "Australia wide",
+  "New South Wales",
+  "Victoria",
+  "Queensland",
+  "Western Australia",
+  "ACT",
+  "Northern Territory"
+ ],
+ "none_found": ["South Australia", "Tasmania"],
+ "schemes": [
+  {
+   "name": "National Diabetes Services Scheme (NDSS)",
+   "url": "https://www.ndss.com.au/products/",
+   "group": "Australia wide",
+   "run_by": "An Australian Government initiative administered by Diabetes Australia",
+   "covers": "Blood glucose monitoring strips, continuous glucose monitoring products, pump consumables, and syringes and pen needles. The page says medicines are not available through the scheme.",
+   "who": "People diagnosed with diabetes by their doctor who live in Australia and hold, or are eligible for, a Medicare or DVA card. People with pre-diabetes are not eligible.",
+   "how": "A registered person asks for products at an NDSS Access Point, usually a pharmacy. No prescription is needed, and quantity limits apply.",
+   "apply": "Registration is free and is done by a health professional, such as a GP, nurse practitioner, practice nurse or credentialled diabetes educator, who completes the form.",
+   "amount": "Most products require a small co-payment. Needles and syringes are free if you are registered with the NDSS.",
+   "phone": "1800 637 700"
+  },
+  {
+   "name": "Stoma Appliance Scheme",
+   "url": "https://www.health.gov.au/our-work/stoma-appliance-scheme/stoma-appliance-scheme-for-ostomates",
+   "group": "Australia wide",
+   "run_by": "The Australian Government Department of Health, Disability and Ageing. Stoma associations supply the products",
+   "covers": "Stoma appliances and related products on the scheme’s schedule: pouching systems, irrigation devices, catheters, support garments, protective films, skin cleansers, powders and pastes, among others.",
+   "who": "People who have a stoma and hold a current Medicare or DVA number.",
+   "how": "The person joins one stoma association and orders through it each month. Products on the schedule are free, up to a monthly maximum for each. The person pays the association’s annual fee and any postage.",
+   "apply": "Join a stoma association and complete the scheme’s application form. A health professional must authorise any quantity above the monthly maximum.",
+   "amount": "Once you have joined the scheme, you do not pay for subsidised stoma appliances or products listed in the scheme schedule.",
+   "phone": null
+  },
+  {
+   "name": "Continence Aids Payment Scheme (CAPS)",
+   "url": "https://www.health.gov.au/our-work/continence-aids-payment-scheme-caps",
+   "group": "Australia wide",
+   "run_by": "Services Australia, for the Department of Health, Disability and Ageing",
+   "covers": "A payment towards continence products, which the person buys from any supplier.",
+   "who": "People aged 5 or older with permanent and severe incontinence, confirmed by a registered health professional, caused by an eligible condition. Where the condition is not neurological, the person must also hold a Pensioner Concession Card.",
+   "how": "A payment into a bank account once a year in July, or in two instalments. The first payment is counted from the date a complete application is received.",
+   "apply": "An application form, part of which a doctor or other health professional completes, sent to Services Australia. A person applying for themselves can use their Medicare online account.",
+   "amount": "The CAPS payment rate for 2026-27 is $739.40. The payment may increase or decrease a little every year following the Government’s budget process.",
+   "phone": "1800 239 309",
+   "note": "The department’s page and the Services Australia page word the residency rule differently. Services Australia runs the scheme, so check its page."
+  },
+  {
+   "name": "National Epidermolysis Bullosa Dressing Scheme",
+   "url": "https://www.ebdressings.com.au/eligibility/",
+   "group": "Australia wide",
+   "run_by": "Independence Australia, on behalf of the Australian Government",
+   "covers": "Dressings, bandages and related products from the scheme’s approved list, supplied as a monthly order set by the treating health professional.",
+   "who": "People clinically diagnosed with any type of epidermolysis bullosa who are eligible for Medicare. Proof of diagnosis is required.",
+   "how": "The administrator confirms the order each month, takes a contribution and delivers to the door.",
+   "apply": "A form completed by the person and by an approved health professional, who also writes the monthly dressing requirement.",
+   "amount": "Under the 2026 Pharmaceutical Benefits Scheme co-payment arrangements, the contribution is $25.00 per order or $7.70 for Concession Card holders",
+   "phone": null,
+   "note": "The page says the contribution changes on 1 January each year."
+  },
+  {
+   "name": "Rehabilitation Appliances Program",
+   "url": "https://www.dva.gov.au/what-we-help-with/care-at-home-and-aged-care-services/living-independently/dva-in-home-programs/aids-equipment-and-modifications-through-the-rehabilitation-appliances-program-rap",
+   "group": "Australia wide",
+   "run_by": "The Department of Veterans’ Affairs, through contracted suppliers",
+   "covers": "Aids, equipment and modifications. The list includes continence products, diabetes products, personal hygiene products and feeding products.",
+   "who": "Veteran Card holders with an assessed clinical need. A Specific Conditions card covers only treatment for the conditions on the card.",
+   "how": "Supplied by a contracted supplier on a health professional’s prescription. Some items need the department’s approval first.",
+   "apply": "Start with a GP, who assesses the need or refers on. The health professional prescribes and sends the order to a supplier.",
+   "amount": "If you decide to buy one without a clinical assessment and prescription, we may not reimburse you afterwards.",
+   "phone": null
+  },
+  {
+   "name": "National Disability Insurance Scheme, consumables funding",
+   "url": "https://www.ndis.gov.au/participants/using-your-funding/different-budget-types/what-are-core-supports",
+   "group": "Australia wide",
+   "run_by": "The NDIS",
+   "covers": "For participants whose plan includes it, funding for everyday items such as continence products, and for low-cost assistive items.",
+   "who": "Existing NDIS participants with consumables funding in the core supports budget of their plan.",
+   "how": "Funding inside an individual plan, used to buy supports the NDIS rules allow.",
+   "apply": "The page covers how an existing plan’s funding can be used. It does not describe how to apply to the NDIS.",
+   "amount": null,
+   "phone": null
+  },
+  {
+   "name": "EnableNSW Aids and Equipment Program",
+   "url": "https://www.enable.health.nsw.gov.au/about/publications/fact-sheets/aep",
+   "group": "New South Wales",
+   "run_by": "EnableNSW, part of NSW Health",
+   "covers": "Assistive technology for communication, mobility and self-care. The examples on the page include continence products and home enteral nutrition products.",
+   "who": "Residents of New South Wales enrolled with Medicare who have the item prescribed for a health need and cannot get it through another scheme such as the NDIS, DVA, aged care services or insurance.",
+   "how": "EnableNSW buys and supplies the approved item. Requests are prioritised and supplied as funding becomes available.",
+   "apply": "An application form from the person, and an equipment request form from a clinician with the required qualifications. Income is verified.",
+   "amount": "A co-payment is only required when you receive the equipment or when you access the service (including a repair or a consumable reorder), however it is capped at one $100 payment per financial year.",
+   "phone": "1800 362 253",
+   "note": "The page prints no date. EnableNSW’s continence page says eligible people must use their Commonwealth CAPS payment each year before asking EnableNSW for continence help."
+  },
+  {
+   "name": "SWEP Continence Aids Program",
+   "url": "https://swep.bhs.org.au/continence-aids-program-ca.php",
+   "group": "Victoria",
+   "run_by": "The State-wide Equipment Program, a business unit of Grampians Health, funded by the Victorian Department of Health",
+   "covers": "A subsidy towards catheters, drainage bags, tubing and valves, condom drainage systems, anal irrigation systems and plugs, and washable bedding pads, chair pads, briefs and pads. The list does not include disposable pads or pants.",
+   "who": "Permanent Victorian residents with a long-term condition or disability, or who are frail aged, who do not receive other government funding for the products and do not live in residential care.",
+   "how": "A subsidy up to a maximum level, through the program’s contracted supplier. Any cost above the subsidy is the person’s.",
+   "apply": "An assessment by a continence practitioner registered with the program, who applies on the person’s behalf.",
+   "amount": null,
+   "phone": "1300 747 937",
+   "note": "The program is one part of the Victorian Aids and Equipment Program, which also has streams for lymphoedema compression garments and for people who have had a laryngectomy. The page prints no date."
+  },
+  {
+   "name": "Medical Aids Subsidy Scheme (MASS)",
+   "url": "https://www.qld.gov.au/health/support/equipment/types/continence",
+   "group": "Queensland",
+   "run_by": "Queensland Health",
+   "covers": "Continence aids: disposable pads and pull-on pants, reusable bed and chair pads, indwelling and disposable catheters, catheter valves, sheaths and drainage bags. The wider scheme also covers other aids.",
+   "who": "Permanent Queensland residents with a permanent or stable condition who hold, in their own name, a Pensioner Concession Card, Health Care Card or Queensland Seniors Card, and meet the clinical criteria for the aid.",
+   "how": "A subsidised amount of continence aids is supplied every six months, or every twelve months for indwelling catheters and bed and chair pads.",
+   "apply": "A clinician approved by the scheme assesses the person and submits the application.",
+   "amount": "MASS will supply a subsidised amount of continence aids every 6 months, or every 12 months for indwelling catheters, and bed and chair pads. The subsidy varies according to the item needed.",
+   "phone": "1300 443 570",
+   "note": "The continence page is dated 26 June 2014. The scheme’s overview pages were updated in 2026."
+  },
+  {
+   "name": "WA Continence Products Subsidy Scheme",
+   "url": "https://www.wa.gov.au/service/health-care/public-health-services/apply-the-continence-product-subsidy-scheme-cpss",
+   "group": "Western Australia",
+   "run_by": "The WA Department of Health, delivered under contract by Independence Australia",
+   "covers": "An annual subsidy for continence management products. The page does not list product types.",
+   "who": "Permanent WA residents with a chronic continence condition lasting six months or more. The page gives two age rules: 16 or older with a Pensioner Concession Card or Health Care Card, and 3 or older under Continuity of Support Arrangements. People with NDIS funding or DVA continence assistance are excluded.",
+   "how": "An annual subsidy. The page does not say whether it is a credit with the contractor or a payment.",
+   "apply": "A GP referral to the Silverchain Continence Management and Advice Service, which books an assessment with a continence nurse.",
+   "amount": "The WA Continence Products Subsidy Scheme (CPSS) provides eligible individuals with access to an annual subsidy of $490 for the purchase of continence management products.",
+   "phone": null,
+   "note": "The page was last updated on 15 April 2025 and gives no year for the figure. It says a person can receive this subsidy and the Commonwealth CAPS payment at the same time."
+  },
+  {
+   "name": "ACT Equipment Scheme",
+   "url": "https://www.canberrahealthservices.act.gov.au/services-and-clinics/services/act-equipment-scheme-actes",
+   "group": "ACT",
+   "run_by": "Canberra Health Services",
+   "covers": "Equipment, aids and appliances. The list includes continence aids and home enteral nutrition equipment. The page does not say which consumable items under those headings are supplied.",
+   "who": "Permanent residents of Australia who have lived in the ACT for at least six months, have had a permanent disability for more than two years, and hold a Centrelink pension card or low income Health Care Card in their own name.",
+   "how": "Supply by Canberra Health Services. The page does not say whether a co-payment applies.",
+   "apply": "A nurse, therapist, GP or specialist completes the application form.",
+   "amount": null,
+   "phone": "(02) 5124 1076"
+  },
+  {
+   "name": "Territory Equipment Program",
+   "url": "https://nt.gov.au/wellbeing/allied-health/territory-equipment-program",
+   "group": "Northern Territory",
+   "run_by": "NT Health",
+   "covers": "Prescribed equipment, aids and appliances from an approved list. The categories include continence aids. The page does not say which continence products are on the list.",
+   "who": "Permanent NT residents with a permanent or long-term functional impairment who receive a full Disability Support or Aged Pension and cannot get the item from another source such as the NDIS, aged care or DVA.",
+   "how": "Equipment that meets the assessed need is funded.",
+   "apply": "An approved prescriber applies on the person’s behalf. There is a separate prescription form for continence aids.",
+   "amount": null,
+   "phone": "08 8922 5571 in the Top End, 08 8951 6747 in Central Australia"
+  }
+ ],
+ "left_out": [
+  {"name": "Essential Medical Equipment Payment", "why": "a yearly payment from Services Australia towards the energy cost of running medical equipment at home, not towards consumables"},
+  {"name": "Assistive Technology and Home Modifications scheme", "why": "part of the Support at Home aged care program, and described on its page as equipment and home modifications"},
+  {"name": "South Australia’s DHS Equipment Program", "why": "an equipment program whose continence list has bedding protectors only"},
+  {"name": "Western Australia’s Community Aids and Equipment Program", "why": "equipment on long-term loan"},
+  {"name": "Tasmania’s TasEquip", "why": "equipment on loan for an annual fee"}
+ ]
+}

@@ -1,0 +1,153 @@
+{
+ "checked": "2 December 2026",
+ "checked_iso": "2026-12-02",
+ "groups": [
+  "Says individuals can donate",
+  "Does not say who can donate, so ask first",
+  "Clinics and businesses only",
+  "Wildlife carers"
+ ],
+ "organisations": [
+  {
+   "name": "Medical Pantry",
+   "url": "https://medicalpantry.org/donate-supplies/",
+   "group": "Says individuals can donate",
+   "where": "Laverton North, Victoria",
+   "kind": "Volunteer-run charity",
+   "takes": "Dressings, bandages and gauze, needles and syringes, gloves, tape including part rolls, alcohol swabs, incontinence pads in their original packaging, stoma hygiene supplies, catheters and drainage bags, feeding tubes and giving sets, first aid supplies, and equipment",
+   "wont": "Medication, open sharps, two-piece stoma bags, surgical masks, anything recalled, and single-use items that are opened or whose packaging looks old",
+   "expiry": "Expired stock is accepted. “Most of the stock that we receive is expired. Single-use supplies must be unopened and in their original packaging.”",
+   "how": "Send the donation offer form on its page first. It then books a drop-off time at the warehouse or gives posting details. It does not take walk-ins, and suggests donors in other states try somebody closer first.",
+   "goes": "Humanitarian, animal welfare and education groups, which order what they need."
+  },
+  {
+   "name": "MedEarth",
+   "url": "https://www.medearth.org/donate-medical-surplus/",
+   "group": "Says individuals can donate",
+   "where": "Botany, Sydney",
+   "kind": "Charity",
+   "takes": "Unused consumables and disposables, medical supplies and instruments, working equipment, patient furniture, and mobility and bathroom aids",
+   "wont": "Contaminated items, medication, liquids, and anything broken or incomplete",
+   "expiry": "Nothing more than six months past its expiry date, with other items decided case by case. “Consumables needn’t be sterile but can’t be contaminated.”",
+   "how": "Fill in its offer form for each type of item. A medical committee checks the offer before anything is brought to the Sydney warehouse.",
+   "goes": "Communities overseas and in Australia that need it. The supplies would otherwise go to landfill.",
+   "note": "Its home page says individuals can give. Its donation page names only hospitals, clinics and private practices. Ask before assuming."
+  },
+  {
+   "name": "Share the Dignity",
+   "url": "https://sharethedignity.org.au/what-we-do/dignity-drive",
+   "group": "Says individuals can donate",
+   "where": "Australia wide, in March and August",
+   "kind": "Charity",
+   "takes": "Incontinence products, alongside period products",
+   "wont": "Anything that is not brand new and still sealed in its original packaging",
+   "expiry": "Not stated. “All donations must be brand new, still sealed in their original packaging and must comply with Australian quality standards.”",
+   "how": "Drop into a collection box at a Woolworths supermarket or another registered collection point during a drive. Drives run each March and August.",
+   "goes": "Its charity partners, for people facing domestic violence, homelessness or financial hardship.",
+   "note": "On the day we checked, the boxes had closed after the August 2026 drive and the page said they reopen for March 2027. A part-used pack does not qualify."
+  },
+  {
+   "name": "Save Our Supplies",
+   "url": "https://saveoursupplies.org.au/pages/donate-medical-supplies",
+   "group": "Does not say who can donate, so ask first",
+   "where": "Queensland",
+   "kind": "Not-for-profit and registered charity",
+   "takes": "Dressings, bandages, gauze, syringes, hypodermics, sutures, tubing, gloves, instruments and small equipment",
+   "wont": "Anything that has come into contact with a patient",
+   "expiry": "No cut-off is stated. “Only accept donations of supplies that are of very high quality, in their original packaging, and undamaged.”",
+   "how": "Fill in the one-off donation form on its page. It says there is no cost and that it helps organise shipment. Hospitals and health centres can apply for a collection bin with a regular pick-up.",
+   "goes": "Health facilities across the Asia-Pacific, and community organisations in Australia.",
+   "note": "Every other page on its site talks about hospitals, clinics and suppliers."
+  },
+  {
+   "name": "Rotary Australia Repurposing Equipment (RARE)",
+   "url": "https://rawcs.org.au/entities/repurposing-equipment-rare/",
+   "group": "Does not say who can donate, so ask first",
+   "where": "Distribution centres around Australia",
+   "kind": "Rotary program",
+   "takes": "Dental, hospital and paediatric consumables, linen, crutches, walkers, wheelchairs, commodes and shower chairs, hospital beds and larger equipment",
+   "wont": "Sanitised goods that are not in unopened, sealed packaging, electronic equipment that is old or untested, and anything a recipient country has not asked for",
+   "expiry": "At least six months left. “All consumables must be within at least six (6) months expiry and sanitised goods must be in unopened, sealed packaging.”",
+   "how": "Contact the regional manager for your nearest distribution centre before sending anything. A map on its page shows the centres.",
+   "goes": "Disadvantaged communities in Australia and overseas."
+  },
+  {
+   "name": "Rotary Australia Repurposing Equipment, South Australia",
+   "url": "https://rotaryaustraliarepurposing.equipment.portadelaide.org/",
+   "group": "Does not say who can donate, so ask first",
+   "where": "South Australia",
+   "kind": "Rotary volunteer facility, formerly Donations in Kind",
+   "takes": "Medical equipment and supplies",
+   "wont": null,
+   "expiry": "Not stated on its page.",
+   "how": "Phone first. Its page gives a number to ring and nothing else.",
+   "goes": "Not stated on its page.",
+   "note": "A very short page. It sends people in other states to the national Rotary page above."
+  },
+  {
+   "name": "Rotary Donations in Kind, West Footscray",
+   "url": "https://rotarydik.org/required-donations/medical/",
+   "group": "Clinics and businesses only",
+   "where": "West Footscray, Victoria",
+   "kind": "Rotary volunteer facility",
+   "takes": "Medical consumables, ward equipment, beds and furniture from a business or medical centre in Victoria",
+   "wont": "Individual items for collection, and equipment that is incomplete or not working",
+   "expiry": "Not stated on its page.",
+   "how": "Use the form on its site, with the location of the items and a photo. It assesses the offer and replies.",
+   "goes": "Developing countries, and local people who cannot afford the equipment they need.",
+   "note": "The one opening for a household is unused mobility equipment or a lift bed in metropolitan Melbourne."
+  },
+  {
+   "name": "Good360 Australia",
+   "url": "https://good360.org.au/",
+   "group": "Clinics and businesses only",
+   "where": "Australia wide",
+   "kind": "Charity network",
+   "takes": "Brand-new, unused goods from businesses. Its site names hygiene items, wipes, sanitiser, protective equipment and dental products",
+   "wont": "Anything that is not brand new",
+   "expiry": "Not stated on its home page.",
+   "how": "Contact it as a business through the Give Goods link on its site.",
+   "goes": "Member charities and disadvantaged schools, which order from an online marketplace.",
+   "note": "Its home page does not mention dressings, syringes, continence or stoma products."
+  },
+  {
+   "name": "WIRES",
+   "url": "https://www.wires.org.au/donate-goods",
+   "group": "Wildlife carers",
+   "where": "New South Wales",
+   "kind": "Wildlife rescue organisation",
+   "takes": "Disposable gloves, syringes in assorted sizes, saline, antiseptic wipes, medical tape, bandages, dressings, swabs and gauze",
+   "wont": "Medication",
+   "expiry": "Expired items are accepted. “We also need essential medical supplies (including expired items) to care for injured wildlife.”",
+   "how": "Complete the form on its page first. What its carers need varies by area.",
+   "goes": "Its volunteers, for the care of injured wildlife."
+  },
+  {
+   "name": "Animal Rescue Cooperative",
+   "url": "https://arcsupport.org.au/donateproduct",
+   "group": "Wildlife carers",
+   "where": "Local hubs around Australia",
+   "kind": "Network of animal rescuers and wildlife carers",
+   "takes": "Its donation form has a category called Medical. It publishes no list of items",
+   "wont": null,
+   "expiry": "Not stated on its page.",
+   "how": "Fill in the donation offer form, saying what you have and whether you would drop it off or post it.",
+   "goes": "Animal rescuers and wildlife carers.",
+   "note": "WIRES and Medical Pantry both send donors here when they cannot take something."
+  }
+ ],
+ "not_listed": [
+  "Someone Who Cares",
+  "Australian Doctors for Africa",
+  "the Australian Council of Stoma Associations",
+  "NSW Stoma",
+  "Kanyana Wildlife Centre",
+  "Currumbin Wildlife Hospital",
+  "Byron Bay Wildlife Hospital"
+ ],
+ "medicines": {
+  "name": "Return Unwanted Medicines",
+  "url": "https://returnmed.com.au/",
+  "quote": "RUM bins are found in all PBS approved community pharmacies across Australia. You can return any medicine to any pharmacy."
+ }
+}

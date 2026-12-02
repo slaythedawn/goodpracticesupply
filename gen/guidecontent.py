@@ -698,9 +698,11 @@ GUIDES = [
    'are carrying is a container of used needles. Two methods stay reliable.',
    'Search your council name together with "sharps" or "needle disposal". Almost '
    'every Australian council publishes this in an A to Z waste guide, and that page '
-   'is maintained by the people who actually run the service. For Greater Sydney '
-   'we have done that search for every council and put the answers on one page: '
-   '[sharps disposal in Sydney, council by council](/directory/sharps-disposal-sydney).',
+   'is maintained by the people who actually run the service. We have done that '
+   'search for every council in three regions and put the answers on one page each: '
+   '[Sydney](/directory/sharps-disposal-sydney), '
+   '[Melbourne](/directory/sharps-disposal-melbourne) and '
+   '[Brisbane and South East Queensland](/directory/sharps-disposal-brisbane).',
    'Ask the pharmacy that dispenses for you. They will know whether they accept '
    'containers themselves and, if not, usually where the nearest point is. '
    'Diabetes Australia also publishes a national resource on safe sharps disposal '

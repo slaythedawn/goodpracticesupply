@@ -1,0 +1,614 @@
+{
+ "region": "Greater Melbourne",
+ "state": "VIC",
+ "checked": "2 December 2026",
+ "checked_iso": "2026-12-02",
+ "councils": [
+  {
+   "council": "Banyule",
+   "slug": "banyule",
+   "url": "https://www.banyule.vic.gov.au/Community-services/Public-health-and-safety/Disposing-of-syringes",
+   "page_title": "Disposing of syringes | Banyule Council",
+   "status": "found",
+   "routes": [
+    "A council service centre",
+    "Public syringe disposal bins"
+   ],
+   "listed": "one service centre and three public toilet bins",
+   "container": null,
+   "cost": "Not stated on the page",
+   "who": "Home users. Businesses are told to use a medical waste contractor.",
+   "quote": "If you need to dispose of sharps you can pick up a sharps container from our Greensborough service centre. Full containers can only be brought into our Greensborough service centre and swapped for a replacement container.",
+   "phone": "9490 4222",
+   "updated": null,
+   "note": "Only the Greensborough service centre takes full containers. The page does not say whether the container is free.",
+   "declines": false
+  },
+  {
+   "council": "Bayside",
+   "slug": "bayside",
+   "url": "https://www.bayside.vic.gov.au/council/public-health/sharps-and-needles-disposal",
+   "page_title": "Sharps and needles disposal | Bayside City Council",
+   "status": "found",
+   "routes": [
+    "A council service centre"
+   ],
+   "listed": null,
+   "container": "Sharps and needles securely sealed in an appropriate container. Our Customer Service team will decline any sharps and needles not safely contained.",
+   "cost": "Free",
+   "who": "Bayside residents. Businesses must use a private collection company.",
+   "quote": "Council provides free sharps containers and disposal services to Bayside residents. You can collect and dispose of your sharps containers at the Customer Service counter at Bayside City Council Corporate Centre, 76 Royal Avenue Sandringham.",
+   "phone": "9599 4417",
+   "updated": null,
+   "note": "The page sets a limit of one container per person.",
+   "declines": false
+  },
+  {
+   "council": "Boroondara",
+   "slug": "boroondara",
+   "url": "https://www.boroondara.vic.gov.au/services/waste-and-recycling/waste-drop/dispose-needles-and-syringes",
+   "page_title": "Dispose of needles and syringes | City of Boroondara",
+   "status": "found",
+   "routes": [
+    "A council service centre",
+    "Public syringe disposal bins"
+   ],
+   "listed": null,
+   "container": null,
+   "cost": "Free",
+   "who": "Residents, for personal use. Businesses must use a private contractor.",
+   "quote": "We offer free sharps containers to residents to dispose of used needles and syringes for personal use. You can pick up a container from our Camberwell offices. To check availability, contact us. Once a container is full, securely close the lid and return it to our Camberwell offices.",
+   "phone": "(03) 9278 4444",
+   "updated": null,
+   "note": "The page says purple cytotoxic containers are not accepted.",
+   "declines": false
+  },
+  {
+   "council": "Brimbank",
+   "slug": "brimbank",
+   "url": "https://www.brimbank.vic.gov.au/living-here/my-home/rubbish-recycling-and-other-waste/other-waste-disposal/syringes",
+   "page_title": "Syringes | Brimbank",
+   "status": "found",
+   "routes": [
+    "A council service centre"
+   ],
+   "listed": "two customer service centres with bins for full containers",
+   "container": null,
+   "cost": "Not stated on the page",
+   "who": "People with diabetes and anyone else who needs a sharps container.",
+   "quote": "Diabetics or those individuals who require a sharps container can collect them from any one of our Customer Service centres. There are also bins located at Keilor and Sunshine Customer Service centre for disposal of full containers.",
+   "phone": "03 9249 4000",
+   "updated": "4 August 2026",
+   "note": "The page does not say whether a container is free for individuals. It sells containers to private businesses for $25 each and says that fee includes disposal.",
+   "declines": false
+  },
+  {
+   "council": "Cardinia",
+   "slug": "cardinia",
+   "url": "https://www.cardinia.vic.gov.au/services/waste-and-recycling/waste-drop",
+   "page_title": "Waste drop off | Waste and recycling | Cardinia Shire Council",
+   "status": "found",
+   "routes": [
+    "A council service centre",
+    "Participating pharmacies"
+   ],
+   "listed": null,
+   "container": "Syringes must be in securely sealed, eligible sharps containers (Council-issued or pharmacy-purchased).",
+   "cost": "Free",
+   "who": "Cardinia Shire residents, with ID. Not for businesses.",
+   "quote": "Return full containers to our customer service centre at 20 Siding Avenue, Officer. Please don’t overfill your sharps container. You can swap it for an empty container if needed.",
+   "phone": "1300 787 624",
+   "updated": null,
+   "note": "The page names no pharmacies. It links to a directory of needle and syringe services.",
+   "declines": false
+  },
+  {
+   "council": "Casey",
+   "slug": "casey",
+   "url": "https://www.casey.vic.gov.au/sharps-container-exchange-program",
+   "page_title": "Sharps Container Exchange Program | City of Casey",
+   "status": "found",
+   "routes": [
+    "A council service centre"
+   ],
+   "listed": "two customer service centres",
+   "container": "We can only accept containers issued by the City of Casey or another Council or purchased at a pharmacy.",
+   "cost": "Free",
+   "who": "City of Casey residents. Businesses and healthcare organisations are not eligible.",
+   "quote": "Sharps containers can be swapped and disposed of at Cranbourne Customer Service Centre and Bunjil Place Customer Service during customer service operating hours. This service is free of charge for eligible City of Casey residents.",
+   "phone": "9705 5200",
+   "updated": null,
+   "note": null,
+   "declines": false
+  },
+  {
+   "council": "Darebin",
+   "slug": "darebin",
+   "url": "https://www.darebin.vic.gov.au/Community-and-pets/Public-health-and-safety/Syringe-disposal",
+   "page_title": "Syringe disposal City of Darebin",
+   "status": "found",
+   "routes": [
+    "A council service centre",
+    "Needle and syringe program outlets"
+   ],
+   "listed": null,
+   "container": "Only use approved sharps containers.",
+   "cost": "Free",
+   "who": "Darebin residents, for personal use. Businesses must use a private contractor.",
+   "quote": "We provide free sharps containers for Darebin residents for personal use. They are available for collection and drop off once you have filled them at any Customer Service Centre.",
+   "phone": "03 8470 8658",
+   "updated": null,
+   "note": "The page says any Customer Service Centre and names none.",
+   "declines": false
+  },
+  {
+   "council": "Frankston",
+   "slug": "frankston",
+   "url": "https://www.frankston.vic.gov.au/My-Property/Waste-and-recycling/Waste-and-Recycling-Info-Hub-Directory/A-Z-Waste-and-Recycling-Directory-Content/Needles-and-syringes",
+   "page_title": "Needles and syringes - Frankston City Council",
+   "status": "found",
+   "routes": [
+    "A council service centre"
+   ],
+   "listed": null,
+   "container": null,
+   "cost": "Free",
+   "who": null,
+   "quote": "For disposal of full sharps containers, with new, empty sharps containers available for pick up free of charge.",
+   "phone": null,
+   "updated": null,
+   "note": "A short entry in the council’s A to Z guide. It names no addresses and gives no rules about who can use the service.",
+   "declines": false
+  },
+  {
+   "council": "Glen Eira",
+   "slug": "glen-eira",
+   "url": "https://www.gleneira.vic.gov.au/services/support-and-safety/public-health/syringes-and-needle-disposal",
+   "page_title": "Syringes and needle disposal - Glen Eira City Council | Glen Eira City Council",
+   "status": "found",
+   "routes": [
+    "A council service centre",
+    "Public syringe disposal bins",
+    "Community health services",
+    "Needle and syringe program outlets"
+   ],
+   "listed": "one council service centre and two community health organisations",
+   "container": "We won’t accept commercial quantities or sharps containers from businesses or containers larger than 2 litres.",
+   "cost": "Free",
+   "who": "Not businesses, and not commercial quantities.",
+   "quote": "Our needle and syringe container program allows you to dispose of used containers in a collection bin at our Service Centre. We replace all returned sharps containers with a new container, free of charge.",
+   "phone": "03 9524 3333",
+   "updated": null,
+   "note": null,
+   "declines": false
+  },
+  {
+   "council": "Greater Dandenong",
+   "slug": "greater-dandenong",
+   "url": "https://www.greaterdandenong.vic.gov.au/health-and-wellbeing/syringes",
+   "page_title": "Syringes | Greater Dandenong Council",
+   "status": "found",
+   "routes": [
+    "Needle and syringe program outlets",
+    "A council service centre",
+    "A community hub"
+   ],
+   "listed": "three locations",
+   "container": null,
+   "cost": "Not stated on the page",
+   "who": "Residents.",
+   "quote": null,
+   "phone": "8571 1000",
+   "updated": null,
+   "note": "The page lists three places where residents can leave full containers and collect new ones. It gives no rules about the container.",
+   "declines": false
+  },
+  {
+   "council": "Hobsons Bay",
+   "slug": "hobsons-bay",
+   "url": "https://www.hobsonsbay.vic.gov.au/Services/Waste-and-recycling/Other-options-for-household-waste",
+   "page_title": "Other options for household waste",
+   "status": "none",
+   "routes": [],
+   "listed": null,
+   "container": null,
+   "cost": null,
+   "who": null,
+   "quote": null,
+   "phone": null,
+   "updated": null,
+   "note": "We found no household sharps information on the council’s website. Its A to Z bin guide is a separate tool that we could not read."
+  },
+  {
+   "council": "Hume",
+   "slug": "hume",
+   "url": "https://www.hume.vic.gov.au/Community-Services/Health/Disposing-of-syringes",
+   "page_title": "Disposing of syringes - Hume City Council",
+   "status": "found",
+   "routes": [
+    "A council service centre"
+   ],
+   "listed": "three customer service centres",
+   "container": null,
+   "cost": "Free",
+   "who": "Home users. Businesses are told to use a medical waste contractor.",
+   "quote": "If you need to dispose of sharps you can pick up a free sharps container from our customer service centres. Full containers can also be brought to our customer service centres and swapped for a replacement container.",
+   "phone": null,
+   "updated": null,
+   "note": null,
+   "declines": false
+  },
+  {
+   "council": "Kingston",
+   "slug": "kingston",
+   "url": "https://www.kingston.vic.gov.au/services/health-and-support/sharps-disposal",
+   "page_title": "Sharps disposal - City of Kingston",
+   "status": "found",
+   "routes": [
+    "A council service centre",
+    "Participating pharmacies"
+   ],
+   "listed": null,
+   "container": "Sharps containers that are damaged, enclosed in other bags or where sharps are visible will not be accepted.",
+   "cost": "Free",
+   "who": "Kingston residents. Not available to businesses.",
+   "quote": "Council provides a free sharps disposal service and free sharps containers to Kingston residents.",
+   "phone": "1300 653 356",
+   "updated": null,
+   "note": "Containers are collected and returned at the Cheltenham offices on weekdays. The page names no pharmacies and points to the state needle and syringe program.",
+   "declines": false
+  },
+  {
+   "council": "Knox",
+   "slug": "knox",
+   "url": "https://www.knox.vic.gov.au/our-services/safety-and-emergencies/dispose-syringes-and-needles",
+   "page_title": "Dispose of syringes and needles | Knox",
+   "status": "found",
+   "routes": [
+    "A council service centre",
+    "Participating pharmacies",
+    "Community health services",
+    "Needle and syringe program outlets"
+   ],
+   "listed": "seven drop-off rows: five pharmacies, a community health service and the council counter",
+   "container": "Needles and syringes must be disposed of safely in syringe (or 'sharps') containers. Don't throw away sharps containers with general or recyclable rubbish, or green waste.",
+   "cost": "Not stated on the page",
+   "who": "All residents. Businesses must use a private contractor.",
+   "quote": "We also offer a syringe container collection and disposal service to all residents within the municipality. You can pick up sharps containers from our customer service counter.",
+   "phone": "9298 8000",
+   "updated": null,
+   "note": "The only council page we read that lists individual pharmacies. One of them does not take drop-offs, and another charges for a replacement container.",
+   "declines": false
+  },
+  {
+   "council": "Manningham",
+   "slug": "manningham",
+   "url": "https://www.manningham.vic.gov.au/waste-and-recycling/how-dispose-your-items",
+   "page_title": "How to dispose of your items | Manningham Council",
+   "status": "none",
+   "routes": [],
+   "listed": null,
+   "container": null,
+   "cost": null,
+   "who": null,
+   "quote": null,
+   "phone": null,
+   "updated": null,
+   "note": "The council’s disposal guide has entries for needles and syringes. Each says only “Contact us for advice”."
+  },
+  {
+   "council": "Maribyrnong",
+   "slug": "maribyrnong",
+   "url": "https://www.maribyrnong.vic.gov.au/Residents/Staying-safe-and-healthy/Clean-communities/Report-a-needle-or-syringe",
+   "page_title": "Report a needle or syringe - Maribyrnong",
+   "status": "found",
+   "routes": [
+    "Community health services"
+   ],
+   "listed": "one location",
+   "container": null,
+   "cost": "Not stated on the page",
+   "who": "People with a medical condition that requires the use of needles.",
+   "quote": "If you have a medical condition that requires the use of needles, you can exchange syringe containers at Health Works, 4-12 Buckley Street, Footscray",
+   "phone": "9688 0200",
+   "updated": null,
+   "note": "The page is mainly about reporting needles found in public places. It does not say the council takes containers itself.",
+   "declines": false
+  },
+  {
+   "council": "Maroondah",
+   "slug": "maroondah",
+   "url": "https://www.maroondah.vic.gov.au/Residents-property/Waste-recycling/How-to-dispose-of-unwanted-items/Sharps-and-pharmaceuticals-disposal",
+   "page_title": "Sharps and pharmaceuticals disposal | Maroondah City Council",
+   "status": "found",
+   "routes": [
+    "A council service centre"
+   ],
+   "listed": null,
+   "container": "Council staff are unable to accept used syringes and needles unless they are safely inside an approved sharps container.",
+   "cost": "Not stated on the page",
+   "who": "Maroondah residents only. Not for commercial purposes.",
+   "quote": "The sharps container exchange service is available to Maroondah residents only and is not available for commercial purposes.",
+   "phone": "1300 88 22 33",
+   "updated": null,
+   "note": "The page says service centres and names none. It does not say whether the exchange is free.",
+   "declines": false
+  },
+  {
+   "council": "Melbourne",
+   "slug": "melbourne",
+   "url": "https://www.melbourne.vic.gov.au/drugs-and-harm-reduction",
+   "page_title": "Drugs and harm reduction | City of Melbourne",
+   "status": "found",
+   "routes": [
+    "Public syringe disposal bins"
+   ],
+   "listed": "approximately 470 bins",
+   "container": null,
+   "cost": "Free",
+   "who": null,
+   "quote": "There are approximately 470 syringe disposal bins, located across the municipality and in all public toilets that are serviced regularly.",
+   "phone": null,
+   "updated": null,
+   "note": "The page is about public syringe bins and discarded syringes. It does not say where a resident who uses sharps at home gets a container or returns a full one.",
+   "declines": false
+  },
+  {
+   "council": "Melton",
+   "slug": "melton",
+   "url": "https://www.melton.vic.gov.au/Services/Waste-and-recycling/Waste-A-Z/Needles-sharps-and-syringes",
+   "page_title": "Needles, sharps and syringes Melton City Council",
+   "status": "found",
+   "routes": [
+    "A council service centre"
+   ],
+   "listed": null,
+   "container": "Store needles, sharps and syringes in an Australian Standard Sharps container or a rigid, puncture-resistant plastic container with a well-secured screw top lid, such as a plastic laundry detergent container.",
+   "cost": "Not stated on the page",
+   "who": null,
+   "quote": "Never place needles or syringes in kerbside or public bins.",
+   "phone": null,
+   "updated": null,
+   "note": "Unlike most councils here, the page accepts a rigid household container with a screw top lid. It names no service centres.",
+   "declines": false
+  },
+  {
+   "council": "Merri-bek",
+   "slug": "merri-bek",
+   "url": "https://www.merri-bek.vic.gov.au/living-in-merri-bek/waste-and-recycling/recycling-a-to-z-guide/syringe-and-needle-disposal/",
+   "page_title": "Syringe and needle disposal",
+   "status": "found",
+   "routes": [
+    "A council service centre",
+    "Public syringe disposal bins"
+   ],
+   "listed": null,
+   "container": "Once a container is full, it should be returned to us for disposal and replacement.",
+   "cost": "Free",
+   "who": "Anyone who needs a container. Free for Merri-bek residents. Registered commercial premises pay.",
+   "quote": "Syringe disposal containers are free for Merri-bek residents. Containers are available at our Council Customer Service Centres.",
+   "phone": null,
+   "updated": null,
+   "note": null,
+   "declines": false
+  },
+  {
+   "council": "Monash",
+   "slug": "monash",
+   "url": "https://www.monash.vic.gov.au/Community/Health-Wellbeing/Public-Health/Syringe-Disposal",
+   "page_title": "Syringe Disposal | City of Monash",
+   "status": "found",
+   "routes": [
+    "A council service centre",
+    "Public syringe disposal bins"
+   ],
+   "listed": "two council centres",
+   "container": null,
+   "cost": "Free",
+   "who": null,
+   "quote": "The containers are free. When full, the containers can be dropped off at: Monash Council Civic Centre, 293 Springvale Road, Glen Waverley. Oakleigh Service Centre - 3 Atherton Road, Oakleigh.",
+   "phone": "9518 3555",
+   "updated": null,
+   "note": "The page is written mostly for someone who has found a syringe. Its section on containers covers anyone throwing away syringes of their own.",
+   "declines": false
+  },
+  {
+   "council": "Moonee Valley",
+   "slug": "moonee-valley",
+   "url": "https://mvcc.vic.gov.au/live/my-house/waste-and-recycling/keeping-our-streets-clean-and-safe/",
+   "page_title": "Keeping our streets clean and safe - Moonee Valley City Council",
+   "status": "found",
+   "routes": [
+    "A council service centre",
+    "Participating pharmacies"
+   ],
+   "listed": null,
+   "container": null,
+   "cost": "Not stated on the page",
+   "who": null,
+   "quote": "Sharps do not belong in any of your household bins. The syringe disposal chute at the Civic Centre on Kellaway Avenue is open from Monday to Friday 9am to 4pm for container disposal.",
+   "phone": "9243 8888",
+   "updated": null,
+   "note": "Full containers go into a disposal chute at the Civic Centre. The page says some local pharmacies take containers when the Civic Centre is closed, and names none. It prints no price for residents, and sells containers to registered personal care and body art businesses.",
+   "declines": false
+  },
+  {
+   "council": "Mornington Peninsula",
+   "slug": "mornington-peninsula",
+   "url": "https://www.mornpen.vic.gov.au/My-property/Rubbish-and-recycling/Waste-and-recycling-guide",
+   "page_title": "Waste and recycling guide - Mornington Peninsula Shire",
+   "status": "found",
+   "routes": [
+    "Needle and syringe program outlets"
+   ],
+   "listed": null,
+   "container": null,
+   "cost": "Not stated on the page",
+   "who": null,
+   "quote": "The Victorian Government’s Needle and Syringe Program safely collect needles from a range of service providers. To find your nearest location, visit Needle and Syringe Program Locations.",
+   "phone": null,
+   "updated": null,
+   "note": "A two-line entry in the Shire’s waste guide. It names no Shire drop-off point and sends residents to the state needle and syringe program.",
+   "declines": false
+  },
+  {
+   "council": "Nillumbik",
+   "slug": "nillumbik",
+   "url": "https://www.nillumbik.vic.gov.au/Community/Public-health-and-safety/Syringes",
+   "page_title": "Syringes - Nillumbik Shire Council",
+   "status": "found",
+   "routes": [
+    "Participating pharmacies",
+    "Community health services",
+    "Needle and syringe program outlets"
+   ],
+   "listed": "three locations: a community health service and two pharmacies",
+   "container": null,
+   "cost": "Free",
+   "who": "Residents. Businesses are told to use a medical waste contractor.",
+   "quote": "Nillumbik Shire Council does not provide sharps containers or provide a disposal service. Residents are advised to return their full containers to one of the following locations:",
+   "phone": "9433 3111",
+   "updated": null,
+   "note": "The council does not take sharps. The page says a full container can be swapped at the pharmacies it names for a kit, free of cost.",
+   "declines": true
+  },
+  {
+   "council": "Port Phillip",
+   "slug": "port-phillip",
+   "url": "https://www.portphillip.vic.gov.au/council-services/health-and-safety/syringes",
+   "page_title": "Syringes - City of Port Phillip",
+   "status": "found",
+   "routes": [
+    "The council, by arrangement",
+    "Public syringe disposal bins"
+   ],
+   "listed": "157 public syringe disposal units",
+   "container": null,
+   "cost": "Not stated on the page",
+   "who": "Residents, for personal medical use.",
+   "quote": "We can supply residents with syringe containers for personal medical use. When you return a filled container to us for safe disposal, we will provide a replacement container.",
+   "phone": "03 9209 6777",
+   "updated": null,
+   "note": "The page does not name the place where containers are collected or returned. It asks residents to contact the council.",
+   "declines": false
+  },
+  {
+   "council": "Stonnington",
+   "slug": "stonnington",
+   "url": "https://www.stonnington.vic.gov.au/Community/Community-health-and-wellbeing/Dispose-of-syringes-safely",
+   "page_title": "Dispose of syringes safely City of Stonnington",
+   "status": "found",
+   "routes": [
+    "A council service centre",
+    "Public syringe disposal bins"
+   ],
+   "listed": null,
+   "container": "We accept a maximum of 3 domestic containers of 1.7 litres or smaller. We do not accept any containers bigger than 1.7 litres.",
+   "cost": "Free",
+   "who": "Residents, for personal use only.",
+   "quote": "We offer free syringe disposal units to residents to safely dispose of used needles and syringes. You can pick up or return a container for disposal at the Stonnington City Centre at 311 Glenferrie Road, Malvern.",
+   "phone": null,
+   "updated": null,
+   "note": null,
+   "declines": false
+  },
+  {
+   "council": "Whitehorse",
+   "slug": "whitehorse",
+   "url": "https://www.whitehorse.vic.gov.au/waste-environment/sharps-containers-collection-disposal",
+   "page_title": "Sharps Containers, Collection or Disposal | Whitehorse City Council",
+   "status": "found",
+   "routes": [
+    "A council service centre",
+    "Needle and syringe program outlets",
+    "Participating pharmacies"
+   ],
+   "listed": "two council service centres and three other collection centres",
+   "container": "Council staff are unable to accept used syringes and needles unless they are safely inside an approved sharps container.",
+   "cost": "Free",
+   "who": "Whitehorse residents only. Not for commercial operators.",
+   "quote": "Council offers local residents a free disposal service for used hypodermic needles and syringes. Syringes are not accepted in any of Council's kerbside waste services or hard waste collections.",
+   "phone": "9262 6333",
+   "updated": null,
+   "note": "The page suggests ringing the non-council centres first to check availability and any fee.",
+   "declines": false
+  },
+  {
+   "council": "Whittlesea",
+   "slug": "whittlesea",
+   "url": "https://www.whittlesea.vic.gov.au/Services/Rubbish-and-bins/Needle-and-syringe-disposal",
+   "page_title": "Needle and syringe disposal | City of Whittlesea",
+   "status": "found",
+   "routes": [
+    "The Civic Centre, where containers are collected"
+   ],
+   "listed": null,
+   "container": null,
+   "cost": "Free",
+   "who": "Residents who use syringes or needles for medical purposes, with proof of residency. Not for businesses.",
+   "quote": "If you use syringes or needles for medical purposes, you can use our free sharps disposal service. We supply free sharps containers to residents for the safe disposal of needles and syringes.",
+   "phone": null,
+   "updated": null,
+   "note": "The page says where to collect a container, one at a time. It does not say in words where a full one is returned, so ask when you collect.",
+   "declines": false
+  },
+  {
+   "council": "Wyndham",
+   "slug": "wyndham",
+   "url": "https://www.wyndham.vic.gov.au/services/waste-recycling/other-waste-and-recycling-services-initiatives/other-waste-recycling-services",
+   "page_title": "Other Waste & Recycling Services | Wyndham City",
+   "status": "found",
+   "routes": [
+    "A sharps disposal bin outside a council building"
+   ],
+   "listed": null,
+   "container": "All containers must be sealed.",
+   "cost": "Free",
+   "who": "The page names people with diabetes, for personal use.",
+   "quote": "Diabetics are able to collect free sharps containers for personal use from the Wyndham City Council- Civic Centre - Customer Service. Once used, these sharps containers may be dropped off at the sharps disposal bin located at the front of the property at 45 Princes Hwy Werribee. All containers must be sealed.",
+   "phone": "1300 023 411",
+   "updated": null,
+   "note": "The wording covers only people with diabetes. Registered businesses can buy containers from the council.",
+   "declines": false
+  },
+  {
+   "council": "Yarra",
+   "slug": "yarra",
+   "url": "https://www.yarracity.vic.gov.au/residents/bins-waste-recycling-and-cleansing/cleaning-and-maintenance/disposing-syringes",
+   "page_title": "Disposing of syringes | Yarra City Council",
+   "status": "found",
+   "routes": [
+    "Community health services",
+    "Public syringe disposal bins"
+   ],
+   "listed": "four collection points",
+   "container": null,
+   "cost": "Not stated on the page",
+   "who": null,
+   "quote": "Yarra City Council does not collect or provide sharps containers. In Yarra, four collection points accept full syringe disposal containers.",
+   "phone": "9205 5555",
+   "updated": null,
+   "note": "The council does not take sharps. The page says the Department of Health recommends an approved syringe disposal container, or a hard plastic container such as an empty detergent bottle.",
+   "declines": true
+  },
+  {
+   "council": "Yarra Ranges",
+   "slug": "yarra-ranges",
+   "url": "https://www.yarraranges.vic.gov.au/Our-services/Waste/A-Z-waste-guide/Hypodermic-needles",
+   "page_title": "Hypodermic needles Yarra Ranges Council",
+   "status": "found",
+   "routes": [
+    "A council Community Link"
+   ],
+   "listed": null,
+   "container": null,
+   "cost": "Not stated on the page",
+   "who": null,
+   "quote": "Dispose through one of Council's Community Links or specialist disposal",
+   "phone": null,
+   "updated": null,
+   "note": "A two-line entry in the council’s waste guide. Community Links are the council’s service counters. We confirmed sharps disposal at the Healesville one only.",
+   "declines": false
+  }
+ ]
+}

@@ -137,13 +137,29 @@ One line per run: date, kind, what happened.
 
 ## The directory
 
-`/directory` is built by `gen/directory.py` from the files in `gen/data/`. Five
-lists as of 2 December 2026: sharps disposal by council (Greater Sydney),
-support organisations, flying with needles, private wound care services, and
-clinical waste collectors. The rules are at the top of `gen/directory.py` and
-they are not negotiable: every fact from the listed organisation's own page,
-nothing rated, changing lists counted and linked but never copied, a gap
-published as a gap.
+`/directory` is built by `gen/directory.py` from the files in `gen/data/`. Ten
+lists as of 2 December 2026: sharps disposal by council for Greater Sydney,
+Greater Melbourne, and Brisbane with South East Queensland; support
+organisations; flying with needles; private wound care services; clinical
+waste collectors; where to donate unused supplies; schemes that help pay for
+consumables; and the official rules for premises that use sharps, state by
+state. The rules are at the top of `gen/directory.py` and they are not
+negotiable: every fact from the listed organisation's own page, nothing rated,
+changing lists counted and linked but never copied, a gap published as a gap.
+
+Things on these lists that go out of date on a known day, so check them first:
+
+- The schemes page quotes dollar amounts. The CAPS rate changes each 1 July.
+  The epidermolysis bullosa dressing contribution changes each 1 January, so
+  the figure on the page is wrong from 1 January 2027 until it is re-read.
+- Share the Dignity on the donation page is marked as between drives. Its
+  boxes reopen in March 2027.
+- Six of the twelve Queensland councils and two Melbourne councils are gaps.
+  A gap is re-read like any other entry and filled only from the council's
+  own page.
+- The rules page says the official pages disagree on the sharps container
+  standard. Do not resolve that from memory. It changes only when an official
+  page read in the run says which standard is current.
 
 An optimise run may spend its three-page allowance on the directory instead:
 

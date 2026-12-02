@@ -21,19 +21,39 @@
  },
  "/directory": {
   "date": "2026-12-02",
-  "hash": "f71443ef8c874604"
+  "hash": "6683eb5a4d5fee47"
  },
  "/directory/clinical-waste-collectors": {
   "date": "2026-12-02",
-  "hash": "3f948a71b65679b3"
+  "hash": "25b9cbcff376ae5e"
+ },
+ "/directory/consumables-schemes": {
+  "date": "2026-12-02",
+  "hash": "749d12f966c1a0a7"
+ },
+ "/directory/donate-medical-supplies": {
+  "date": "2026-12-02",
+  "hash": "1e344d4aa63df1d4"
  },
  "/directory/flying-with-needles": {
   "date": "2026-12-02",
   "hash": "05fb4aee29e3f5e8"
  },
+ "/directory/sharps-disposal-brisbane": {
+  "date": "2026-12-02",
+  "hash": "e28b955f9308e256"
+ },
+ "/directory/sharps-disposal-melbourne": {
+  "date": "2026-12-02",
+  "hash": "960d327bb98694df"
+ },
  "/directory/sharps-disposal-sydney": {
   "date": "2026-12-02",
-  "hash": "704c328387492a10"
+  "hash": "9daf42e0ea0a21ae"
+ },
+ "/directory/sharps-rules-by-state": {
+  "date": "2026-12-02",
+  "hash": "60a3bb105cdb5c48"
  },
  "/directory/support-organisations": {
   "date": "2026-12-02",
@@ -121,7 +141,7 @@
  },
  "/learn/sharps-disposal-australia": {
   "date": "2026-12-02",
-  "hash": "3a579dd01881e825"
+  "hash": "0b8fe2ad9cc01f0e"
  },
  "/learn/storing-supplies": {
   "date": "2026-12-02",

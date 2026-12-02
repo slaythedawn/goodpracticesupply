@@ -431,7 +431,7 @@ The honest summary is that there is no single national answer, and anyone who gi
 
 Specific addresses and opening hours change, and a guide that lists them goes stale quietly, which is worse than not listing them at all when the thing you are carrying is a container of used needles. Two methods stay reliable.
 
-Search your council name together with "sharps" or "needle disposal". Almost every Australian council publishes this in an A to Z waste guide, and that page is maintained by the people who actually run the service. For Greater Sydney we have done that search for every council and put the answers on one page: [sharps disposal in Sydney, council by council](https://goodpracticesupply.com.au/directory/sharps-disposal-sydney).
+Search your council name together with "sharps" or "needle disposal". Almost every Australian council publishes this in an A to Z waste guide, and that page is maintained by the people who actually run the service. We have done that search for every council in three regions and put the answers on one page each: [Sydney](https://goodpracticesupply.com.au/directory/sharps-disposal-sydney), [Melbourne](https://goodpracticesupply.com.au/directory/sharps-disposal-melbourne) and [Brisbane and South East Queensland](https://goodpracticesupply.com.au/directory/sharps-disposal-brisbane).
 
 Ask the pharmacy that dispenses for you. They will know whether they accept containers themselves and, if not, usually where the nearest point is. Diabetes Australia also publishes a national resource on safe sharps disposal that is kept current.
 
