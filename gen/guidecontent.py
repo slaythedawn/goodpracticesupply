@@ -976,7 +976,8 @@ GUIDES = [
    'different box. That is the work of a wound nurse practitioner. '
    '[Wound Care Solutions](ext:wound-care-solutions) in Wonthaggi, Victoria, is '
    'one such practice, with clinic appointments, home visits across Gippsland '
-   'and telehealth.',
+   'and telehealth. Others are listed by state in the directory of '
+   '[private wound care services](/directory/wound-care-services).',
    'Every sterile dressing is sterile only while its pouch is sealed, dry and in '
    'date. [Storing supplies correctly](/learn/storing-supplies) covers that, and '
    'it matters more for dressings than for almost anything else in the '

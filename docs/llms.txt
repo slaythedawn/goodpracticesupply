@@ -62,6 +62,8 @@ https://goodpracticesupply.com.au/llms-full.txt
 - [Sharps disposal in Sydney, council by council](https://goodpracticesupply.com.au/directory/sharps-disposal-sydney): Where household sharps go in each Greater Sydney council area, from each council’s own page.
 - [Patient and carer support organisations](https://goodpracticesupply.com.au/directory/support-organisations): Australian support organisations for people who manage treatment at home, grouped by condition.
 - [Flying with needles: what each airline says](https://goodpracticesupply.com.au/directory/flying-with-needles): What airlines and Australian screening rules say about needles and syringes in the cabin, in their own words.
+- [Private wound care services in Australia](https://goodpracticesupply.com.au/directory/wound-care-services): Private wound nurses, nurse practitioners and wound clinics that can be contacted directly, by state.
+- [Clinical waste and sharps collectors for clinics](https://goodpracticesupply.com.au/directory/clinical-waste-collectors): Companies that collect sharps and clinical waste from small clinics, by state.
 
 ## What the catalogue covers
 

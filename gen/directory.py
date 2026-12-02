@@ -462,6 +462,161 @@ def travel_page(data, slug):
                                                [('Home', '/'), ('Directory', '/directory'), (title, path)])
 
 
+# ------------------------------------------------ services and companies, by place
+
+def detail(label, value):
+    return ('            <div style="margin-top:8px;font-size:15px;line-height:1.5;color:#3A3A38">'
+            '<span style="color:#59595A">%s:</span> %s</div>\n' % (label, E(value)))
+
+
+def grouped_page(*, path, title, desc, answer, note, meta, crumb, groups, rows, entry,
+                 intro, closing):
+    used = [g for g in groups if any(r['group'] == g for r in rows)]
+    trail = [('Home', '/'), ('Directory', '/directory'), (crumb, None)]
+    m = ['<main>\n']
+    a = m.append
+    a(page_head(trail, meta, title, answer, note))
+    a('    <section style="border-bottom:1px solid #E3E3E1">\n      <div style="%s">\n' % WRAP)
+    a('        <h2 style="%s">%s</h2>\n' % (H2, E(intro[0])))
+    for para in intro[1:]:
+        a('        <p style="%s">%s</p>\n' % (P, EL(para)))
+    a('        <div style="display:flex;flex-wrap:wrap;gap:8px;margin-top:8px">\n')
+    for g in used:
+        a('          <a href="#%s" style="font-size:14.5px;padding:8px 13px;border:1px solid #C4C4C2;'
+          'border-radius:1000px;color:#0E0E0E">%s</a>\n' % (anchor(g), E(g)))
+    a('        </div>\n      </div>\n    </section>\n\n')
+    for i, g in enumerate(used):
+        mine = sorted([r for r in rows if r['group'] == g], key=lambda r: r['name'].lower())
+        bg = 'background:#F2F2F1;' if i % 2 == 0 else ''
+        a('    <section id="%s" style="border-bottom:1px solid #E3E3E1;%sscroll-margin-top:130px">\n'
+          '      <div style="%s">\n' % (anchor(g), bg, WRAP))
+        a('        <h2 style="%s">%s</h2>\n' % (H2, E(g)))
+        a('        <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(min(400px,100%),1fr));'
+          'gap:14px;margin-top:clamp(18px,2vw,28px);align-items:start">\n')
+        for r in mine:
+            a('          <article style="%s">\n' % CARD)
+            a(entry(r))
+            a('          </article>\n')
+        a('        </div>\n      </div>\n    </section>\n\n')
+    a('    <section style="border-bottom:1px solid #E3E3E1">\n      <div style="%s">\n' % WRAP)
+    a('        <h2 style="%s">%s</h2>\n' % (H2, E(closing[0])))
+    for para in closing[1:-1]:
+        a('        <p style="%s">%s</p>\n' % (P, EL(para)))
+    a('        <p style="margin:0;%s">%s</p>\n' % (SMALL, E(closing[-1])))
+    a('      </div>\n    </section>\n\n')
+    a('  </main>')
+    return path, title, desc, ''.join(m), head(path, title, desc,
+                                               [('Home', '/'), ('Directory', '/directory'), (title, path)])
+
+
+def wound_entry(r):
+    o = ['            <h3 style="%s;margin-bottom:6px">%s</h3>\n' % (H3, out_link(r['url'], r['name'])),
+         '            <div style="font-size:15.5px;color:#0E0E0E">%s · %s</div>\n' % (E(r['where']), E(r['kind']))]
+    if r.get('seen'):
+        o.append(detail('How patients are seen', r['seen']))
+    if r.get('areas'):
+        o.append(detail('Area, as its site puts it', r['areas']))
+    if r.get('funding'):
+        o.append(detail('Funding its site names', r['funding']))
+    if r.get('referral'):
+        o.append(detail('Referral', r['referral']))
+    return ''.join(o)
+
+
+def wound_page(data, slug):
+    rows = data['services']
+    missing = data['missing']
+    return grouped_page(
+        path='/directory/' + slug,
+        title='Private wound care services in Australia',
+        desc=('%d private wound nurses, nurse practitioners and wound clinics that a patient, '
+              'carer or care provider can contact directly, by state.' % len(rows)),
+        answer=('There are %d services here: wound nurse practitioners and consultants in '
+                'private practice, mobile wound nurses, and private wound clinics. Several '
+                'see patients anywhere in Australia by telehealth. This is a start, not a '
+                'complete list, and we found none we could confirm in %s or %s.'
+                % (len(rows), ', '.join(missing[:-1]), missing[-1])),
+        note=('General information, not advice or a recommendation. We have no affiliation '
+              'with any service listed and none has paid to be here. Check with the service '
+              'that it is taking new patients.'),
+        meta='Directory · %d services · checked %s' % (len(rows), data['checked']),
+        crumb='Wound care services', groups=data['groups'], rows=rows, entry=wound_entry,
+        intro=('Who these are',
+               'A wound that is slow to heal needs somebody to look at it, and outside a '
+               'hospital that somebody is often hard to find. These are services whose own '
+               'websites say they assess and manage wounds for the public, for aged care '
+               'homes or for NDIS participants, and can be contacted directly.',
+               'Each entry states what the service’s own site says: who the clinicians '
+               'are, how patients are seen, the area it covers and the funding it names. '
+               'Where a site does not say, the entry leaves it out. Public hospital clinics '
+               'are not listed, and neither are general home care providers that mention '
+               'wound care among many services.'),
+        closing=('Missing, or out of date?',
+                 'Sole practitioners often work under their own name with no website, so '
+                 'many are not here. If you run a wound care service that should be listed, '
+                 'or your entry is wrong, [tell us](/contact) and we will add or correct it.',
+                 'What the different dressings are is in '
+                 '[wound dressing types](/learn/wound-dressing-types). Which one a wound '
+                 'needs is the decision these services exist to make.',
+                 'Compiled by Good Practice Supply, an Australian supplier of medical '
+                 'consumables. Checked %s.' % data['checked']))
+
+
+def waste_entry(r):
+    o = ['            <h3 style="%s;margin-bottom:6px">%s</h3>\n' % (H3, out_link(r['url'], r['name'])),
+         '            <div style="font-size:15.5px;color:#0E0E0E">%s</div>\n' % E(r['kind'])]
+    if r.get('states'):
+        o.append(detail('States its page names', r['states']))
+    if r.get('waste'):
+        o.append(detail('Waste its page names', r['waste']))
+    if r.get('model'):
+        o.append(detail('How it collects', r['model']))
+    if r.get('containers'):
+        o.append(detail('Containers', 'Its page says it supplies them'))
+    return ''.join(o)
+
+
+def waste_page(data, slug):
+    rows = data['companies']
+    national = sum(1 for r in rows if r['group'] == 'National operators')
+    return grouped_page(
+        path='/directory/' + slug,
+        title='Clinical waste and sharps collectors for clinics',
+        desc=('%d companies that collect sharps and clinical waste from small clinics in '
+              'Australia, from national operators to local ones, by state.' % len(rows)),
+        answer=('There are %d companies here, %d of them national. A general practice, '
+                'dental, allied health, cosmetic or tattoo premises that produces sharps or '
+                'clinical waste has to have it collected by a licensed operator, and these '
+                'are companies whose own websites say they do that for small businesses. '
+                'The list is strongest for Victoria, New South Wales and south east '
+                'Queensland and thin elsewhere.' % (len(rows), national)),
+        note=('General information, not advice or a recommendation. We have no affiliation '
+              'with any company listed and none has paid to be here. Licensing is a matter '
+              'for your state environment regulator, so ask any collector for its licence.'),
+        meta='Directory · %d companies · checked %s' % (len(rows), data['checked']),
+        crumb='Clinical waste collectors', groups=data['groups'], rows=rows, entry=waste_entry,
+        intro=('Who these are',
+               'Household sharps go back through a council or pharmacy scheme. A business '
+               'cannot use those. A clinic arranges its own collection, and most small '
+               'practices do not know who to ring beyond the two or three national names.',
+               'Each entry is taken from the company’s own page about clinical or sharps '
+               'waste: what kind of operator it is, the states it names, the kinds of waste '
+               'it says it takes and how it collects. Some are clinical waste specialists. '
+               'Others are washroom hygiene companies whose service is a sharps unit that '
+               'is swapped on a schedule, which suits a room that produces a little. '
+               'Brokers who arrange a collection through somebody else are not listed.'),
+        closing=('Missing, or out of date?',
+                 'Local and regional operators are the hardest to find, and we expect many '
+                 'are missing. If you run a collection service that should be here, or your '
+                 'entry is wrong, [tell us](/contact) and we will add or correct it.',
+                 'For households, the council by council answer for Greater Sydney is in '
+                 '[sharps disposal in Sydney](/directory/sharps-disposal-sydney), and the '
+                 'rest of the country is covered state by state in '
+                 '[the sharps disposal guide](/learn/sharps-disposal-australia).',
+                 'Compiled by Good Practice Supply, an Australian supplier of medical '
+                 'consumables. Checked %s.' % data['checked']))
+
+
 # ----------------------------------------------------------------------- the hub
 
 # Every directory that is live: path, name, one line, and the count shown on its card.
@@ -469,6 +624,8 @@ def listing():
     sharps = load('sharps-sydney.json')
     support = load('support-organisations.json')
     travel = load('flying-with-needles.json')
+    wound = load('wound-care-services.json')
+    waste = load('clinical-waste-collectors.json')
     return [
         ('/directory/sharps-disposal-sydney', 'Sharps disposal in Sydney, council by council',
          'Where household sharps go in each Greater Sydney council area, from each '
@@ -482,6 +639,13 @@ def listing():
          'What airlines and Australian screening rules say about needles and syringes in '
          'the cabin, in their own words.',
          '%d airlines' % len(travel['airlines']), travel['checked']),
+        ('/directory/wound-care-services', 'Private wound care services in Australia',
+         'Private wound nurses, nurse practitioners and wound clinics that can be contacted '
+         'directly, by state.',
+         '%d services' % len(wound['services']), wound['checked']),
+        ('/directory/clinical-waste-collectors', 'Clinical waste and sharps collectors for clinics',
+         'Companies that collect sharps and clinical waste from small clinics, by state.',
+         '%d companies' % len(waste['companies']), waste['checked']),
     ]
 
 
@@ -558,7 +722,9 @@ def main():
     built = [hub_page(),
              sharps_page(load('sharps-sydney.json'), 'sharps-disposal-sydney'),
              support_page(load('support-organisations.json'), 'support-organisations'),
-             travel_page(load('flying-with-needles.json'), 'flying-with-needles')]
+             travel_page(load('flying-with-needles.json'), 'flying-with-needles'),
+             wound_page(load('wound-care-services.json'), 'wound-care-services'),
+             waste_page(load('clinical-waste-collectors.json'), 'clinical-waste-collectors')]
     for path, title, desc, body, extra in built:
         assert 70 <= len(desc) <= 170, (path, len(desc))
         doc = page(title, body, script, extra, path)

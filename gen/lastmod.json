@@ -21,7 +21,11 @@
  },
  "/directory": {
   "date": "2026-12-02",
-  "hash": "ad6614eafe1b555f"
+  "hash": "f71443ef8c874604"
+ },
+ "/directory/clinical-waste-collectors": {
+  "date": "2026-12-02",
+  "hash": "3f948a71b65679b3"
  },
  "/directory/flying-with-needles": {
   "date": "2026-12-02",
@@ -34,6 +38,10 @@
  "/directory/support-organisations": {
   "date": "2026-12-02",
   "hash": "4fec9f61bc199ec4"
+ },
+ "/directory/wound-care-services": {
+  "date": "2026-12-02",
+  "hash": "421280ecf678ba27"
  },
  "/for/clinic-fit-out": {
   "date": "2026-12-02",
@@ -125,7 +133,7 @@
  },
  "/learn/wound-dressing-types": {
   "date": "2026-12-02",
-  "hash": "4e0beec76bf01ae5"
+  "hash": "8d72d080908e78e7"
  },
  "/shop": {
   "date": "2026-12-02",

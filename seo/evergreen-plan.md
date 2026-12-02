@@ -134,3 +134,27 @@ One line per run: date, kind, what happened.
 
 - 2026-12-01 publish: wound-dressing-types, alcohol-swabs-and-wipes, medical-tape-types, bandage-types. Written in a working session, not by the schedule.
 - 2026-12-01 optimise: home page title now says what the business is, /for/trt-injections title, description and one FAQ answer the "TRT supplies" and "TRT kit" searches it is shown for, /for/wound-care-at-home links to the two new guides. Also a working session.
+
+## The directory
+
+`/directory` is built by `gen/directory.py` from the files in `gen/data/`. Five
+lists as of 2 December 2026: sharps disposal by council (Greater Sydney),
+support organisations, flying with needles, private wound care services, and
+clinical waste collectors. The rules are at the top of `gen/directory.py` and
+they are not negotiable: every fact from the listed organisation's own page,
+nothing rated, changing lists counted and linked but never copied, a gap
+published as a gap.
+
+An optimise run may spend its three-page allowance on the directory instead:
+
+- Re-check up to ten entries on one list against their source pages, oldest
+  first, using the Apify web fetch connector (the owner has approved it for
+  this; at most twelve requests a run). Change a value only to what the page
+  now says, and move that list's `checked` date only when every entry on it
+  has been re-read.
+- Airline quotes on the flying page are verbatim. Replace one only with text
+  copied from the page, never a paraphrase.
+- Apply any correction or removal a listed organisation has asked for by
+  email. The daily reply check flags these.
+- Do not add a new region or a new list in a scheduled run. Those need a
+  person to look at the data first.

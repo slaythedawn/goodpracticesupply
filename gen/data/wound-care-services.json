@@ -1,0 +1,261 @@
+{
+ "checked": "2 December 2026",
+ "checked_iso": "2026-12-02",
+ "groups": [
+  "Australia wide and telehealth",
+  "New South Wales",
+  "Queensland",
+  "Victoria",
+  "Western Australia"
+ ],
+ "missing": [
+  "South Australia",
+  "Tasmania",
+  "the ACT",
+  "the Northern Territory"
+ ],
+ "services": [
+  {
+   "name": "Wound Care Solutions",
+   "url": "https://woundcaresolutions.com.au/",
+   "group": "Victoria",
+   "where": "Wonthaggi",
+   "kind": "Nurse practitioner",
+   "seen": "In clinic, home visits, telehealth",
+   "areas": "In clinic: Wonthaggi. Home visits: Gippsland. Telehealth: Australia wide.",
+   "funding": "Medicare, NDIS (self-managed and plan-managed), Home Care Package, TAC, WorkSafe Victoria, Private",
+   "referral": null
+  },
+  {
+   "name": "Good Wound Care",
+   "url": "https://goodwoundcare.com/",
+   "group": "Victoria",
+   "where": "Geelong and Ballarat",
+   "kind": "Wound nurse consultant with a team",
+   "seen": "Home visits, visits to care facilities, telehealth",
+   "areas": "Geelong and Ballarat; travel outside the service boundary can be negotiated; telehealth",
+   "funding": null,
+   "referral": null
+  },
+  {
+   "name": "Bendigo Wound Management",
+   "url": "https://www.bendigowoundmanagement.com/",
+   "group": "Victoria",
+   "where": "Bendigo",
+   "kind": "Nurse practitioner",
+   "seen": "In clinic, visits to care facilities",
+   "areas": "Clinic in Bendigo; local and regional resident care facilities",
+   "funding": null,
+   "referral": null
+  },
+  {
+   "name": "Wound Wise",
+   "url": "https://www.woundwise.com.au/",
+   "group": "Victoria",
+   "where": "Plenty",
+   "kind": "Nurse practitioner",
+   "seen": "In clinic, home visits, visits to care facilities",
+   "areas": null,
+   "funding": null,
+   "referral": null
+  },
+  {
+   "name": "Wound Care Melbourne",
+   "url": "https://www.woundcaremelbourne.com.au/",
+   "group": "Victoria",
+   "where": "Malvern",
+   "kind": "Clinic with doctors and nurses",
+   "seen": "In clinic",
+   "areas": "South east Melbourne including Malvern, Prahran, Toorak, South Yarra, Caulfield North, Caulfield, St Kilda, St Kilda East, Glen Iris, Ashburton, Hawthorn, Chadstone and surrounding suburbs",
+   "funding": null,
+   "referral": null
+  },
+  {
+   "name": "Angel Wound Care and Nursing",
+   "url": "https://angelwoundnursing.com/",
+   "group": "Queensland",
+   "where": "Brisbane",
+   "kind": "Mobile registered nurse team",
+   "seen": "Home visits",
+   "areas": "Brisbane, Gold Coast, Ipswich and Sunshine Coast",
+   "funding": "NDIS, brokered Home Care Package, aged care clients, private",
+   "referral": "No referral needed"
+  },
+  {
+   "name": "Wound Innovations",
+   "url": "https://www.woundinnovations.com.au/",
+   "group": "Australia wide and telehealth",
+   "where": "Australia wide",
+   "kind": "Wound and stoma care specialist teams",
+   "seen": "Visits to care facilities, home visits, telehealth",
+   "areas": "National clinical service: residential aged care, in-home and community, and disability care consultations, face to face and by telehealth",
+   "funding": null,
+   "referral": null
+  },
+  {
+   "name": "Wound Specialist Services",
+   "url": "https://www.woundservice.com.au/",
+   "group": "Australia wide and telehealth",
+   "where": "Telehealth",
+   "kind": "Telehealth wound service",
+   "seen": "Telehealth",
+   "areas": "Virtual service; site says it aims to reach people regardless of where they live",
+   "funding": null,
+   "referral": null
+  },
+  {
+   "name": "Port Macquarie Wound Care Clinic",
+   "url": "https://woundcareclinic.com.au/",
+   "group": "New South Wales",
+   "where": "Port Macquarie",
+   "kind": "Nurse-led clinic",
+   "seen": "In clinic",
+   "areas": "Port Macquarie, Wauchope, Kempsey, Laurieton, Taree, Old Bar, South West Rocks, Gladstone and surrounding suburbs",
+   "funding": null,
+   "referral": null
+  },
+  {
+   "name": "Skin and Wound Care Consultancy",
+   "url": "https://www.woundconsultancy.com.au/",
+   "group": "New South Wales",
+   "where": "Hunter region",
+   "kind": "Wound consultancy with a team",
+   "seen": "Home visits, visits to care facilities, telehealth",
+   "areas": "The Hunter and Australia wide",
+   "funding": null,
+   "referral": "No referral needed"
+  },
+  {
+   "name": "WoundRescue",
+   "url": "https://woundrescue.com.au/",
+   "group": "Australia wide and telehealth",
+   "where": "Australia wide",
+   "kind": "Wound care company with several clinicians",
+   "seen": "Home visits, visits to care facilities",
+   "areas": "Across Australia, in homes, aged care communities and disability settings",
+   "funding": null,
+   "referral": null
+  },
+  {
+   "name": "ISHC Wound Management Clinic",
+   "url": "https://ishc.org.au/find-a-service/wound-management/",
+   "group": "New South Wales",
+   "where": "Miranda",
+   "kind": "Doctor-led clinic",
+   "seen": "In clinic",
+   "areas": null,
+   "funding": null,
+   "referral": null
+  },
+  {
+   "name": "Sydney Adventist Hospital Wound Clinic",
+   "url": "https://sah.org.au/wound-clinic",
+   "group": "New South Wales",
+   "where": "Sydney",
+   "kind": "Private hospital outpatient clinic",
+   "seen": "In clinic",
+   "areas": "In-patients, former patients and people in the wider community",
+   "funding": null,
+   "referral": "Referral needed"
+  },
+  {
+   "name": "Wound Therapies",
+   "url": "https://www.woundtherapies.com.au/",
+   "group": "Queensland",
+   "where": "Sunshine Coast",
+   "kind": "Nurse practitioner",
+   "seen": "In clinic, visits to care facilities",
+   "areas": "Nurse Practitioner services from Gympie to the Gold Coast",
+   "funding": "Medicare (rebates on nurse practitioner consultations)",
+   "referral": null
+  },
+  {
+   "name": "Holistic Nursing Solutions (HNS Wound Clinic)",
+   "url": "https://holisticnursingsolutions.com.au/wound-services/",
+   "group": "Queensland",
+   "where": "Burleigh Heads",
+   "kind": "Nurse-led service",
+   "seen": "In clinic, home visits, telehealth",
+   "areas": "NSW: Northern Rivers, Richmond / Tweed, Tamworth Region, Sydney, Newcastle / Central Coast Region, Southern Sydney. QLD: Gold Coast, Logan / Scenic Rim, Brisbane and Moreton, Sunshine Coast, Darling Downs, Maranoa. All of Australia via telehealth.",
+   "funding": "WorkCover",
+   "referral": null
+  },
+  {
+   "name": "Sunflower Nursing",
+   "url": "https://www.sunflowernursing.au/",
+   "group": "Victoria",
+   "where": "Mildura",
+   "kind": "Mobile registered nurse",
+   "seen": "Home visits, telehealth",
+   "areas": "Communities across rural Victoria, with home visits from Mildura; telehealth Australia-wide",
+   "funding": null,
+   "referral": null
+  },
+  {
+   "name": "Total Wound Solutions",
+   "url": "https://www.totalwoundsolutions.com.au/",
+   "group": "Queensland",
+   "where": "Birtinya",
+   "kind": "Clinic with several clinicians",
+   "seen": "In clinic",
+   "areas": null,
+   "funding": "Medicare rebates for allied health services under Chronic Disease Management plans arranged through a GP",
+   "referral": null
+  },
+  {
+   "name": "Far North Coast Wound Services",
+   "url": "https://www.fncwoundservices.com.au/",
+   "group": "New South Wales",
+   "where": "Alstonville",
+   "kind": "Nurse-led mobile service",
+   "seen": "Home visits, visits to care facilities",
+   "areas": "Tweed Heads to Grafton; Northern Rivers including Byron Bay, Ballina, Lismore, Lennox Head, Bangalow, Evans Head, Ocean Shores and surrounding towns",
+   "funding": "NDIS participants, aged care home package recipients, private health insurers, workers compensation insurers",
+   "referral": "No referral needed"
+  },
+  {
+   "name": "Lymphoedema Lipoedema Education Services",
+   "url": "https://www.lymphoedemaservices.com.au/",
+   "group": "New South Wales",
+   "where": "Albury-Wodonga",
+   "kind": "Lymphoedema clinic that also manages oedema-related wounds",
+   "seen": "In clinic, home visits",
+   "areas": "Clinic in Albury-Wodonga, or the service can come to the client",
+   "funding": null,
+   "referral": null
+  },
+  {
+   "name": "Down South Lymphoedema",
+   "url": "https://downsouthlymphoedema.com.au/",
+   "group": "Western Australia",
+   "where": "Margaret River and Cowaramup",
+   "kind": "Lymphoedema practitioner who works alongside wound care nurses",
+   "seen": "In clinic, home visits, telehealth",
+   "areas": "Margaret River and Cowaramup; home visits for Augusta and surrounding areas",
+   "funding": "Private health funds (HICAPS), Medicare (with a Health Care Plan from a GP), DVA Gold card, NDIS, Home Care Agency referrals",
+   "referral": "No referral needed"
+  },
+  {
+   "name": "Knox Private Hospital: Wound Assessment & Treatment Clinic",
+   "url": "https://knoxprivatehospital.com.au/services/ancillary-services",
+   "group": "Victoria",
+   "where": "Wantirna",
+   "kind": "Private hospital clinic",
+   "seen": "In clinic",
+   "areas": null,
+   "funding": "Most private health insurance funds, Transport Accident Commission (TAC), Department of Veterans' Affairs (DVA), Worksafe Victoria, self-funded",
+   "referral": "No referral needed"
+  },
+  {
+   "name": "Mater Private Hospital Gold Coast: Continence, Stomal Therapy and Wound Care Clinic",
+   "url": "https://www.mater.org.au/health-services/our-services/continence-stomal-therapy-and-wound-care-clinic",
+   "group": "Queensland",
+   "where": "Southport",
+   "kind": "Private hospital clinic",
+   "seen": "In clinic",
+   "areas": null,
+   "funding": null,
+   "referral": "No referral needed"
+  }
+ ]
+}

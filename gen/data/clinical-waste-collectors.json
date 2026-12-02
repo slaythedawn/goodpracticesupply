@@ -1,0 +1,377 @@
+{
+ "checked": "2 December 2026",
+ "checked_iso": "2026-12-02",
+ "groups": [
+  "National operators",
+  "More than one state",
+  "New South Wales",
+  "Queensland",
+  "South Australia",
+  "Tasmania",
+  "Victoria",
+  "Western Australia",
+  "Area not stated on the page"
+ ],
+ "companies": [
+  {
+   "name": "REMONDIS Australia",
+   "url": "https://www.remondis.com.au/our-services/medical-clinical-services/",
+   "group": "National operators",
+   "kind": "National waste company with clinical waste division",
+   "states": null,
+   "waste": "Clinical waste, sharps, cytotoxic, pharmaceutical, anatomical, biohazardous",
+   "model": "Scheduled collection, on call collection",
+   "containers": true
+  },
+  {
+   "name": "Simplex Waste Solutions",
+   "url": "https://www.simplexwastesolutions.com.au/our-services/specialised-waste/medical-waste/",
+   "group": "National operators",
+   "kind": "Waste management company (network model)",
+   "states": null,
+   "waste": "Sharps, clinical waste, cytotoxic, anatomical, pharmaceutical",
+   "model": null,
+   "containers": true
+  },
+  {
+   "name": "Cleanaway",
+   "url": "https://www.cleanaway.com.au/sorted-healthcare",
+   "group": "National operators",
+   "kind": "National waste company with clinical waste division",
+   "states": null,
+   "waste": "Sharps, clinical and infectious waste, pharmaceutical, general waste, recycling, confidential documents",
+   "model": "Scheduled collection",
+   "containers": true
+  },
+  {
+   "name": "Fresh & Clean (Alsco)",
+   "url": "https://freshandclean.net.au/disposal-services/sharps-disposal/",
+   "group": "National operators",
+   "kind": "Washroom hygiene company with sharps service",
+   "states": null,
+   "waste": "Sharps",
+   "model": "Scheduled collection",
+   "containers": true
+  },
+  {
+   "name": "IKON Services Australia",
+   "url": "https://www.ikonservices.com.au/hygiene-services/",
+   "group": "National operators",
+   "kind": "Facility services company with hygiene division",
+   "states": null,
+   "waste": "Clinical / medical waste, sanitary",
+   "model": null,
+   "containers": false
+  },
+  {
+   "name": "Initial Hygiene",
+   "url": "https://www.initial.com/au/hygiene-services/waste-disposal/sharps-disposal",
+   "group": "National operators",
+   "kind": "Washroom hygiene company with sharps and clinical waste service",
+   "states": null,
+   "waste": "Sharps, clinical waste, cytotoxic, pharmaceutical",
+   "model": "Scheduled collection",
+   "containers": true
+  },
+  {
+   "name": "JJ’s Health & Hygiene",
+   "url": "https://jjshealthandhygiene.com.au/services/clinical-waste-solutions/",
+   "group": "National operators",
+   "kind": "National waste company with clinical waste division",
+   "states": null,
+   "waste": "Clinical and regulated waste, anatomical, pharmaceutical, cytotoxic, clinical sharps, pharmaceutical sharps",
+   "model": "Scheduled collection",
+   "containers": true
+  },
+  {
+   "name": "Med-X Healthcare Solutions",
+   "url": "https://www.med-xsolutions.com.au/clinical-waste-disposal/",
+   "group": "National operators",
+   "kind": "Clinical waste specialist",
+   "states": null,
+   "waste": "Clinical waste, sharps, cytotoxic, pharmaceutical, anatomical",
+   "model": "Scheduled collection",
+   "containers": true
+  },
+  {
+   "name": "Star Hygiene",
+   "url": "https://starhygiene.com.au/pages/sharps-disposal-services-safe-compliant-needle-disposal-australia",
+   "group": "National operators",
+   "kind": "Washroom hygiene company with sharps and clinical waste service",
+   "states": null,
+   "waste": "Sharps",
+   "model": "Scheduled collection, on call collection, bin exchange",
+   "containers": true
+  },
+  {
+   "name": "Veolia Australia and New Zealand",
+   "url": "https://www.anz.veolia.com/en-au/services/recycling-waste-services/hazardous-waste/medical-waste/sharps-waste",
+   "group": "National operators",
+   "kind": "National waste company with clinical waste division",
+   "states": null,
+   "waste": "Sharps, clinical waste, cytotoxic, pharmaceutical",
+   "model": "Scheduled collection",
+   "containers": true
+  },
+  {
+   "name": "Advantage Hygiene Services",
+   "url": "https://advantagehygiene.com.au/",
+   "group": "More than one state",
+   "kind": "Washroom hygiene company with sharps and clinical waste service",
+   "states": "New South Wales, Queensland",
+   "waste": "Medical waste, sharps",
+   "model": null,
+   "containers": true
+  },
+  {
+   "name": "M&I Cleaning & Waste Management Services",
+   "url": "https://www.mandicleaning.com.au/wasteservices",
+   "group": "New South Wales",
+   "kind": "Cleaning company with licensed clinical waste collection",
+   "states": "New South Wales",
+   "waste": "Clinical waste, sharps",
+   "model": "Scheduled collection, on call collection",
+   "containers": true
+  },
+  {
+   "name": "Samson HealthCare Services",
+   "url": "https://samsonhs.com.au/medical-waste-management.php",
+   "group": "More than one state",
+   "kind": "Clinical waste specialist",
+   "states": "New South Wales, ACT",
+   "waste": "Clinical waste, sharps, pharmaceuticals, cytotoxic",
+   "model": "Scheduled collection, bin exchange",
+   "containers": true
+  },
+  {
+   "name": "Solo Resource Recovery",
+   "url": "https://www.solo.com.au/business-waste-solutions/medical-waste-services/",
+   "group": "Area not stated on the page",
+   "kind": "Regional waste company with clinical waste service",
+   "states": null,
+   "waste": "Medical waste, sharps",
+   "model": null,
+   "containers": true
+  },
+  {
+   "name": "Wastefree",
+   "url": "https://waste-free.com.au/our-services/medical-waste/",
+   "group": "New South Wales",
+   "kind": "General waste company with clinical waste service",
+   "states": "New South Wales",
+   "waste": "Clinical waste, medical waste, sharps (where coordinated)",
+   "model": "Scheduled collection",
+   "containers": true
+  },
+  {
+   "name": "Excel Hygiene Services",
+   "url": "https://www.excelhygieneservices.com.au/services/sharps-disposal/",
+   "group": "Queensland",
+   "kind": "Washroom hygiene company with sharps service",
+   "states": "Queensland",
+   "waste": "Sharps",
+   "model": "Scheduled collection",
+   "containers": true
+  },
+  {
+   "name": "REMONDIS VetraHealth",
+   "url": "https://www.remondis.com.au/locations/qld/remondis-vetrahealth/",
+   "group": "More than one state",
+   "kind": "Clinical waste specialist",
+   "states": "Queensland, New South Wales",
+   "waste": "Clinical waste, sanitary, anatomical",
+   "model": null,
+   "containers": false
+  },
+  {
+   "name": "RST Waste Services",
+   "url": "https://rstqld.com.au/services/medical-waste/",
+   "group": "Queensland",
+   "kind": "Regional waste company with clinical waste service",
+   "states": "Queensland",
+   "waste": "Clinical waste, sharps, pharmaceutical, cytotoxic, anatomical, x-ray waste",
+   "model": "Scheduled collection",
+   "containers": true
+  },
+  {
+   "name": "Adelaide Washroom Services",
+   "url": "https://www.adelaidewashroomservices.com.au/sharps-disposal/",
+   "group": "South Australia",
+   "kind": "Washroom hygiene company with sharps service",
+   "states": "South Australia",
+   "waste": "Sharps",
+   "model": "Scheduled collection",
+   "containers": true
+  },
+  {
+   "name": "Mountain Fresh Hygiene Services",
+   "url": "https://mountainfreshhygieneservice.com.au/",
+   "group": "South Australia",
+   "kind": "Washroom hygiene company with sharps service",
+   "states": "South Australia",
+   "waste": "Sharps, sanitary, nappies",
+   "model": "Scheduled collection",
+   "containers": true
+  },
+  {
+   "name": "Southern Hygiene Services",
+   "url": "https://southernhygiene.com.au/services/",
+   "group": "Tasmania",
+   "kind": "Washroom hygiene company with sharps service",
+   "states": "Tasmania",
+   "waste": "Sharps, sanitary, nappies",
+   "model": "Scheduled collection",
+   "containers": true
+  },
+  {
+   "name": "Aces Medical Waste",
+   "url": "https://www.acesmedicalwaste.com.au/",
+   "group": "More than one state",
+   "kind": "Clinical waste specialist",
+   "states": "Victoria, New South Wales",
+   "waste": "Clinical waste, medical waste, dental waste, sanitary, pharmaceutical, veterinary waste",
+   "model": "Scheduled collection",
+   "containers": true
+  },
+  {
+   "name": "BioSafe Waste Management",
+   "url": "https://biosafewaste.com.au/",
+   "group": "Victoria",
+   "kind": "Clinical waste specialist",
+   "states": "Victoria",
+   "waste": "Clinical waste, sharps, dental waste, sanitary, confidential paper",
+   "model": "Scheduled collection, bin exchange",
+   "containers": true
+  },
+  {
+   "name": "Budget Waste Services",
+   "url": "https://budgetwasteservices.com.au/health-care/",
+   "group": "Victoria",
+   "kind": "General waste company with clinical waste service",
+   "states": "Victoria",
+   "waste": "Clinical waste, sharps, cytotoxic, pharmaceutical, anatomical",
+   "model": null,
+   "containers": true
+  },
+  {
+   "name": "Corio Waste Management",
+   "url": "https://www.coriowm.com.au/solutions/clinical-and-medical-waste-management-services/",
+   "group": "Victoria",
+   "kind": "Regional waste company with clinical waste service",
+   "states": "Victoria",
+   "waste": "Clinical waste, sharps, pharmaceutical, cytotoxic, x-ray and imaging waste, mercury-containing items",
+   "model": "Scheduled collection",
+   "containers": true
+  },
+  {
+   "name": "Easy Waste",
+   "url": "https://easywaste.com.au/service/clinical-medical-waste-bins/",
+   "group": "Victoria",
+   "kind": "Regional waste company with clinical waste service",
+   "states": "Victoria",
+   "waste": "Clinical waste, medical waste",
+   "model": "Scheduled collection",
+   "containers": true
+  },
+  {
+   "name": "Inspired Waste Solutions",
+   "url": "https://inspiredwastesolutions.com.au/medical-waste-disposal-brisbane/",
+   "group": "More than one state",
+   "kind": "General waste company with clinical waste service",
+   "states": "Queensland, Victoria, New South Wales, Tasmania",
+   "waste": "Clinical waste, sharps, cytotoxic, pharmaceutical, laboratory waste",
+   "model": null,
+   "containers": true
+  },
+  {
+   "name": "Premier Waste",
+   "url": "https://premierwaste.com.au/our-services/medical-waste/",
+   "group": "More than one state",
+   "kind": "General waste company with clinical waste service",
+   "states": "Victoria, Queensland",
+   "waste": "Clinical waste, sanitary, sharps (on request), cytotoxic (on request)",
+   "model": "Scheduled collection, bin exchange",
+   "containers": true
+  },
+  {
+   "name": "Cleanpro Hygiene",
+   "url": "https://www.swsgroup.com.au/cleanpro/washroom-services/medical-waste",
+   "group": "Western Australia",
+   "kind": "Washroom hygiene company with sharps and clinical waste service",
+   "states": "Western Australia",
+   "waste": "Clinical waste, medical waste, sharps, cytotoxic",
+   "model": "Scheduled collection, on call collection",
+   "containers": true
+  },
+  {
+   "name": "Envirocare Systems",
+   "url": "https://www.envirocaresystems.com.au/service/sharpsdisposal/",
+   "group": "Western Australia",
+   "kind": "Washroom hygiene company with sharps service",
+   "states": "Western Australia",
+   "waste": "Sharps",
+   "model": "Scheduled collection, on call collection",
+   "containers": true
+  },
+  {
+   "name": "Hygiene Concepts",
+   "url": "https://hygieneconcepts.com.au/clinical-waste/",
+   "group": "Western Australia",
+   "kind": "Washroom hygiene company with sharps and clinical waste service",
+   "states": "Western Australia",
+   "waste": "Clinical waste, pharmaceuticals, sharps",
+   "model": null,
+   "containers": true
+  },
+  {
+   "name": "Pure Environmental",
+   "url": "https://purenv.com.au/industrial-services/hazardous-waste-disposal/",
+   "group": "More than one state",
+   "kind": "Hazardous waste contractor",
+   "states": "Western Australia, Queensland",
+   "waste": "Sharps, biohazardous materials, infectious waste, regulated medical waste, chemical and industrial hazardous waste",
+   "model": null,
+   "containers": false
+  },
+  {
+   "name": "Total Hygiene Services",
+   "url": "https://totalhygiene.com.au/",
+   "group": "Western Australia",
+   "kind": "Washroom hygiene company with sharps service",
+   "states": "Western Australia",
+   "waste": "Sharps and medical disposal units, sanitary, nappies",
+   "model": null,
+   "containers": true
+  },
+  {
+   "name": "Ace Waste",
+   "url": "https://www.acewaste.com.au/solutions/clinical-waste-disposal/",
+   "group": "More than one state",
+   "kind": "Clinical waste specialist",
+   "states": "Queensland, Victoria",
+   "waste": "Clinical waste, sharps, pharmaceutical, cytotoxic, sanitary, human tissue",
+   "model": "Scheduled collection, bin exchange",
+   "containers": true
+  },
+  {
+   "name": "Ozifresh Hygiene Services",
+   "url": "https://www.ozifresh.com.au/sanitary-products-and-hygiene-services/sharps-disposal",
+   "group": "More than one state",
+   "kind": "Washroom hygiene company with sharps service",
+   "states": "Queensland, Victoria",
+   "waste": "Sharps, sanitary, nappies",
+   "model": "Scheduled collection, bin exchange",
+   "containers": true
+  },
+  {
+   "name": "Wanless Waste Management",
+   "url": "https://wanless.com.au/waste/sharps-disposal/",
+   "group": "More than one state",
+   "kind": "General waste company with clinical waste service",
+   "states": "Queensland, New South Wales, Victoria",
+   "waste": "Sharps, clinical waste, medical waste, pathology waste, pharmaceutical, cytotoxic",
+   "model": null,
+   "containers": true
+  }
+ ]
+}
