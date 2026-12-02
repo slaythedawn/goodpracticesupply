@@ -141,7 +141,8 @@ def build():
     for path, name, line in DIRECTORY.pages():
         rows.append({'t': name, 's': line, 'u': path, 'g': 'Directory',
                      'k': (name + ' ' + line + ' sharps bin needle disposal council '
-                           'pharmacy where near me').lower()})
+                           'pharmacy where near me support group association charity '
+                           'stoma diabetes carers').lower()})
     return rows
 
 

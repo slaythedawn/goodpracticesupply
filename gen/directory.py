@@ -240,16 +240,105 @@ def sharps_page(data, slug):
                                                [('Home', '/'), ('Directory', '/directory'), (title, path)])
 
 
+# ------------------------------------------------- organisations, grouped by topic
+
+def org_entry(r):
+    o = []
+    a = o.append
+    a('          <div style="padding:16px 0;border-bottom:1px solid #E3E3E1">\n')
+    a('            <div style="font-size:17px;font-weight:600;line-height:1.35">%s'
+      ' <span style="%s;font-weight:400">%s</span></div>\n'
+      % (out_link(r['url'], r['name']), SMALL, E(r['scope'])))
+    a('            <div style="margin-top:6px;font-size:15.5px;line-height:1.55;color:#3A3A38;'
+      'max-width:74ch">%s</div>\n' % E(r['offers']))
+    a('          </div>\n')
+    return ''.join(o)
+
+
+def anchor(name):
+    return ''.join(ch if ch.isalnum() else '-' for ch in name.lower()).strip('-').replace('--', '-')
+
+
+def support_page(data, slug):
+    orgs = data['organisations']
+    groups = [g for g in data['groups'] if any(r['group'] == g for r in orgs)]
+    path = '/directory/' + slug
+    title = 'Patient and carer support organisations'
+    desc = ('%d Australian support organisations for people who inject, infuse, tube '
+            'feed, dress wounds or manage a stoma at home, grouped by condition.' % len(orgs))
+    answer = ('There are %d organisations here, in %d groups, from national bodies to '
+              'volunteer run local associations. Each one supports people who manage part '
+              'of their own treatment at home, or the people who care for them. Every '
+              'name links to the organisation’s own site.' % (len(orgs), len(groups)))
+    trail = [('Home', '/'), ('Directory', '/directory'), ('Support organisations', None)]
+    m = ['<main>\n']
+    a = m.append
+    a(page_head(trail, 'Directory · %d organisations · checked %s' % (len(orgs), data['checked']),
+                title, answer,
+                'General information, not advice. We have no affiliation with any '
+                'organisation listed and none has paid to be here. The one line about '
+                'each is our summary of what its own site says it offers.'))
+
+    a('    <section style="border-bottom:1px solid #E3E3E1">\n      <div style="%s">\n' % WRAP)
+    a('        <h2 style="%s">Find a group</h2>\n' % H2)
+    a('        <p style="%s">%s</p>\n' % (P, EL(
+        'Managing treatment at home is easier with people who have done it before you. '
+        'These organisations exist for that. Some run a phone line or local meetings, '
+        'some lend or supply equipment under a government scheme, and most publish plain '
+        'information written by people living with the condition. National bodies are '
+        'listed first in each group, then state and local ones in alphabetical order.')))
+    a('        <div style="display:flex;flex-wrap:wrap;gap:8px;margin-top:8px">\n')
+    for g in groups:
+        a('          <a href="#%s" style="font-size:14.5px;padding:8px 13px;border:1px solid #C4C4C2;'
+          'border-radius:1000px;color:#0E0E0E">%s</a>\n' % (anchor(g), E(g)))
+    a('        </div>\n      </div>\n    </section>\n\n')
+
+    for i, g in enumerate(groups):
+        mine = sorted([r for r in orgs if r['group'] == g],
+                      key=lambda r: (not r['national'], r['scope'].lower(), r['name'].lower()))
+        bg = 'background:#F2F2F1;' if i % 2 else ''
+        a('    <section id="%s" style="border-bottom:1px solid #E3E3E1;%sscroll-margin-top:130px">\n'
+          '      <div style="%s">\n' % (anchor(g), bg, WRAP))
+        a('        <h2 style="%s">%s</h2>\n' % (H2, E(g)))
+        a('        <div style="border-top:1px solid #E3E3E1;margin-top:clamp(16px,2vw,24px)">\n')
+        for r in mine:
+            a(org_entry(r))
+        a('        </div>\n      </div>\n    </section>\n\n')
+
+    a('    <section style="border-bottom:1px solid #E3E3E1">\n      <div style="%s">\n' % WRAP)
+    a('        <h2 style="%s">Missing, or out of date?</h2>\n' % H2)
+    for para in (
+        'This list is not complete. Small groups without a website of their own are not '
+        'here, and some conditions have no Australian group that we could find. If you run '
+        'or belong to one that should be listed, or an entry here is wrong, '
+        '[tell us](/contact) and we will add or correct it.',
+        'For the equipment itself, the [guides](/learn) explain needles, syringes, '
+        'dressings, tape and sharps disposal in plain terms. Your own treating team comes '
+        'first on anything about your treatment.'):
+        a('        <p style="%s">%s</p>\n' % (P, EL(para)))
+    a('        <p style="margin:0;%s">Compiled by Good Practice Supply, an Australian '
+      'supplier of medical consumables. Checked %s.</p>\n' % (SMALL, E(data['checked'])))
+    a('      </div>\n    </section>\n\n')
+    a('  </main>')
+    return path, title, desc, ''.join(m), head(path, title, desc,
+                                               [('Home', '/'), ('Directory', '/directory'), (title, path)])
+
+
 # ----------------------------------------------------------------------- the hub
 
 # Every directory that is live: path, name, one line, and the count shown on its card.
 def listing():
     sharps = load('sharps-sydney.json')
+    support = load('support-organisations.json')
     return [
         ('/directory/sharps-disposal-sydney', 'Sharps disposal in Sydney, council by council',
          'Where household sharps go in each Greater Sydney council area, from each '
          'council’s own page.',
          '%d councils' % len(sharps['councils']), sharps['checked']),
+        ('/directory/support-organisations', 'Patient and carer support organisations',
+         'Australian support organisations for people who manage treatment at home, '
+         'grouped by condition.',
+         '%d organisations' % len(support['organisations']), support['checked']),
     ]
 
 
@@ -323,7 +412,9 @@ def main():
     if not os.path.isdir(out):
         os.makedirs(out)
     script = SCRIPT % (SCRIPT_OPEN, REVEAL, HEADER_VALS, LEARNCOLS, MENUCOLS)
-    built = [hub_page(), sharps_page(load('sharps-sydney.json'), 'sharps-disposal-sydney')]
+    built = [hub_page(),
+             sharps_page(load('sharps-sydney.json'), 'sharps-disposal-sydney'),
+             support_page(load('support-organisations.json'), 'support-organisations')]
     for path, title, desc, body, extra in built:
         assert 70 <= len(desc) <= 170, (path, len(desc))
         doc = page(title, body, script, extra, path)

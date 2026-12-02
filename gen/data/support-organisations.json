@@ -1,0 +1,781 @@
+{
+ "checked": "2 December 2026",
+ "checked_iso": "2026-12-02",
+ "groups": [
+  "Stoma",
+  "Diabetes",
+  "Kidney disease and dialysis",
+  "Immune conditions and infusions at home",
+  "Haemophilia and bleeding disorders",
+  "Cystic fibrosis",
+  "Multiple sclerosis",
+  "Tube feeding and nutrition at home",
+  "Wounds, skin and lymphoedema",
+  "Bowel and continence",
+  "Arthritis",
+  "Adrenal, pituitary and growth conditions",
+  "Migraine and headache",
+  "Allergy and anaphylaxis",
+  "Spinal cord injury",
+  "Palliative care at home",
+  "Carers"
+ ],
+ "organisations": [
+  {
+   "name": "Australian Council of Stoma Associations (ACSA)",
+   "url": "https://australianstoma.com.au/",
+   "scope": "national",
+   "national": true,
+   "group": "Stoma",
+   "who": "People living with a colostomy, ileostomy or urostomy, and the 19 member associations that serve them.",
+   "offers": "National body for the regional stoma associations; publishes the Ostomy Australia journal and helps people find the association for their area."
+  },
+  {
+   "name": "Gold Coast Ostomy Association Inc",
+   "url": "http://goldcoastostomy.com.au/",
+   "scope": "QLD (Gold Coast)",
+   "national": false,
+   "group": "Stoma",
+   "who": "People with a stoma living in the association's area who need a local association to join.",
+   "offers": "Member association that handles stoma product orders for members under the national appliance scheme and gives personal support and local community contact."
+  },
+  {
+   "name": "Wide Bay Ostomates Association Inc",
+   "url": "https://www.wboa.org.au/",
+   "scope": "QLD (Wide Bay, Bundaberg)",
+   "national": false,
+   "group": "Stoma",
+   "who": "People with a stoma in the Wide Bay region of Queensland (Bundaberg, Hervey Bay, Gladstone).",
+   "offers": "Volunteer-run not-for-profit, operating since 1991, that supplies members' stoma products and offers stomal therapy nurse contact, open days and a newsletter."
+  },
+  {
+   "name": "Queensland Ostomy Association Inc",
+   "url": "http://qldostomy.org.au/",
+   "scope": "QLD (Brisbane south, Moorooka)",
+   "national": false,
+   "group": "Stoma",
+   "who": "People with a stoma living in the association's area who need a local association to join.",
+   "offers": "Member association that handles stoma product orders for members under the national appliance scheme and gives personal support and local community contact."
+  },
+  {
+   "name": "Queensland Stoma Association Ltd",
+   "url": "http://qldstoma.asn.au/",
+   "scope": "QLD (Brisbane north, Chermside)",
+   "national": false,
+   "group": "Stoma",
+   "who": "People with a stoma living in the association's area who need a local association to join.",
+   "offers": "Member association that handles stoma product orders for members under the national appliance scheme and gives personal support and local community contact."
+  },
+  {
+   "name": "ACT and District Stoma Association Inc",
+   "url": "http://www.actstoma.net.au/",
+   "scope": "ACT and district",
+   "national": false,
+   "group": "Stoma",
+   "who": "People with a stoma living in the association's area who need a local association to join.",
+   "offers": "Member association that handles stoma product orders for members under the national appliance scheme and gives personal support and local community contact."
+  },
+  {
+   "name": "Ostomy NSW Limited",
+   "url": "http://ostomynsw.org.au/",
+   "scope": "NSW (Caringbah, Sydney south)",
+   "national": false,
+   "group": "Stoma",
+   "who": "People with a stoma living in the association's area who need a local association to join.",
+   "offers": "Member association that handles stoma product orders for members under the national appliance scheme and gives personal support and local community contact."
+  },
+  {
+   "name": "NSW Stoma Limited",
+   "url": "http://nswstoma.org.au/",
+   "scope": "NSW (Stanmore, Sydney)",
+   "national": false,
+   "group": "Stoma",
+   "who": "People with a stoma living in the association's area who need a local association to join.",
+   "offers": "Member association that handles stoma product orders for members under the national appliance scheme and gives personal support and local community contact."
+  },
+  {
+   "name": "Ostomy Association of South Australia Inc",
+   "url": "http://colostomysa.org.au/",
+   "scope": "SA (Kidman Park)",
+   "national": false,
+   "group": "Stoma",
+   "who": "People with a stoma living in the association's area who need a local association to join.",
+   "offers": "Member association that handles stoma product orders for members under the national appliance scheme and gives personal support and local community contact."
+  },
+  {
+   "name": "Ileostomy Association of South Australia Inc",
+   "url": "https://ileosa.org.au/",
+   "scope": "SA (Mile End)",
+   "national": false,
+   "group": "Stoma",
+   "who": "People with a stoma living in the association's area who need a local association to join.",
+   "offers": "Member association that handles stoma product orders for members under the national appliance scheme and gives personal support and local community contact."
+  },
+  {
+   "name": "Ostomy Association of Melbourne Inc",
+   "url": "http://oam.org.au/",
+   "scope": "VIC (Melbourne, Burwood)",
+   "national": false,
+   "group": "Stoma",
+   "who": "People with a stoma living in the association's area who need a local association to join.",
+   "offers": "Member association that handles stoma product orders for members under the national appliance scheme and gives personal support and local community contact."
+  },
+  {
+   "name": "Colostomy Association of Victoria",
+   "url": "http://colovic.org.au/",
+   "scope": "VIC (Melbourne CBD)",
+   "national": false,
+   "group": "Stoma",
+   "who": "People with a stoma living in the association's area who need a local association to join.",
+   "offers": "Member association that handles stoma product orders for members under the national appliance scheme and gives personal support and local community contact."
+  },
+  {
+   "name": "Geelong Ostomy Association Inc",
+   "url": "http://geelongostomy.com.au/",
+   "scope": "VIC (Geelong)",
+   "national": false,
+   "group": "Stoma",
+   "who": "People with a stoma living in the association's area who need a local association to join.",
+   "offers": "Member association that handles stoma product orders for members under the national appliance scheme and gives personal support and local community contact."
+  },
+  {
+   "name": "WA Ostomy Association Inc",
+   "url": "http://www.waostomy.org.au/",
+   "scope": "WA",
+   "national": false,
+   "group": "Stoma",
+   "who": "People with a stoma living in the association's area who need a local association to join.",
+   "offers": "Member association that handles stoma product orders for members under the national appliance scheme and gives personal support and local community contact."
+  },
+  {
+   "name": "Ostomy Tasmania Inc",
+   "url": "https://www.ostomytas.com.au/",
+   "scope": "TAS",
+   "national": false,
+   "group": "Stoma",
+   "who": "People with a stoma living in the association's area who need a local association to join.",
+   "offers": "Member association that handles stoma product orders for members under the national appliance scheme and gives personal support and local community contact."
+  },
+  {
+   "name": "Cancer Council NT (ostomy service)",
+   "url": "https://www.cancer.org.au/ostomy-service-nt",
+   "scope": "NT",
+   "national": false,
+   "group": "Stoma",
+   "who": "People with a stoma living in the Northern Territory.",
+   "offers": "Cancer charity that acts as the Territory's stoma association, supplying scheme products and support to NT ostomates."
+  },
+  {
+   "name": "Haemophilia Foundation Australia (HFA)",
+   "url": "https://www.haemophilia.org.au/",
+   "scope": "national",
+   "national": true,
+   "group": "Haemophilia and bleeding disorders",
+   "who": "People with haemophilia, von Willebrand disease and other inherited bleeding disorders, and their families.",
+   "offers": "National body that works with the state and territory foundations on education, representation and support, and publishes the National Haemophilia magazine."
+  },
+  {
+   "name": "Haemophilia Foundation ACT",
+   "url": "http://www.hfact.org.au/",
+   "scope": "ACT",
+   "national": false,
+   "group": "Haemophilia and bleeding disorders",
+   "who": "People with a bleeding disorder and their families in ACT.",
+   "offers": "State or territory foundation that works with the national body to give local education, peer contact and support to the bleeding disorders community."
+  },
+  {
+   "name": "Haemophilia Foundation NSW",
+   "url": "http://www.hfnsw.org.au/",
+   "scope": "NSW",
+   "national": false,
+   "group": "Haemophilia and bleeding disorders",
+   "who": "People with a bleeding disorder and their families in NSW.",
+   "offers": "State or territory foundation that works with the national body to give local education, peer contact and support to the bleeding disorders community."
+  },
+  {
+   "name": "Haemophilia Foundation Queensland",
+   "url": "http://www.hfq.org.au/",
+   "scope": "QLD",
+   "national": false,
+   "group": "Haemophilia and bleeding disorders",
+   "who": "People with a bleeding disorder and their families in QLD.",
+   "offers": "State or territory foundation that works with the national body to give local education, peer contact and support to the bleeding disorders community."
+  },
+  {
+   "name": "Haemophilia Foundation Tasmania",
+   "url": "http://www.hft.org.au/",
+   "scope": "TAS",
+   "national": false,
+   "group": "Haemophilia and bleeding disorders",
+   "who": "People with a bleeding disorder and their families in TAS.",
+   "offers": "Represents the Tasmanian bleeding disorders community, with membership, a private members' group, information by topic and a small memorial fund."
+  },
+  {
+   "name": "Haemophilia Foundation Victoria",
+   "url": "http://www.hfv.org.au/",
+   "scope": "VIC",
+   "national": false,
+   "group": "Haemophilia and bleeding disorders",
+   "who": "People with a bleeding disorder and their families in VIC.",
+   "offers": "State or territory foundation that works with the national body to give local education, peer contact and support to the bleeding disorders community."
+  },
+  {
+   "name": "Haemophilia Foundation WA",
+   "url": "http://www.hfwa.org/",
+   "scope": "WA",
+   "national": false,
+   "group": "Haemophilia and bleeding disorders",
+   "who": "People with a bleeding disorder and their families in WA.",
+   "offers": "State or territory foundation that works with the national body to give local education, peer contact and support to the bleeding disorders community."
+  },
+  {
+   "name": "Cystic Fibrosis Australia",
+   "url": "https://www.cysticfibrosis.org.au/",
+   "scope": "national",
+   "national": true,
+   "group": "Cystic fibrosis",
+   "who": "People living with cystic fibrosis, their carers and families.",
+   "offers": "National consumer body; its state and territory member organisations provide counselling, information sessions, home care help and other local support."
+  },
+  {
+   "name": "Cystic Fibrosis Queensland",
+   "url": "https://www.cfqld.org.au/",
+   "scope": "QLD and NT (also hosts Cystic Fibrosis ACT)",
+   "national": false,
+   "group": "Cystic fibrosis",
+   "who": "People with cystic fibrosis and their families in QLD and NT (also hosts Cystic Fibrosis ACT).",
+   "offers": "Member office of the national CF federation offering local services such as counselling, information workshops, case management and home care support; services vary by state."
+  },
+  {
+   "name": "Cystic Fibrosis South Australia",
+   "url": "https://www.cfsa.org.au/",
+   "scope": "SA",
+   "national": false,
+   "group": "Cystic fibrosis",
+   "who": "People with cystic fibrosis and their families in SA.",
+   "offers": "Member office of the national CF federation offering local services such as counselling, information workshops, case management and home care support; services vary by state."
+  },
+  {
+   "name": "Cystic Fibrosis Tasmania",
+   "url": "https://cftas.org.au/",
+   "scope": "TAS",
+   "national": false,
+   "group": "Cystic fibrosis",
+   "who": "People with cystic fibrosis and their families in TAS.",
+   "offers": "Member office of the national CF federation offering local services such as counselling, information workshops, case management and home care support; services vary by state."
+  },
+  {
+   "name": "Cystic Fibrosis Western Australia",
+   "url": "https://www.cfwa.org.au/",
+   "scope": "WA",
+   "national": false,
+   "group": "Cystic fibrosis",
+   "who": "People with cystic fibrosis and their families in WA.",
+   "offers": "Member office of the national CF federation offering local services such as counselling, information workshops, case management and home care support; services vary by state."
+  },
+  {
+   "name": "Carers Australia",
+   "url": "https://www.carersaustralia.com.au/",
+   "scope": "national",
+   "national": true,
+   "group": "Carers",
+   "who": "Unpaid family and friend carers of people with disability, chronic illness, terminal illness or frailty.",
+   "offers": "National carer body that works with the state and territory carer organisations and provides information for carers."
+  },
+  {
+   "name": "Carers Queensland",
+   "url": "http://carersqld.asn.au/",
+   "scope": "QLD",
+   "national": false,
+   "group": "Carers",
+   "who": "Unpaid carers of family members or friends in QLD, including people helping with treatment at home.",
+   "offers": "The state or territory carer organisation, a member of the national carer network that delivers carer support services locally."
+  },
+  {
+   "name": "Carers NSW",
+   "url": "http://www.carersnsw.org.au/",
+   "scope": "NSW",
+   "national": false,
+   "group": "Carers",
+   "who": "Unpaid carers of family members or friends in NSW, including people helping with treatment at home.",
+   "offers": "The state or territory carer organisation, a member of the national carer network that delivers carer support services locally."
+  },
+  {
+   "name": "Carers ACT",
+   "url": "https://www.carersact.org.au/",
+   "scope": "ACT",
+   "national": false,
+   "group": "Carers",
+   "who": "Unpaid carers of family members or friends in ACT, including people helping with treatment at home.",
+   "offers": "The state or territory carer organisation, a member of the national carer network that delivers carer support services locally."
+  },
+  {
+   "name": "Carers Victoria",
+   "url": "https://www.carersvictoria.org.au/",
+   "scope": "VIC",
+   "national": false,
+   "group": "Carers",
+   "who": "Unpaid carers of family members or friends in VIC, including people helping with treatment at home.",
+   "offers": "The state or territory carer organisation, a member of the national carer network that delivers carer support services locally."
+  },
+  {
+   "name": "Carers SA",
+   "url": "https://www.carerssa.com.au/",
+   "scope": "SA",
+   "national": false,
+   "group": "Carers",
+   "who": "Unpaid carers of family members or friends in SA, including people helping with treatment at home.",
+   "offers": "The state or territory carer organisation, a member of the national carer network that delivers carer support services locally."
+  },
+  {
+   "name": "Carers Tasmania",
+   "url": "https://www.carerstas.org/",
+   "scope": "TAS",
+   "national": false,
+   "group": "Carers",
+   "who": "Unpaid carers of family members or friends in TAS, including people helping with treatment at home.",
+   "offers": "The state or territory carer organisation, a member of the national carer network that delivers carer support services locally."
+  },
+  {
+   "name": "Carers WA",
+   "url": "https://www.carerswa.asn.au/",
+   "scope": "WA",
+   "national": false,
+   "group": "Carers",
+   "who": "Unpaid carers of family members or friends in WA, including people helping with treatment at home.",
+   "offers": "The state or territory carer organisation, a member of the national carer network that delivers carer support services locally."
+  },
+  {
+   "name": "Carers NT",
+   "url": "https://www.carersnt.asn.au/",
+   "scope": "NT",
+   "national": false,
+   "group": "Carers",
+   "who": "Unpaid carers of family members or friends in NT, including people helping with treatment at home.",
+   "offers": "The state or territory carer organisation, a member of the national carer network that delivers carer support services locally."
+  },
+  {
+   "name": "Palliative Care Australia",
+   "url": "https://palliativecare.org.au/",
+   "scope": "national",
+   "national": true,
+   "group": "Palliative care at home",
+   "who": "People with a life-limiting illness, their carers and families, and the people who work in palliative care.",
+   "offers": "National peak body with patient and carer information pages, a service finder and a resource library; state and territory members give local support."
+  },
+  {
+   "name": "Palliative Care Queensland",
+   "url": "https://palliativecareqld.org.au/",
+   "scope": "QLD",
+   "national": false,
+   "group": "Palliative care at home",
+   "who": "People with a life-limiting illness in QLD, and the family and friends caring for them.",
+   "offers": "State or territory palliative care peak body and member of Palliative Care Australia; a local starting point for information and carer support."
+  },
+  {
+   "name": "Palliative Care SA",
+   "url": "https://palliativecaresa.org.au/",
+   "scope": "SA",
+   "national": false,
+   "group": "Palliative care at home",
+   "who": "People with a life-limiting illness in SA, and the family and friends caring for them.",
+   "offers": "State or territory palliative care peak body and member of Palliative Care Australia; a local starting point for information and carer support."
+  },
+  {
+   "name": "Palliative Care Tasmania",
+   "url": "https://www.pallcaretas.org.au/",
+   "scope": "TAS",
+   "national": false,
+   "group": "Palliative care at home",
+   "who": "People with a life-limiting illness in TAS, and the family and friends caring for them.",
+   "offers": "State or territory palliative care peak body and member of Palliative Care Australia; a local starting point for information and carer support."
+  },
+  {
+   "name": "Palliative Care Victoria",
+   "url": "https://www.pallcarevic.asn.au/",
+   "scope": "VIC",
+   "national": false,
+   "group": "Palliative care at home",
+   "who": "People with a life-limiting illness in VIC, and the family and friends caring for them.",
+   "offers": "State or territory palliative care peak body and member of Palliative Care Australia; a local starting point for information and carer support."
+  },
+  {
+   "name": "Palliative Care WA",
+   "url": "https://palliativecarewa.asn.au/",
+   "scope": "WA",
+   "national": false,
+   "group": "Palliative care at home",
+   "who": "People with a life-limiting illness in WA, and the family and friends caring for them.",
+   "offers": "State or territory palliative care peak body and member of Palliative Care Australia; a local starting point for information and carer support."
+  },
+  {
+   "name": "Palliative Care NSW",
+   "url": "https://palliativecarensw.org.au/",
+   "scope": "NSW",
+   "national": false,
+   "group": "Palliative care at home",
+   "who": "People with a life-limiting illness in NSW, and the family and friends caring for them.",
+   "offers": "State or territory palliative care peak body and member of Palliative Care Australia; a local starting point for information and carer support."
+  },
+  {
+   "name": "Palliative Care ACT",
+   "url": "https://www.pallcareact.org.au/",
+   "scope": "ACT",
+   "national": false,
+   "group": "Palliative care at home",
+   "who": "People with a life-limiting illness in ACT, and the family and friends caring for them.",
+   "offers": "State or territory palliative care peak body and member of Palliative Care Australia; a local starting point for information and carer support."
+  },
+  {
+   "name": "Palliative Care NT",
+   "url": "https://www.pallcarent.org.au/",
+   "scope": "NT",
+   "national": false,
+   "group": "Palliative care at home",
+   "who": "People with a life-limiting illness in NT, and the family and friends caring for them.",
+   "offers": "Territory peak body that raises awareness of palliative care and publishes information and resources; it does not deliver clinical services itself."
+  },
+  {
+   "name": "MS Australia",
+   "url": "https://www.msaustralia.org.au/",
+   "scope": "national",
+   "national": true,
+   "group": "Multiple sclerosis",
+   "who": "People affected by multiple sclerosis across Australia.",
+   "offers": "National peak body for advocacy, education and research coordination; points people to the state MS organisation that provides direct services."
+  },
+  {
+   "name": "MS Plus",
+   "url": "https://www.msplus.org.au/",
+   "scope": "ACT, NSW, VIC and TAS",
+   "national": false,
+   "group": "Multiple sclerosis",
+   "who": "People living with MS and related neurological conditions in ACT, NSW, VIC and TAS.",
+   "offers": "State MS member organisation providing information and referral advice, individual support, employment help and ways to connect with others."
+  },
+  {
+   "name": "MS Queensland",
+   "url": "https://www.msqld.org.au/",
+   "scope": "QLD",
+   "national": false,
+   "group": "Multiple sclerosis",
+   "who": "People living with MS and related neurological conditions in QLD.",
+   "offers": "State MS member organisation providing information and referral advice, individual support, employment help and ways to connect with others."
+  },
+  {
+   "name": "MSWA",
+   "url": "https://mswa.org.au/",
+   "scope": "WA",
+   "national": false,
+   "group": "Multiple sclerosis",
+   "who": "People living with MS and related neurological conditions in WA.",
+   "offers": "State MS member organisation providing information and referral advice, individual support, employment help and ways to connect with others."
+  },
+  {
+   "name": "MS Society SA & NT",
+   "url": "https://www.ms.asn.au/",
+   "scope": "SA and NT",
+   "national": false,
+   "group": "Multiple sclerosis",
+   "who": "People living with multiple sclerosis and other neurological conditions in South Australia and the Northern Territory.",
+   "offers": "Not-for-profit providing information, education, ways to connect, and care and support services tailored to the person."
+  },
+  {
+   "name": "Parenteral Nutrition Down Under (PNDU)",
+   "url": "https://pndu.org/",
+   "scope": "national (Australia and New Zealand)",
+   "national": true,
+   "group": "Tube feeding and nutrition at home",
+   "who": "People on home parenteral nutrition for intestinal failure, and their carers.",
+   "offers": "Self-funded member support group that publishes the Dripline newsletter, runs an awareness week and connects home PN users with each other."
+  },
+  {
+   "name": "ausEE Inc.",
+   "url": "https://www.ausee.org/",
+   "scope": "national",
+   "national": true,
+   "group": "Tube feeding and nutrition at home",
+   "who": "People affected by an eosinophil-associated disease, and anyone who needs tube feeding whatever the diagnosis.",
+   "offers": "Support networks, an infoline, free printed resources and a newsletter, plus the Feeding Tube Aware campaign that links the tube feeding community."
+  },
+  {
+   "name": "AusPIPS (Australian Primary Immunodeficiency Patient Support)",
+   "url": "https://www.auspips.org.au/",
+   "scope": "national",
+   "national": true,
+   "group": "Immune conditions and infusions at home",
+   "who": "People diagnosed with a primary immune deficiency, parents of children with one, and their carers.",
+   "offers": "Patient-led group providing advocacy, peer support and education, including for people on immunoglobulin replacement."
+  },
+  {
+   "name": "HAE Australasia",
+   "url": "https://haeaustralasia.org.au/",
+   "scope": "national (Australia and New Zealand)",
+   "national": true,
+   "group": "Immune conditions and infusions at home",
+   "who": "People with hereditary angioedema and their families in Australia and New Zealand.",
+   "offers": "Membership body sharing patient stories, patient meetings and news on research and therapies, with a map of local resources."
+  },
+  {
+   "name": "Immune Deficiencies Foundation Australia (IDFA)",
+   "url": "https://idfa.org.au/",
+   "scope": "national",
+   "national": true,
+   "group": "Immune conditions and infusions at home",
+   "who": "Australians living with a primary or secondary immunodeficiency, and their carers.",
+   "offers": "Member meet-ups, group chats, peer mentoring, webinars and printed resources, alongside advocacy."
+  },
+  {
+   "name": "Type 1 Foundation",
+   "url": "https://www.type1foundation.com.au/",
+   "scope": "national (based in Geelong, VIC)",
+   "national": true,
+   "group": "Diabetes",
+   "who": "Families and adults dealing with a new type 1 diabetes diagnosis, and the wider type 1 community.",
+   "offers": "Care packs for newly diagnosed children and adults, parent information packs, online support sessions, a members' club and community events."
+  },
+  {
+   "name": "Type 1 Diabetes Family Centre",
+   "url": "https://www.type1familycentre.org.au/",
+   "scope": "WA (Perth)",
+   "national": false,
+   "group": "Diabetes",
+   "who": "Children, adults and families living with type 1 diabetes in Western Australia.",
+   "offers": "Community events, online communities, a blog and education, alongside its own clinical appointments for people with type 1."
+  },
+  {
+   "name": "Dialysis and Transplant Association of Victoria (D.A.T.A.)",
+   "url": "http://datavic.org/",
+   "scope": "VIC",
+   "national": false,
+   "group": "Kidney disease and dialysis",
+   "who": "People with kidney failure in Victoria, and their families, carers and friends.",
+   "offers": "Volunteer-run member group with holiday homes equipped for home dialysis, welfare and financial help, education grants and social outings."
+  },
+  {
+   "name": "Canberra Region Kidney Support Group Inc",
+   "url": "http://www.crksg.org.au/",
+   "scope": "ACT and region",
+   "national": false,
+   "group": "Kidney disease and dialysis",
+   "who": "People with kidney failure in the Canberra region, and their carers.",
+   "offers": "Volunteer group that holds renal morning teas and meetings, publishes newsletters and lists local dialysis units."
+  },
+  {
+   "name": "Kidney Health Australia",
+   "url": "https://kidney.org.au/",
+   "scope": "national",
+   "national": true,
+   "group": "Kidney disease and dialysis",
+   "who": "People living with kidney disease at any stage, including people on dialysis at home, and their carers.",
+   "offers": "Free kidney helpline, a peer support program, and a list of local kidney clubs and support groups around the country."
+  },
+  {
+   "name": "Australian Pituitary Foundation",
+   "url": "https://pituitary.asn.au/",
+   "scope": "national",
+   "national": true,
+   "group": "Adrenal, pituitary and growth conditions",
+   "who": "People affected by pituitary disorders, including those on hormone replacement, and their families.",
+   "offers": "Patient-focused charity providing information and education, a support contact, volunteer roles and awareness work."
+  },
+  {
+   "name": "Australian Addison's Disease Association",
+   "url": "https://addisons.org.au/",
+   "scope": "national",
+   "national": true,
+   "group": "Adrenal, pituitary and growth conditions",
+   "who": "People with Addison's disease or adrenal insufficiency, and their families.",
+   "offers": "Member association giving information and support on living with adrenal insufficiency."
+  },
+  {
+   "name": "Lymphoedema Association Australia (LAA)",
+   "url": "https://www.lymphaustralia.org.au/",
+   "scope": "national",
+   "national": true,
+   "group": "Wounds, skin and lymphoedema",
+   "who": "People living with or at risk of lymphoedema, anywhere in Australia.",
+   "offers": "Member community with in-person support groups in several states, an online support group, a service finder, events and the Node News newsletter."
+  },
+  {
+   "name": "Migraine Australia",
+   "url": "https://www.migraine.org.au/",
+   "scope": "national",
+   "national": true,
+   "group": "Migraine and headache",
+   "who": "Australians living with migraine, and their families.",
+   "offers": "Patient advocacy body with support groups, plain guides to treatment options including the injectable CGRP medicines, webinars and news on access."
+  },
+  {
+   "name": "Inflammatory Neuropathy Support Group of Victoria (IN Group)",
+   "url": "https://www.ingroup.org.au/",
+   "scope": "VIC",
+   "national": false,
+   "group": "Immune conditions and infusions at home",
+   "who": "People diagnosed with Guillain-Barre syndrome, CIDP or another inflammatory neuropathy, and their families and friends.",
+   "offers": "Volunteer support group offering contact with others, information and fundraising for related research."
+  },
+  {
+   "name": "Wounds Australia",
+   "url": "https://woundsaustralia.org/",
+   "scope": "national",
+   "national": true,
+   "group": "Wounds, skin and lymphoedema",
+   "who": "People living with a chronic wound and their carers, as well as the clinicians who treat wounds.",
+   "offers": "Peak body for wound prevention and management with a consumer section of wound information and resources and a fortnightly newsletter."
+  },
+  {
+   "name": "DEBRA Australia",
+   "url": "https://www.debra.org.au/",
+   "scope": "national",
+   "national": true,
+   "group": "Wounds, skin and lymphoedema",
+   "who": "Children and adults living with epidermolysis bullosa, and their families.",
+   "offers": "Volunteer-led charity providing family support, grants, a family retreat, education forums and updates on the national EB dressing scheme."
+  },
+  {
+   "name": "CF Together",
+   "url": "https://www.cftogether.org.au/",
+   "scope": "NSW and VIC (runs a national support line)",
+   "national": false,
+   "group": "Cystic fibrosis",
+   "who": "People living with cystic fibrosis and their families, mainly in New South Wales and Victoria.",
+   "offers": "Support services and a national CF support line, information about CF, community surveys and fundraising events."
+  },
+  {
+   "name": "Breakthrough T1D Australia (formerly JDRF Australia)",
+   "url": "https://jdrf.org.au/",
+   "scope": "national",
+   "national": true,
+   "group": "Diabetes",
+   "who": "Children and adults living with type 1 diabetes, and their parents and carers.",
+   "offers": "Research charity that also runs a volunteer peer support program, parent and carer support and newsletters for the type 1 community."
+  },
+  {
+   "name": "Diabetes Australia",
+   "url": "https://www.diabetesaustralia.com.au/",
+   "scope": "national",
+   "national": true,
+   "group": "Diabetes",
+   "who": "People living with any type of diabetes, and their families.",
+   "offers": "National diabetes body with programs for children with type 1 and their families (DiaBuddies events and an online parent group) and links to state offices."
+  },
+  {
+   "name": "Diabetes Victoria",
+   "url": "https://www.diabetesvic.org.au/",
+   "scope": "VIC",
+   "national": false,
+   "group": "Diabetes",
+   "who": "Victorians living with diabetes, including adults with type 1 and parents and carers.",
+   "offers": "State diabetes body that supports a network of local peer support groups, including type 1 groups and groups for parents and carers."
+  },
+  {
+   "name": "Diabetes WA",
+   "url": "https://www.diabeteswa.com.au/",
+   "scope": "WA",
+   "national": false,
+   "group": "Diabetes",
+   "who": "People living with diabetes in Western Australia.",
+   "offers": "The state diabetes organisation for WA, offering information and education for people with diabetes."
+  },
+  {
+   "name": "Diabetes SA",
+   "url": "https://www.diabetessa.com.au/",
+   "scope": "SA",
+   "national": false,
+   "group": "Diabetes",
+   "who": "People living with diabetes in South Australia.",
+   "offers": "The state diabetes organisation for SA, offering information and member support for people with diabetes."
+  },
+  {
+   "name": "Arthritis Australia",
+   "url": "https://arthritisaustralia.org.au/",
+   "scope": "national",
+   "national": true,
+   "group": "Arthritis",
+   "who": "People living with any form of arthritis, including inflammatory types treated with injectable medicines.",
+   "offers": "National arthritis charity with a free infoline, condition information including a dedicated rheumatoid arthritis site, and links to state arthritis organisations."
+  },
+  {
+   "name": "CreakyJoints Australia",
+   "url": "https://creakyjoints.org.au/",
+   "scope": "national",
+   "national": true,
+   "group": "Arthritis",
+   "who": "Australians living with arthritis, and their families.",
+   "offers": "Free online patient community with news, patient-written features and a patient council."
+  },
+  {
+   "name": "Crohn's & Colitis Australia",
+   "url": "https://crohnsandcolitis.org.au/",
+   "scope": "national",
+   "national": true,
+   "group": "Bowel and continence",
+   "who": "People living with Crohn's disease or ulcerative colitis, and their families.",
+   "offers": "Free helpline, a bookable nurse phone line, monthly support groups around the country and youth and rural support pages."
+  },
+  {
+   "name": "Continence Health Australia (formerly Continence Foundation of Australia)",
+   "url": "https://www.continence.org.au/",
+   "scope": "national",
+   "national": true,
+   "group": "Bowel and continence",
+   "who": "Anyone affected by bladder or bowel control problems, and their carers.",
+   "offers": "Runs the free National Continence Helpline staffed by nurse continence specialists, plus information and service referral."
+  },
+  {
+   "name": "Allergy & Anaphylaxis Australia",
+   "url": "https://allergyfacts.org.au/",
+   "scope": "national",
+   "national": true,
+   "group": "Allergy and anaphylaxis",
+   "who": "People living with allergy or at risk of anaphylaxis, and their carers.",
+   "offers": "National patient support body with an allergy helpline and education resources for families and schools."
+  },
+  {
+   "name": "Spinal Cord Injuries Australia (SCIA)",
+   "url": "https://scia.org.au/",
+   "scope": "national (head office NSW)",
+   "national": true,
+   "group": "Spinal cord injury",
+   "who": "People with a spinal cord injury or similar neurological condition, and their families and carers.",
+   "offers": "Peer and family support delivered by staff with lived experience, a youth peer program, and practical non-clinical information on living independently."
+  },
+  {
+   "name": "Spinal Life Australia",
+   "url": "https://www.spinal.com.au/",
+   "scope": "national (based in QLD)",
+   "national": true,
+   "group": "Spinal cord injury",
+   "who": "People with a spinal cord injury or other physical disability, and their families.",
+   "offers": "Peer support by phone nationwide and in person in several cities, alongside advocacy and therapy services."
+  },
+  {
+   "name": "Migraine & Headache Australia",
+   "url": "https://headacheaustralia.org.au/",
+   "scope": "national",
+   "national": true,
+   "group": "Migraine and headache",
+   "who": "People living with migraine, cluster headache or other headache disorders.",
+   "offers": "Patient information on headache types and a free private online support group; it is a division of the Brain Foundation."
+  },
+  {
+   "name": "Turner Syndrome Association of Australia",
+   "url": "https://www.turnersyndrome.org.au/",
+   "scope": "national",
+   "national": true,
+   "group": "Adrenal, pituitary and growth conditions",
+   "who": "Girls and women living with Turner syndrome, and their families and supporters.",
+   "offers": "Volunteer association offering information, events, a private online community and low-cost membership."
+  },
+  {
+   "name": "PKD Australia",
+   "url": "https://pkdaustralia.org/",
+   "scope": "national",
+   "national": true,
+   "group": "Kidney disease and dialysis",
+   "who": "Australians and families affected by polycystic kidney disease.",
+   "offers": "Raises funds for PKD research and connects, supports and educates affected families."
+  }
+ ]
+}

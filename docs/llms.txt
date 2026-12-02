@@ -60,6 +60,7 @@ https://goodpracticesupply.com.au/llms-full.txt
 
 - [Directory](https://goodpracticesupply.com.au/directory): Plain reference lists: who does what, and where, from each organisation’s own page.
 - [Sharps disposal in Sydney, council by council](https://goodpracticesupply.com.au/directory/sharps-disposal-sydney): Where household sharps go in each Greater Sydney council area, from each council’s own page.
+- [Patient and carer support organisations](https://goodpracticesupply.com.au/directory/support-organisations): Australian support organisations for people who manage treatment at home, grouped by condition.
 
 ## What the catalogue covers
 
