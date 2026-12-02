@@ -147,6 +147,7 @@ not before three weeks.
 | 2026-12-02 | IN Group (Victoria) | listed in /directory/support-organisations | listing notice |
 | 2026-12-02 | CF Together | listed in /directory/support-organisations | listing notice |
 | 2026-12-02 | PKD Australia | listed in /directory/support-organisations | listing notice |
+| 2026-12-02 | Save Our Supplies | listed in /directory/donate-medical-supplies | listing notice, with a question about who can donate |
 
 ### Listing notices
 
