@@ -18,7 +18,7 @@ COLS = [
            ('Wound care at home','/for/wound-care-at-home'),('Clinic fit-out','/for/clinic-fit-out')]),
  ('Guides & tools', [('Peptide reconstitution calculator','/tools/reconstitution-calculator'),
            ('Needle gauge chart','/learn/needle-gauge-chart'),('Gauge Finder','/gauge-finder'),
-           ('Always Stocked','/always-stocked'),('All guides','/learn')]),
+           ('Always Stocked','/always-stocked'),('Directory','/directory'),('All guides','/learn')]),
  ('Company', [('About','/about'),('Clinic Portal','/clinic-portal'),('Contact','/contact')] +
            ([('Shipping','/shipping'),('Refunds & returns','/refunds')] if SEO.LEGAL_LIVE
             else [('Delivery & returns','/contact')])),

@@ -9,6 +9,7 @@ import io, os, json, hashlib, pathlib, datetime, sys
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from catalogue import CATEGORIES
 from guidecontent import GUIDES
+import directory as DIRECTORY
 import seo as SEO
 
 DOCS = str(pathlib.Path(__file__).resolve().parent.parent / 'docs')
@@ -35,6 +36,8 @@ STATIC = [
     ('/for/diabetes-at-home', '0.8', 'monthly'),
     ('/for/wound-care-at-home', '0.8', 'monthly'),
     ('/for/clinic-fit-out', '0.8', 'monthly'),
+] + [
+    (path, '0.7', 'monthly') for path, _, _ in DIRECTORY.pages()
 ]
 
 

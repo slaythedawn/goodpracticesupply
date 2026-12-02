@@ -11,6 +11,7 @@ import io, json, os, pathlib, sys
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from catalogue import CATEGORIES
 from guidecontent import GUIDES
+import directory as DIRECTORY
 
 DOCS = str(pathlib.Path(__file__).resolve().parent.parent / 'docs')
 
@@ -137,6 +138,10 @@ def build():
                      'k': ' '.join([gd['title'], gd['blurb'],
                                     gd['slug'].replace('-', ' '),
                                     GUIDE_SYNONYMS.get(gd['slug'], '')]).lower().strip()})
+    for path, name, line in DIRECTORY.pages():
+        rows.append({'t': name, 's': line, 'u': path, 'g': 'Directory',
+                     'k': (name + ' ' + line + ' sharps bin needle disposal council '
+                           'pharmacy where near me').lower()})
     return rows
 
 

@@ -18,6 +18,7 @@ from content import PAGES
 from guidecontent import GUIDES, A_NOTE
 from catalogue import CATEGORIES
 from inline import EXTERNAL
+import directory as DIRECTORY
 import re
 
 DOCS = str(pathlib.Path(__file__).resolve().parent.parent / 'docs')
@@ -110,6 +111,10 @@ def main():
             o.append('- [%s](%s%s): %s' % (m['title'], SEO.ORIGIN, path,
                                            answers.get(path) or m['desc']))
         o.append('')
+    o += ['## Directory', '']
+    for dpath, name, line in DIRECTORY.pages():
+        o.append('- [%s](%s%s): %s' % (name, SEO.ORIGIN, dpath, line))
+    o.append('')
     # The categories, named by what is in them. Listed only while the shop is
     # open to search, and with no prices: every price is still indicative.
     shop = [c for c in CATEGORIES if SEO.indexable('/shop/' + c['slug'])]

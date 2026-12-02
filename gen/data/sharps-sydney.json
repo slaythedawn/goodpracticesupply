@@ -1,0 +1,622 @@
+{
+ "region": "Greater Sydney",
+ "state": "NSW",
+ "checked": "2 December 2026",
+ "checked_iso": "2026-12-02",
+ "councils": [
+  {
+   "council": "Bayside",
+   "slug": "bayside",
+   "url": "https://www.bayside.nsw.gov.au/services/waste-and-recycling/waste-services/external-waste-and-recycling-services",
+   "page_title": "External Waste and Recycling Services | Bayside Council | NSW",
+   "status": "found",
+   "routes": [
+    "Participating pharmacies"
+   ],
+   "listed": null,
+   "container": "Place sharps in an approved sharps container, or Use a rigid plastic container with a secure screw-top lid, such as a soft drink bottle. Ensure containers are sealed and stored safely. Do not place loose sharps in household waste or recycling bins.",
+   "cost": "Free",
+   "who": "Household sharps only. Commercial quantities are not accepted.",
+   "quote": "Residents can access a free medical sharps disposal program through participating pharmacies across the local area. Participating pharmacies accept household medical sharps only. Commercial quantities are not accepted.",
+   "phone": null,
+   "updated": null,
+   "note": "The page names no pharmacies. It sends residents to a map in the council’s waste app to find one."
+  },
+  {
+   "council": "Blacktown",
+   "slug": "blacktown",
+   "url": "https://www.blacktown.nsw.gov.au/Services/Waste-services-and-collection/Problem-and-hazardous-waste/Safe-needle-disposal",
+   "page_title": "Safe needle disposal - Blacktown City",
+   "status": "found",
+   "routes": [
+    "Participating pharmacies",
+    "Community sharps bins",
+    "Hospitals and community health centres",
+    "Needle and syringe program outlets"
+   ],
+   "listed": "40 pharmacies and five community sharps bin sites",
+   "container": "Residents must deliver needles and syringes in a puncture proof container. To buy a safe sharps container visit: www.diabetesnsw.com.au",
+   "cost": "Not stated on the page",
+   "who": "Residents.",
+   "quote": "We work with local pharmacies to collect and safely dispose of these sharps. Residents must deliver needles and syringes in a puncture proof container.",
+   "phone": null,
+   "updated": null,
+   "note": null
+  },
+  {
+   "council": "Blue Mountains",
+   "slug": "blue-mountains",
+   "url": "https://www.bmcc.nsw.gov.au/a-zwaste",
+   "page_title": "A-Z of waste & recycling",
+   "status": "none",
+   "routes": [],
+   "listed": null,
+   "container": null,
+   "cost": null,
+   "who": null,
+   "quote": null,
+   "phone": null,
+   "updated": null,
+   "note": "The council has an A to Z waste guide, but we could not read a sharps entry in it."
+  },
+  {
+   "council": "Burwood",
+   "slug": "burwood",
+   "url": "https://www.burwood.nsw.gov.au/For-Residents/Bins-and-Waste",
+   "page_title": "Bins and Waste",
+   "status": "none",
+   "routes": [],
+   "listed": null,
+   "container": null,
+   "cost": null,
+   "who": null,
+   "quote": null,
+   "phone": null,
+   "updated": null,
+   "note": "We found no household sharps information on the council’s website."
+  },
+  {
+   "council": "Camden",
+   "slug": "camden",
+   "url": "https://www.camden.nsw.gov.au/waste/problem-waste",
+   "page_title": "Other Waste",
+   "status": "found",
+   "routes": [
+    "Participating pharmacies"
+   ],
+   "listed": "15 chemists",
+   "container": "To safely dispose of sharps, place in a sharps container or a puncture-resistant plastic container with a screw top, sharp-end down",
+   "cost": "Not stated on the page",
+   "who": null,
+   "quote": "To safely dispose of sharps, place in a sharps container or a puncture-resistant plastic container with a screw top, sharp-end down, and take to one of the local participating chemists:",
+   "phone": "13 22 63",
+   "updated": null,
+   "note": null
+  },
+  {
+   "council": "Campbelltown",
+   "slug": "campbelltown",
+   "url": "https://www.campbelltown.nsw.gov.au/Services-and-Facilities/Waste-and-Recycling/Medical-waste/Dispose-of-needles-and-sharps-safely",
+   "page_title": "Safe disposal of needles and sharps",
+   "status": "found",
+   "routes": [
+    "Participating pharmacies",
+    "Community sharps bins"
+   ],
+   "listed": "12 pharmacies",
+   "container": "Always use a sharps container or another puncture-resistant container (not glass). Keep it out of reach of children. Once the container is ¾ full, seal it securely. Take it to a community sharps disposal location",
+   "cost": "Not stated on the page",
+   "who": null,
+   "quote": "You can safely drop off sealed sharps containers at the following local pharmacies:",
+   "phone": "02 4645 4000",
+   "updated": null,
+   "note": null
+  },
+  {
+   "council": "Canada Bay",
+   "slug": "canada-bay",
+   "url": "https://www.canadabay.nsw.gov.au/residents/waste-and-recycling/what-goes-where/recycling-stations",
+   "page_title": "Recycling stations",
+   "status": "found",
+   "routes": [
+    "Participating pharmacies"
+   ],
+   "listed": "10 pharmacies",
+   "container": "Pharmacies and chemists can only accept sharps contained within a medical grade sharps container and may not be able to accept all containers due to capacity limitations.",
+   "cost": "Free",
+   "who": null,
+   "quote": "Council provides local disposal options for the safe collection of community sharps. Sharps can be taken to the following locations for free disposal:",
+   "phone": null,
+   "updated": null,
+   "note": "The page says a pharmacy may not be able to accept every container because of capacity."
+  },
+  {
+   "council": "Canterbury Bankstown",
+   "slug": "canterbury-bankstown",
+   "url": "https://www.cbcity.nsw.gov.au/residents/waste-and-recycling/community-sharps-disposal",
+   "page_title": "Community sharps disposal",
+   "status": "found",
+   "routes": [
+    "Participating pharmacies",
+    "Community sharps bins"
+   ],
+   "listed": "22 pharmacies and two public sites",
+   "container": "Sharps should be stored in a puncture-proof and shatter-proof container and handed to a pharmacy staff member or put into one of the designated public bins.",
+   "cost": "Free",
+   "who": null,
+   "quote": "We provide a free sharps collection program at selected pharmacies across the City. When your container is full, deliver it to an official collection location listed below or visit Safe Sharps to search for a collection location when you are away from home.",
+   "phone": null,
+   "updated": null,
+   "note": null
+  },
+  {
+   "council": "Cumberland",
+   "slug": "cumberland",
+   "url": "https://www.cumberland.nsw.gov.au/mobile-community-recycling-service",
+   "page_title": "Mobile Community Recycling Service",
+   "status": "found",
+   "routes": [
+    "Participating pharmacies",
+    "Community sharps bins"
+   ],
+   "listed": "13 places",
+   "container": null,
+   "cost": "Not stated on the page",
+   "who": null,
+   "quote": "Council also runs a Community Sharps programs with local chemists. For participating chemists and other places you can safely dispose of your used syringes and other sharps, please the list below.",
+   "phone": "8757 9000",
+   "updated": null,
+   "note": null
+  },
+  {
+   "council": "Fairfield",
+   "slug": "fairfield",
+   "url": "https://www.fairfieldcity.nsw.gov.au/Services/Waste-Services/Problem-Waste",
+   "page_title": "Problem Waste",
+   "status": "found",
+   "routes": [
+    "Participating pharmacies",
+    "Hospitals and community health centres"
+   ],
+   "listed": "three chemists",
+   "container": "in sharps containers (not loose)",
+   "cost": "Not stated on the page",
+   "who": "The chemist drop-off is described for diabetic medical waste.",
+   "quote": "You can drop your diabetic medical waste in sharps containers (not loose) at the following chemists: [...] You can also dispose of syringes and sharps at public hospitals and community health clinics.",
+   "phone": null,
+   "updated": null,
+   "note": "The page names three chemists and says public hospitals and community health clinics also take sharps, without naming any."
+  },
+  {
+   "council": "Georges River",
+   "slug": "georges-river",
+   "url": "https://www.georgesriver.nsw.gov.au/Services/Waste/A-Z-Recycling-Guide",
+   "page_title": "A - Z Recycling Guide",
+   "status": "found",
+   "routes": [
+    "Hospitals and community health centres",
+    "Participating pharmacies",
+    "Needle and syringe program outlets"
+   ],
+   "listed": null,
+   "container": null,
+   "cost": "Not stated on the page",
+   "who": "Households. Businesses and health practices are told to use a private contractor.",
+   "quote": "Local hospitals and selected pharmacies accept needles and syringes. You can find sharps disposal locations on NSW Needle and Syringe Program (NSP) outlets and The Pharmacy Guild of Australia websites. DO NOT place syringes in any household bins.",
+   "phone": null,
+   "updated": null,
+   "note": "The page names no hospital or pharmacy. It points to the NSW needle and syringe program outlet list and the Pharmacy Guild’s pharmacy finder."
+  },
+  {
+   "council": "Hawkesbury",
+   "slug": "hawkesbury",
+   "url": "https://www.hawkesbury.nsw.gov.au/for-residents/waste-and-recycling/other-waste-and-recycling-options",
+   "page_title": "Household Bins",
+   "status": "none",
+   "routes": [],
+   "listed": null,
+   "container": null,
+   "cost": null,
+   "who": null,
+   "quote": null,
+   "phone": null,
+   "updated": null,
+   "note": "We found no household sharps information on the council’s website. It has a searchable waste guide we could not read."
+  },
+  {
+   "council": "Hornsby",
+   "slug": "hornsby",
+   "url": "https://www.hornsby.nsw.gov.au/Property/Waste-and-recycling/Recycling/Community-Recycling-Centre/Chemicals-and-hazardous-waste",
+   "page_title": "Chemicals and hazardous waste",
+   "status": "found",
+   "routes": [
+    "Participating pharmacies",
+    "Hospitals and community health centres"
+   ],
+   "listed": "20 locations",
+   "container": "the sharps items will only be accepted when presented in a sharps disposal container or a puncture-proof container with a screw-top lid.",
+   "cost": "Free",
+   "who": null,
+   "quote": "You can safely dispose of needles at many pharmacies throughout Hornsby Shire. The free service accepts medical lancets, syringes and pen needles. However, the sharps items will only be accepted when presented in a sharps disposal container or a puncture-proof container with a screw-top lid.",
+   "phone": null,
+   "updated": null,
+   "note": null
+  },
+  {
+   "council": "Hunters Hill",
+   "slug": "hunters-hill",
+   "url": "https://www.huntershill.nsw.gov.au/Waste/Recycling/A-Z-Recycling-Guide",
+   "page_title": "A - Z Recycling Guide",
+   "status": "none",
+   "routes": [],
+   "listed": null,
+   "container": null,
+   "cost": null,
+   "who": null,
+   "quote": null,
+   "phone": null,
+   "updated": null,
+   "note": "The council’s recycling guide gives no instruction of its own. It refers residents to the Safe Sharps website, which we could not load on the day we checked."
+  },
+  {
+   "council": "Inner West",
+   "slug": "inner-west",
+   "url": "https://www.innerwest.nsw.gov.au/drop-offs-and-recycling-centres/community-sharps-collection",
+   "page_title": "Community sharps collection",
+   "status": "found",
+   "routes": [
+    "Participating pharmacies",
+    "Community sharps bins",
+    "Hospitals and community health centres",
+    "A community recycling centre",
+    "A council depot"
+   ],
+   "listed": "35 drop-off locations",
+   "container": "Place sharps in a sharps container or strong plastic container. Please do not place sharps in a glass jar or container as they aren't safe containers.",
+   "cost": "Free",
+   "who": "People who use sharps at home.",
+   "quote": "If you use needles, syringes or other sharps at home, you can drop them off for FREE at local pharmacies or hospitals. Always use a sharps container or a strong plastic container (not glass).",
+   "phone": null,
+   "updated": "26 October 2026",
+   "note": null
+  },
+  {
+   "council": "Ku-ring-gai",
+   "slug": "ku-ring-gai",
+   "url": "https://www.krg.nsw.gov.au/Community/Waste-and-recycling/Hazardous-and-problem-waste/Sharps",
+   "page_title": "Sharps",
+   "status": "found",
+   "routes": [
+    "Participating pharmacies",
+    "Hospitals and community health centres"
+   ],
+   "listed": "seven pharmacies",
+   "container": "Sharps will only be accepted for pharmacy disposal in sharps containers or screw top puncture-proof containers secured with a lid. Bulk amounts of sharps cannot be accepted.",
+   "cost": "Free",
+   "who": "Sharps from homes only.",
+   "quote": "Dispose of needles and syringes for free at these selected local pharmacies: Please note: free disposal of sharps is provided for sharps generated in homes and domestic environments only.",
+   "phone": null,
+   "updated": null,
+   "note": null
+  },
+  {
+   "council": "Lane Cove",
+   "slug": "lane-cove",
+   "url": "https://www.lanecove.nsw.gov.au/Services/Waste-and-Recycling/Recycle-Right/A-Z-of-Recycling",
+   "page_title": "A-Z of Recycling",
+   "status": "none",
+   "routes": [],
+   "listed": null,
+   "container": null,
+   "cost": null,
+   "who": null,
+   "quote": null,
+   "phone": null,
+   "updated": null,
+   "note": "We found no household sharps information on the council’s website."
+  },
+  {
+   "council": "Liverpool",
+   "slug": "liverpool",
+   "url": "https://www.liverpool.nsw.gov.au/services/waste-and-recycling/community-sharps",
+   "page_title": "Community Sharps",
+   "status": "found",
+   "routes": [
+    "Participating pharmacies",
+    "Community sharps bins"
+   ],
+   "listed": "28 pharmacies",
+   "container": "Use a sharps container or other appropriate puncture resistant container (not glass); Store container out of reach of children; Seal the lid of the container when three quarters full",
+   "cost": "Free",
+   "who": "Anyone with sharps from private use.",
+   "quote": "Liverpool City Council runs the Be Sharp Community Sharps disposal and collection program through a number of local pharmacies. The pharmacies below will supply 1.4L sharps containers and take them back for disposal when full, free of charge.",
+   "phone": "1300 36 2170",
+   "updated": null,
+   "note": null
+  },
+  {
+   "council": "Mosman",
+   "slug": "mosman",
+   "url": "https://mosman.nsw.gov.au/residents/waste-and-recycling/a-z-waste-disposal",
+   "page_title": "A to Z of Waste Disposal",
+   "status": "found",
+   "routes": [
+    "The red-lid general waste bin, inside a sharps container"
+   ],
+   "listed": null,
+   "container": "Syringes should be contained within a sharps container before disposal.",
+   "cost": "Not stated on the page",
+   "who": null,
+   "quote": "Syringes are suitable for general waste (red lid). Syringes should be contained within a sharps container before disposal.",
+   "phone": null,
+   "updated": "13 February 2026",
+   "note": "This differs from most councils, which say sharps never go in a household bin."
+  },
+  {
+   "council": "North Sydney",
+   "slug": "north-sydney",
+   "url": "https://www.northsydney.nsw.gov.au/homepage/64/az-waste-and-recycling",
+   "page_title": "A-Z Waste and Recycling",
+   "status": "none",
+   "routes": [],
+   "listed": null,
+   "container": null,
+   "cost": null,
+   "who": null,
+   "quote": null,
+   "phone": null,
+   "updated": null,
+   "note": "The council has an A to Z waste guide with a medical sharps entry, but we could not read it."
+  },
+  {
+   "council": "Northern Beaches",
+   "slug": "northern-beaches",
+   "url": "https://www.northernbeaches.nsw.gov.au/services/rubbish-and-recycling/a-to-z-guide-to-recycling-reuse-and-disposal",
+   "page_title": "A to Z guide to reuse, recycling and disposal",
+   "status": "found",
+   "routes": [
+    "Hospitals and community health centres",
+    "Community sharps bins",
+    "Participating pharmacies",
+    "Needle and syringe program outlets",
+    "A named medical practice"
+   ],
+   "listed": "seven places",
+   "container": "Secure them in a strong puncture resistant container (e.g. Australian Standard Sharps container).",
+   "cost": "Not stated on the page",
+   "who": "Residents, not businesses.",
+   "quote": "Please don't put sharps (anything that could puncture the skin), in recycling or garbage bins. Secure them in a strong puncture resistant container (e.g. Australian Standard Sharps container). Residents (not businesses) can dispose of needles and syringes at the following places;",
+   "phone": null,
+   "updated": null,
+   "note": null
+  },
+  {
+   "council": "Parramatta",
+   "slug": "parramatta",
+   "url": "https://www.cityofparramatta.nsw.gov.au/residents/bins-waste-and-recycling/other-waste-services/sharps",
+   "page_title": "Sharps",
+   "status": "found",
+   "routes": [
+    "Participating pharmacies",
+    "A community centre"
+   ],
+   "listed": "22 pharmacies and a community centre",
+   "container": "Sharps should be stored in an appropriate rigid puncture proof container e.g. a 'yellow' sharps container. Sharps waste containers should be stored in a secure location so children cannot access the container. When the sharps container is full, seal the lid firmly.",
+   "cost": "Free",
+   "who": "People with diabetes and other domestic users of lancets, syringes and pen needles.",
+   "quote": "City of Parramatta Council, in conjunction with selected pharmacies, have introduced a Safe Needle Disposal Scheme for people with diabetes and other domestic users of lancets, syringes and pen needles. There are no costs associated with the disposal of your sharps waste container at participating pharmacies.",
+   "phone": "1300 617 058",
+   "updated": null,
+   "note": null
+  },
+  {
+   "council": "Penrith",
+   "slug": "penrith",
+   "url": "https://www.penrithcity.nsw.gov.au/waste-environment/waste/right-waste-right-place",
+   "page_title": "Problem household waste",
+   "status": "found",
+   "routes": [
+    "Community sharps bins",
+    "Hospitals and community health centres",
+    "Needle and syringe program outlets",
+    "Participating pharmacies",
+    "Other community sites"
+   ],
+   "listed": "eight locations",
+   "container": "Purpose made sharps containers are available from most pharmacies and are the best way to dispose of any sharps. Alternatively, you can use any puncture-resistant rigid plastic containers such as an ordinary empty laundry liquid detergent bottle.",
+   "cost": "Free",
+   "who": null,
+   "quote": "Never waste a chance to be safe with sharps and take them to free drop-off locations around Penrith. You are doing the right thing by never putting them in your household bins, public place bins or bulky waste collections.",
+   "phone": "(02) 4732 7777",
+   "updated": "5 November 2026",
+   "note": "The page names no pharmacies. Every location is a community sharps bin or a health site, with access hours given."
+  },
+  {
+   "council": "Randwick",
+   "slug": "randwick",
+   "url": "https://www.randwick.nsw.gov.au/services/health-environment-and-regulation/hazardous-waste/medical-waste",
+   "page_title": "Needles, syringes and medicines",
+   "status": "found",
+   "routes": [
+    "Participating pharmacies"
+   ],
+   "listed": "13 pharmacies",
+   "container": "Home-injecting patients should buy a proper, puncture-resistant 'sharps' container. You can buy these containers from Diabetes NSW directly, or through your local pharmacy.",
+   "cost": "Free",
+   "who": "Residents.",
+   "quote": "Randwick City Council runs a FREE community sharps disposal program to provide residents with a safe disposal service. Disposal is available at the following pharmacies:",
+   "phone": null,
+   "updated": "1 May 2026",
+   "note": null
+  },
+  {
+   "council": "Ryde",
+   "slug": "ryde",
+   "url": "https://www.ryde.nsw.gov.au/Environment-and-Waste/Waste-and-Recycling/Other-Services/Hazardous-Waste/Medical-Waste",
+   "page_title": "Medical Waste",
+   "status": "found",
+   "routes": [
+    "Participating pharmacies"
+   ],
+   "listed": "15 pharmacies",
+   "container": "Pharmacies and Chemists can only accept sharps contained within a medical grade sharps container. Sharps containers are available for free from the Customer Service Centre at 1 Pope Street, Ryde. Available containers are 1.4L size. Pharmacies and Chemists may not be able to accept all containers due to capacity limitations. There are restrictions as to the number of free containers available each year with a maximum of two free sharps containers able to be collected at any one time",
+   "cost": "Free",
+   "who": "Residents.",
+   "quote": "Council provides a free sharps waste disposal service for residents who need a safe way to dispose of syringes, sharps and dialysis tubing. Residents can drop off their sharps waste at any of the participating pharmacies or chemists listed below.",
+   "phone": null,
+   "updated": null,
+   "note": null
+  },
+  {
+   "council": "Strathfield",
+   "slug": "strathfield",
+   "url": "https://www.strathfield.nsw.gov.au/files/assets/public/v/1/live/waste/2026-waste-calendars/waste-collection-calendar-2026_a5l_final-14-digital_english.pdf",
+   "page_title": "2026 Waste Calendar (Strathfield Council, PDF)",
+   "status": "found",
+   "routes": [
+    "Participating pharmacies"
+   ],
+   "listed": "four pharmacies",
+   "container": null,
+   "cost": "Not stated on the page",
+   "who": null,
+   "quote": "Safely dispose medical syringes and sharps at one of Council's participating pharmacies and chemists:",
+   "phone": "02 9748 9999",
+   "updated": "November 2025",
+   "note": "The list is printed in the council’s 2026 waste calendar, a PDF, not on a web page."
+  },
+  {
+   "council": "Sutherland Shire",
+   "slug": "sutherland-shire",
+   "url": "https://www.sutherlandshire.nsw.gov.au/living-here/waste-and-recycling/recycling-and-disposal-directory",
+   "page_title": "Recycling and disposal directory",
+   "status": "found",
+   "routes": [
+    "Participating pharmacies",
+    "Needle and syringe program outlets",
+    "Hospitals and community health centres",
+    "Community centres"
+   ],
+   "listed": "nine locations",
+   "container": null,
+   "cost": "Not stated on the page",
+   "who": null,
+   "quote": null,
+   "phone": null,
+   "updated": null,
+   "note": "The entry is a list of places with no instructions about containers or cost."
+  },
+  {
+   "council": "City of Sydney",
+   "slug": "city-of-sydney",
+   "url": "https://www.cityofsydney.nsw.gov.au/public-health-safety-programs/community-sharps",
+   "page_title": "Community sharps",
+   "status": "found",
+   "routes": [
+    "Community sharps bins"
+   ],
+   "listed": null,
+   "container": null,
+   "cost": "Free",
+   "who": null,
+   "quote": "Local councils have a number of community sharps bins installed in community centres, libraries, parks and public toilets to encourage discarded sharps to be managed separately from general waste. We manage community sharps bins and offer needle clean-up services in public places as required.",
+   "phone": "02 9265 9333",
+   "updated": null,
+   "note": "The council’s model is public sharps bins, not a pharmacy counter. The bin locations are on a map on the council’s page."
+  },
+  {
+   "council": "The Hills Shire",
+   "slug": "the-hills-shire",
+   "url": "https://www.thehills.nsw.gov.au/Residents/Waste-Recycling/Reuse-Repurpose-Recycle/Recycling-Directory/Medicines-Medical-Waste-Disposal-Information",
+   "page_title": "Medicines/ Medical Waste Disposal Information",
+   "status": "found",
+   "routes": [
+    "Community sharps bins",
+    "Hospitals and community health centres"
+   ],
+   "listed": "six locations",
+   "container": "take them in a sealed puncture resistant container (not glass) to a yellow medical sharps bin listed below",
+   "cost": "Free",
+   "who": null,
+   "quote": "For free disposal of community sharps, take them in a sealed puncture resistant container (not glass) to a yellow medical sharps bin listed below: Sharps are classified as medical waste and should not be placed in your red lid garbage bin, yellow lid recycling bin or green lid garden waste bin for disposal.",
+   "phone": null,
+   "updated": null,
+   "note": "The page names no pharmacies: two public sharps bins, then nearby hospitals and health centres."
+  },
+  {
+   "council": "Waverley",
+   "slug": "waverley",
+   "url": "https://www.waverley.nsw.gov.au/residents/waste_and_recycling/dispose_of_tricky_household_waste",
+   "page_title": "Dispose of tricky household waste",
+   "status": "found",
+   "routes": [
+    "Participating pharmacies"
+   ],
+   "listed": "eight pharmacies",
+   "container": "you can safely dispose of them at any of the participating chemists and pharmacies below in one of the following: sharps container; sturdy plastic, puncture-resistant container (not glass); container suggested by your chemist. No loose needles, syringes or lancets will be accepted.",
+   "cost": "Not stated on the page",
+   "who": null,
+   "quote": "If you or a family member uses needles, syringes or lancets for health reasons, you can safely dispose of them at any of the participating chemists and pharmacies below. No loose needles, syringes or lancets will be accepted.",
+   "phone": null,
+   "updated": null,
+   "note": null
+  },
+  {
+   "council": "Willoughby",
+   "slug": "willoughby",
+   "url": "https://www.willoughby.nsw.gov.au/Residents/Waste-and-recycling/Drop-off-and-recycling-centres/Needles-and-sharps",
+   "page_title": "Needles and sharps",
+   "status": "found",
+   "routes": [
+    "Participating pharmacies",
+    "Hospitals and community health centres"
+   ],
+   "listed": "seven pharmacies and a community health building",
+   "container": "All sharps must be contained in an approved sharps container. These can be obtained free of charge from participating pharmacies as Council provides these pharmacies with sharps containers to supply to residents.",
+   "cost": "Free",
+   "who": "Residents. The page says the bins are not for commercial sharps generators.",
+   "quote": "Willoughby City Council and local pharmacies provide free sharps disposal containers and needle collection facilities for used sharps - syringes, needles and lancets. All sharps must be contained in an approved sharps container.",
+   "phone": null,
+   "updated": null,
+   "note": null
+  },
+  {
+   "council": "Wollondilly",
+   "slug": "wollondilly",
+   "url": "https://www.wollondilly.nsw.gov.au/waste-services/disposal-and-recycling-options/batteries-chemicals-sharps",
+   "page_title": "Batteries, Chemicals & Sharps",
+   "status": "found",
+   "routes": [
+    "Participating pharmacies"
+   ],
+   "listed": "nine pharmacies",
+   "container": null,
+   "cost": "Free",
+   "who": "Household quantities.",
+   "quote": "Council also provides a free sharps disposal service at participating pharmacies. This service accepts household quantities of needles, lancets, pen needles and other sharps.",
+   "phone": null,
+   "updated": null,
+   "note": null
+  },
+  {
+   "council": "Woollahra",
+   "slug": "woollahra",
+   "url": "https://www.woollahra.nsw.gov.au/Services/Waste-and-Recycling/Disposal-And-Reuse-Guide",
+   "page_title": "Disposal and re-use guide",
+   "status": "found",
+   "routes": [
+    "Hospitals and community health centres",
+    "Participating pharmacies",
+    "The red-lid garbage bin, as a last resort"
+   ],
+   "listed": null,
+   "container": "If there is no other option, please place sharps into a puncture proof plastic bottle with the lid screwed on and put in your red-lid garbage bin.",
+   "cost": "Not stated on the page",
+   "who": null,
+   "quote": "Council does not provide public sharps disposal however, they may be disposed of at public hospitals, some pharmacies and community health centres. If there is no other option, please place sharps into a puncture proof plastic bottle with the lid screwed on and put in your red-lid garbage bin.",
+   "phone": null,
+   "updated": null,
+   "note": "The page says the council does not provide public sharps disposal."
+  }
+ ]
+}

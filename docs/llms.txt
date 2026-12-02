@@ -56,6 +56,11 @@ https://goodpracticesupply.com.au/llms-full.txt
 - [Clinic Portal](https://goodpracticesupply.com.au/clinic-portal): Tiered pricing, one login for the whole practice and order support seven days. Apply with an ABN and we set your pricing from there.
 - [Contact us](https://goodpracticesupply.com.au/contact): How to reach a person about an order, delivery or a clinic account. Consumables questions answered seven days, from Sydney.
 
+## Directory
+
+- [Directory](https://goodpracticesupply.com.au/directory): Plain reference lists: who does what, and where, from each organisation’s own page.
+- [Sharps disposal in Sydney, council by council](https://goodpracticesupply.com.au/directory/sharps-disposal-sydney): Where household sharps go in each Greater Sydney council area, from each council’s own page.
+
 ## What the catalogue covers
 
 - [Syringes & needles](https://goodpracticesupply.com.au/shop/syringes-needles): U-100 insulin syringes, Luer-lock syringes, Hypodermic needles, Drawing-up needles, Vial access devices, Pen needles, Luer-slip syringes.

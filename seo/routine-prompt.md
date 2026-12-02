@@ -76,7 +76,7 @@ Do these in order. Do not skip the verification at the end.
    Then rebuild and check, which is what the gps-preflight skill does:
 
        python3 gen/build.py && python3 gen/tools.py && python3 gen/guides.py
-       # then learnindex, headmeta, launchstate, footer, autolink,
+       # then directory, learnindex, headmeta, launchstate, footer, autolink,
        # optimise_images, searchindex, llms, sitemap, in that order
        node checks/config.mjs && node checks/linkcheck.mjs
        node checks/seocheck.mjs && node checks/depth.mjs
