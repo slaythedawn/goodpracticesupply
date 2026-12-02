@@ -9,8 +9,11 @@ dressings, diagnostics and clinical waste. We do not supply peptides, hormones
 or any prescription medicine, in any form. Nothing on this site is medical
 advice, and the directions of a prescriber or treating practitioner come first.
 
-Ordering is not open yet. Prices shown are indicative and the catalogue is not
-yet listed for search. Clinic account applications are open.
+Ordering is not open yet and prices shown are indicative. Clinic account
+applications are open.
+
+The full text of every guide, in one plain file, is at
+https://goodpracticesupply.com.au/llms-full.txt
 
 ## Start here
 
@@ -52,3 +55,14 @@ yet listed for search. Clinic account applications are open.
 - [Always Stocked](https://goodpracticesupply.com.au/always-stocked): A standing order that arrives before you run out. Set the cadence, change or skip any delivery, and stop paying attention to the boring things.
 - [Clinic Portal](https://goodpracticesupply.com.au/clinic-portal): Tiered pricing, one login for the whole practice and order support seven days. Apply with an ABN and we set your pricing from there.
 - [Contact us](https://goodpracticesupply.com.au/contact): How to reach a person about an order, delivery or a clinic account. Consumables questions answered seven days, from Sydney.
+
+## What the catalogue covers
+
+- [Syringes & needles](https://goodpracticesupply.com.au/shop/syringes-needles): U-100 insulin syringes, Luer-lock syringes, Hypodermic needles, Drawing-up needles, Vial access devices, Pen needles, Luer-slip syringes.
+- [Gloves & PPE](https://goodpracticesupply.com.au/shop/gloves-ppe): Nitrile examination gloves, Latex examination gloves, Surgical masks, Level 2, Isolation gowns, Aprons on a roll, Alcohol hand rub.
+- [Diluents & swabs](https://goodpracticesupply.com.au/shop/diluents-swabs): Alcohol swabs, Bacteriostatic water, Sterile water for injection, Chlorhexidine skin prep, Povidone iodine swabsticks, Sodium chloride sachets, Cotton wool balls.
+- [Wound care](https://goodpracticesupply.com.au/shop/wound-care): Non-adherent dressings, Sterile gauze swabs, Fixation tape, Conforming bandages, Island dressings, First aid kit, workplace, Adhesive plasters, Crepe bandages, Cohesive bandage, Hydrocolloid and foam dressings, Silicone scar gel, Sutures.
+- [Diagnostics](https://goodpracticesupply.com.au/shop/diagnostics): Safety lancets, Blood glucose test strips, Thermometer probe covers, Vaginal speculum, disposable, ECG electrodes, Ultrasound gel, Urinalysis strips, Otoscope ear specula, Blood glucose meter, Tongue depressors.
+- [Clinic & disposal](https://goodpracticesupply.com.au/shop/clinic-disposal): Sharps container, bench, Sharps container, wall mount, Couch roll, Blueys, underpads, Clinical waste bags, Surface wipes, clinical, Incontinence pads and pants.
+- [Hygiene & cleaning](https://goodpracticesupply.com.au/shop/hygiene-cleaning): Liquid hand wash, Interleaved hand towels, Facial tissues, Cotton wool rolls.
+- [Taping & supports](https://goodpracticesupply.com.au/shop/taping-supports): Rigid strapping tape, Elastic adhesive bandage, Kinesiology tape, Compression stockings.

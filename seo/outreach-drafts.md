@@ -196,3 +196,22 @@ contact route on the site at all.
 
 Two other suppliers are after the same links: one publishes a state by state
 syringe disposal guide and another a needle and cannula gauge guide.
+
+---
+
+## Replies, and links still owed
+
+The daily reply check reads this section and keeps it current.
+
+| Date | Who | What they said | Our side | Their side |
+| --- | --- | --- | --- | --- |
+| 2026-12-02 | Wound Care Solutions (Wonthaggi, Vic) | Asked for a link each way | Done 2 Dec: linked from /learn/wound-dressing-types, last section | Pending: asked for a link to the dressing guide on woundcaresolutions.com.au/resources |
+| 2026-12-02 | Bicycle NSW | Automatic acknowledgement only | n/a | n/a |
+
+Rules for a link each way. One link per site, to a site that is Australian,
+relevant to a guide, not a competitor and nowhere near the medicine trade. It
+goes in `EXTERNAL` in `gen/inline.py` with the reason beside it, and into the
+copy at a point where naming them is useful to the reader. Never a links page,
+never a footer, never in exchange for money. If these start arriving by the
+dozen, stop saying yes: a site that swaps links with everyone is doing the
+thing Google's link spam policy describes.

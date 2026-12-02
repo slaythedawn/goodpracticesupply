@@ -20,3 +20,4 @@ Allow: /
 Sitemap: https://goodpracticesupply.com.au/sitemap.xml
 
 # llms.txt lives at https://goodpracticesupply.com.au/llms.txt
+# and the guides in full at https://goodpracticesupply.com.au/llms-full.txt

@@ -141,7 +141,8 @@ def main():
                # A comment, not a directive: there is no LLMs: field in the
                # robots.txt spec and inventing one helps nobody. This is a
                # signpost for a human reading the file.
-               '# llms.txt lives at %s/llms.txt' % SEO.ORIGIN, '']
+               '# llms.txt lives at %s/llms.txt' % SEO.ORIGIN,
+               '# and the guides in full at %s/llms-full.txt' % SEO.ORIGIN, '']
     io.open(DOCS + '/robots.txt', 'w', encoding='utf-8').write('\n'.join(robots))
     today = datetime.date.today().isoformat()
     fresh = sum(1 for r in rows if r[3] == today)

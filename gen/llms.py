@@ -15,7 +15,10 @@ sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import pagemeta as META
 import seo as SEO
 from content import PAGES
-from guidecontent import GUIDES
+from guidecontent import GUIDES, A_NOTE
+from catalogue import CATEGORIES
+from inline import EXTERNAL
+import re
 
 DOCS = str(pathlib.Path(__file__).resolve().parent.parent / 'docs')
 
@@ -28,8 +31,11 @@ dressings, diagnostics and clinical waste. We do not supply peptides, hormones
 or any prescription medicine, in any form. Nothing on this site is medical
 advice, and the directions of a prescriber or treating practitioner come first.
 
-Ordering is not open yet. Prices shown are indicative and the catalogue is not
-yet listed for search. Clinic account applications are open.
+Ordering is not open yet and prices shown are indicative. Clinic account
+applications are open.
+
+The full text of every guide, in one plain file, is at
+https://goodpracticesupply.com.au/llms-full.txt
 """
 
 SECTIONS = [
@@ -42,6 +48,49 @@ SECTIONS = [
             + ['/learn/' + g['slug'] for g in GUIDES] + ['/learn']),
  ('About', ['/about', '/always-stocked', '/clinic-portal', '/contact']),
 ]
+
+# llms-full.txt is the same idea one step further: the guides themselves as
+# plain Markdown, so a model that fetches one file has every answer the site
+# gives without parsing fourteen pages of markup. Like llms.txt it is a
+# convention and not a standard. It is generated from the same data as the
+# pages, so it cannot say anything the pages do not.
+_INT = re.compile(r'\]\((/[A-Za-z0-9\-/]*)\)')
+_EXT = re.compile(r'\]\(ext:([a-z0-9\-]+)\)')
+
+
+def absolute(text):
+    text = _INT.sub(lambda m: '](%s%s)' % (SEO.ORIGIN, m.group(1)), text)
+    return _EXT.sub(lambda m: '](%s)' % EXTERNAL[m.group(1)], text)
+
+
+def full():
+    o = ['# %s: the guides in full' % SEO.BRAND, '',
+         '> ' + A_NOTE, '',
+         'Good Practice Supply sells medical consumables only. It does not supply '
+         'peptides, hormones or any prescription medicine. These guides describe '
+         'equipment. They are not medical advice.', '']
+    for g in GUIDES:
+        o += ['---', '', '# ' + g['title'], '',
+              'Source: %s/learn/%s' % (SEO.ORIGIN, g['slug']), '',
+              '**The short answer.** ' + g['answer'], '']
+        for heading, paras in g['body']:
+            o += ['## ' + heading, '']
+            for para in paras:
+                o += [absolute(para), '']
+        if g.get('table'):
+            caption, heads, rows = g['table']
+            o += ['## ' + caption, '',
+                  '| ' + ' | '.join(heads) + ' |',
+                  '| ' + ' | '.join('---' for _ in heads) + ' |']
+            o += ['| ' + ' | '.join(str(c) for c in row) + ' |' for row in rows]
+            o.append('')
+        if g.get('faq'):
+            o += ['## Questions', '']
+            for q, a in g['faq']:
+                o += ['**%s** %s' % (q, absolute(a)), '']
+    path = DOCS + '/llms-full.txt'
+    io.open(path, 'w', encoding='utf-8').write('\n'.join(o).rstrip() + '\n')
+    print('llms-full.txt: %d guides, %d bytes' % (len(GUIDES), os.path.getsize(path)))
 
 
 def main():
@@ -61,10 +110,21 @@ def main():
             o.append('- [%s](%s%s): %s' % (m['title'], SEO.ORIGIN, path,
                                            answers.get(path) or m['desc']))
         o.append('')
+    # The categories, named by what is in them. Listed only while the shop is
+    # open to search, and with no prices: every price is still indicative.
+    shop = [c for c in CATEGORIES if SEO.indexable('/shop/' + c['slug'])]
+    if shop:
+        o += ['## What the catalogue covers', '']
+        for c in shop:
+            o.append('- [%s](%s/shop/%s): %s.' % (
+                c['name'], SEO.ORIGIN, c['slug'],
+                ', '.join(p['name'] for p in c['products'])))
+        o.append('')
     path = DOCS + '/llms.txt'
     io.open(path, 'w', encoding='utf-8').write('\n'.join(o).rstrip() + '\n')
     print('llms.txt: %d links, %d bytes' % (
         sum(len(p) for _, p in SECTIONS), os.path.getsize(path)))
+    full()
 
 
 if __name__ == '__main__':
