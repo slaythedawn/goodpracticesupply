@@ -148,6 +148,20 @@ not before three weeks.
 | 2026-12-02 | CF Together | listed in /directory/support-organisations | listing notice |
 | 2026-12-02 | PKD Australia | listed in /directory/support-organisations | listing notice |
 | 2026-12-02 | Save Our Supplies | listed in /directory/donate-medical-supplies | listing notice, with a question about who can donate |
+| 2026-12-03 | Simplex Waste Solutions | listed in /directory/clinical-waste-collectors | listing notice, clean address format |
+| 2026-12-03 | Fresh & Clean (Alsco) | listed in /directory/clinical-waste-collectors | listing notice, clean address format |
+| 2026-12-03 | IKON Services Australia | listed in /directory/clinical-waste-collectors | listing notice, clean address format |
+| 2026-12-03 | Med-X Healthcare Solutions | listed in /directory/clinical-waste-collectors | listing notice, clean address format |
+| 2026-12-03 | Star Hygiene | listed in /directory/clinical-waste-collectors | listing notice, clean address format |
+| 2026-12-03 | Advantage Hygiene Services | listed in /directory/clinical-waste-collectors | listing notice, clean address format |
+| 2026-12-03 | M&I Cleaning & Waste Management Services | listed in /directory/clinical-waste-collectors | listing notice, clean address format |
+| 2026-12-03 | Samson HealthCare Services | listed in /directory/clinical-waste-collectors | listing notice, clean address format |
+| 2026-12-03 | Southern Hygiene Services | listed in /directory/clinical-waste-collectors | listing notice, clean address format |
+| 2026-12-03 | BioSafe Waste Management | listed in /directory/clinical-waste-collectors | listing notice, clean address format |
+| 2026-12-03 | Budget Waste Services | listed in /directory/clinical-waste-collectors | listing notice, clean address format |
+| 2026-12-03 | Corio Waste Management | listed in /directory/clinical-waste-collectors | listing notice, clean address format |
+| 2026-12-03 | Inspired Waste Solutions | listed in /directory/clinical-waste-collectors | listing notice, clean address format |
+| 2026-12-03 | Pure Environmental | listed in /directory/clinical-waste-collectors | listing notice, clean address format |
 
 ### Listing notices
 
