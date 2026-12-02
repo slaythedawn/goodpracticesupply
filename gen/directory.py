@@ -178,19 +178,49 @@ def sharps_entry(r, checked):
     return ''.join(o)
 
 
-def sharps_page(data, slug):
+# One entry per region. The words differ because the arrangements do: New South
+# Wales leaves it to each council and most of them use pharmacies, and the other
+# states do not. Nothing here is written until the region's data has been read.
+def _sydney_answer(n, rows):
+    return ('Most Sydney councils take household sharps through participating '
+            'pharmacies: %d of the %d councils with a published answer name them, and '
+            '%d say the service is free. A few use public sharps bins or hospitals '
+            'instead. For %d councils we could find no instructions on the website.'
+            % (n['pharmacy'], n['found'], n['free'], n['gaps']))
+
+
+SHARPS_REGIONS = {
+    'sharps-disposal-sydney': dict(
+        file='sharps-sydney.json', short='Sydney',
+        title='Sharps disposal in Sydney, council by council',
+        desc=('Where household sharps go in each of the %d Greater Sydney council areas, '
+              'from each council’s own page, checked %s.'),
+        answer=_sydney_answer,
+        how=('Sharps means used needles, syringes, pen needles and lancets. In New South Wales '
+             'the arrangements for getting rid of them are made council by council, and there is '
+             'no single list. This page is one: what each Greater Sydney council’s own website '
+             'said on %(checked)s.',
+             'We record the kinds of place each council names, what it says about the container '
+             'and the cost, and a sentence or two in its own words. We do not copy the lists of '
+             'pharmacies. They change, and the council’s page is where the current list is.',
+             'The councils do not agree with each other. Most say sharps never go in a household '
+             'bin, and two say they may in some circumstances. Some accept any puncture proof '
+             'container and others only a medical grade one. Follow your own council. What a '
+             'sharps container is, and what goes in it, is covered in '
+             '[Sharps disposal, state by state](/learn/sharps-disposal-australia).')),
+}
+
+
+def sharps_page(slug):
+    copy = SHARPS_REGIONS[slug]
+    data = load(copy['file'])
     rows = sorted(data['councils'], key=lambda r: r['council'].replace('City of ', '').replace('The ', ''))
     n = sharps_counts(rows)
     path = '/directory/' + slug
-    title = 'Sharps disposal in Sydney, council by council'
-    desc = ('Where household sharps go in each of the %d Greater Sydney council areas, '
-            'from each council’s own page, checked %s.' % (n['total'], data['checked']))
-    answer = ('Most Sydney councils take household sharps through participating '
-              'pharmacies: %d of the %d councils with a published answer name them, and '
-              '%d say the service is free. A few use public sharps bins or hospitals '
-              'instead. For %d councils we could find no instructions on the website.'
-              % (n['pharmacy'], n['found'], n['free'], n['gaps']))
-    trail = [('Home', '/'), ('Directory', '/directory'), ('Sharps disposal, Sydney', None)]
+    title = copy['title']
+    desc = copy['desc'] % (n['total'], data['checked'])
+    answer = copy['answer'](n, rows)
+    trail = [('Home', '/'), ('Directory', '/directory'), ('Sharps disposal, ' + copy['short'], None)]
     m = ['<main>\n']
     a = m.append
     a(page_head(trail, 'Directory · %d councils · checked %s' % (n['total'], data['checked']),
@@ -198,21 +228,10 @@ def sharps_page(data, slug):
 
     a('    <section style="border-bottom:1px solid #E3E3E1">\n      <div style="%s">\n' % WRAP)
     a('        <h2 style="%s">How to read this</h2>\n' % H2)
-    for para in (
-        'Sharps means used needles, syringes, pen needles and lancets. In New South Wales '
-        'the arrangements for getting rid of them are made council by council, and there is '
-        'no single list. This page is one: what each Greater Sydney council’s own website '
-        'said on %s.' % data['checked'],
-        'We record the kinds of place each council names, what it says about the container '
-        'and the cost, and a sentence or two in its own words. We do not copy the lists of '
-        'pharmacies. They change, and the council’s page is where the current list is.',
-        'The councils do not agree with each other. Most say sharps never go in a household '
-        'bin, and two say they may in some circumstances. Some accept any puncture proof '
-        'container and others only a medical grade one. Follow your own council. What a '
-        'sharps container is, and what goes in it, is covered in '
-        '[Sharps disposal, state by state](/learn/sharps-disposal-australia).',
-        'If something here is out of date, [tell us](/contact) and we will correct it.'):
-        a('        <p style="%s">%s</p>\n' % (P, EL(para)))
+    for para in copy['how'] + ('If something here is out of date, [tell us](/contact) and we will correct it.',):
+        a('        <p style="%s">%s</p>\n' % (P, EL(para % {'checked': data['checked']})))
+    for extra in copy.get('state_pages', ()):
+        a(extra(data))
     a('      </div>\n    </section>\n\n')
 
     a(sharps_table(rows))
@@ -225,10 +244,12 @@ def sharps_page(data, slug):
         a(sharps_entry(r, data['checked']))
     a('        </div>\n      </div>\n    </section>\n\n')
 
+    others = ['[%s](/directory/%s)' % (c['short'], k) for k, c in SHARPS_REGIONS.items() if k != slug]
     a('    <section style="border-bottom:1px solid #E3E3E1">\n      <div style="%s">\n' % WRAP)
-    a('        <h2 style="%s">Outside Sydney</h2>\n' % H2)
+    a('        <h2 style="%s">Outside %s</h2>\n' % (H2, E(copy['short'])))
+    lead = ('The same list exists for %s. ' % ' and '.join(others)) if others else 'Other regions are being added. '
     a('        <p style="%s">%s</p>\n' % (P, EL(
-        'Other regions are being added. Until yours is here, '
+        lead + 'For anywhere else, '
         '[Sharps disposal, state by state](/learn/sharps-disposal-australia) says who '
         'runs the arrangements in each state and territory and who to ask.')))
     a('        <p style="margin:0;%s">Compiled by Good Practice Supply, an Australian '
@@ -720,7 +741,7 @@ def main():
         os.makedirs(out)
     script = SCRIPT % (SCRIPT_OPEN, REVEAL, HEADER_VALS, LEARNCOLS, MENUCOLS)
     built = [hub_page(),
-             sharps_page(load('sharps-sydney.json'), 'sharps-disposal-sydney'),
+             sharps_page('sharps-disposal-sydney'),
              support_page(load('support-organisations.json'), 'support-organisations'),
              travel_page(load('flying-with-needles.json'), 'flying-with-needles'),
              wound_page(load('wound-care-services.json'), 'wound-care-services'),
