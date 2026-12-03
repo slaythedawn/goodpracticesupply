@@ -64,9 +64,12 @@ return a 503 and display a message that is true when no key is configured.
 
 **Prices can be shown, orders cannot be taken.** `PURCHASABLE` in `gen/seo.py` is
 off. While it is off, buy buttons read "Coming soon" and are genuinely disabled,
-and Product structured data carries no `offers` block. A price in structured data
-is a machine-readable offer to sell at that price. Do not reintroduce one while
-every price in the catalogue is invented.
+and product pages carry no Product structured data at all: they describe
+themselves as an `ItemPage`. A price in structured data is a machine-readable
+offer to sell at that price, and a Product with no offer is reported by Google as
+a broken product snippet. Do not reintroduce either while every price in the
+catalogue is invented. The Product block returns by itself when `PURCHASABLE` is
+switched on.
 
 **Gauge Finder privacy promises are commitments.** The page tells people their
 answers stay in the browser, are never stored, and never feed advertising. If a

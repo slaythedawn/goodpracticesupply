@@ -247,15 +247,32 @@ def product_schema(*, path, name, description, image, sku, price_cents, category
         'brand': {'@type': 'Brand', 'name': BRAND},
     }
     if not PURCHASABLE:
-        # Everything above is a true description of the product. An offers block
-        # would be a price we are not yet in a position to honour.
+        # No Product markup at all while nothing can be bought.
         #
-        # PREORDER does not change this and is not an oversight. A price printed
-        # in a paragraph is a figure a reader can see is indicative. The same
-        # price in structured data is a machine-readable offer to sell at it, read
-        # by Google and quoted in results with none of the surrounding sentence.
-        # The page indexes perfectly well without one.
-        return d
+        # An offers block would be a price we are not yet in a position to
+        # honour. A price printed in a paragraph is a figure a reader can see is
+        # indicative. The same price in structured data is a machine-readable
+        # offer to sell at it, read by Google and quoted in results with none of
+        # the surrounding sentence. PREORDER does not change this.
+        #
+        # A Product with no offers, review or rating is what the site emitted
+        # until December 2026. Google reads that as a broken product snippet and
+        # reports it as a critical issue on every product page, and the only
+        # ways to clear it are a price or a rating, neither of which exists. So
+        # the page describes itself as what it is for now: a page about one
+        # item. The Product block, with its offer, comes back by itself the day
+        # PURCHASABLE is switched on.
+        return {
+            '@context': 'https://schema.org',
+            '@type': 'ItemPage',
+            'url': ORIGIN + path,
+            'name': name,
+            'description': description,
+            'primaryImageOfPage': image,
+            'isPartOf': {'@id': ORIGIN + '/#website'},
+            'inLanguage': 'en-AU',
+            'about': {'@type': 'Thing', 'name': name},
+        }
     d['offers'] = {
             '@type': 'Offer',
             'url': ORIGIN + path,

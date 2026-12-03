@@ -46,9 +46,12 @@ Two switches in `gen/seo.py`, deliberately independent:
 
 - `PURCHASABLE` is whether anyone can complete an order. Off. While it is off the
   buy button reads "Coming soon" and is disabled, the stock pill says the same,
-  the cart chip is gone from the header, and the Product structured data carries
-  no `offers` block. A price in structured data is a machine-readable offer to
-  sell at that price, and an offer you cannot honour is not a thing to publish.
+  the cart chip is gone from the header, and product pages carry no Product
+  structured data: they describe themselves as an `ItemPage`. A price in
+  structured data is a machine-readable offer to sell at that price, and an offer
+  you cannot honour is not a thing to publish. A Product with no offer is no
+  better, because Search Console reports it as a broken product snippet on every
+  page.
 - `INDEX_CONTENT` is on. The guides, the tools, the six `/for/` pages and the
   fixed pages are finished writing and are what earns authority.
 - The shop splits in two, because its halves have different problems.
