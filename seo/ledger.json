@@ -1,6 +1,17 @@
 {
  "entries": [
   {
+   "date": "2026-12-04",
+   "cluster": "page:/learn/needle-gauge-chart",
+   "target": "25 gauge needle",
+   "action": "expand",
+   "page": "/learn/needle-gauge-chart",
+   "brief": "seo/briefs/2026-12-04-25-gauge-needle.md",
+   "page_hash": "294ced2de195313b",
+   "prose_hash": "e257e3b406bf66a7",
+   "score_when_chosen": 1212.2
+  },
+  {
    "date": "2026-12-02",
    "cluster": "page:/learn/sharps-disposal-australia",
    "target": "sharps bin",

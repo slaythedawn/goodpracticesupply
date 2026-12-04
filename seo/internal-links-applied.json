@@ -108,5 +108,15 @@
   "source": "/shop/taping-supports/elastic-adhesive-bandage.html",
   "target": "/learn/medical-tape-types.html",
   "anchor": "zinc oxide"
+ },
+ {
+  "source": "/shop/clinic-disposal.html",
+  "target": "/directory/sharps-disposal-brisbane.html",
+  "anchor": "sharps disposal"
+ },
+ {
+  "source": "/for/clinic-fit-out.html",
+  "target": "/shop/clinic-disposal/couch-roll.html",
+  "anchor": "couch roll"
  }
 ]
