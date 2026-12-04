@@ -113,7 +113,7 @@ Volumes are Australian monthly searches from Ahrefs, pulled 1 December 2026.
 | done | Alcohol swabs and wipes | `alcohol-swabs-and-wipes` | alcohol wipes 5,300, alcohol swabs 1,300 |
 | done | Medical tape types | `medical-tape-types` | kinesiology tape 3,400, micropore tape 2,700, zinc oxide tape 450 |
 | done | Bandage types | `bandage-types` | crepe bandage 2,200, cohesive bandage 800, gauze bandage 800, conforming bandage 500, triangular bandage 500 |
-| | Sharps disposal near you, state by state. Expand the existing guide, do not write a second one | `sharps-disposal-australia` | sharps disposal near me 450 (potential 1,400), sharps container disposal 450, sharps bin disposal 200 |
+| done | Sharps disposal near you, state by state. Expand the existing guide, do not write a second one | `sharps-disposal-australia` | sharps disposal near me 450 (potential 1,400), sharps container disposal 450, sharps bin disposal 200 |
 | | How to look a product up on the ARTG. Expand the existing guide with the steps for the public search | `artg-explained` | artg search 300 (potential 1,800, difficulty 25) |
 | | Surgical mask levels 1, 2 and 3 under the Australian standard | `surgical-mask-levels` | surgical mask 900 |
 | | Nitrile, latex and vinyl gloves compared | `glove-types` | nitrile disposable gloves 250, plus the glove terms in `seo/keywords-au.json` |
@@ -134,6 +134,7 @@ One line per run: date, kind, what happened.
 
 - 2026-12-01 publish: wound-dressing-types, alcohol-swabs-and-wipes, medical-tape-types, bandage-types. Written in a working session, not by the schedule.
 - 2026-12-01 optimise: home page title now says what the business is, /for/trt-injections title, description and one FAQ answer the "TRT supplies" and "TRT kit" searches it is shown for, /for/wound-care-at-home links to the two new guides. Also a working session.
+- 2026-12-04 publish: sharps-disposal-australia expanded, not a new page. Retitled "Sharps disposal near you, state by state" and rewritten against the council and state pages read for the directory on 2 December: where to look first, the four routes with counts, the container, the household bin, businesses. It no longer says a sealed container is banned from the household bin in every state, which Queensland Health's own page contradicts. The same claim was corrected on /shop/clinic-disposal and the sharps container product page. Ahrefs was not called: the keyword file was three days old and refresh.py --age passed it. Search Console was refreshed to 1 December.
 
 ## The directory
 
@@ -160,6 +161,10 @@ Things on these lists that go out of date on a known day, so check them first:
 - The rules page says the official pages disagree on the sharps container
   standard. Do not resolve that from memory. It changes only when an official
   page read in the run says which standard is current.
+- The guide at `/learn/sharps-disposal-australia` quotes counts from the three
+  council lists as checked on 2 December 2026 (councils read, pages found,
+  pharmacies named, free services, the household bin). When a council list is
+  rechecked and a count moves, change the guide in the same run.
 
 An optimise run may spend its three-page allowance on the directory instead:
 

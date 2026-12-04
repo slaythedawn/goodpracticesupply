@@ -1,47 +1,47 @@
 {
- "updated": "2026-12-01",
- "runs": 2,
- "learned_from": "2026-11-01..2026-11-28/92 rows/204 impressions",
+ "updated": "2026-12-04",
+ "runs": 3,
+ "learned_from": "2026-11-04..2026-12-01/101 rows/233 impressions",
  "intent": {
-  "informational": 1.0,
-  "commercial": 1.0,
-  "transactional": 1.0,
-  "local": 1.0
+  "informational": 0.95,
+  "commercial": 1.05,
+  "transactional": 1.05,
+  "local": 0.95
  },
  "pages": {
   "/": {
-   "impressions": 41,
+   "impressions": 39,
    "clicks": 0,
    "queries": 15,
-   "best_position": 5.0,
+   "best_position": 5,
    "action": "optimise"
   },
   "/about": {
-   "impressions": 11,
-   "clicks": 0,
-   "queries": 3,
-   "best_position": 29.0,
-   "action": "watch"
-  },
-  "/for/diabetes-at-home": {
    "impressions": 19,
    "clicks": 0,
-   "queries": 15,
-   "best_position": 13.0,
+   "queries": 4,
+   "best_position": 29,
+   "action": "expand"
+  },
+  "/for/diabetes-at-home": {
+   "impressions": 21,
+   "clicks": 0,
+   "queries": 17,
+   "best_position": 13,
    "action": "optimise"
   },
   "/for/trt-injections": {
-   "impressions": 44,
+   "impressions": 60,
    "clicks": 2,
-   "queries": 18,
-   "best_position": 6.0,
+   "queries": 21,
+   "best_position": 6,
    "action": "optimise"
   },
   "/for/wound-care-at-home": {
-   "impressions": 27,
+   "impressions": 29,
    "clicks": 0,
-   "queries": 14,
-   "best_position": 18.0,
+   "queries": 18,
+   "best_position": 2,
    "action": "optimise"
   },
   "/learn/artg-explained": {
@@ -73,10 +73,10 @@
    "action": "expand"
   },
   "/learn/sharps-disposal-australia": {
-   "impressions": 5,
+   "impressions": 7,
    "clicks": 0,
    "queries": 2,
-   "best_position": 65.8,
+   "best_position": 66,
    "action": "watch"
   },
   "/learn/subcutaneous-technique": {
@@ -94,35 +94,52 @@
    "action": "optimise"
   },
   "/contact": {
-   "impressions": 8,
+   "impressions": 4,
    "clicks": 0,
-   "queries": 4,
-   "best_position": 11.0,
-   "action": "optimise"
+   "queries": 3,
+   "best_position": 36.5,
+   "action": "watch"
   },
   "/for/peptide-reconstitution": {
    "impressions": 11,
    "clicks": 0,
    "queries": 7,
-   "best_position": 7.0,
+   "best_position": 7,
    "action": "optimise"
   },
   "/shop": {
-   "impressions": 6,
+   "impressions": 11,
    "clicks": 0,
    "queries": 3,
-   "best_position": 49.0,
+   "best_position": 49,
    "action": "watch"
   },
   "/shop/gloves-ppe/latex-examination-gloves": {
    "impressions": 17,
    "clicks": 0,
    "queries": 3,
-   "best_position": 13.0,
+   "best_position": 13,
+   "action": "optimise"
+  },
+  "/learn/needle-gauge-chart": {
+   "impressions": 1,
+   "clicks": 0,
+   "queries": 1,
+   "best_position": 8,
    "action": "optimise"
   }
  },
  "log": [
+  {
+   "date": "2026-12-04",
+   "notes": [
+    "informational down 1.00 to 0.95 (0 of 6 signals)",
+    "commercial up 1.00 to 1.05 (3 of 6 signals)",
+    "transactional up 1.00 to 1.05 (3 of 6 signals)",
+    "local down 1.00 to 0.95 (0 of 6 signals)",
+    "strongest intent this run: commercial"
+   ]
+  },
   {
    "date": "2026-12-01",
    "notes": [

@@ -605,7 +605,7 @@ PRODUCT_SEO = {
  desc='Puncture resistant yellow sharps containers in 0.5L and 1.4L with a finger guard and a lockable lid. Priced on the page, no account needed.',
  body=[
   ('Why a container and not a bottle', [
-   'Used needles cannot go in household waste anywhere in Australia. A proper sharps container is rigid polypropylene, puncture resistant, yellow so it is recognisable to whoever handles it next, and it has a temporary closure you can operate one handed and a final closure that cannot be reopened.',
+   'Used needles cannot go loose into household waste anywhere in Australia. A proper sharps container is rigid polypropylene, puncture resistant, yellow so it is recognisable to whoever handles it next, and it has a temporary closure you can operate one handed and a final closure that cannot be reopened.',
    'A drink bottle fails on every one of those. It is not a container, it is a hazard with a lid on it.',
   ]),
   ('Sizing and filling', [
@@ -1079,7 +1079,7 @@ CATEGORY_SEO = {
     'No. They are built to be closed once, and the closure is not meant to be '
     'reversible. Start another one.'),
   ('Can used needles go in the household bin?',
-   'No, nowhere in Australia. They go in a sharps container, and recapping before disposal is itself a common cause of needlestick injury.'),
+   'Not loose, anywhere in Australia. They go in a sharps container first, and recapping before disposal is itself a common cause of needlestick injury. Whether a sealed container can then go in the bin depends on your council, and most send it to a collection point.'),
   ('What size sharps container do I need?',
    '0.5L for a bag or a cupboard, 1.4L for a bench, wall mounted for a treatment room.'),
  ],

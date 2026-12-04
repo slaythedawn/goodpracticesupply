@@ -385,90 +385,111 @@ Two needles make this easier than one: a wide blunt one to draw with and a fine 
 
 ---
 
-# Sharps disposal, state by state
+# Sharps disposal near you, state by state
 
 Source: https://goodpracticesupply.com.au/learn/sharps-disposal-australia
 
-**The short answer.** Used needles go straight into an Australian Standard sharps container, never into household rubbish, recycling or the green bin. A full one goes back to a participating pharmacy, a council collection point, a public disposal bin, or a public hospital or community health centre, depending on where you live. Your council and your state health department are the authority on which of those applies to your address.
+**The short answer.** A full sharps container goes to one of four kinds of place: a council service counter or waste facility, a participating pharmacy, a public hospital or community health centre, or a public sharps bin. Which of those exist near you is decided council by council, so your council’s own waste page is the authority. We have read that page for 76 councils across Sydney, Melbourne and South East Queensland and listed what each one says.
 
-## The part that is the same everywhere
+## Sharps disposal near you: where to look first
 
-Nothing sharp goes in a household bin. Not the rubbish bin, not the recycling, not the green waste. A needle in a kerbside bin becomes a needlestick injury for whoever handles it next, and that is a waste worker, a sorting line operator, or a member of your own household. Every state and territory says the same thing about this and none of them makes an exception for a needle that was only used once.
+There is no national list of places that take household sharps, and none of the states we have checked keeps a single list either. The arrangement is made council by council. The quickest route to a real answer is your own council’s website: search the council name with "sharps" or "needle disposal" and read its waste page. That page is kept by the people who run the service.
 
-The container has to be a real one. In Australia that means it meets AS 4031 or AS/NZS 4261: rigid yellow plastic, a lid that locks shut permanently, a biohazard mark, and a fill line. The standard exists because the container is the only thing between a used needle and the next pair of hands, and a container that can be reopened or crushed is not doing that job.
+We have done that search for three regions and put each council’s answer on one page, with a link to the council page it came from: [Sydney](https://goodpracticesupply.com.au/directory/sharps-disposal-sydney), 33 councils, [Melbourne](https://goodpracticesupply.com.au/directory/sharps-disposal-melbourne), 31 councils, and [Brisbane and South East Queensland](https://goodpracticesupply.com.au/directory/sharps-disposal-brisbane), 12 councils. Each list says the day it was checked.
 
-Fill it to the line and no further, which is usually about three quarters. Overfilling is the most common reason a collection point refuses a container, and pressing down on a full one to make room is how people injure themselves.
+Not every council publishes an answer. Of those 76, we found a page on household sharps for 62. Where a council says nothing, ring it, or ask the pharmacy that dispenses for you. A pharmacy knows whether it takes containers itself, and usually which nearby one does.
 
-Do not recap a needle before it goes in, and do not try to bend, break or cut one. Recapping is where a large share of needlestick injuries happen, because it puts a moving hand directly in front of a sharp point.
+Sharps containers are in our range. We are not a collection service and we do not take full containers back, so the routes below are the ones that apply.
 
 ## Where a full container goes
 
-There are four routes in Australia, and which ones exist near you depends on your council and your state rather than on anything national.
+Four kinds of place take them. Which ones exist near you depends on the council.
 
-Participating pharmacies. Many pharmacies accept full containers, and many sell empty ones. Participation is voluntary and not universal, so ring before you make the trip rather than arriving with a full container and no plan.
+Council service centres and waste facilities. This is the usual route in Melbourne, where 20 of the 29 council pages we read send residents to a council counter, and many swap a full container for an empty one. In South East Queensland it is more often a council waste facility.
 
-Council collection points and exchange schemes. A lot of councils run a swap: bring the full one in, take an empty one away, often at no charge. Councils that do this usually run it from a customer service centre or a transfer station.
+Participating pharmacies. This is the usual route in Sydney, where 24 of the 27 council pages we read name them. Participation is voluntary, and some council pages say a pharmacy can accept only a medical grade sharps container. Ring before you make the trip.
 
-Public disposal bins. Some councils install permanent sharps bins in public toilets and other locations. These are intended for loose sharps rather than for emptying a household container into.
+Public hospitals and community health centres. Twelve Sydney council pages name them, and three in South East Queensland name hospitals and health services. Needle and syringe program outlets take containers in some areas too.
 
-Public hospitals and community health centres. In several states these accept community sharps directly, which is often the most reliable option when the other three are unclear.
+Public sharps bins. Some councils fix bins in public toilets and other places. Some are there for a syringe found in a park. Others are community sharps bins that take a sealed household container. The council page says which.
+
+A few councils do not take sharps themselves. Two Melbourne councils say so on their pages and send residents to other services instead.
+
+## The container
+
+A purpose-made sharps container is accepted everywhere that takes sharps. It is rigid and puncture resistant, with a lid that closes for good and a fill line. Seal it at the line, which is usually about three quarters full, and do not press the contents down to make room.
+
+A household container is a different matter, and councils do not agree about it. Some council pages accept a rigid, puncture-resistant plastic container with a screw-top lid, such as an empty laundry liquid bottle. Others take only an approved sharps container. Several rule out glass by name. If you are not using a purpose-made container, read your council page before you carry it anywhere.
+
+Official pages do not all name the same standard for the container. The Victorian Department of Health names AS 4031 and AS/NZS 4261. The Tasmanian tattooing guidelines issued in 2026 name AS 23907:2023. Others say only that a container should meet the relevant Australian Standard. [Sharps and clinical waste rules by state](https://goodpracticesupply.com.au/directory/sharps-rules-by-state) links to each of those pages.
+
+Do not recap a needle before it goes in, and do not try to bend, break or cut one. Recapping puts a moving hand directly in front of a sharp point.
+
+## Can a sharps container go in the household bin?
+
+Loose sharps never go in a household bin, and nothing sharp goes in the recycling or the green waste. No council or state page we read allows either.
+
+A sealed container in the general waste bin is where the answers split. It is the reason to read your own council’s page rather than a general guide, this one included.
+
+South Australia prohibits it. SA Health says the disposal of medical sharps in household waste and recycling bins is prohibited under the state’s waste policy.
+
+Queensland allows it in places. Queensland Health says that in some council areas used sharps can legally be placed in a household rubbish bin if they are sealed inside an appropriate disposal container, and tells residents to check with their council first. Five of the six South East Queensland council pages we found list the general waste bin, one of them only if you must. The sixth does not offer it.
+
+In Sydney, two of the 27 council pages we read allow the red-lid bin, one of them only when there is no other option, and at least four say in words that sharps do not go in a household bin. In Melbourne none of the 29 pages offers the bin, and at least four rule it out in words.
+
+Where your council offers a collection point, that is the route its page is asking you to use.
 
 ## What differs by state
 
-New South Wales runs a community sharps programme through NSW Health, and disposal points include public hospitals, community health centres, participating pharmacies and public disposal bins.
+New South Wales. Arrangements are made council by council. Sydney councils mostly rely on participating pharmacies, with public hospitals, community health centres and community sharps bins alongside them.
 
-Queensland works similarly, with public hospitals, participating pharmacies and some medical centres accepting community sharps.
+Victoria. Almost entirely a council service. Greater Melbourne has 31 councils. Most run a counter that takes full containers, and who can use it and which containers it accepts change from one council to the next.
 
-Victoria devolves it almost entirely to councils, and arrangements differ between neighbouring councils in the same city. Melbourne alone has more than thirty, so the answer for one suburb is not the answer for the next.
+Queensland. Hospitals, council waste facilities and public sharps bins, and in some council areas the general waste bin for a sealed container. Queensland Health says to check with the council.
 
-Western Australia also varies by local government, and the state advises residents to check with their council or their healthcare provider.
+South Australia. Household waste and recycling bins are prohibited for medical sharps, so a collection point is the route.
 
-South Australia, Tasmania, the ACT and the Northern Territory each publish their own guidance, and in each case the local council remains the practical starting point.
+Western Australia, Tasmania, the ACT and the Northern Territory. We have not read these council by council yet, so we will not summarise them. The council waste page is the place to start in each.
 
-The honest summary is that there is no single national answer, and anyone who gives you one has not checked. What is national is the rule about household bins and the container standard.
+There is no single national answer, and anyone who gives you one has not checked.
 
-## Finding the current answer for your address
+## If the sharps come from a business
 
-Specific addresses and opening hours change, and a guide that lists them goes stale quietly, which is worse than not listing them at all when the thing you are carrying is a container of used needles. Two methods stay reliable.
+Council counters and pharmacy schemes are for households. Fourteen of the Melbourne council pages we read say businesses or commercial quantities are excluded, and several tell a business to use a private contractor. Queensland Health says a service or business that generates sharps must have an arrangement with a commercial waste service provider, and gives cosmetic injectable clinics and massage clinics as examples.
 
-Search your council name together with "sharps" or "needle disposal". Almost every Australian council publishes this in an A to Z waste guide, and that page is maintained by the people who actually run the service. We have done that search for every council in three regions and put the answers on one page each: [Sydney](https://goodpracticesupply.com.au/directory/sharps-disposal-sydney), [Melbourne](https://goodpracticesupply.com.au/directory/sharps-disposal-melbourne) and [Brisbane and South East Queensland](https://goodpracticesupply.com.au/directory/sharps-disposal-brisbane).
-
-Ask the pharmacy that dispenses for you. They will know whether they accept containers themselves and, if not, usually where the nearest point is. Diabetes Australia also publishes a national resource on safe sharps disposal that is kept current.
-
-We supply containers that meet the standard. We are not a collection service and we do not take full containers back, so the routes above are the ones that apply.
+For a clinic, a studio or any other business, we list [clinical waste collectors](https://goodpracticesupply.com.au/directory/clinical-waste-collectors) and the [state pages on sharps and clinical waste](https://goodpracticesupply.com.au/directory/sharps-rules-by-state).
 
 ## Travelling with sharps
 
-A sharps container can travel in hand luggage on Australian domestic flights, and airlines expect to see it alongside the equipment it belongs to. Keep it in the same bag as the rest of your supplies rather than packed separately.
+Several airlines say on their own pages that the cabin crew carry a sharps box, so anything used in flight is handed to the crew rather than carried off the aircraft. [Flying with needles](https://goodpracticesupply.com.au/directory/flying-with-needles) has what each airline’s own page says about carrying needles and syringes.
 
 Going overseas, check the destination rather than assuming. Disposal arrangements that are routine here do not exist everywhere, and some countries treat used sharps as regulated waste with rules about carrying them.
 
-## Who to ask, by state
+## What the pages say, by state
 
-| State or territory | How it is run | Where to start |
+| State or territory | What its pages say | Where to start |
 | --- | --- | --- |
-| NSW | Community sharps programme through NSW Health | NSW Health community sharps pages, or your pharmacy |
-| QLD | Public hospitals, participating pharmacies, some medical centres | Queensland Health, or your pharmacy |
-| VIC | Devolved almost entirely to councils | Your council waste guide. Melbourne has more than thirty councils |
-| WA | Varies by local government | Your council, or your healthcare provider |
-| SA | State guidance, councils run the collection points | SA Health, then your council |
-| TAS | State guidance, councils run the collection points | Your council waste guide |
-| ACT | Territory guidance, city services run the collection | ACT city services waste pages |
-| NT | Territory guidance, councils run the collection points | Your council, or your pharmacy |
+| NSW | Council by council. Sydney councils mostly name participating pharmacies, then hospitals and community health centres | Your council waste page, or our Sydney list |
+| VIC | Council by council. Most Melbourne councils take full containers at a service centre | Your council waste page, or our Melbourne list |
+| QLD | Hospitals, council waste facilities and public sharps bins. Some council areas allow a sealed container in the general waste bin | Your council, as Queensland Health advises, or our South East Queensland list |
+| SA | Household waste and recycling bins are prohibited for medical sharps | SA Health, then your council |
+| WA, TAS, ACT, NT | Not yet read by us council by council | Your council waste page |
 
 ## Questions
 
-**Can I put a sharps container in the wheelie bin?** No, in every state and territory. A sealed container still ends up on a sorting line or in a truck where someone handles it, and a needle that comes loose there is a needlestick injury for a person doing their job.
+**Where is the nearest sharps disposal to me?** Your council decides, so its waste page is the place to look. Search the council name with "sharps". It will name a council counter or waste facility, participating pharmacies, a hospital or community health centre, or public sharps bins. We have listed what each council says for Sydney, Melbourne and South East Queensland.
 
-**Can I use a hard plastic bottle instead?** No. A drink bottle is not rigid enough, cannot be sealed permanently, carries no biohazard marking, and will not be accepted at a collection point. It also looks like a drink bottle, which is the specific reason it is dangerous in a household with children.
+**Can I put a sharps container in the wheelie bin?** It depends on where you live. South Australia prohibits it. Queensland Health says some council areas allow a sealed container in the household rubbish bin, and tells residents to check with their council first. Most Sydney and Melbourne council pages we read send sharps to a collection point instead. Loose sharps never go in a household bin, and nothing sharp goes in the recycling or the green waste.
 
-**Do pharmacies take full containers?** Many do and many do not, because participation is voluntary rather than required. Ring first. A pharmacy that does not accept them can usually tell you which nearby one does.
+**Can I use a hard plastic bottle instead?** Some councils accept a rigid, puncture-resistant plastic container with a screw-top lid, and some accept only an approved sharps container. A purpose-made container is accepted everywhere that takes sharps, which is the practical reason to use one. A drink bottle also looks like a drink bottle, which matters in a household with children. Never use glass.
 
-**Where do I dispose of a full sharps container?** Back to a participating pharmacy, a council collection point, or a community health service, depending on which state you are in. Never the household bin and never the recycling. The table above says who to ask where you are.
+**Do pharmacies take full containers?** Many do and many do not, because participation is voluntary rather than required. In Sydney, 24 of the 27 council pages we read name participating pharmacies. Ring first. A pharmacy that does not accept them can usually tell you which nearby one does.
 
-**Can I take a full container back to you?** No. We supply containers that meet the Australian Standard and we are not a collection service, so the routes above are the ones that apply.
+**Where do I dispose of a full sharps container?** At a council counter or waste facility, a participating pharmacy, a public hospital or community health centre, or a community sharps bin, depending on your council. Never loose, and never in the recycling. The table above says where to start in each state.
 
-**Is sharps disposal free?** Collection is usually free where a council or health service provides it. The empty container is often not, though a number of councils run an exchange where you swap a full one for an empty one at no charge.
+**Can I take a full container back to you?** No. Sharps containers are in our range, but we are not a collection service, so the routes above are the ones that apply.
+
+**Is sharps disposal free?** Often. Of the council pages we read, 15 of 27 in Sydney and 17 of 29 in Melbourne say the service is free for residents. The rest do not state a price. The empty container is free in some council areas and sold in others.
 
 **What do I do if I am stuck by a used needle?** Wash the area with soap and running water, do not squeeze it, cover it, and seek medical advice promptly rather than waiting to see what happens. In Australia that means a GP, an emergency department, or healthdirect on 1800 022 222 for advice on where to go.
 

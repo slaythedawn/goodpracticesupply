@@ -1,6 +1,289 @@
 {
  "snapshots": [
   {
+   "date": "2026-12-04",
+   "start": "2026-11-04",
+   "end": "2026-12-01",
+   "queries": 101,
+   "impressions": 233,
+   "clicks": 2,
+   "pages": {
+    "/": {
+     "impressions": 39,
+     "clicks": 0,
+     "queries": 15,
+     "best_position": 5,
+     "striking": [
+      "gp products",
+      "gp medical supplies",
+      "cheap medical consumables",
+      "hospital pharmacy supplies australia"
+     ],
+     "cluster": {
+      "words": [
+       "supplies",
+       "medical",
+       "online",
+       "australia",
+       "gp",
+       "precision"
+      ],
+      "queries": [
+       "gp supplies",
+       "good practice",
+       "goodpractice",
+       "hospital supplies australia",
+       "precision medical supply",
+       "precision medical supplies",
+       "gp surgical",
+       "australian medical supplies online",
+       "medical supplies online australia",
+       "buy medical supplies online"
+      ],
+      "count": 11,
+      "median_position": 70
+     },
+     "action": "optimise",
+     "because": "4 queries already between 4 and 20, best at 5"
+    },
+    "/about": {
+     "impressions": 19,
+     "clicks": 0,
+     "queries": 4,
+     "best_position": 29,
+     "striking": [],
+     "cluster": {
+      "words": [
+       "supplies",
+       "clinical"
+      ],
+      "queries": [
+       "clinical supplies wholesale",
+       "clinical supplies australia",
+       "gp supplies",
+       "precision medical supplies"
+      ],
+      "count": 4,
+      "median_position": 65
+     },
+     "action": "expand",
+     "because": "4 deep queries circling supplies, clinical, median position 65"
+    },
+    "/clinic-portal": {
+     "impressions": 14,
+     "clicks": 0,
+     "queries": 7,
+     "best_position": 2.8,
+     "striking": [
+      "fit pack needles",
+      "retatrutide pen australia buy",
+      "retatrutide pre filled pen australia"
+     ],
+     "cluster": null,
+     "action": "optimise",
+     "because": "3 queries already between 4 and 20, best at 6"
+    },
+    "/contact": {
+     "impressions": 4,
+     "clicks": 0,
+     "queries": 3,
+     "best_position": 36.5,
+     "striking": [],
+     "cluster": null,
+     "action": "watch",
+     "because": "4 impressions, nothing within reach yet"
+    },
+    "/for/diabetes-at-home": {
+     "impressions": 21,
+     "clicks": 0,
+     "queries": 17,
+     "best_position": 13,
+     "striking": [
+      "buy insulin syringe",
+      "insulin needles australia",
+      "insulin syringes"
+     ],
+     "cluster": {
+      "words": [
+       "needles",
+       "insulin",
+       "diabetic",
+       "pen",
+       "diabetes",
+       "syringes"
+      ],
+      "queries": [
+       "needles for diabetics",
+       "pen needles for diabetes",
+       "insulin needles for subcutaneous injections",
+       "diabetic syringes",
+       "diabetic needles",
+       "diabetic pen needles",
+       "insulin needle tip",
+       "needles for insulin pen",
+       "insulin needle tips",
+       "diabetic pens"
+      ],
+      "count": 14,
+      "median_position": 61
+     },
+     "action": "optimise",
+     "because": "3 queries already between 4 and 20, best at 13"
+    },
+    "/for/peptide-reconstitution": {
+     "impressions": 11,
+     "clicks": 0,
+     "queries": 7,
+     "best_position": 7,
+     "striking": [
+      "reconstitution needles"
+     ],
+     "cluster": {
+      "words": [
+       "reconstitution"
+      ],
+      "queries": [
+       "reconstitution syringes",
+       "needles for reconstitution",
+       "reconstitution solution",
+       "reconstitute needle",
+       "reconstituting water",
+       "reconstitution syringe"
+      ],
+      "count": 6,
+      "median_position": 38
+     },
+     "action": "optimise",
+     "because": "1 query already between 4 and 20, best at 7"
+    },
+    "/for/trt-injections": {
+     "impressions": 60,
+     "clicks": 2,
+     "queries": 21,
+     "best_position": 6,
+     "striking": [
+      "trt supplies",
+      "answer",
+      "trt kits",
+      "trt kit needles",
+      "trt injection kit",
+      "testosterone needle kit",
+      "testosterone injection kit",
+      "trt kit",
+      "what size needle for testosterone injection",
+      "trt injection kit australia"
+     ],
+     "cluster": {
+      "words": [
+       "needles",
+       "testosterone",
+       "kit",
+       "trt",
+       "injecting",
+       "steroid"
+      ],
+      "queries": [
+       "trt syringe kit",
+       "trt needles",
+       "needles for injecting testosterone",
+       "trt needle kit chemist warehouse",
+       "where to buy steroid injection needles",
+       "injecting test",
+       "testosterone needles",
+       "drawing needles for testosterone",
+       "needles for testosterone",
+       "steroid needle kit"
+      ],
+      "count": 10,
+      "median_position": 51
+     },
+     "action": "optimise",
+     "because": "11 queries already between 4 and 20, best at 6"
+    },
+    "/for/wound-care-at-home": {
+     "impressions": 29,
+     "clicks": 0,
+     "queries": 18,
+     "best_position": 2,
+     "striking": [
+      "materials",
+      "what to buy from chemist"
+     ],
+     "cluster": {
+      "words": [
+       "dressing",
+       "wound",
+       "dressings",
+       "sterile",
+       "supplies",
+       "dry"
+      ],
+      "queries": [
+       "wound dressings guide",
+       "wound care supplies",
+       "packed dressing",
+       "wound dressing sterile",
+       "dry dressings for wounds",
+       "wound dressing items",
+       "packing dressing",
+       "wound packing dressing",
+       "medium wound dressing",
+       "dressing supplies online"
+      ],
+      "count": 15,
+      "median_position": 70
+     },
+     "action": "optimise",
+     "because": "2 queries already between 4 and 20, best at 5"
+    },
+    "/learn/needle-gauge-chart": {
+     "impressions": 1,
+     "clicks": 0,
+     "queries": 1,
+     "best_position": 8,
+     "striking": [
+      "22 gauge needle colour"
+     ],
+     "cluster": null,
+     "action": "optimise",
+     "because": "1 query already between 4 and 20, best at 8"
+    },
+    "/learn/sharps-disposal-australia": {
+     "impressions": 7,
+     "clicks": 0,
+     "queries": 2,
+     "best_position": 66,
+     "striking": [],
+     "cluster": null,
+     "action": "watch",
+     "because": "7 impressions, nothing within reach yet"
+    },
+    "/shop": {
+     "impressions": 11,
+     "clicks": 0,
+     "queries": 3,
+     "best_position": 49,
+     "striking": [],
+     "cluster": null,
+     "action": "watch",
+     "because": "11 impressions, nothing within reach yet"
+    },
+    "/shop/gloves-ppe/latex-examination-gloves": {
+     "impressions": 17,
+     "clicks": 0,
+     "queries": 3,
+     "best_position": 13,
+     "striking": [
+      "gloves exam",
+      "examination gloves"
+     ],
+     "cluster": null,
+     "action": "optimise",
+     "because": "2 queries already between 4 and 20, best at 13"
+    }
+   }
+  },
+  {
    "date": "2026-12-01",
    "start": "2026-11-01",
    "end": "2026-11-28",
