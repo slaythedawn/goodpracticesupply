@@ -118,5 +118,10 @@
   "source": "/for/clinic-fit-out.html",
   "target": "/shop/clinic-disposal/couch-roll.html",
   "anchor": "couch roll"
+ },
+ {
+  "source": "/for/glp-1-injections.html",
+  "target": "/shop/syringes-needles/u-100-insulin-syringes.html",
+  "anchor": "insulin syringes"
  }
 ]
