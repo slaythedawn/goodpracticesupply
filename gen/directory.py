@@ -1063,6 +1063,273 @@ def rules_page(data, slug):
                  'consumables. Checked %s.' % data['checked']))
 
 
+# ------------------------------------------ needle and syringe programs, by state
+#
+# Added on 7 December 2026 at the owner's request. These pages list public
+# health services, not products, and three things are held to here that the
+# other lists do not need:
+#
+#   - Titles, headings and descriptions name the services, never a drug. Where
+#     a service's own page says it sees people who inject steroids, peptides or
+#     other performance and image enhancing drugs, the entry quotes it. Nothing
+#     is written to rank for a medicine.
+#   - Nothing about how to inject, where, with what gauge for which substance,
+#     or how much. Some of the services publish that. We link to the service
+#     and stop.
+#   - The business does not supply any medicine, and the page says so.
+
+NSP_FILE = 'needle-syringe-programs.json'
+NSP_BASE = 'needle-and-syringe-programs'
+NSP_STATES = {
+    'New South Wales': ('nsw', 'New South Wales', 'in New South Wales'),
+    'Victoria': ('vic', 'Victoria', 'in Victoria'),
+    'Queensland': ('qld', 'Queensland', 'in Queensland'),
+    'Western Australia': ('wa', 'Western Australia', 'in Western Australia'),
+    'South Australia': ('sa', 'South Australia', 'in South Australia'),
+    'Tasmania': ('tas', 'Tasmania', 'in Tasmania'),
+    'Australian Capital Territory': ('act', 'the ACT', 'in the ACT'),
+    'Northern Territory': ('nt', 'the NT', 'in the NT'),
+}
+NSP_KIND_HEADS = [
+    ('The program and where its outlets are', ('State program', 'Outlet finder')),
+    ('Supervised injecting services', ('Supervised injecting service',)),
+    ('Fixed-site services', ('Fixed-site service',)),
+    ('Peer organisations', ('Peer organisation',)),
+    ('Information services', ('Information service',)),
+]
+NSP_NOTE = ('General information, not medical advice. Each service’s own page is the '
+            'authority and is linked from every entry. Services move and hours change, so '
+            'check the page or ring before you travel. In an emergency call 000.')
+NSP_US = ('Compiled by Good Practice Supply, an Australian supplier of medical consumables. '
+          'We are not connected with any service listed. Our range is consumables. We do not '
+          'supply any medicine, and nothing on this page is advice about using one. Checked %s.')
+
+
+def nsp_data():
+    """The list, or None while its data file has not been reviewed and added.
+
+    The generator was written before the data was ready. Until the file is in
+    gen/data/ nothing is built, nothing is listed and nothing breaks.
+    """
+    return load(NSP_FILE) if (DATA / NSP_FILE).exists() else None
+
+
+def nsp_entry(r):
+    o = ['            <div style="%s">%s</div>\n' % (LABEL, E(r['kind'])),
+         '            <h3 style="%s;margin-bottom:6px">%s</h3>\n' % (H3, out_link(r['url'], r['name'])),
+         '            <div style="font-size:15.5px;color:#0E0E0E">%s</div>\n'
+         % E(' · '.join(x for x in (r.get('run_by'), r.get('where')) if x))]
+    if r.get('offers'):
+        o.append('            <div style="margin-top:8px;font-size:15px;line-height:1.5;color:#3A3A38">%s</div>\n'
+                 % E(r['offers']))
+    if r.get('access'):
+        o.append(detail('Access', r['access']))
+    if r.get('outlets'):
+        o.append(detail('Outlets', r['outlets']))
+    if r.get('quote'):
+        o.append(quoted('In its own words', r['quote']))
+    if r.get('pied'):
+        o.append(quoted('On steroids and other performance and image enhancing drugs', r['pied']))
+        if r.get('pied_note'):
+            o.append('            <div style="margin-top:6px;%s">%s</div>\n' % (SMALL, E(r['pied_note'])))
+    if r.get('limits'):
+        o.append(quoted('What it says it does not cover', r['limits']))
+    if r.get('note'):
+        o.append('            <div style="margin-top:10px;%s">%s</div>\n' % (SMALL, E(r['note'])))
+    tail = []
+    if r.get('phone'):
+        tail.append('Phone as published: %s.' % r['phone'])
+    if r.get('dated'):
+        tail.append('The page is dated %s.' % r['dated'])
+    if tail:
+        o.append('            <div style="margin-top:10px;%s">%s</div>\n' % (SMALL, E(' '.join(tail))))
+    return ''.join(o)
+
+
+def _nsp_cards(rows):
+    o = ['        <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(min(400px,100%),1fr));'
+         'gap:14px;margin-top:clamp(18px,2vw,28px);align-items:start">\n']
+    for r in rows:
+        o.append('          <article style="%s">\n%s          </article>\n' % (CARD, nsp_entry(r)))
+    o.append('        </div>\n')
+    return ''.join(o)
+
+
+def nsp_state_path(group):
+    return '/directory/%s-%s' % (NSP_BASE, NSP_STATES[group][0])
+
+
+def nsp_pied_services(data, group=None):
+    return [r for r in data['services'] if r.get('pied') and (group is None or r['group'] == group)]
+
+
+def nsp_state_page(data, group):
+    code, short, inwhere = NSP_STATES[group]
+    rows = [r for r in data['services'] if r['group'] == group]
+    national = [r for r in data['services'] if r['group'] == 'National']
+    path = nsp_state_path(group)
+    title = 'Needle and syringe programs %s' % inwhere
+    n = len(rows)
+    order = {k: i for i, (_, kinds) in enumerate(NSP_KIND_HEADS) for k in kinds}
+    kind_rank = {'State program': 0, 'Outlet finder': 1}
+    heads = [h for h, kinds in NSP_KIND_HEADS if any(r['kind'] in kinds for r in rows)]
+    regrouped = []
+    for r in rows:
+        head_for = next(h for h, kinds in NSP_KIND_HEADS if r['kind'] in kinds)
+        regrouped.append(dict(r, group=head_for))
+    has_finder = any(r['kind'] == 'Outlet finder' for r in rows)
+    answer = ('This page lists %d needle and syringe services %s that have a page of their own, '
+              'starting with the government program%s. It is not every outlet. %s'
+              % (n, inwhere, ' and its outlet finder' if has_finder else '',
+                 'The outlet finder is the full and current list.' if has_finder
+                 else 'The program’s own page is the place to ask where the outlets are.'))
+    intro = ['How to read this',
+             'A needle and syringe program supplies sterile injecting equipment and takes used '
+             'equipment back for disposal. The services below describe themselves on their own '
+             'pages, and each entry quotes a sentence or two and links to the page. We read them '
+             'on %s.' % data['checked'],
+             'We do not copy opening hours or lists of outlets, because they change. Where a '
+             'page gives a number of outlets we repeat the number and link to the list. Where a '
+             'page says in words that the service sees people who inject steroids, peptides or '
+             'other performance and image enhancing drugs, the entry quotes it. Where a page '
+             'does not say, we do not assume.']
+    notes = data.get('group_notes', {}).get(group) or []
+    if notes:
+        intro.append(' '.join(notes))
+    after = ''
+    if national:
+        links = ''.join('        <p style="%s">%s, %s. %s</p>\n'
+                        % (P, out_link(r['url'], r['name']), E(r['run_by']), E(r.get('offers') or ''))
+                        for r in national)
+        after = ('    <section style="border-bottom:1px solid #E3E3E1">\n      <div style="%s">\n'
+                 '        <h2 style="%s">National finders</h2>\n%s'
+                 '        <p style="%s">%s</p>\n      </div>\n    </section>\n\n'
+                 % (WRAP, H2, links, P,
+                    EL('Every other state and territory is on '
+                       '[Needle and syringe programs in Australia](/directory/%s).' % NSP_BASE)))
+    desc = ('Needle and syringe programs %s: the government program, its outlet finder and %d '
+            'services with a page of their own, each in its own words.' % (inwhere, n))
+    return grouped_page(
+        path=path, title=title, desc=desc, answer=answer, note=NSP_NOTE,
+        meta='Directory · %d services · checked %s' % (n, data['checked']),
+        crumb='Needle and syringe programs, %s' % short,
+        groups=heads, rows=regrouped, entry=nsp_entry,
+        sort_key=lambda r: (kind_rank.get(r['kind'], 2), r['name'].lower()),
+        intro=tuple(intro), after=after,
+        closing=('Missing, or out of date?',
+                 'If a service here has moved, closed or changed, or you run a service that '
+                 'belongs on this page, [tell us](/contact) and we will correct it. A service '
+                 'that asks to be removed is removed.',
+                 'Where a full sharps container goes is a separate question, answered council by '
+                 'council in [Sharps disposal, state by state](/learn/sharps-disposal-australia).',
+                 NSP_US % data['checked']))
+
+
+def nsp_national_page(data):
+    path = '/directory/' + NSP_BASE
+    title = 'Needle and syringe programs in Australia'
+    rows = data['services']
+    national = sorted([r for r in rows if r['group'] == 'National'], key=lambda r: r['name'].lower())
+    states = [g for g in data['groups'] if g != 'National' and any(r['group'] == g for r in rows)]
+    total = len(rows)
+    with_program = sum(1 for g in states if any(r['group'] == g and r['kind'] == 'State program' for r in rows))
+    answer = ('Needle and syringe programs are run state by state, and each state and territory '
+              'publishes its own page about its program. This page links the national finders '
+              'and, for each of the %d states and territories, the program’s page and its outlet '
+              'finder. A page for each state then lists the supervised injecting services, peer '
+              'organisations and fixed-site services we could find and read: %d services in all.'
+              % (with_program, total))
+    desc = ('Needle and syringe programs, supervised injecting services and peer organisations '
+            'in every Australian state and territory, each from its own page. %d services.' % total)
+    trail = [('Home', '/'), ('Directory', '/directory'), ('Needle and syringe programs', None)]
+    m = ['<main>\n']
+    a = m.append
+    a(page_head(trail, 'Directory · %d services · checked %s' % (total, data['checked']),
+                title, answer, NSP_NOTE))
+    a(prose_section('What is listed here', [
+        'A needle and syringe program supplies sterile injecting equipment and takes used '
+        'equipment back for disposal. Most are run or funded by a state or territory health '
+        'department, through hospitals, community health services, peer organisations and '
+        'pharmacies. Some people call them needle exchanges.',
+        'For each state and territory we looked for the government’s own page about its '
+        'program, the outlet finder or list, any medically supervised injecting service, the '
+        'peer organisation, and fixed-site services that have a page of their own. Every '
+        'entry is taken from that page, read on %s, and links to it.' % data['checked'],
+        'We do not copy opening hours or outlet lists, because they change. The finder for '
+        'each state is the full and current list. These pages are a way to reach it.']))
+    if national:
+        a('    <section style="border-bottom:1px solid #E3E3E1;background:#F2F2F1">\n      <div style="%s">\n' % WRAP)
+        a('        <h2 style="%s">National</h2>\n' % H2)
+        a(_nsp_cards(national))
+        a('      </div>\n    </section>\n\n')
+    a('    <section style="border-bottom:1px solid #E3E3E1">\n      <div style="%s">\n' % WRAP)
+    a('        <h2 style="%s">By state and territory</h2>\n' % H2)
+    a('        <div style="display:flex;flex-wrap:wrap;gap:8px;margin-top:8px">\n')
+    for g in states:
+        a('          <a href="%s" style="font-size:14.5px;padding:8px 13px;border:1px solid #C4C4C2;'
+          'border-radius:1000px;color:#0E0E0E">%s</a>\n' % (nsp_state_path(g), E(g)))
+    a('        </div>\n      </div>\n    </section>\n\n')
+    for i, g in enumerate(states):
+        mine = [r for r in rows if r['group'] == g]
+        top = sorted([r for r in mine if r['kind'] in ('State program', 'Outlet finder')],
+                     key=lambda r: (r['kind'] != 'State program', r['name'].lower()))
+        bg = 'background:#F2F2F1;' if i % 2 == 0 else ''
+        a('    <section id="%s" style="border-bottom:1px solid #E3E3E1;%sscroll-margin-top:130px">\n'
+          '      <div style="%s">\n' % (anchor(g), bg, WRAP))
+        a('        <h2 style="%s">%s</h2>\n' % (H2, E(g)))
+        rest = len(mine) - len(top)
+        a('        <p style="%s">%s</p>\n' % (P, EL(
+            '[Every service we list %s](%s): %d in all%s.'
+            % (NSP_STATES[g][2], nsp_state_path(g), len(mine),
+               (', including %d beyond the program and finder shown here' % rest) if rest else ''))))
+        if top:
+            a(_nsp_cards(top))
+        a('      </div>\n    </section>\n\n')
+    pied = nsp_pied_services(data)
+    if pied:
+        names = []
+        for r in sorted(pied, key=lambda r: (data['groups'].index(r['group']), r['name'].lower())):
+            where = 'National' if r['group'] == 'National' else NSP_STATES[r['group']][1]
+            names.append('%s (%s)' % (r['name'], where))
+        a(prose_section('Performance and image enhancing drugs', [
+            'Some services say on their own page that they see people who inject steroids, '
+            'peptides or other performance and image enhancing drugs, or that they keep '
+            'equipment packs for them. Where a page says so, the entry quotes it. Where a page '
+            'does not say, we have not assumed it either way, so ask the service.',
+            'On %s the pages that said so were: %s.' % (data['checked'], ', '.join(names)),
+            'One state program’s page says its outlets are not funded to supply equipment for '
+            'injecting medical, cosmetic or therapeutic substances. The entry quotes it.'
+            if any(r.get('limits') for r in rows) else
+            'Good Practice Supply does not supply any medicine.'], shaded=True))
+    a(prose_section('Missing, or out of date?', [
+        'If a service here has moved, closed or changed, or you run a service that belongs on '
+        'one of these pages, [tell us](/contact) and we will correct it. A service that asks to '
+        'be removed is removed.',
+        'Where a full sharps container goes is a separate question, answered council by council '
+        'in [Sharps disposal, state by state](/learn/sharps-disposal-australia).',
+        '<p style="margin:0;%s">%s</p>' % (SMALL, E(NSP_US % data['checked']))]))
+    a('  </main>')
+    return path, title, desc, ''.join(m), head(path, title, desc,
+                                               [('Home', '/'), ('Directory', '/directory'), (title, path)])
+
+
+def nsp_pages(data):
+    states = [g for g in data['groups'] if g != 'National' and any(r['group'] == g for r in data['services'])]
+    return [nsp_national_page(data)] + [nsp_state_page(data, g) for g in states]
+
+
+def nsp_page_meta(data):
+    """Path, title and one line for each state page, for the sitemap and llms.txt."""
+    out = []
+    for g in data['groups']:
+        if g == 'National' or not any(r['group'] == g for r in data['services']):
+            continue
+        out.append((nsp_state_path(g), 'Needle and syringe programs %s' % NSP_STATES[g][2],
+                    'The government program, its outlet finder and the services with a page of '
+                    'their own %s.' % NSP_STATES[g][2]))
+    return out
+
+
 # ----------------------------------------------------------------------- the hub
 
 # Every directory that is live: path, name, one line, and the count shown on its card.
@@ -1074,6 +1341,7 @@ def listing():
     donate = load('donate-medical-supplies.json')
     schemes = load('consumables-schemes.json')
     rules = load('sharps-rules-by-state.json')
+    nsp = nsp_data()
     out = [
     ]
     for slug, c in SHARPS_REGIONS.items():
@@ -1110,6 +1378,12 @@ def listing():
          'each state and territory.',
          '%d official pages' % len(rules['pages']), rules['checked']),
     ]
+    if nsp:
+        out.append(
+            ('/directory/' + NSP_BASE, 'Needle and syringe programs in Australia',
+             'Needle and syringe programs, supervised injecting services and peer organisations '
+             'in each state and territory, from each service’s own page.',
+             '%d services' % len(nsp['services']), nsp['checked']))
     return out
 
 
@@ -1175,6 +1449,8 @@ def pages():
     out = [('/directory', 'Directory',
             'Plain reference lists: who does what, and where, from each organisation’s own page.')]
     out += [(href, name, line) for href, name, line, _, _ in listing()]
+    if nsp_data():
+        out += nsp_page_meta(nsp_data())
     return out
 
 
@@ -1211,7 +1487,8 @@ def main():
              waste_page(load('clinical-waste-collectors.json'), 'clinical-waste-collectors'),
              donate_page(load('donate-medical-supplies.json'), 'donate-medical-supplies'),
              schemes_page(load('consumables-schemes.json'), 'consumables-schemes'),
-             rules_page(load('sharps-rules-by-state.json'), 'sharps-rules-by-state')]
+             rules_page(load('sharps-rules-by-state.json'), 'sharps-rules-by-state'),
+             *(nsp_pages(nsp_data()) if nsp_data() else [])]
     for path, title, desc, body, extra in built:
         assert 70 <= len(desc) <= 170, (path, len(desc))
         body = body.replace('  </main>', link_note(path, title) + '  </main>')
