@@ -166,6 +166,9 @@ not before three weeks.
 | 2026-12-07 | Berwick Diabetes Education | Useful Links | Melbourne council sharps list |
 | 2026-12-07 | Supportd | NDIS glossary page on continence, CAPS section or Sources | consumables schemes |
 | 2026-12-07 | Jim's Hazardous Material Removal | who to call for used needle and syringe collection article | sharps disposal |
+| 2026-12-07 | Pelvic Health Melbourne | Community Initiatives, Incontinence Products section | donate unused supplies |
+| 2026-12-07 | GK Home Care Services | NDIS continence funding article, What About CAPS section | consumables schemes |
+| 2026-12-07 | Carevo | used disability equipment guide, Donating mobility equipment section | donate unused supplies |
 
 ### Listing notices
 
@@ -263,17 +266,17 @@ search.
 
 Not written to, and why:
 
-- Web form only, for the owner to do by hand if he wants them: The Practical
+- Web form only. Wording was drafted for the owner on 7 December to submit
+  himself: The Practical
   Diabetic (packing for travel post, flying page), Bionic Wookiee (managing
   sharps safely post, sharps guide; do not offer the gauge chart, he has his
   own), Therapy Focus in WA (Useful Links, Government and Funding, which
   invites requests to be added; consumables schemes page).
-- Address shown on the page but served through the site's email protection,
-  which our rule treats as hidden from copying. Left for the owner to decide:
-  Pelvic Health Melbourne (Community Initiatives page, Incontinence Products
-  section; donate page), GK Home Care Services in Sydney (NDIS continence
-  funding article, What About CAPS section; schemes page), Carevo (used
-  disability equipment guide; donate page, a weak fit).
+- Pelvic Health Melbourne, GK Home Care Services and Carevo show their address
+  on the page but serve it through the site's email protection, which our rule
+  treats as hidden from copying. The owner was asked and said to send, so all
+  three were written to on 7 December. That decision was for these three. Ask
+  again before doing it for anyone else.
 - Diabetogenic: its contact page says it hosts no advertising and promises
   nothing to people who tell it about products. Left alone.
 - Combined Health (dry needling courses): its safety page links to nobody
