@@ -268,24 +268,31 @@ class Component extends DCLogic {
     return ''.join(m), script
 
 # ---------------------------------------------------------------- gauge chart
+# Hub colours are the ISO 6009:2016 colours for single-use hypodermic needles,
+# checked on 7 December 2026 against the table on the Wikipedia page for the
+# Birmingham gauge, which cites the standard. Until then five rows were wrong:
+# 14G was given the orange of an IV cannula, and 31G to 34G carried colours the
+# standard does not use. IV cannulas have their own scheme and are not this one.
 GAUGES = [
- ('14G','2.11','Orange','Large bore transfer. Rarely used outside a hospital.','draw'),
+ ('14G','2.11','Pale green','Large bore transfer. Rarely used outside a hospital.','draw'),
  ('16G','1.65','White','Transfer and rapid infusion.','draw'),
  ('18G','1.27','Pink','Drawing up a thick oil. Too wide to inject with.','draw'),
  ('19G','1.07','Cream','Drawing up. Also blunt fill needles.','draw'),
  ('20G','0.91','Yellow','Drawing up, or intramuscular in a large muscle.','draw'),
- ('21G','0.82','Green','The common drawing-up gauge. Also venepuncture.','draw'),
+ ('21G','0.82','Deep green','The common drawing-up gauge. Also venepuncture.','draw'),
  ('22G','0.72','Black','Intramuscular, or drawing a thinner solution.','im'),
- ('23G','0.64','Blue','Intramuscular. A frequent choice for the deltoid.','im'),
+ ('23G','0.64','Deep blue','Intramuscular. A frequent choice for the deltoid.','im'),
+ ('24G','0.57','Medium purple','Between 23G and 25G. Less common as a hypodermic needle.','im'),
  ('25G','0.51','Orange','Intramuscular in a smaller muscle, or intradermal.','im'),
  ('26G','0.46','Brown','Fine intramuscular and subcutaneous.','sub'),
- ('27G','0.41','Grey','Subcutaneous. Noticeably more comfortable.','sub'),
+ ('27G','0.41','Medium grey','Subcutaneous. Noticeably more comfortable.','sub'),
+ ('28G','0.36','Blue-green','Insulin syringes. Less common than 29G.','insulin'),
  ('29G','0.34','Red','Insulin syringes. Fills fastest of the fine gauges.','insulin'),
  ('30G','0.31','Yellow','Insulin syringes and pen needles. The middle choice.','insulin'),
- ('31G','0.26','Violet','Insulin syringes and pen needles. Least sensation.','insulin'),
- ('32G','0.23','Bright green','Pen needles. The finest in common use.','insulin'),
- ('33G','0.21','Blue','Speciality pen needles.','insulin'),
- ('34G','0.18','Ochre','The finest made. Speciality use only.','insulin'),
+ ('31G','0.26','White','Insulin syringes and pen needles. Least sensation.','insulin'),
+ ('32G','0.23','Deep green','Pen needles. The finest in common use.','insulin'),
+ ('33G','0.21','Black','Speciality pen needles.','insulin'),
+ ('34G','0.18','Orange','The finest made. Speciality use only.','insulin'),
 ]
 # What each gauge is actually for, in words.
 #
@@ -318,6 +325,21 @@ GAUGE_NOTES = [
   '32G is pen needle territory, 4mm to 8mm, screwed onto an injector pen '
   'rather than a syringe.',
  ]),
+ ('Needle gauge by hub colour', [
+  'The colour on the hub is a second way of reading the gauge. Pale green is 14G. '
+  'White is 16G. Pink is 18G. Cream is 19G. Yellow is 20G. Deep green is 21G. '
+  'Black is 22G. Deep blue is 23G. Medium purple is 24G. Orange is 25G. Brown is '
+  '26G. Medium grey is 27G. Blue-green is 28G. Red is 29G.',
+  'Five colours come round a second time at the fine end: yellow for 30G, white '
+  'for 31G, deep green for 32G, black for 33G and orange for 34G. The two sizes '
+  'that share a colour are never close. A yellow 20G is nearly three times as '
+  'wide as a yellow 30G, so the needle itself tells you which one you are '
+  'holding.',
+  'An IV cannula is coloured on a different scheme, which is where most of the '
+  'confusion comes from. On a cannula, 14G is orange, 16G is grey, 18G is green, '
+  '20G is pink, 22G is blue and 24G is yellow. So a pink hypodermic needle is '
+  '18G and a pink cannula is 20G.',
+ ]),
  ('Length is the other number, and it is a separate decision', [
   'Gauge is how thick. Length is how far in, and the two are chosen '
   'independently. A 25G needle comes in 16mm, 25mm and 38mm, and those are three '
@@ -339,10 +361,31 @@ GAUGE_FAQ = [
  ('Is a 23 gauge needle bigger than a 25 gauge?',
   'Yes. The scale runs backwards, so the lower number is the thicker needle. 23G '
   'is wider than 25G, which is wider than 27G.'),
+ ('Is a 27 gauge needle smaller than a 25 gauge?',
+  'Yes. 27G is 0.41mm across and 25G is 0.51mm. A higher number is a thinner '
+  'needle all the way along the scale, so 29G is thinner than 27G and 31G is '
+  'thinner than 29G.'),
+ ('How many millimetres is a 21 gauge needle?',
+  'About 0.82mm across. 18G is 1.27mm, 23G is 0.64mm, 25G is 0.51mm and 27G is '
+  '0.41mm. These are outer diameters. The length is a separate number, printed '
+  'after the gauge on the carton.'),
+ ('What is the biggest needle gauge?',
+  'The lowest number is the thickest needle. Of the gauges in this chart, 14G is '
+  'the thickest at 2.11mm and 34G is the finest at 0.18mm.'),
+ ('What gauge is an orange needle?',
+  'On a hypodermic needle, orange is 25G, 0.51mm across. The colour is used again '
+  'for 34G, which is far finer. An orange IV cannula is a different thing: 14G.'),
+ ('What gauge is a blue needle?',
+  'Deep blue is 23G, 0.64mm across. A blue IV cannula is 22G.'),
+ ('What gauge is a green needle?',
+  'Deep green is 21G, 0.82mm across, and the same colour is used again for 32G '
+  'pen needles. Pale green is 14G. A green IV cannula is 18G.'),
+ ('What gauge is a pink needle?',
+  'Pink is 18G, 1.27mm across, the usual drawing-up size. A pink IV cannula is 20G.'),
  ('What do the hub colours mean?',
-  'They are ISO 6009 and they encode the gauge, so the same gauge is the same '
-  'colour whoever made it. It is a convenience for reading a tray at a glance, '
-  'not a rating of anything.'),
+  'They are ISO 6009 and they encode the gauge, so on a hypodermic needle the '
+  'same gauge is the same colour whoever made it. It is a convenience for reading '
+  'a tray at a glance, not a rating of anything.'),
  ('Which gauge should I use?',
   'That depends on the medicine and on you, so it is a question for whoever '
   'prescribed it. What this page can tell you is what each gauge is physically '
@@ -379,13 +422,13 @@ def gauge_chart():
         a('              <div style="font-size:15px;color:#3A3A38;padding:16px 18px">%s</div>\n'%E(col))
         a('              <div style="font-size:15px;line-height:1.5;color:#3A3A38;padding:16px 18px">%s</div>\n            </div>\n'%E(use))
     a('          </div>\n        </div>\n')
-    a('        <div style="%s;font-size:11.5px;color:#59595A;margin-top:24px;line-height:1.7;max-width:80ch">Hub colours follow ISO 6009. Manufacturers occasionally differ, so read the carton rather than trusting the colour alone. Diameters are nominal outer diameter.</div>\n'%MONO)
+    a('        <div style="%s;font-size:11.5px;color:#59595A;margin-top:24px;line-height:1.7;max-width:80ch">Hub colours are the ISO 6009 colours for single-use hypodermic needles. IV cannulas use a different scheme, and insulin syringes and pen needles do not always follow this one, so read the carton rather than trusting the colour alone. Diameters are nominal outer diameter.</div>\n'%MONO)
     a('      </div>\n    </section>\n\n')
     # shop the gauges
     a('    <section style="background:#F2F2F1;border-bottom:1px solid #E3E3E1">\n      <div style="%s">\n'%WRAP)
     a('        <div style="max-width:48ch;margin-bottom:clamp(28px,4vw,40px)">\n          %s\n'%(EYE_L%'Shop the gauges'))
     a('          <h2 style="%s">Once you know the number.</h2>\n'%H2)
-    a('          <p style="%s">Every gauge in the chart, priced and in stock, with no account needed to see what it costs.</p>\n        </div>\n'%LEAD)
+    a('          <p style="%s">The gauges in our range, with the price on the page and no account needed to see it.</p>\n        </div>\n'%LEAD)
     a('        <div data-reveal style="display:grid;grid-template-columns:repeat(auto-fit,minmax(min(260px,100%),1fr));gap:14px">\n')
     for name,blurb,href in [
       ('Insulin syringes','29G, 30G and 31G with the needle fixed and a unit scale.','/shop/syringes-needles/u-100-insulin-syringes'),
