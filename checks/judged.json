@@ -17,11 +17,11 @@
    "threshold": 0.75
   },
   "/directory.html": {
-   "hash": "f08eb16c6577d4a3",
+   "hash": "e61e9ee57c121288",
    "threshold": 0.75
   },
   "/directory/clinical-waste-collectors.html": {
-   "hash": "ac5f655f6017f5b4",
+   "hash": "526c3a0f00ec3d1f",
    "threshold": 0.75
   },
   "/directory/consumables-schemes.html": {
@@ -29,23 +29,31 @@
    "threshold": 0.75
   },
   "/directory/donate-medical-supplies.html": {
-   "hash": "5a0c80e955d12c50",
+   "hash": "e1f28cfd232babf9",
    "threshold": 0.75
   },
   "/directory/flying-with-needles.html": {
    "hash": "854e041e9bbe140c",
    "threshold": 0.75
   },
+  "/directory/sharps-disposal-adelaide.html": {
+   "hash": "84b44f436beae28d",
+   "threshold": 0.75
+  },
   "/directory/sharps-disposal-brisbane.html": {
-   "hash": "90c3e086453cdf7a",
+   "hash": "0d72d09028be7efc",
    "threshold": 0.75
   },
   "/directory/sharps-disposal-melbourne.html": {
-   "hash": "42e1c34f789e0c2e",
+   "hash": "bc2c043011fbe299",
+   "threshold": 0.75
+  },
+  "/directory/sharps-disposal-perth.html": {
+   "hash": "1499f8747210cd11",
    "threshold": 0.75
   },
   "/directory/sharps-disposal-sydney.html": {
-   "hash": "6bf0e5ff9079486a",
+   "hash": "7e53428b4ddd19c8",
    "threshold": 0.75
   },
   "/directory/sharps-rules-by-state.html": {
@@ -93,7 +101,7 @@
    "threshold": 0.75
   },
   "/learn.html": {
-   "hash": "cc709efee8d949a5",
+   "hash": "ffe7f1543ce56990",
    "threshold": 0.75
   },
   "/learn/alcohol-swabs-and-wipes.html": {
@@ -125,7 +133,7 @@
    "threshold": 0.75
   },
   "/learn/needle-gauge-chart.html": {
-   "hash": "ef909b744070b42b",
+   "hash": "edec0178bfaa9706",
    "threshold": 0.75
   },
   "/learn/needle-numbers-explained.html": {
@@ -141,7 +149,7 @@
    "threshold": 0.75
   },
   "/learn/sharps-disposal-australia.html": {
-   "hash": "e99382c8866b785a",
+   "hash": "1a2f8acf9d1c3d72",
    "threshold": 0.75
   },
   "/learn/storing-supplies.html": {
@@ -165,31 +173,31 @@
    "threshold": 0.75
   },
   "/shop/clinic-disposal/blueys-underpads.html": {
-   "hash": "2289fe2887b175fe",
+   "hash": "6b19f24e80f90a65",
    "threshold": 0.75
   },
   "/shop/clinic-disposal/clinical-waste-bags.html": {
-   "hash": "2e38a982c9856803",
+   "hash": "11f8d8545cdff2c6",
    "threshold": 0.75
   },
   "/shop/clinic-disposal/couch-roll.html": {
-   "hash": "aa4d4afe3688b723",
+   "hash": "ea5050f481ad100d",
    "threshold": 0.75
   },
   "/shop/clinic-disposal/incontinence-pads.html": {
-   "hash": "b836ac006b2719b4",
+   "hash": "7d40dfe457c066b6",
    "threshold": 0.75
   },
   "/shop/clinic-disposal/sharps-container-bench.html": {
-   "hash": "2566238f595fbd92",
+   "hash": "ee957b00a35b77aa",
    "threshold": 0.75
   },
   "/shop/clinic-disposal/sharps-container-wall-mount.html": {
-   "hash": "d9eb33bbb9203c09",
+   "hash": "96f06961627804e0",
    "threshold": 0.75
   },
   "/shop/clinic-disposal/surface-wipes-clinical.html": {
-   "hash": "d4c84c3d0ec09a28",
+   "hash": "ef7c427ccb9bda85",
    "threshold": 0.75
   },
   "/shop/diagnostics.html": {
@@ -197,43 +205,43 @@
    "threshold": 0.75
   },
   "/shop/diagnostics/blood-glucose-meter.html": {
-   "hash": "fc4a6738df0be7ca",
+   "hash": "3bc359b3966077b2",
    "threshold": 0.75
   },
   "/shop/diagnostics/blood-glucose-test-strips.html": {
-   "hash": "20f157233c223a43",
+   "hash": "6ac9ad8445ac53d3",
    "threshold": 0.75
   },
   "/shop/diagnostics/ecg-electrodes.html": {
-   "hash": "6909ea8aad202cb2",
+   "hash": "27fc45bf2f96c718",
    "threshold": 0.75
   },
   "/shop/diagnostics/otoscope-ear-specula.html": {
-   "hash": "04ebd311c7262a52",
+   "hash": "a22f803162b6a09f",
    "threshold": 0.75
   },
   "/shop/diagnostics/safety-lancets.html": {
-   "hash": "4504b5f402e0c1a7",
+   "hash": "5b5544476368688c",
    "threshold": 0.75
   },
   "/shop/diagnostics/thermometer-probe-covers.html": {
-   "hash": "0b5ef1dc5431b925",
+   "hash": "69217edae2dea6fb",
    "threshold": 0.75
   },
   "/shop/diagnostics/tongue-depressors.html": {
-   "hash": "42316b8fcfa33f8c",
+   "hash": "32dfe441f93dabd5",
    "threshold": 0.75
   },
   "/shop/diagnostics/ultrasound-gel.html": {
-   "hash": "416cb115a499718b",
+   "hash": "2a3b90b9eb43fe0d",
    "threshold": 0.75
   },
   "/shop/diagnostics/urinalysis-strips.html": {
-   "hash": "91226e80d1212f6b",
+   "hash": "65d11eda5ff8535f",
    "threshold": 0.75
   },
   "/shop/diagnostics/vaginal-speculum-disposable.html": {
-   "hash": "809e002fc07c91c7",
+   "hash": "0e46d858dfed2d00",
    "threshold": 0.75
   },
   "/shop/diluents-swabs.html": {
@@ -241,31 +249,31 @@
    "threshold": 0.75
   },
   "/shop/diluents-swabs/alcohol-swabs.html": {
-   "hash": "8ff9006957d79cde",
+   "hash": "d888e460f64e33db",
    "threshold": 0.75
   },
   "/shop/diluents-swabs/bacteriostatic-water.html": {
-   "hash": "ccd0b9fb087cd93a",
+   "hash": "f83e044a26b8e0cb",
    "threshold": 0.75
   },
   "/shop/diluents-swabs/chlorhexidine-skin-prep.html": {
-   "hash": "df9abd5117ca38ea",
+   "hash": "762d4e4fc967ed7e",
    "threshold": 0.75
   },
   "/shop/diluents-swabs/cotton-wool-balls.html": {
-   "hash": "3924094b23db4e97",
+   "hash": "cc1d9829884850b1",
    "threshold": 0.75
   },
   "/shop/diluents-swabs/povidone-iodine-swabsticks.html": {
-   "hash": "7a7402c0e018a466",
+   "hash": "c78399df7c4a2735",
    "threshold": 0.75
   },
   "/shop/diluents-swabs/sodium-chloride-sachets.html": {
-   "hash": "28c8b3ad31fb4a45",
+   "hash": "13654ad6fa909c40",
    "threshold": 0.75
   },
   "/shop/diluents-swabs/sterile-water-for-injection.html": {
-   "hash": "4b76536e3868a460",
+   "hash": "f5cdc0aa2b721365",
    "threshold": 0.75
   },
   "/shop/gloves-ppe.html": {
@@ -273,27 +281,27 @@
    "threshold": 0.75
   },
   "/shop/gloves-ppe/alcohol-hand-rub.html": {
-   "hash": "9b98d9347a3f460f",
+   "hash": "f0a107f81ac3738e",
    "threshold": 0.75
   },
   "/shop/gloves-ppe/aprons-on-a-roll.html": {
-   "hash": "fc81e5e682eb1d76",
+   "hash": "b5f2b1aaf7e24a52",
    "threshold": 0.75
   },
   "/shop/gloves-ppe/isolation-gowns.html": {
-   "hash": "7dca5339b02a2af4",
+   "hash": "744b82f737a9fce6",
    "threshold": 0.75
   },
   "/shop/gloves-ppe/latex-examination-gloves.html": {
-   "hash": "6104359f032ee853",
+   "hash": "37c280d9c2bdc46d",
    "threshold": 0.75
   },
   "/shop/gloves-ppe/nitrile-examination-gloves.html": {
-   "hash": "c4bbed83a162faab",
+   "hash": "b73bc1c61780895e",
    "threshold": 0.75
   },
   "/shop/gloves-ppe/surgical-masks-level-2.html": {
-   "hash": "feb0088c698af962",
+   "hash": "e5bea3358cb30275",
    "threshold": 0.75
   },
   "/shop/hygiene-cleaning.html": {
@@ -301,19 +309,19 @@
    "threshold": 0.75
   },
   "/shop/hygiene-cleaning/cotton-wool-rolls.html": {
-   "hash": "873c35f972f1d20c",
+   "hash": "20b3b6ba5ae86dd6",
    "threshold": 0.75
   },
   "/shop/hygiene-cleaning/facial-tissues.html": {
-   "hash": "37ef518b6b5b05fb",
+   "hash": "072c1fad35fa3652",
    "threshold": 0.75
   },
   "/shop/hygiene-cleaning/hand-soap.html": {
-   "hash": "f9bfb3b7108dfc1f",
+   "hash": "613918664f87ef69",
    "threshold": 0.75
   },
   "/shop/hygiene-cleaning/hand-towels.html": {
-   "hash": "0810fb8d6eded259",
+   "hash": "211b4ff02a9a6605",
    "threshold": 0.75
   },
   "/shop/syringes-needles.html": {
@@ -321,31 +329,31 @@
    "threshold": 0.75
   },
   "/shop/syringes-needles/drawing-up-needles.html": {
-   "hash": "70c397782c43a201",
+   "hash": "03c6631edf8adde0",
    "threshold": 0.75
   },
   "/shop/syringes-needles/hypodermic-needles.html": {
-   "hash": "dc595e2d8c5720f2",
+   "hash": "641afa7cb86747fc",
    "threshold": 0.75
   },
   "/shop/syringes-needles/luer-lock-syringes.html": {
-   "hash": "ad372512f4bc9c5e",
+   "hash": "9daf22a374ed6188",
    "threshold": 0.75
   },
   "/shop/syringes-needles/luer-slip-syringes.html": {
-   "hash": "19e25a8377f25de2",
+   "hash": "88a3e50a2c624cda",
    "threshold": 0.75
   },
   "/shop/syringes-needles/pen-needles.html": {
-   "hash": "cf6c5adedc7bc684",
+   "hash": "1dc2cb5c4689bbc6",
    "threshold": 0.75
   },
   "/shop/syringes-needles/u-100-insulin-syringes.html": {
-   "hash": "f1ad29286d3b97b9",
+   "hash": "cdc45e8f8e8e8d3d",
    "threshold": 0.75
   },
   "/shop/syringes-needles/vial-access-devices.html": {
-   "hash": "ab282cbd77cdcca5",
+   "hash": "bab1563998312806",
    "threshold": 0.75
   },
   "/shop/taping-supports.html": {
@@ -353,19 +361,19 @@
    "threshold": 0.75
   },
   "/shop/taping-supports/compression-stockings.html": {
-   "hash": "85e4072fa4aa94cb",
+   "hash": "86e6a1f398dc5f55",
    "threshold": 0.75
   },
   "/shop/taping-supports/elastic-adhesive-bandage.html": {
-   "hash": "922e46e9abe5714e",
+   "hash": "c027e6c1761c9345",
    "threshold": 0.75
   },
   "/shop/taping-supports/kinesiology-tape.html": {
-   "hash": "0497c2add5570ff3",
+   "hash": "85968935bc8a0179",
    "threshold": 0.75
   },
   "/shop/taping-supports/rigid-strapping-tape.html": {
-   "hash": "e5f816f7d8ced8c9",
+   "hash": "abcaa925b0fc118c",
    "threshold": 0.75
   },
   "/shop/wound-care.html": {
@@ -373,51 +381,51 @@
    "threshold": 0.75
   },
   "/shop/wound-care/adhesive-plasters.html": {
-   "hash": "32fac0cb6ccf9cf3",
+   "hash": "d43ef6ee82cb16a1",
    "threshold": 0.75
   },
   "/shop/wound-care/cohesive-bandage.html": {
-   "hash": "96e8a5ed4f0a1d71",
+   "hash": "99cb3ab5ddb307d5",
    "threshold": 0.75
   },
   "/shop/wound-care/conforming-bandages.html": {
-   "hash": "7c295ffb32d18962",
+   "hash": "3c790b3a32c018ba",
    "threshold": 0.75
   },
   "/shop/wound-care/crepe-bandages.html": {
-   "hash": "be3de16b20976a60",
+   "hash": "5c4bc2a6b60e0f31",
    "threshold": 0.75
   },
   "/shop/wound-care/first-aid-kit-workplace.html": {
-   "hash": "d7ca0969d39ef3da",
+   "hash": "29ae6de43dad81be",
    "threshold": 0.75
   },
   "/shop/wound-care/fixation-tape.html": {
-   "hash": "78892ece6597e2e0",
+   "hash": "cfc26d9b6dbab3bb",
    "threshold": 0.75
   },
   "/shop/wound-care/hydrocolloid-foam-dressings.html": {
-   "hash": "44f3038ae6e428eb",
+   "hash": "45b07f335945a751",
    "threshold": 0.75
   },
   "/shop/wound-care/island-dressings.html": {
-   "hash": "77be6989f4d1ac8a",
+   "hash": "cfd2ef1bde3a9543",
    "threshold": 0.75
   },
   "/shop/wound-care/non-adherent-dressings.html": {
-   "hash": "233223baa2980413",
+   "hash": "6eea430aae81271e",
    "threshold": 0.75
   },
   "/shop/wound-care/silicone-scar-gel.html": {
-   "hash": "b8d4e964fd0dc371",
+   "hash": "f0423f405847a4f0",
    "threshold": 0.75
   },
   "/shop/wound-care/sterile-gauze-swabs.html": {
-   "hash": "3e545d5ff01f41bc",
+   "hash": "713a2630c07e4123",
    "threshold": 0.75
   },
   "/shop/wound-care/sutures.html": {
-   "hash": "332b82689e63a33e",
+   "hash": "202f178850a6e21b",
    "threshold": 0.75
   },
   "/tools/reconstitution-calculator.html": {
@@ -425,6 +433,10 @@
    "threshold": 0.75
   },
   "chrome, on all 106 pages": {
+   "hash": "0e345a6faee4dc4f",
+   "threshold": 0.75
+  },
+  "chrome, on all 108 pages": {
    "hash": "0e345a6faee4dc4f",
    "threshold": 0.75
   },
@@ -472,12 +484,20 @@
    "hash": "b54fbef8e0265a25",
    "threshold": 0.75
   },
+  "description of /directory/sharps-disposal-adelaide.html": {
+   "hash": "94caa1dc620e7efd",
+   "threshold": 0.75
+  },
   "description of /directory/sharps-disposal-brisbane.html": {
    "hash": "21c7c6c35ac63d65",
    "threshold": 0.75
   },
   "description of /directory/sharps-disposal-melbourne.html": {
    "hash": "b7e0e8a2d4ccc367",
+   "threshold": 0.75
+  },
+  "description of /directory/sharps-disposal-perth.html": {
+   "hash": "08756f6de1f80983",
    "threshold": 0.75
   },
   "description of /directory/sharps-disposal-sydney.html": {
@@ -896,12 +916,20 @@
    "hash": "60531c7162f6567b",
    "threshold": 0.75
   },
+  "title of /directory/sharps-disposal-adelaide.html": {
+   "hash": "26de5be5a442c37a",
+   "threshold": 0.75
+  },
   "title of /directory/sharps-disposal-brisbane.html": {
    "hash": "396c0e5963196353",
    "threshold": 0.75
   },
   "title of /directory/sharps-disposal-melbourne.html": {
    "hash": "c8d1d8e43e3c041d",
+   "threshold": 0.75
+  },
+  "title of /directory/sharps-disposal-perth.html": {
+   "hash": "8141ddf8b0e50470",
    "threshold": 0.75
   },
   "title of /directory/sharps-disposal-sydney.html": {

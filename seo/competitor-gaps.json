@@ -19,9 +19,7 @@
     "/tools/reconstitution-calculator.html",
     "/shop/diluents-swabs/sterile-water-for-injection.html",
     "/shop/diluents-swabs/alcohol-swabs.html",
-    "/shop/diluents-swabs/chlorhexidine-skin-prep.html",
     "/shop/diluents-swabs/cotton-wool-balls.html",
-    "/shop/diluents-swabs/povidone-iodine-swabsticks.html",
     "/shop/diluents-swabs/sodium-chloride-sachets.html",
     "/shop.html"
    ],
@@ -29,7 +27,7 @@
    "contest_score": 7100.0,
    "in_keyword_file": true,
    "in_our_catalogue": true,
-   "we_can_answer_better": 0.53,
+   "we_can_answer_better": 0.54,
    "brand_term_is_theirs": 0.03,
    "worth_contesting": false
   },
@@ -43,14 +41,15 @@
    "their_url": "https://www.medshop.com.au/collections/insulin-syringes",
    "their_traffic": 660,
    "our_pages": [
-    "/shop/syringes-needles.html"
+    "/shop/syringes-needles.html",
+    "/directory/sharps-disposal-perth.html"
    ],
    "we_have_a_page": true,
    "contest_score": 7090.7,
    "in_keyword_file": true,
    "in_our_catalogue": true,
-   "we_can_answer_better": 0.82,
-   "brand_term_is_theirs": 0.02,
+   "we_can_answer_better": 0.79,
+   "brand_term_is_theirs": 0.03,
    "worth_contesting": true
   },
   {
@@ -70,9 +69,6 @@
     "/learn/reading-a-syringe.html",
     "/for/glp-1-injections.html",
     "/learn/needle-numbers-explained.html",
-    "/shop/syringes-needles/drawing-up-needles.html",
-    "/shop/syringes-needles/hypodermic-needles.html",
-    "/shop/syringes-needles/luer-lock-syringes.html",
     "/shop/syringes-needles/luer-slip-syringes.html",
     "/shop/syringes-needles/pen-needles.html",
     "/shop/syringes-needles/vial-access-devices.html",
@@ -83,8 +79,8 @@
    "contest_score": 4505.0,
    "in_keyword_file": false,
    "in_our_catalogue": true,
-   "we_can_answer_better": 0.52,
-   "brand_term_is_theirs": 0.03,
+   "we_can_answer_better": 0.56,
+   "brand_term_is_theirs": 0.02,
    "worth_contesting": false
   },
   {
@@ -107,7 +103,7 @@
    "contest_score": 2550.0,
    "in_keyword_file": false,
    "in_our_catalogue": true,
-   "we_can_answer_better": 0.59,
+   "we_can_answer_better": 0.54,
    "brand_term_is_theirs": 0.02,
    "worth_contesting": false
   },
@@ -123,6 +119,8 @@
    "our_pages": [
     "/directory/sharps-disposal-melbourne.html",
     "/directory/sharps-disposal-sydney.html",
+    "/directory/sharps-disposal-adelaide.html",
+    "/directory/sharps-disposal-perth.html",
     "/learn/sharps-disposal-australia.html",
     "/directory/sharps-disposal-brisbane.html",
     "/shop/clinic-disposal/sharps-container-bench.html",
@@ -135,9 +133,6 @@
     "/learn/first-injection.html",
     "/directory/clinical-waste-collectors.html",
     "/for/diabetes-at-home.html",
-    "/shop/clinic-disposal/blueys-underpads.html",
-    "/shop/clinic-disposal/clinical-waste-bags.html",
-    "/shop/clinic-disposal/couch-roll.html",
     "/shop/clinic-disposal/incontinence-pads.html",
     "/shop/clinic-disposal/surface-wipes-clinical.html",
     "/shop/diagnostics/safety-lancets.html",
@@ -146,6 +141,7 @@
     "/for/clinic-fit-out.html",
     "/learn/intramuscular-technique.html",
     "/learn/storing-supplies.html",
+    "/shop/clinic-disposal/clinical-waste-bags.html",
     "/shop/diagnostics.html",
     "/shop/syringes-needles/u-100-insulin-syringes.html",
     "/shop/syringes-needles.html",
@@ -156,7 +152,7 @@
    "contest_score": 2530.0,
    "in_keyword_file": true,
    "in_our_catalogue": true,
-   "we_can_answer_better": 0.57,
+   "we_can_answer_better": 0.59,
    "brand_term_is_theirs": 0.02,
    "worth_contesting": false
   },
@@ -171,16 +167,13 @@
    "their_traffic": 68,
    "our_pages": [
     "/shop/syringes-needles.html",
-    "/shop/syringes-needles/u-100-insulin-syringes.html",
     "/learn/needle-gauge-chart.html",
+    "/shop/syringes-needles/u-100-insulin-syringes.html",
     "/learn/reading-a-syringe.html",
     "/for/peptide-reconstitution.html",
     "/tools/reconstitution-calculator.html",
     "/for/glp-1-injections.html",
     "/learn/needle-numbers-explained.html",
-    "/shop/syringes-needles/drawing-up-needles.html",
-    "/shop/syringes-needles/hypodermic-needles.html",
-    "/shop/syringes-needles/luer-lock-syringes.html",
     "/shop/syringes-needles/luer-slip-syringes.html",
     "/shop/syringes-needles/pen-needles.html",
     "/shop/syringes-needles/vial-access-devices.html",
@@ -190,7 +183,7 @@
    "contest_score": 2231.0,
    "in_keyword_file": true,
    "in_our_catalogue": true,
-   "we_can_answer_better": 0.65,
+   "we_can_answer_better": 0.66,
    "brand_term_is_theirs": 0.02,
    "worth_contesting": false
   },
@@ -208,8 +201,8 @@
    "contest_score": 331.9,
    "in_keyword_file": false,
    "in_our_catalogue": false,
-   "we_can_answer_better": 0.47,
-   "brand_term_is_theirs": 0.05,
+   "we_can_answer_better": 0.37,
+   "brand_term_is_theirs": 0.04,
    "worth_contesting": false
   },
   {
@@ -226,7 +219,7 @@
    "contest_score": 190.0,
    "in_keyword_file": false,
    "in_our_catalogue": false,
-   "we_can_answer_better": 0.45,
+   "we_can_answer_better": 0.48,
    "brand_term_is_theirs": 0.03,
    "worth_contesting": false
   },
@@ -244,7 +237,7 @@
    "contest_score": 106.2,
    "in_keyword_file": false,
    "in_our_catalogue": false,
-   "we_can_answer_better": 0.73,
+   "we_can_answer_better": 0.72,
    "brand_term_is_theirs": 0.03,
    "worth_contesting": false
   },
@@ -262,7 +255,7 @@
    "contest_score": 80.0,
    "in_keyword_file": false,
    "in_our_catalogue": false,
-   "we_can_answer_better": 0.51,
+   "we_can_answer_better": 0.47,
    "brand_term_is_theirs": 0.07,
    "worth_contesting": false
   },
@@ -277,16 +270,19 @@
    "their_traffic": 1678,
    "our_pages": [
     "/directory/sharps-disposal-sydney.html",
+    "/directory/sharps-disposal-adelaide.html",
     "/directory/sharps-disposal-melbourne.html",
     "/directory/sharps-disposal-brisbane.html",
+    "/directory/sharps-disposal-perth.html",
     "/learn/sharps-disposal-australia.html",
+    "/directory.html",
     "/directory/sharps-rules-by-state.html",
     "/directory/flying-with-needles.html",
-    "/directory.html",
     "/for/clinic-fit-out.html",
     "/shop/clinic-disposal.html",
     "/for/diabetes-at-home.html",
     "/for/glp-1-injections.html",
+    "/learn.html",
     "/shop/clinic-disposal/sharps-container-bench.html",
     "/directory/clinical-waste-collectors.html",
     "/directory/donate-medical-supplies.html",
@@ -296,7 +292,6 @@
     "/learn/gauge-comparison.html",
     "/learn/intramuscular-technique.html",
     "/learn/storing-supplies.html",
-    "/learn.html",
     "/shop/clinic-disposal/blueys-underpads.html",
     "/shop/clinic-disposal/clinical-waste-bags.html",
     "/shop/clinic-disposal/couch-roll.html",
@@ -310,7 +305,7 @@
    "contest_score": 37.9,
    "in_keyword_file": true,
    "in_our_catalogue": true,
-   "we_can_answer_better": 0.18,
+   "we_can_answer_better": 0.2,
    "brand_term_is_theirs": 0.03,
    "worth_contesting": false
   },
@@ -351,8 +346,8 @@
    "contest_score": 9.2,
    "in_keyword_file": false,
    "in_our_catalogue": false,
-   "we_can_answer_better": 0.72,
-   "brand_term_is_theirs": 0.04,
+   "we_can_answer_better": 0.73,
+   "brand_term_is_theirs": 0.03,
    "worth_contesting": false
   },
   {
@@ -369,7 +364,7 @@
    "contest_score": 5.4,
    "in_keyword_file": false,
    "in_our_catalogue": false,
-   "we_can_answer_better": 0.49,
+   "we_can_answer_better": 0.54,
    "brand_term_is_theirs": 0.05,
    "worth_contesting": false
   }

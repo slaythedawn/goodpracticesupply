@@ -1,7 +1,5 @@
 {
  "date": "2026-12-06",
- "job": "topic:disposable",
- "brief": "seo/briefs/2026-12-06-disposable-nitrile-gloves.md",
  "clusters": [
   {
    "key": "page:/learn/sharps-disposal-australia",
@@ -2712,148 +2710,6 @@
    ]
   },
   {
-   "key": "topic:sharps",
-   "kind": "topic",
-   "action": "new",
-   "action_kind": "new",
-   "target": "sharps disposal chemist warehouse",
-   "page": null,
-   "score": 357.5,
-   "lead_score": 100.0,
-   "volume": 500,
-   "terms": [
-    "sharps disposal chemist warehouse",
-    "sharps bin chemist warehouse",
-    "sharps disposal perth",
-    "sharps container chemist warehouse"
-   ],
-   "rivals": [],
-   "constraint": "Describe how to find a drop-off point and who to ask. Never publish specific addresses, opening hours or council contact details. They go stale and a stale address sends somebody with used needles to a locked door.",
-   "held": [],
-   "unjudged": 0,
-   "why": "nothing on the site covers this",
-   "in_our_catalogue": false,
-   "members": [
-    {
-     "keyword": "sharps disposal chemist warehouse",
-     "volume": 100,
-     "difficulty": 0,
-     "traffic_potential": 800,
-     "intents": [
-      "informational",
-      "commercial",
-      "transactional",
-      "branded",
-      "local"
-     ],
-     "intent_weight": 1.0,
-     "rival": null,
-     "rival_lane": null,
-     "our_position": null,
-     "our_page": null,
-     "best_home": null,
-     "home_fit": 0.0,
-     "safe_to_target": 0.93,
-     "brand_term_is_theirs": 0.35,
-     "names_a_rival_shop": true,
-     "constraint": "Describe how to find a drop-off point and who to ask. Never publish specific addresses, opening hours or council contact details. They go stale and a stale address sends somebody with used needles to a locked door.",
-     "action": "new",
-     "action_kind": "new",
-     "action_weight": 1.0,
-     "why": "nothing on the site covers this",
-     "score": 100.0,
-     "serves_a_buyer": 0.62
-    },
-    {
-     "keyword": "sharps bin chemist warehouse",
-     "volume": 100,
-     "difficulty": 0,
-     "traffic_potential": 800,
-     "intents": [
-      "informational",
-      "commercial",
-      "transactional",
-      "branded",
-      "local"
-     ],
-     "intent_weight": 1.0,
-     "rival": null,
-     "rival_lane": null,
-     "our_position": null,
-     "our_page": null,
-     "best_home": null,
-     "home_fit": 0.0,
-     "safe_to_target": 0.94,
-     "brand_term_is_theirs": 0.65,
-     "names_a_rival_shop": true,
-     "constraint": "Describe how to find a drop-off point and who to ask. Never publish specific addresses, opening hours or council contact details. They go stale and a stale address sends somebody with used needles to a locked door.",
-     "action": "new",
-     "action_kind": "new",
-     "action_weight": 1.0,
-     "why": "nothing on the site covers this",
-     "score": 100.0,
-     "serves_a_buyer": 0.75
-    },
-    {
-     "keyword": "sharps disposal perth",
-     "volume": 100,
-     "difficulty": 0,
-     "traffic_potential": 80,
-     "intents": [
-      "informational",
-      "local"
-     ],
-     "intent_weight": 0.95,
-     "rival": null,
-     "rival_lane": null,
-     "our_position": null,
-     "our_page": null,
-     "best_home": "/directory/support-organisations",
-     "home_fit": 0.333,
-     "safe_to_target": 0.96,
-     "brand_term_is_theirs": 0.04,
-     "names_a_rival_shop": false,
-     "constraint": "Describe how to find a drop-off point and who to ask. Never publish specific addresses, opening hours or council contact details. They go stale and a stale address sends somebody with used needles to a locked door.",
-     "action": "new",
-     "action_kind": "new",
-     "action_weight": 1.0,
-     "why": "nothing on the site covers this",
-     "score": 95.0,
-     "serves_a_buyer": 0.27
-    },
-    {
-     "keyword": "sharps container chemist warehouse",
-     "volume": 200,
-     "difficulty": 0,
-     "traffic_potential": 500,
-     "intents": [
-      "informational",
-      "commercial",
-      "transactional",
-      "branded",
-      "local"
-     ],
-     "intent_weight": 1.0,
-     "rival": null,
-     "rival_lane": null,
-     "our_position": null,
-     "our_page": null,
-     "best_home": null,
-     "home_fit": 0.0,
-     "safe_to_target": 0.94,
-     "brand_term_is_theirs": 0.67,
-     "names_a_rival_shop": true,
-     "constraint": "Describe how to find a drop-off point and who to ask. Never publish specific addresses, opening hours or council contact details. They go stale and a stale address sends somebody with used needles to a locked door.",
-     "action": "new",
-     "action_kind": "new",
-     "action_weight": 1.0,
-     "why": "nothing on the site covers this",
-     "score": 62.5,
-     "serves_a_buyer": 0.77
-    }
-   ]
-  },
-  {
    "key": "topic:insulin",
    "kind": "topic",
    "action": "new",
@@ -3289,85 +3145,6 @@
    ]
   },
   {
-   "key": "page:/shop/wound-care/crepe-bandages",
-   "kind": "page",
-   "action": "expand",
-   "action_kind": "expand_unseen",
-   "target": "crepe bandage",
-   "page": "/shop/wound-care/crepe-bandages",
-   "score": 305.0,
-   "lead_score": 223.7,
-   "volume": 3000,
-   "terms": [
-    "crepe bandage",
-    "gauze bandage"
-   ],
-   "rivals": [],
-   "constraint": "",
-   "held": [],
-   "unjudged": 0,
-   "why": "/shop/wound-care/crepe-bandages is already about this, and Google has not shown it for anything yet, so this is a crawl problem and writing will not fix it",
-   "in_our_catalogue": true,
-   "members": [
-    {
-     "keyword": "crepe bandage",
-     "volume": 2200,
-     "difficulty": 0,
-     "traffic_potential": 40,
-     "intents": [
-      "commercial",
-      "informational",
-      "transactional"
-     ],
-     "intent_weight": 1.017,
-     "rival": null,
-     "rival_lane": null,
-     "our_position": null,
-     "our_page": null,
-     "best_home": "/shop/wound-care/crepe-bandages",
-     "home_fit": 1.0,
-     "safe_to_target": 0.99,
-     "brand_term_is_theirs": 0.03,
-     "names_a_rival_shop": false,
-     "constraint": "",
-     "action": "expand",
-     "action_kind": "expand_unseen",
-     "action_weight": 0.1,
-     "why": "/shop/wound-care/crepe-bandages is already about this, and Google has not shown it for anything yet, so this is a crawl problem and writing will not fix it",
-     "score": 223.7,
-     "serves_a_buyer": 0.75
-    },
-    {
-     "keyword": "gauze bandage",
-     "volume": 800,
-     "difficulty": 0,
-     "traffic_potential": 60,
-     "intents": [
-      "commercial",
-      "informational",
-      "transactional"
-     ],
-     "intent_weight": 1.017,
-     "rival": null,
-     "rival_lane": null,
-     "our_position": null,
-     "our_page": null,
-     "best_home": "/shop/wound-care/crepe-bandages",
-     "home_fit": 0.667,
-     "safe_to_target": 0.99,
-     "brand_term_is_theirs": 0.02,
-     "names_a_rival_shop": false,
-     "constraint": "",
-     "action": "expand",
-     "action_kind": "expand_unseen",
-     "action_weight": 0.1,
-     "why": "/shop/wound-care/crepe-bandages is already about this, and Google has not shown it for anything yet, so this is a crawl problem and writing will not fix it",
-     "score": 81.3,
-     "serves_a_buyer": 0.76
-    }
-   ]
-  },
-  {
    "key": "topic:monoject",
    "kind": "topic",
    "action": "new",
@@ -3469,6 +3246,120 @@
    ]
   },
   {
+   "key": "topic:sharps",
+   "kind": "topic",
+   "action": "new",
+   "action_kind": "new",
+   "target": "sharps disposal chemist warehouse",
+   "page": null,
+   "score": 262.5,
+   "lead_score": 100.0,
+   "volume": 400,
+   "terms": [
+    "sharps disposal chemist warehouse",
+    "sharps bin chemist warehouse",
+    "sharps container chemist warehouse"
+   ],
+   "rivals": [],
+   "constraint": "Describe how to find a drop-off point and who to ask. Never publish specific addresses, opening hours or council contact details. They go stale and a stale address sends somebody with used needles to a locked door.",
+   "held": [],
+   "unjudged": 0,
+   "why": "nothing on the site covers this",
+   "in_our_catalogue": false,
+   "members": [
+    {
+     "keyword": "sharps disposal chemist warehouse",
+     "volume": 100,
+     "difficulty": 0,
+     "traffic_potential": 800,
+     "intents": [
+      "informational",
+      "commercial",
+      "transactional",
+      "branded",
+      "local"
+     ],
+     "intent_weight": 1.0,
+     "rival": null,
+     "rival_lane": null,
+     "our_position": null,
+     "our_page": null,
+     "best_home": null,
+     "home_fit": 0.0,
+     "safe_to_target": 0.93,
+     "brand_term_is_theirs": 0.35,
+     "names_a_rival_shop": true,
+     "constraint": "Describe how to find a drop-off point and who to ask. Never publish specific addresses, opening hours or council contact details. They go stale and a stale address sends somebody with used needles to a locked door.",
+     "action": "new",
+     "action_kind": "new",
+     "action_weight": 1.0,
+     "why": "nothing on the site covers this",
+     "score": 100.0,
+     "serves_a_buyer": 0.62
+    },
+    {
+     "keyword": "sharps bin chemist warehouse",
+     "volume": 100,
+     "difficulty": 0,
+     "traffic_potential": 800,
+     "intents": [
+      "informational",
+      "commercial",
+      "transactional",
+      "branded",
+      "local"
+     ],
+     "intent_weight": 1.0,
+     "rival": null,
+     "rival_lane": null,
+     "our_position": null,
+     "our_page": null,
+     "best_home": null,
+     "home_fit": 0.0,
+     "safe_to_target": 0.94,
+     "brand_term_is_theirs": 0.65,
+     "names_a_rival_shop": true,
+     "constraint": "Describe how to find a drop-off point and who to ask. Never publish specific addresses, opening hours or council contact details. They go stale and a stale address sends somebody with used needles to a locked door.",
+     "action": "new",
+     "action_kind": "new",
+     "action_weight": 1.0,
+     "why": "nothing on the site covers this",
+     "score": 100.0,
+     "serves_a_buyer": 0.75
+    },
+    {
+     "keyword": "sharps container chemist warehouse",
+     "volume": 200,
+     "difficulty": 0,
+     "traffic_potential": 500,
+     "intents": [
+      "informational",
+      "commercial",
+      "transactional",
+      "branded",
+      "local"
+     ],
+     "intent_weight": 1.0,
+     "rival": null,
+     "rival_lane": null,
+     "our_position": null,
+     "our_page": null,
+     "best_home": null,
+     "home_fit": 0.0,
+     "safe_to_target": 0.94,
+     "brand_term_is_theirs": 0.67,
+     "names_a_rival_shop": true,
+     "constraint": "Describe how to find a drop-off point and who to ask. Never publish specific addresses, opening hours or council contact details. They go stale and a stale address sends somebody with used needles to a locked door.",
+     "action": "new",
+     "action_kind": "new",
+     "action_weight": 1.0,
+     "why": "nothing on the site covers this",
+     "score": 62.5,
+     "serves_a_buyer": 0.77
+    }
+   ]
+  },
+  {
    "key": "topic:large",
    "kind": "topic",
    "action": "new",
@@ -3515,6 +3406,56 @@
      "why": "nothing on the site covers this",
      "score": 254.2,
      "serves_a_buyer": 0.72
+    }
+   ]
+  },
+  {
+   "key": "page:/shop/wound-care/crepe-bandages",
+   "kind": "page",
+   "action": "expand",
+   "action_kind": "expand_unseen",
+   "target": "crepe bandage",
+   "page": "/shop/wound-care/crepe-bandages",
+   "score": 223.7,
+   "lead_score": 223.7,
+   "volume": 2200,
+   "terms": [
+    "crepe bandage"
+   ],
+   "rivals": [],
+   "constraint": "",
+   "held": [],
+   "unjudged": 0,
+   "why": "/shop/wound-care/crepe-bandages is already about this, and Google has not shown it for anything yet, so this is a crawl problem and writing will not fix it",
+   "in_our_catalogue": true,
+   "members": [
+    {
+     "keyword": "crepe bandage",
+     "volume": 2200,
+     "difficulty": 0,
+     "traffic_potential": 40,
+     "intents": [
+      "commercial",
+      "informational",
+      "transactional"
+     ],
+     "intent_weight": 1.017,
+     "rival": null,
+     "rival_lane": null,
+     "our_position": null,
+     "our_page": null,
+     "best_home": "/shop/wound-care/crepe-bandages",
+     "home_fit": 1.0,
+     "safe_to_target": 0.99,
+     "brand_term_is_theirs": 0.03,
+     "names_a_rival_shop": false,
+     "constraint": "",
+     "action": "expand",
+     "action_kind": "expand_unseen",
+     "action_weight": 0.1,
+     "why": "/shop/wound-care/crepe-bandages is already about this, and Google has not shown it for anything yet, so this is a crawl problem and writing will not fix it",
+     "score": 223.7,
+     "serves_a_buyer": 0.75
     }
    ]
   },
@@ -4458,6 +4399,56 @@
    ]
   },
   {
+   "key": "page:/shop/wound-care",
+   "kind": "page",
+   "action": "expand",
+   "action_kind": "expand_unseen",
+   "target": "gauze bandage",
+   "page": "/shop/wound-care",
+   "score": 81.3,
+   "lead_score": 81.3,
+   "volume": 800,
+   "terms": [
+    "gauze bandage"
+   ],
+   "rivals": [],
+   "constraint": "",
+   "held": [],
+   "unjudged": 0,
+   "why": "/shop/wound-care is already about this, and Google has not shown it for anything yet, so this is a crawl problem and writing will not fix it",
+   "in_our_catalogue": true,
+   "members": [
+    {
+     "keyword": "gauze bandage",
+     "volume": 800,
+     "difficulty": 0,
+     "traffic_potential": 60,
+     "intents": [
+      "commercial",
+      "informational",
+      "transactional"
+     ],
+     "intent_weight": 1.017,
+     "rival": null,
+     "rival_lane": null,
+     "our_position": null,
+     "our_page": null,
+     "best_home": "/shop/wound-care",
+     "home_fit": 0.667,
+     "safe_to_target": 0.99,
+     "brand_term_is_theirs": 0.02,
+     "names_a_rival_shop": false,
+     "constraint": "",
+     "action": "expand",
+     "action_kind": "expand_unseen",
+     "action_weight": 0.1,
+     "why": "/shop/wound-care is already about this, and Google has not shown it for anything yet, so this is a crawl problem and writing will not fix it",
+     "score": 81.3,
+     "serves_a_buyer": 0.76
+    }
+   ]
+  },
+  {
    "key": "page:/shop/wound-care/cohesive-bandage",
    "kind": "page",
    "action": "expand",
@@ -5268,6 +5259,55 @@
    ]
   },
   {
+   "key": "page:/directory/sharps-disposal-perth",
+   "kind": "page",
+   "action": "expand",
+   "action_kind": "expand_unseen",
+   "target": "sharps disposal perth",
+   "page": "/directory/sharps-disposal-perth",
+   "score": 9.5,
+   "lead_score": 9.5,
+   "volume": 100,
+   "terms": [
+    "sharps disposal perth"
+   ],
+   "rivals": [],
+   "constraint": "Describe how to find a drop-off point and who to ask. Never publish specific addresses, opening hours or council contact details. They go stale and a stale address sends somebody with used needles to a locked door.",
+   "held": [],
+   "unjudged": 0,
+   "why": "/directory/sharps-disposal-perth is already about this, and Google has not shown it for anything yet, so this is a crawl problem and writing will not fix it",
+   "in_our_catalogue": true,
+   "members": [
+    {
+     "keyword": "sharps disposal perth",
+     "volume": 100,
+     "difficulty": 0,
+     "traffic_potential": 80,
+     "intents": [
+      "informational",
+      "local"
+     ],
+     "intent_weight": 0.95,
+     "rival": null,
+     "rival_lane": null,
+     "our_position": null,
+     "our_page": null,
+     "best_home": "/directory/sharps-disposal-perth",
+     "home_fit": 1.0,
+     "safe_to_target": 0.96,
+     "brand_term_is_theirs": 0.04,
+     "names_a_rival_shop": false,
+     "constraint": "Describe how to find a drop-off point and who to ask. Never publish specific addresses, opening hours or council contact details. They go stale and a stale address sends somebody with used needles to a locked door.",
+     "action": "expand",
+     "action_kind": "expand_unseen",
+     "action_weight": 0.1,
+     "why": "/directory/sharps-disposal-perth is already about this, and Google has not shown it for anything yet, so this is a crawl problem and writing will not fix it",
+     "score": 9.5,
+     "serves_a_buyer": 0.27
+    }
+   ]
+  },
+  {
    "key": "page:/directory/sharps-rules-by-state",
    "kind": "page",
    "action": "expand",
@@ -5417,12 +5457,12 @@
    ]
   },
   {
-   "key": "page:/directory/clinical-waste-collectors",
+   "key": "page:/directory/sharps-disposal-adelaide",
    "kind": "page",
    "action": "expand",
    "action_kind": "expand_unseen",
    "target": "sharps disposal adelaide",
-   "page": "/directory/clinical-waste-collectors",
+   "page": "/directory/sharps-disposal-adelaide",
    "score": 3.0,
    "lead_score": 3.0,
    "volume": 60,
@@ -5433,7 +5473,7 @@
    "constraint": "Describe how to find a drop-off point and who to ask. Never publish specific addresses, opening hours or council contact details. They go stale and a stale address sends somebody with used needles to a locked door.",
    "held": [],
    "unjudged": 0,
-   "why": "/directory/clinical-waste-collectors is already about this, and Google has not shown it for anything yet, so this is a crawl problem and writing will not fix it",
+   "why": "/directory/sharps-disposal-adelaide is already about this, and Google has not shown it for anything yet, so this is a crawl problem and writing will not fix it",
    "in_our_catalogue": true,
    "members": [
     {
@@ -5451,8 +5491,8 @@
      "rival_lane": null,
      "our_position": null,
      "our_page": null,
-     "best_home": "/directory/clinical-waste-collectors",
-     "home_fit": 0.556,
+     "best_home": "/directory/sharps-disposal-adelaide",
+     "home_fit": 1.0,
      "safe_to_target": 0.96,
      "brand_term_is_theirs": 0.04,
      "names_a_rival_shop": false,
@@ -5460,14 +5500,12 @@
      "action": "expand",
      "action_kind": "expand_unseen",
      "action_weight": 0.1,
-     "why": "/directory/clinical-waste-collectors is already about this, and Google has not shown it for anything yet, so this is a crawl problem and writing will not fix it",
+     "why": "/directory/sharps-disposal-adelaide is already about this, and Google has not shown it for anything yet, so this is a crawl problem and writing will not fix it",
      "score": 3.0,
      "serves_a_buyer": 0.42
     }
    ]
   }
  ],
- "actionable": [
-  "topic:disposable"
- ]
+ "actionable": []
 }
