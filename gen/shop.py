@@ -286,7 +286,13 @@ class Component extends DCLogic {
 # ---------------------------------------------------------------- product page
 def build_product(cat, p, idx):
     shots=SHOTS[p['family']]
-    related=[q for q in cat['products'] if q is not p][:3]
+    # The three products after this one in its category, wrapping round. Taking
+    # the first three every time gave those three a link from every sibling and
+    # every other product a single link from the category page, which is thin
+    # for a crawler deciding what is worth fetching.
+    _ps = cat['products']
+    _i = next(k for k, q in enumerate(_ps) if q is p)
+    related = [_ps[(_i + k) % len(_ps)] for k in range(1, min(4, len(_ps)))]
     m=['<main>\n']; a=m.append
     a('    <section style="border-bottom:1px solid #E3E3E1">\n')
     a('      <div data-gp-pagehead style="max-width:1440px;margin:0 auto;padding:clamp(32px,5vw,64px) clamp(20px,5vw,72px) clamp(48px,7vw,96px)">\n')
@@ -376,7 +382,7 @@ def build_product(cat, p, idx):
     # related
     a('    <section style="background:#F2F2F1;border-bottom:1px solid #E3E3E1">\n      <div style="%s">\n'%WRAP)
     a('        <div style="display:flex;justify-content:space-between;align-items:flex-end;gap:24px;flex-wrap:wrap;margin-bottom:22px">\n')
-    a('          <h2 style="font-family:\'Archivo\',sans-serif;font-weight:600;font-size:clamp(22px,2.4vw,30px);letter-spacing:-.025em;margin:0">Often bought together</h2>\n')
+    a('          <h2 style="font-family:\'Archivo\',sans-serif;font-weight:600;font-size:clamp(22px,2.4vw,30px);letter-spacing:-.025em;margin:0">More in this range</h2>\n')
     a('          <a href="/shop/%s" data-link style="font-size:15px;font-weight:600;border-bottom:1.5px solid #C4C4C2;padding-bottom:3px;white-space:nowrap">All %s <span data-arrow>&rarr;</span></a>\n        </div>\n'%(cat['slug'],E(cat['name'].lower())))
     a('        <div data-reveal style="display:grid;grid-template-columns:repeat(auto-fit,minmax(min(280px,100%),1fr));gap:14px">\n')
     for q in related:

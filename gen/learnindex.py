@@ -64,6 +64,63 @@ def build():
     return '\n'.join(out)
 
 
+HOPEN, HCLOSE = '<!-- gen:learncards-html -->', '<!-- /gen:learncards-html -->'
+
+
+def h(s):
+    return (s.replace('&', '&amp;').replace('<', '&lt;').replace('>', '&gt;')
+             .replace('"', '&quot;'))
+
+
+def build_html():
+    """The same cards as plain HTML.
+
+    Until 7 December 2026 the cards were drawn in the browser from the array
+    above, so the page as served held no link to any guide. A crawler that does
+    not run the script, or has not got round to it, found the Learn index empty.
+    Search Console showed forty-five pages discovered and never fetched. Links
+    that exist in the HTML itself are the cheapest thing we control.
+    """
+    by_slug = {g['slug']: g for g in GUIDES}
+    o = [HOPEN + '\n']
+    for title, slugs in SECTIONS:
+        n = len(slugs)
+        o.append('          <div style="margin-bottom:clamp(36px,5vw,56px)">\n'
+                 '            <div style="display:flex;justify-content:space-between;align-items:baseline;gap:24px;flex-wrap:wrap;margin-bottom:20px">\n'
+                 '              <h2 style="font-family:\'Archivo\',sans-serif;font-weight:600;font-size:clamp(22px,2.4vw,30px);letter-spacing:-.025em;margin:0">%s</h2>\n'
+                 '              <span style="font-family:\'IBM Plex Mono\',monospace;font-weight:500;font-size:11.5px;color:#59595A">%d guide%s</span>\n'
+                 '            </div>\n'
+                 '            <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(min(260px,100%%),1fr));gap:14px">\n'
+                 % (h(title), n, '' if n == 1 else 's'))
+        for slug in slugs:
+            g = by_slug[slug]
+            o.append('              <a href="/learn/%s" data-card style="background:#FAFAFA;border:1px solid #E3E3E1;border-radius:22px;padding:26px 24px;display:flex;flex-direction:column;gap:30px" style-hover="border-color:#0E0E0E">\n'
+                     '                <span style="font-family:\'IBM Plex Mono\',monospace;font-weight:500;font-size:11.5px;color:#59595A">%s</span>\n'
+                     '                <span>\n'
+                     '                  <span style="display:block;font-family:\'Archivo\',sans-serif;font-weight:600;font-size:19px;letter-spacing:-.022em;line-height:1.25;margin-bottom:9px">%s</span>\n'
+                     '                  <span style="display:block;font-size:15.5px;line-height:1.55;color:#3A3A38">%s</span>\n'
+                     '                </span>\n'
+                     '              </a>\n'
+                     % (g['slug'], h(g['meta']), h(g['title']), h(g['blurb'])))
+        o.append('            </div>\n          </div>\n')
+    o.append('        ' + HCLOSE)
+    return ''.join(o)
+
+
+def place_html(s):
+    block = build_html()
+    if HOPEN in s:
+        i = s.index(HOPEN)
+        j = s.index(HCLOSE, i) + len(HCLOSE)
+        return s[:i] + block + s[j:]
+    # First run: replace the scripted list, outer tag to its matching close.
+    start = s.index('<sc-for list="{{ groups }}"')
+    inner = s.index('<sc-for', start + 10)
+    first_close = s.index('</sc-for>', inner)
+    end = s.index('</sc-for>', first_close + 9) + len('</sc-for>')
+    return s[:start] + block + s[end:]
+
+
 def main():
     path = DOCS + '/learn.html'
     s = io.open(path, encoding='utf-8').read()
@@ -79,6 +136,8 @@ def main():
         start = s.index('      groups: [') + len('      groups: [\n')
         end = s.index('\n      ]\n', start) + 1
         new = s[:start] + block + s[end:]
+
+    new = place_html(new)
 
     if new != s:
         io.open(path, 'w', encoding='utf-8').write(new)

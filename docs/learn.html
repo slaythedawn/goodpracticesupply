@@ -258,25 +258,138 @@
 
     <section style="background:#F2F2F1;border-bottom:1px solid #E3E3E1">
       <div style="max-width:1440px;margin:0 auto;padding:clamp(48px,7vw,96px) clamp(20px,5vw,72px)">
-        <sc-for list="{{ groups }}" as="g" hint-placeholder-count="3">
+        <!-- gen:learncards-html -->
           <div style="margin-bottom:clamp(36px,5vw,56px)">
             <div style="display:flex;justify-content:space-between;align-items:baseline;gap:24px;flex-wrap:wrap;margin-bottom:20px">
-              <h2 style="font-family:'Archivo',sans-serif;font-weight:600;font-size:clamp(22px,2.4vw,30px);letter-spacing:-.025em;margin:0">{{ g.title }}</h2>
-              <span style="font-family:'IBM Plex Mono',monospace;font-weight:500;font-size:11.5px;color:#59595A">{{ g.count }}</span>
+              <h2 style="font-family:'Archivo',sans-serif;font-weight:600;font-size:clamp(22px,2.4vw,30px);letter-spacing:-.025em;margin:0">Getting started</h2>
+              <span style="font-family:'IBM Plex Mono',monospace;font-weight:500;font-size:11.5px;color:#59595A">4 guides</span>
             </div>
             <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(min(260px,100%),1fr));gap:14px">
-              <sc-for list="{{ g.articles }}" as="a" hint-placeholder-count="3">
-                <a href="{{ a.href }}" data-card style="background:#FAFAFA;border:1px solid #E3E3E1;border-radius:22px;padding:26px 24px;display:flex;flex-direction:column;gap:30px" style-hover="border-color:#0E0E0E">
-                  <span style="font-family:'IBM Plex Mono',monospace;font-weight:500;font-size:11.5px;color:#59595A">{{ a.meta }}</span>
-                  <span>
-                    <span style="display:block;font-family:'Archivo',sans-serif;font-weight:600;font-size:19px;letter-spacing:-.022em;line-height:1.25;margin-bottom:9px">{{ a.title }}</span>
-                    <span style="display:block;font-size:15.5px;line-height:1.55;color:#3A3A38">{{ a.body }}</span>
-                  </span>
-                </a>
-              </sc-for>
+              <a href="/learn/needle-numbers-explained" data-card style="background:#FAFAFA;border:1px solid #E3E3E1;border-radius:22px;padding:26px 24px;display:flex;flex-direction:column;gap:30px" style-hover="border-color:#0E0E0E">
+                <span style="font-family:'IBM Plex Mono',monospace;font-weight:500;font-size:11.5px;color:#59595A">Guide · 6 min</span>
+                <span>
+                  <span style="display:block;font-family:'Archivo',sans-serif;font-weight:600;font-size:19px;letter-spacing:-.022em;line-height:1.25;margin-bottom:9px">What the numbers on a needle mean</span>
+                  <span style="display:block;font-size:15.5px;line-height:1.55;color:#3A3A38">Gauge, length, units on the barrel, and why the scale runs backwards.</span>
+                </span>
+              </a>
+              <a href="/learn/gauge-comparison" data-card style="background:#FAFAFA;border:1px solid #E3E3E1;border-radius:22px;padding:26px 24px;display:flex;flex-direction:column;gap:30px" style-hover="border-color:#0E0E0E">
+                <span style="font-family:'IBM Plex Mono',monospace;font-weight:500;font-size:11.5px;color:#59595A">Guide · 5 min</span>
+                <span>
+                  <span style="display:block;font-family:'Archivo',sans-serif;font-weight:600;font-size:19px;letter-spacing:-.022em;line-height:1.25;margin-bottom:9px">29G, 30G or 31G: which should I buy?</span>
+                  <span style="display:block;font-size:15.5px;line-height:1.55;color:#3A3A38">The trade between comfort and how long you spend drawing up.</span>
+                </span>
+              </a>
+              <a href="/learn/reading-a-syringe" data-card style="background:#FAFAFA;border:1px solid #E3E3E1;border-radius:22px;padding:26px 24px;display:flex;flex-direction:column;gap:30px" style-hover="border-color:#0E0E0E">
+                <span style="font-family:'IBM Plex Mono',monospace;font-weight:500;font-size:11.5px;color:#59595A">Guide · 8 min</span>
+                <span>
+                  <span style="display:block;font-family:'Archivo',sans-serif;font-weight:600;font-size:19px;letter-spacing:-.022em;line-height:1.25;margin-bottom:9px">Reading a syringe</span>
+                  <span style="display:block;font-size:15.5px;line-height:1.55;color:#3A3A38">Units, millilitres, where each mark falls, and making sure the two are not confused.</span>
+                </span>
+              </a>
+              <a href="/learn/first-injection" data-card style="background:#FAFAFA;border:1px solid #E3E3E1;border-radius:22px;padding:26px 24px;display:flex;flex-direction:column;gap:30px" style-hover="border-color:#0E0E0E">
+                <span style="font-family:'IBM Plex Mono',monospace;font-weight:500;font-size:11.5px;color:#59595A">Guide · 8 min</span>
+                <span>
+                  <span style="display:block;font-family:'Archivo',sans-serif;font-weight:600;font-size:19px;letter-spacing:-.022em;line-height:1.25;margin-bottom:9px">Your first injection, step by step</span>
+                  <span style="display:block;font-size:15.5px;line-height:1.55;color:#3A3A38">Before, drawing up, injecting, and what to do afterwards.</span>
+                </span>
+              </a>
             </div>
           </div>
-        </sc-for>
+          <div style="margin-bottom:clamp(36px,5vw,56px)">
+            <div style="display:flex;justify-content:space-between;align-items:baseline;gap:24px;flex-wrap:wrap;margin-bottom:20px">
+              <h2 style="font-family:'Archivo',sans-serif;font-weight:600;font-size:clamp(22px,2.4vw,30px);letter-spacing:-.025em;margin:0">Technique</h2>
+              <span style="font-family:'IBM Plex Mono',monospace;font-weight:500;font-size:11.5px;color:#59595A">3 guides</span>
+            </div>
+            <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(min(260px,100%),1fr));gap:14px">
+              <a href="/learn/subcutaneous-technique" data-card style="background:#FAFAFA;border:1px solid #E3E3E1;border-radius:22px;padding:26px 24px;display:flex;flex-direction:column;gap:30px" style-hover="border-color:#0E0E0E">
+                <span style="font-family:'IBM Plex Mono',monospace;font-weight:500;font-size:11.5px;color:#59595A">Guide · 6 min</span>
+                <span>
+                  <span style="display:block;font-family:'Archivo',sans-serif;font-weight:600;font-size:19px;letter-spacing:-.022em;line-height:1.25;margin-bottom:9px">Injecting under the skin</span>
+                  <span style="display:block;font-size:15.5px;line-height:1.55;color:#3A3A38">Angle, pinching the skin, and why short needles changed the advice.</span>
+                </span>
+              </a>
+              <a href="/learn/intramuscular-technique" data-card style="background:#FAFAFA;border:1px solid #E3E3E1;border-radius:22px;padding:26px 24px;display:flex;flex-direction:column;gap:30px" style-hover="border-color:#0E0E0E">
+                <span style="font-family:'IBM Plex Mono',monospace;font-weight:500;font-size:11.5px;color:#59595A">Guide · 7 min</span>
+                <span>
+                  <span style="display:block;font-family:'Archivo',sans-serif;font-weight:600;font-size:19px;letter-spacing:-.022em;line-height:1.25;margin-bottom:9px">Injecting into muscle</span>
+                  <span style="display:block;font-size:15.5px;line-height:1.55;color:#3A3A38">Drawing up with one needle and injecting with another.</span>
+                </span>
+              </a>
+              <a href="/learn/reconstitution-basics" data-card style="background:#FAFAFA;border:1px solid #E3E3E1;border-radius:22px;padding:26px 24px;display:flex;flex-direction:column;gap:30px" style-hover="border-color:#0E0E0E">
+                <span style="font-family:'IBM Plex Mono',monospace;font-weight:500;font-size:11.5px;color:#59595A">Guide · 8 min</span>
+                <span>
+                  <span style="display:block;font-family:'Archivo',sans-serif;font-weight:600;font-size:19px;letter-spacing:-.022em;line-height:1.25;margin-bottom:9px">Mixing a powder with sterile water</span>
+                  <span style="display:block;font-size:15.5px;line-height:1.55;color:#3A3A38">How much to add, how to avoid contaminating the bottle, how long it keeps.</span>
+                </span>
+              </a>
+            </div>
+          </div>
+          <div style="margin-bottom:clamp(36px,5vw,56px)">
+            <div style="display:flex;justify-content:space-between;align-items:baseline;gap:24px;flex-wrap:wrap;margin-bottom:20px">
+              <h2 style="font-family:'Archivo',sans-serif;font-weight:600;font-size:clamp(22px,2.4vw,30px);letter-spacing:-.025em;margin:0">Standards and disposal</h2>
+              <span style="font-family:'IBM Plex Mono',monospace;font-weight:500;font-size:11.5px;color:#59595A">3 guides</span>
+            </div>
+            <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(min(260px,100%),1fr));gap:14px">
+              <a href="/learn/sharps-disposal-australia" data-card style="background:#FAFAFA;border:1px solid #E3E3E1;border-radius:22px;padding:26px 24px;display:flex;flex-direction:column;gap:30px" style-hover="border-color:#0E0E0E">
+                <span style="font-family:'IBM Plex Mono',monospace;font-weight:500;font-size:11.5px;color:#59595A">Guide · 8 min</span>
+                <span>
+                  <span style="display:block;font-family:'Archivo',sans-serif;font-weight:600;font-size:19px;letter-spacing:-.022em;line-height:1.25;margin-bottom:9px">Sharps disposal near you, state by state</span>
+                  <span style="display:block;font-size:15.5px;line-height:1.55;color:#3A3A38">Where a full container goes, what each state says about the household bin, and how to find the answer for your own council.</span>
+                </span>
+              </a>
+              <a href="/learn/artg-explained" data-card style="background:#FAFAFA;border:1px solid #E3E3E1;border-radius:22px;padding:26px 24px;display:flex;flex-direction:column;gap:30px" style-hover="border-color:#0E0E0E">
+                <span style="font-family:'IBM Plex Mono',monospace;font-weight:500;font-size:11.5px;color:#59595A">Guide · 4 min</span>
+                <span>
+                  <span style="display:block;font-family:'Archivo',sans-serif;font-weight:600;font-size:19px;letter-spacing:-.022em;line-height:1.25;margin-bottom:9px">What ARTG listing actually means</span>
+                  <span style="display:block;font-size:15.5px;line-height:1.55;color:#3A3A38">The difference between listed, registered and neither.</span>
+                </span>
+              </a>
+              <a href="/learn/storing-supplies" data-card style="background:#FAFAFA;border:1px solid #E3E3E1;border-radius:22px;padding:26px 24px;display:flex;flex-direction:column;gap:30px" style-hover="border-color:#0E0E0E">
+                <span style="font-family:'IBM Plex Mono',monospace;font-weight:500;font-size:11.5px;color:#59595A">Guide · 3 min</span>
+                <span>
+                  <span style="display:block;font-family:'Archivo',sans-serif;font-weight:600;font-size:19px;letter-spacing:-.022em;line-height:1.25;margin-bottom:9px">Storing supplies correctly</span>
+                  <span style="display:block;font-size:15.5px;line-height:1.55;color:#3A3A38">Temperature, light, and how to read a batch and expiry.</span>
+                </span>
+              </a>
+            </div>
+          </div>
+          <div style="margin-bottom:clamp(36px,5vw,56px)">
+            <div style="display:flex;justify-content:space-between;align-items:baseline;gap:24px;flex-wrap:wrap;margin-bottom:20px">
+              <h2 style="font-family:'Archivo',sans-serif;font-weight:600;font-size:clamp(22px,2.4vw,30px);letter-spacing:-.025em;margin:0">Dressings, tape and prep</h2>
+              <span style="font-family:'IBM Plex Mono',monospace;font-weight:500;font-size:11.5px;color:#59595A">4 guides</span>
+            </div>
+            <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(min(260px,100%),1fr));gap:14px">
+              <a href="/learn/wound-dressing-types" data-card style="background:#FAFAFA;border:1px solid #E3E3E1;border-radius:22px;padding:26px 24px;display:flex;flex-direction:column;gap:30px" style-hover="border-color:#0E0E0E">
+                <span style="font-family:'IBM Plex Mono',monospace;font-weight:500;font-size:11.5px;color:#59595A">Guide · 5 min</span>
+                <span>
+                  <span style="display:block;font-family:'Archivo',sans-serif;font-weight:600;font-size:19px;letter-spacing:-.022em;line-height:1.25;margin-bottom:9px">Wound dressing types, and what each one is</span>
+                  <span style="display:block;font-size:15.5px;line-height:1.55;color:#3A3A38">Gauze, non-adherent, island, hydrocolloid and foam, by the job each one does.</span>
+                </span>
+              </a>
+              <a href="/learn/bandage-types" data-card style="background:#FAFAFA;border:1px solid #E3E3E1;border-radius:22px;padding:26px 24px;display:flex;flex-direction:column;gap:30px" style-hover="border-color:#0E0E0E">
+                <span style="font-family:'IBM Plex Mono',monospace;font-weight:500;font-size:11.5px;color:#59595A">Guide · 5 min</span>
+                <span>
+                  <span style="display:block;font-family:'Archivo',sans-serif;font-weight:600;font-size:19px;letter-spacing:-.022em;line-height:1.25;margin-bottom:9px">Bandage types: crepe, conforming and cohesive</span>
+                  <span style="display:block;font-size:15.5px;line-height:1.55;color:#3A3A38">What each roll is made of, how it stays on, and which one belongs in a first aid kit.</span>
+                </span>
+              </a>
+              <a href="/learn/medical-tape-types" data-card style="background:#FAFAFA;border:1px solid #E3E3E1;border-radius:22px;padding:26px 24px;display:flex;flex-direction:column;gap:30px" style-hover="border-color:#0E0E0E">
+                <span style="font-family:'IBM Plex Mono',monospace;font-weight:500;font-size:11.5px;color:#59595A">Guide · 5 min</span>
+                <span>
+                  <span style="display:block;font-family:'Archivo',sans-serif;font-weight:600;font-size:19px;letter-spacing:-.022em;line-height:1.25;margin-bottom:9px">Medical tape types: paper, zinc oxide, kinesiology</span>
+                  <span style="display:block;font-size:15.5px;line-height:1.55;color:#3A3A38">Which tape holds a dressing, which straps a joint, and why they are not the same roll.</span>
+                </span>
+              </a>
+              <a href="/learn/alcohol-swabs-and-wipes" data-card style="background:#FAFAFA;border:1px solid #E3E3E1;border-radius:22px;padding:26px 24px;display:flex;flex-direction:column;gap:30px" style-hover="border-color:#0E0E0E">
+                <span style="font-family:'IBM Plex Mono',monospace;font-weight:500;font-size:11.5px;color:#59595A">Guide · 4 min</span>
+                <span>
+                  <span style="display:block;font-family:'Archivo',sans-serif;font-weight:600;font-size:19px;letter-spacing:-.022em;line-height:1.25;margin-bottom:9px">Alcohol swabs and alcohol wipes: the difference</span>
+                  <span style="display:block;font-size:15.5px;line-height:1.55;color:#3A3A38">What is in the sachet, why it is 70 per cent, and why a surface wipe is a different product.</span>
+                </span>
+              </a>
+            </div>
+          </div>
+        <!-- /gen:learncards-html -->
       </div>
     </section>
 
