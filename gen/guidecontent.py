@@ -631,9 +631,10 @@ GUIDES = [
  # bottle. Queensland Health and several council pages say otherwise, and the
  # directory quotes them, so this page now says what those pages say.
  #
- # The counts below come from gen/data/sharps-sydney.json, sharps-melbourne.json
- # and sharps-south-east-queensland.json as checked on 2 December 2026. When one
- # of those lists is rechecked, the counts here are rechecked with it.
+ # The counts below come from the five council files in gen/data/: Sydney,
+ # Melbourne and South East Queensland as checked on 2 December 2026, Perth and
+ # Adelaide as checked on 7 December. When one of those lists is rechecked, the
+ # counts here are rechecked with it.
  'slug': 'sharps-disposal-australia',
  'title': 'Sharps disposal near you, state by state',
  'meta': 'Guide · 8 min',
@@ -645,9 +646,9 @@ GUIDES = [
             'service counter or waste facility, a participating pharmacy, a public '
             'hospital or community health centre, or a public sharps bin. Which of '
             'those exist near you is decided council by council, so your council’s '
-            'own waste page is the authority. We have read that page for 76 councils '
-            'across Sydney, Melbourne and South East Queensland and listed what each '
-            'one says.'),
+            'own waste page is the authority. We have read that page for 126 councils '
+            'across Sydney, Melbourne, South East Queensland, Perth and Adelaide and '
+            'listed what each one says.'),
  'body': [
   ('Sharps disposal near you: where to look first', [
    'There is no national list of places that take household sharps, and none of the '
@@ -655,14 +656,17 @@ GUIDES = [
    'council by council. The quickest route to a real answer is your own council’s '
    'website: search the council name with "sharps" or "needle disposal" and read its '
    'waste page. That page is kept by the people who run the service.',
-   'We have done that search for three regions and put each council’s answer on one '
+   'We have done that search for five regions and put each council’s answer on one '
    'page, with a link to the council page it came from: '
    '[Sydney](/directory/sharps-disposal-sydney), 33 councils, '
-   '[Melbourne](/directory/sharps-disposal-melbourne), 31 councils, and '
+   '[Melbourne](/directory/sharps-disposal-melbourne), 31 councils, '
    '[Brisbane and South East Queensland](/directory/sharps-disposal-brisbane), 12 '
-   'councils. Each list says the day it was checked.',
-   'Not every council publishes an answer. Of those 76, we found a page on household '
-   'sharps for 62. Where a council says nothing, ring it, or ask the pharmacy that '
+   'councils, [Perth](/directory/sharps-disposal-perth), 31 councils, and '
+   '[Adelaide](/directory/sharps-disposal-adelaide), 19 councils. Each list says '
+   'the day it was checked.',
+   'Not every council publishes an answer. Of those 126, we found a page that says '
+   'where household sharps go for 90. The gaps are not spread evenly: 18 of the 36 '
+   'are in Perth. Where a council says nothing, ring it, or ask the pharmacy that '
    'dispenses for you. A pharmacy knows whether it takes containers itself, and '
    'usually which nearby one does.',
    'Sharps containers are in our range. We are not a collection service and we do '
@@ -714,13 +718,18 @@ GUIDES = [
    'one included.',
    'South Australia prohibits it. SA Health says the disposal of medical sharps in '
    'household waste and recycling bins is prohibited under the state’s waste '
-   'policy.',
+   'policy. None of the 15 Adelaide council pages we read offers the bin, and at '
+   'least five repeat the ban in words.',
    'Queensland allows it in places. Queensland Health says that in some council '
    'areas used sharps can legally be placed in a household rubbish bin if they are '
    'sealed inside an appropriate disposal container, and tells residents to check '
    'with their council first. Five of the six South East Queensland council pages '
    'we found list the general waste bin, one of them only if you must. The sixth '
    'does not offer it.',
+   'Western Australia is mixed. The state health department’s page allows a sealed, '
+   'rigid container in the domestic rubbish bin for a needle found in the community '
+   'when nothing else is possible. Two of the 13 Perth council pages with an answer '
+   'allow the general waste bin, and others rule out the kerbside bin in words.',
    'In Sydney, two of the 27 council pages we read allow the red-lid bin, one of '
    'them only when there is no other option, and at least four say in words that '
    'sharps do not go in a household bin. In Melbourne none of the 29 pages offers '
@@ -739,10 +748,17 @@ GUIDES = [
    'some council areas the general waste bin for a sealed container. Queensland '
    'Health says to check with the council.',
    'South Australia. Household waste and recycling bins are prohibited for medical '
-   'sharps, so a collection point is the route.',
-   'Western Australia, Tasmania, the ACT and the Northern Territory. We have not '
-   'read these council by council yet, so we will not summarise them. The council '
-   'waste page is the place to start in each.',
+   'sharps, so every route is a drop-off. Eleven of the 15 Adelaide councils with a '
+   'published answer take sharps themselves, and the others name chemists or health '
+   'services.',
+   'Western Australia. The least is published here. Eighteen of the 31 Greater Perth '
+   'councils do not say where a resident’s own sharps go. Those that do name a '
+   'pharmacy, a waste facility, a hospital or the council office. The state health '
+   'department says most pharmacies and health services do not take used needles '
+   'and syringes back, so ask before you take a container in.',
+   'Tasmania, the ACT and the Northern Territory. We have not read these council by '
+   'council yet, so we will not summarise them. The council waste page is the place '
+   'to start in each.',
    'There is no single national answer, and anyone who gives you one has not '
    'checked.',
   ]),
@@ -788,17 +804,20 @@ GUIDES = [
              'Your council, as Queensland Health advises, or our South East '
              'Queensland list'],
             ['SA', 'Household waste and recycling bins are prohibited for medical '
-                   'sharps',
-             'SA Health, then your council'],
-            ['WA, TAS, ACT, NT', 'Not yet read by us council by council',
+                   'sharps. Most Adelaide councils take sharps themselves',
+             'Your council, or our Adelaide list'],
+            ['WA', 'Council by council. More than half of Perth councils publish no '
+                   'answer',
+             'Your council, or our Perth list'],
+            ['TAS, ACT, NT', 'Not yet read by us council by council',
              'Your council waste page']]),
  'faq': [
   ('Where is the nearest sharps disposal to me?',
    'Your council decides, so its waste page is the place to look. Search the council '
    'name with "sharps". It will name a council counter or waste facility, '
    'participating pharmacies, a hospital or community health centre, or public '
-   'sharps bins. We have listed what each council says for Sydney, Melbourne and '
-   'South East Queensland.'),
+   'sharps bins. We have listed what each council says for Sydney, Melbourne, South '
+   'East Queensland, Perth and Adelaide.'),
   ('Can I put a sharps container in the wheelie bin?',
    'It depends on where you live. South Australia prohibits it. Queensland Health '
    'says some council areas allow a sealed container in the household rubbish bin, '

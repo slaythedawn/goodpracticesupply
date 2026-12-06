@@ -20,36 +20,44 @@
   "hash": "e105d9a1123652bb"
  },
  "/directory": {
-  "date": "2026-12-02",
-  "hash": "09d795ee8c55219b"
+  "date": "2026-12-06",
+  "hash": "05cac95b070decf6"
  },
  "/directory/clinical-waste-collectors": {
-  "date": "2026-12-02",
-  "hash": "a930de385bd70228"
+  "date": "2026-12-06",
+  "hash": "10fe3786ac2d79de"
  },
  "/directory/consumables-schemes": {
   "date": "2026-12-02",
   "hash": "0bec45df4b1bfaf8"
  },
  "/directory/donate-medical-supplies": {
-  "date": "2026-12-02",
-  "hash": "0fec408ca529b8ef"
+  "date": "2026-12-06",
+  "hash": "bd3c38b997fd203d"
  },
  "/directory/flying-with-needles": {
   "date": "2026-12-02",
   "hash": "dd17983b2990d797"
  },
+ "/directory/sharps-disposal-adelaide": {
+  "date": "2026-12-06",
+  "hash": "08a52c54ef22cb55"
+ },
  "/directory/sharps-disposal-brisbane": {
-  "date": "2026-12-02",
-  "hash": "2c3922ec076257d3"
+  "date": "2026-12-06",
+  "hash": "1353bdaf1019eaf8"
  },
  "/directory/sharps-disposal-melbourne": {
-  "date": "2026-12-02",
-  "hash": "50bd55c36563d6ba"
+  "date": "2026-12-06",
+  "hash": "29176e4f862f505d"
+ },
+ "/directory/sharps-disposal-perth": {
+  "date": "2026-12-06",
+  "hash": "473c2150ae6a2c80"
  },
  "/directory/sharps-disposal-sydney": {
-  "date": "2026-12-02",
-  "hash": "3599ac1399d3c0b7"
+  "date": "2026-12-06",
+  "hash": "b7103e8bef3d0149"
  },
  "/directory/sharps-rules-by-state": {
   "date": "2026-12-02",
@@ -140,8 +148,8 @@
   "hash": "06dc78234daa7827"
  },
  "/learn/sharps-disposal-australia": {
-  "date": "2026-12-04",
-  "hash": "1e4a5c401e7eced4"
+  "date": "2026-12-06",
+  "hash": "c30d44fad97ed844"
  },
  "/learn/storing-supplies": {
   "date": "2026-12-04",

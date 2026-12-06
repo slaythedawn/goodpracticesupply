@@ -214,13 +214,44 @@ def _seq_answer(n, rows):
             % (n['bin'], n['found'], n['gaps'], n['total']))
 
 
+def _perth_answer(n, rows):
+    return ('Most Greater Perth councils publish no answer. For %d of the %d councils we '
+            'could find no page that says where a resident’s own sharps go, and several of '
+            'those say only where sharps are not accepted. The %d that do answer name '
+            'different routes: a pharmacy, a waste facility, a hospital, the council office, '
+            'or in %d cases the general waste bin in a rigid container.'
+            % (n['gaps'], n['total'], n['found'], n['bin']))
+
+
+COUNCIL_ROUTES = ('A council service centre', 'A sharps bin at a council site',
+                  'A council civic centre or library', 'The council, by arrangement')
+
+
+def _adelaide_answer(n, rows):
+    own = sum(1 for r in rows if r['status'] == 'found'
+              and any(x in COUNCIL_ROUTES for x in r['routes']))
+    return ('South Australia prohibits medical sharps in household waste and recycling bins, '
+            'so every route here is a drop-off. %d of the %d Greater Adelaide councils with a '
+            'published answer take sharps themselves, at a counter, at a sharps bin on a '
+            'council site or by arrangement. The others name chemists or health services. '
+            '%d say the service is free. For %d councils we could find no instructions.'
+            % (own, n['found'], n['free'], n['gaps']))
+
+
 def _state_page(data):
     sp = data['state_page']
-    return ('        <blockquote style="margin:18px 0 6px;padding:2px 0 2px 16px;border-left:3px solid #C4C4C2;'
+    dated = ''
+    if sp.get('updated'):
+        dated = ' The page %s %s.' % (sp.get('updated_label', 'is dated'), E(sp['updated']))
+    intro = ''
+    if sp.get('intro'):
+        intro = '        <p style="%s">%s</p>\n' % (P, E(sp['intro']))
+    return (intro +
+            '        <blockquote style="margin:18px 0 6px;padding:2px 0 2px 16px;border-left:3px solid #C4C4C2;'
             'font-size:15.5px;line-height:1.55;color:#3A3A38;max-width:68ch">%s</blockquote>\n'
-            '        <p style="margin:0 0 14px;%s">%s, %s. The page is dated %s.</p>\n'
+            '        <p style="margin:0 0 14px;%s">%s, %s.%s</p>\n'
             % (' '.join(E(q) for q in sp['quote']), SMALL, E(sp['publisher']),
-               out_link(sp['url'], sp['name']), E(sp['updated'])))
+               out_link(sp['url'], sp['name']), dated))
 
 
 SHARPS_REGIONS = {
@@ -293,6 +324,60 @@ SHARPS_REGIONS = {
              'household sharps. Ask the pharmacy before you take a container in. What a sharps '
              'container is, and what goes in it, is covered in '
              '[Sharps disposal, state by state](/learn/sharps-disposal-australia).')),
+    'sharps-disposal-perth': dict(
+        file='sharps-perth.json', short='Perth',
+        title='Sharps disposal in Perth, council by council',
+        desc=('Where household sharps go in each of the %d Greater Perth council areas, '
+              'from each council’s own page, checked %s.'),
+        answer=_perth_answer,
+        gap_advice='Ring the council and ask. The page we read is',
+        state_pages=(_state_page,),
+        how=('Sharps means used needles, syringes, pen needles and lancets. In Western '
+             'Australia there is no single list of where they go, and the councils around '
+             'Perth say less about it than the councils in Sydney or Melbourne. This page '
+             'sets out what each Greater Perth council’s own website said on %(checked)s.',
+             'We record where each council says sharps go, what it says about the container '
+             'and the cost, and a sentence or two in its own words. Lists of sites are '
+             'counted, not copied.',
+             'A gap here is a finding, not an oversight. Several council pages list sharps '
+             'among the things a waste facility or a hazardous waste drop-off will not take, '
+             'and stop there. Where that is all a council says, the entry says so and links '
+             'to the page we read.',
+             'The councils that do answer do not agree. Two allow a rigid container of '
+             'sharps in the general waste bin, and others say in words that sharps never go '
+             'in a kerbside bin. Three pages contradict themselves or another official page, '
+             'and the entry says where.',
+             'Several councils send residents to a pharmacy without naming one. The state '
+             'health department’s page on needle and syringe programs says most pharmacies '
+             'and health services do not take back or exchange used needles and syringes. '
+             'Ask the pharmacy before you take a container in.',
+             'Businesses are outside all of this and arrange their own collection: see '
+             '[clinical waste and sharps collectors](/directory/clinical-waste-collectors). '
+             'What a sharps container is, and what goes in it, is covered in '
+             '[Sharps disposal, state by state](/learn/sharps-disposal-australia).')),
+    'sharps-disposal-adelaide': dict(
+        file='sharps-adelaide.json', short='Adelaide',
+        title='Sharps disposal in Adelaide, council by council',
+        desc=('Where household sharps go in each of the %d Greater Adelaide council areas, '
+              'from each council’s own page, checked %s.'),
+        answer=_adelaide_answer,
+        gap_advice='Ring the council and ask. The page we read is',
+        state_pages=(_state_page,),
+        how=('Sharps means used needles, syringes, pen needles and lancets. South Australia '
+             'is the one state among those we have read where the household bin is ruled out '
+             'by law, in the words quoted below. This page sets out where each Greater '
+             'Adelaide council’s own website said sharps go instead, on %(checked)s.',
+             'We record the kinds of place each council names, what it says about the '
+             'container and the cost, and a sentence or two in its own words. Lists of '
+             'pharmacies are counted, not copied, because they change.',
+             'The councils do not agree with each other. Several take only a proper medical '
+             'sharps container, and two also accept a hard, rigid plastic container. Some '
+             'give containers out, some sell them and print the price, and some do not stock '
+             'them. Prices date, so take them from the council’s own page.',
+             'Businesses are outside all of this and arrange their own collection: see '
+             '[clinical waste and sharps collectors](/directory/clinical-waste-collectors). '
+             'What a sharps container is, and what goes in it, is covered in '
+             '[Sharps disposal, state by state](/learn/sharps-disposal-australia).')),
 }
 
 
@@ -332,11 +417,11 @@ def sharps_page(slug):
     others = ['[%s](/directory/%s)' % (c['short'], k) for k, c in SHARPS_REGIONS.items() if k != slug]
     a('    <section style="border-bottom:1px solid #E3E3E1">\n      <div style="%s">\n' % WRAP)
     a('        <h2 style="%s">Outside %s</h2>\n' % (H2, E(copy['short'])))
-    lead = ('The same list exists for %s. ' % ' and '.join(others)) if others else 'Other regions are being added. '
+    lead = ('The same list exists for these regions: %s. ' % ', '.join(others)) if others else 'Other regions are being added. '
     a('        <p style="%s">%s</p>\n' % (P, EL(
         lead + 'For anywhere else, '
-        '[Sharps disposal, state by state](/learn/sharps-disposal-australia) says who '
-        'runs the arrangements in each state and territory and who to ask.')))
+        '[Sharps disposal, state by state](/learn/sharps-disposal-australia) says what '
+        'each state’s pages say and how to find the answer for your own council.')))
     a('        <p style="margin:0;%s">Compiled by Good Practice Supply, an Australian '
       'supplier of medical consumables, from each council’s public website. '
       'We are not affiliated with any council.</p>\n' % SMALL)

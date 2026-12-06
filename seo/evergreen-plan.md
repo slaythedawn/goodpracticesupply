@@ -135,12 +135,16 @@ One line per run: date, kind, what happened.
 - 2026-12-01 publish: wound-dressing-types, alcohol-swabs-and-wipes, medical-tape-types, bandage-types. Written in a working session, not by the schedule.
 - 2026-12-01 optimise: home page title now says what the business is, /for/trt-injections title, description and one FAQ answer the "TRT supplies" and "TRT kit" searches it is shown for, /for/wound-care-at-home links to the two new guides. Also a working session.
 - 2026-12-04 publish: sharps-disposal-australia expanded, not a new page. Retitled "Sharps disposal near you, state by state" and rewritten against the council and state pages read for the directory on 2 December: where to look first, the four routes with counts, the container, the household bin, businesses. It no longer says a sealed container is banned from the household bin in every state, which Queensland Health's own page contradicts. The same claim was corrected on /shop/clinic-disposal and the sharps container product page. Ahrefs was not called: the keyword file was three days old and refresh.py --age passed it. Search Console was refreshed to 1 December.
+- 2026-12-07 working session, not the schedule, so it does not count towards the run type: needle gauge chart corrected against ISO 6009 (five hub colours were wrong) and extended for the colour and millimetre searches. Learn index cards written as plain HTML and product pages given four inbound links each, after Search Console showed 45 pages discovered and never fetched. Perth and Adelaide council lists added. Sharps guide updated for five lists.
 
 ## The directory
 
-`/directory` is built by `gen/directory.py` from the files in `gen/data/`. Ten
-lists as of 2 December 2026: sharps disposal by council for Greater Sydney,
-Greater Melbourne, and Brisbane with South East Queensland; support
+`/directory` is built by `gen/directory.py` from the files in `gen/data/`. Twelve
+lists as of 7 December 2026: sharps disposal by council for Greater Sydney,
+Greater Melbourne, Brisbane with South East Queensland, Greater Perth and
+Greater Adelaide (the last two added on 7 December in a working session, at
+the owner's request, after the Sydney list drew 139 impressions in five days);
+support
 organisations; flying with needles; private wound care services; clinical
 waste collectors; where to donate unused supplies; schemes that help pay for
 consumables; and the official rules for premises that use sharps, state by
@@ -155,14 +159,19 @@ Things on these lists that go out of date on a known day, so check them first:
   the figure on the page is wrong from 1 January 2027 until it is re-read.
 - Share the Dignity on the donation page is marked as between drives. Its
   boxes reopen in March 2027.
+- Eighteen of the 31 Perth councils are gaps, and three Perth entries record a
+  council contradicting itself or the state (Armadale, Bayswater, Stirling).
+  The Recycle Right A to Z page, where seven Perth councils send residents,
+  could not be read on 7 December. Reading it is the first job of any recheck.
+- The Adelaide list prints container prices for three councils. They date.
 - Six of the twelve Queensland councils and two Melbourne councils are gaps.
   A gap is re-read like any other entry and filled only from the council's
   own page.
 - The rules page says the official pages disagree on the sharps container
   standard. Do not resolve that from memory. It changes only when an official
   page read in the run says which standard is current.
-- The guide at `/learn/sharps-disposal-australia` quotes counts from the three
-  council lists as checked on 2 December 2026 (councils read, pages found,
+- The guide at `/learn/sharps-disposal-australia` quotes counts from the five
+  council lists as checked on 2 and 7 December 2026 (councils read, pages found,
   pharmacies named, free services, the household bin). When a council list is
   rechecked and a count moves, change the guide in the same run.
 
