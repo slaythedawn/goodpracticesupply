@@ -1,6 +1,17 @@
 {
  "entries": [
   {
+   "date": "2026-12-06",
+   "cluster": "topic:disposable",
+   "target": "disposable nitrile gloves",
+   "action": "new",
+   "page": "/shop/gloves-ppe/isolation-gowns",
+   "brief": "seo/briefs/2026-12-06-disposable-nitrile-gloves.md",
+   "page_hash": "026b7f495c1bbd4c",
+   "prose_hash": "1d694693c13485a1",
+   "score_when_chosen": 367.5
+  },
+  {
    "date": "2026-12-04",
    "cluster": "page:/learn/needle-gauge-chart",
    "target": "25 gauge needle",

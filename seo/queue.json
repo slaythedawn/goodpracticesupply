@@ -1,5 +1,7 @@
 {
- "date": "2026-12-05",
+ "date": "2026-12-06",
+ "job": "topic:disposable",
+ "brief": "seo/briefs/2026-12-06-disposable-nitrile-gloves.md",
  "clusters": [
   {
    "key": "page:/learn/sharps-disposal-australia",
@@ -5465,5 +5467,7 @@
    ]
   }
  ],
- "actionable": []
+ "actionable": [
+  "topic:disposable"
+ ]
 }
