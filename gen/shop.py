@@ -590,20 +590,27 @@ class Component extends DCLogic {
     return ''.join(m), script, head_extra
 
 def main():
+    # Photographs are pointed at the image optimiser here, as each page is
+    # written, and not only in the optimise_images pass. Importing this module
+    # rebuilds the shop, several generators import it, and three of them run
+    # after that pass, so a page written without this went out with raw PNGs.
+    import optimise_images as OPTIMG
+    def write(path, html):
+        io.open(path,'w',encoding='utf-8').write(OPTIMG.rewrite_html(html)[0])
     os.makedirs(DOCS+'/shop',exist_ok=True)
     n=0
     mn,sc,hx=build_shop()
-    io.open(DOCS+'/shop.html','w',encoding='utf-8').write(page('Shop all products',mn,sc,hx,'/shop')); n+=1
+    write(DOCS+'/shop.html',page('Shop all products',mn,sc,hx,'/shop')); n+=1
     for cat in CATEGORIES:
         os.makedirs('%s/shop/%s'%(DOCS,cat['slug']),exist_ok=True)
         mn,sc,hx=build_category(cat)
         cs=SEO.CATEGORY_SEO[cat['slug']]
-        io.open('%s/shop/%s.html'%(DOCS,cat['slug']),'w',encoding='utf-8').write(page(cs['title'],mn,sc,hx,'/shop/'+cat['slug'])); n+=1
+        write('%s/shop/%s.html'%(DOCS,cat['slug']),page(cs['title'],mn,sc,hx,'/shop/'+cat['slug'])); n+=1
         for i,p in enumerate(cat['products']):
             mn,sc,hx=build_product(cat,p,i)
-            io.open('%s/shop/%s/%s.html'%(DOCS,cat['slug'],p['slug']),'w',encoding='utf-8').write(
-                page(SEO.compose(cat,p)['title'],mn,sc,hx,
-                     '/shop/%s/%s'%(cat['slug'],p['slug']))); n+=1
+            write('%s/shop/%s/%s.html'%(DOCS,cat['slug'],p['slug']),
+                  page(SEO.compose(cat,p)['title'],mn,sc,hx,
+                       '/shop/%s/%s'%(cat['slug'],p['slug']))); n+=1
     print('wrote',n,'pages')
 
 main()
