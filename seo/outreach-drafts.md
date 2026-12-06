@@ -162,6 +162,10 @@ not before three weeks.
 | 2026-12-03 | Corio Waste Management | listed in /directory/clinical-waste-collectors | listing notice, clean address format |
 | 2026-12-03 | Inspired Waste Solutions | listed in /directory/clinical-waste-collectors | listing notice, clean address format |
 | 2026-12-03 | Pure Environmental | listed in /directory/clinical-waste-collectors | listing notice, clean address format |
+| 2026-12-07 | Slower Hiking | long-distance hiking with type 1 article, Overseas Travel section | flying with needles |
+| 2026-12-07 | Berwick Diabetes Education | Useful Links | Melbourne council sharps list |
+| 2026-12-07 | Supportd | NDIS glossary page on continence, CAPS section or Sources | consumables schemes |
+| 2026-12-07 | Jim's Hazardous Material Removal | who to call for used needle and syringe collection article | sharps disposal |
 
 ### Listing notices
 
@@ -239,6 +243,44 @@ contact route on the site at all.
 
 Two other suppliers are after the same links: one publishes a state by state
 syringe disposal guide and another a needle and cannula gauge guide.
+
+Round three, 7 December 2026. The owner approved Apify for outreach research,
+and three research passes used 118 requests between them: travel and diabetes,
+funding and donating, and businesses that use sharps. Twelve prospects came
+back and four were written to. The offer this time was a directory page, not a
+guide, and each email names the page, the place on it and the words to show.
+
+What that round found, for the next one. Personal type 1 blogs link out freely
+and name their author, but nearly all offer only a contact form. Private
+diabetes educators with a links page are rare. Clinic and provider articles on
+NDIS continence funding do link out, always to government pages. Compliance
+guides, industry associations and biohazard cleaners name regulators without
+linking to anybody, so the sharps rules page has almost no takers. Zero waste
+and decluttering searches return only the charities already in the directory.
+Search itself was the weak tool: about a third of one pass's budget went on
+timeouts. The next round should start from a list of known addresses, not from
+search.
+
+Not written to, and why:
+
+- Web form only, for the owner to do by hand if he wants them: The Practical
+  Diabetic (packing for travel post, flying page), Bionic Wookiee (managing
+  sharps safely post, sharps guide; do not offer the gauge chart, he has his
+  own), Therapy Focus in WA (Useful Links, Government and Funding, which
+  invites requests to be added; consumables schemes page).
+- Address shown on the page but served through the site's email protection,
+  which our rule treats as hidden from copying. Left for the owner to decide:
+  Pelvic Health Melbourne (Community Initiatives page, Incontinence Products
+  section; donate page), GK Home Care Services in Sydney (NDIS continence
+  funding article, What About CAPS section; schemes page), Carevo (used
+  disability equipment guide; donate page, a weak fit).
+- Diabetogenic: its contact page says it hosts no advertising and promises
+  nothing to people who tell it about products. Left alone.
+- Combined Health (dry needling courses): its safety page links to nobody
+  outside its own site. Mito Foundation: has a communications team.
+  AskMyGP: publishes guides near the weight loss medicines.
+- MediShare, a medical surplus charity, is not in the donate directory and
+  could be listed. That is a directory entry to check, not a link prospect.
 
 ---
 
