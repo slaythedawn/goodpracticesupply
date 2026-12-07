@@ -229,3 +229,44 @@
     if (e.key === '/' && !typing && !e.metaKey && !e.ctrlKey && !e.altKey) { e.preventDefault(); open(); }
   });
 })();
+
+// Page counts. Vercel Web Analytics: no cookies, nothing stored in the browser,
+// no profile of a visitor. It is loaded from here, not from a tag in each page,
+// because this is the one file all 117 pages already load, and because four
+// things have to be true wherever it runs:
+//
+//   - It never runs on the Gauge Finder. That page promises "No tracking, no
+//     profiling", and the promise is a commitment. If this ever has to count
+//     that page, the promise comes off the page in the same commit.
+//   - It sends the path and nothing after it. A search term in ?q= or an entry
+//     in #randwick is dropped before anything leaves the browser.
+//   - It stands down for a browser that asks not to be tracked.
+//   - It only runs on the real domain, so previews and local checks count nothing
+//     and ask for no file that is not there.
+//
+// It also counts a click on a link to another site as "Outbound", with the
+// site's hostname, so the directory can be judged on what it sends away.
+(function () {
+  'use strict';
+  var host = location.hostname;
+  if (host !== 'goodpracticesupply.com.au' && host !== 'www.goodpracticesupply.com.au') return;
+  if (/^\/gauge-finder(\/|\.html)?$/.test(location.pathname)) return;
+  if (navigator.doNotTrack === '1' || window.doNotTrack === '1' || navigator.globalPrivacyControl) return;
+
+  window.va = window.va || function () { (window.vaq = window.vaq || []).push(arguments); };
+  window.va('beforeSend', function (event) {
+    if (event && event.url) event.url = event.url.split('#')[0].split('?')[0];
+    return event;
+  });
+
+  var s = document.createElement('script');
+  s.defer = true;
+  s.src = '/_vercel/insights/script.js';
+  document.head.appendChild(s);
+
+  document.addEventListener('click', function (e) {
+    var a = e.target && e.target.closest ? e.target.closest('a[href^="http"]') : null;
+    if (!a || a.hostname === host) return;
+    window.va('event', { name: 'Outbound', data: { to: a.hostname, from: location.pathname } });
+  }, true);
+})();
