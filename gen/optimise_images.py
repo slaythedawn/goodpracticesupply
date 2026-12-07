@@ -36,7 +36,10 @@ HEAD_SIZES = ' sizes="(max-width: 900px) 100vw, 50vw"'
 # was under the card rule too, which is why it looked soft on a desktop: the
 # browser was told it filled a third of the screen and fetched a file to match.
 FULL_SIZES = ' sizes="100vw"'
-FULL_WIDTHS = (640, 1080, 1440, 1920)
+# The widths above 1920 are for high density screens: a 1440 point laptop at
+# two device pixels a point wants 2880. The source photograph has to be that
+# wide for them to mean anything, and the hero's is 4096.
+FULL_WIDTHS = (640, 1080, 1440, 1920, 2560, 3200, 3840)
 SOURCE_WIDTHS = (480, 828, 1080, 1440)
 
 _IMG = re.compile(r'<img\b[^>]*>')

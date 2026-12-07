@@ -22,7 +22,7 @@ OPTIMISE = True
 
 # The widths actually used by the layouts on this site. A width not listed in
 # vercel.json is refused by the optimiser, so the two lists have to agree.
-SIZES = [320, 480, 640, 828, 1080, 1440, 1920]
+SIZES = [320, 480, 640, 828, 1080, 1440, 1920, 2560, 3200, 3840]
 
 QUALITY = 75
 
