@@ -29,7 +29,7 @@ again, queues whatever is still not indexed, and says how many are left.
 - https://goodpracticesupply.com.au/gauge-finder
 - https://goodpracticesupply.com.au/learn/needle-gauge-chart
 
-## Batch 2
+## Batch 2 (sent 2026-12-07)
 
 - https://goodpracticesupply.com.au/directory/needle-and-syringe-programs
 - https://goodpracticesupply.com.au/directory/needle-and-syringe-programs-nsw
