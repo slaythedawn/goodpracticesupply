@@ -165,7 +165,7 @@ not before three weeks.
 | 2026-12-07 | Slower Hiking | long-distance hiking with type 1 article, Overseas Travel section | flying with needles |
 | 2026-12-07 | Berwick Diabetes Education | Useful Links | Melbourne council sharps list |
 | 2026-12-07 | Supportd | NDIS glossary page on continence, CAPS section or Sources | consumables schemes |
-| 2026-12-07 | Jim's Hazardous Material Removal | who to call for used needle and syringe collection article | sharps disposal |
+| 2026-12-07 | Jim's Hazardous Material Removal | who to call for used needle and syringe collection article | LIVE 7 Dec. Hayden replied the same day that it was done. Checked both pages: a followed link to /learn/sharps-disposal-australia with the suggested words is on the who to call article and on the what to do if you find a used needle article. Thanked him 7 Dec. This is the first site to link to us |
 | 2026-12-07 | Pelvic Health Melbourne | Community Initiatives, Incontinence Products section | donate unused supplies |
 | 2026-12-07 | GK Home Care Services | NDIS continence funding article, What About CAPS section | consumables schemes |
 | 2026-12-07 | Carevo | used disability equipment guide, Donating mobility equipment section | donate unused supplies |
@@ -338,7 +338,9 @@ The daily reply check reads this section and keeps it current.
 | 2026-12-03 | Randwick City Council | A senior waste officer replied that the guide is very useful and that he will discuss it with his manager | n/a | Pending: sent the four steps and one line of code for the Needles, syringes and medicines page, linking to /learn/sharps-disposal-australia. Also pointed him to Randwick's entry in /directory/sharps-disposal-sydney and asked him to check it |
 | 2026-12-03 | Advantage Hygiene Services, Star Hygiene, Inspired Waste Solutions | Automatic replies only (mailbox response, support ticket, help desk invitation) | n/a | n/a |
 | 2026-12-02 | Wound Care Solutions (Wonthaggi, Vic) | Said she will add us to her links over the next couple of days. Josh thanked her himself and filed the thread, so it does not show in searches | Also listed in /directory/wound-care-services | Pending. The five steps were sent again with a plain address, because the first email's links were broken. Checked 3 and 4 Dec: not on her Resources page yet. The page shows no outside links at all without JavaScript, so the next check should render it |
-| 2026-12-07 | Jim's Hazardous Material Removal | Hayden Parker replied within the hour: he will pass it to their website people to add to both of their needle articles | n/a | Pending: sent the five steps and one line of code for the who to call article, under Use the private property or workplace process, linking to /learn/sharps-disposal-australia, and said the same line works in the other article |
+| 2026-12-07 | Jim's Hazardous Material Removal | Hayden Parker replied within the hour: he will pass it to their website people to add to both of their needle articles | n/a | LIVE 7 Dec. Hayden replied the same day that it was done. Checked both pages: a followed link to /learn/sharps-disposal-australia with the suggested words is on the who to call article and on the what to do if you find a used needle article. Thanked him 7 Dec. This is the first site to link to us |
+
+Checked 7 December 2026, afternoon: Jim's Hazmat is live on two pages. Not there yet: Wound Care Solutions (nothing on its Resources page), AustDecon (not in the article) and Randwick City Council (not on the medical waste page, which does link to a commercial shop for sharps bins, so the council does link out to suppliers). Bushwalking Victoria has not replied since 3 December.
 
 Rules for a link each way. One link per site, to a site that is Australian,
 relevant to a guide, not a competitor and nowhere near the medicine trade. It
