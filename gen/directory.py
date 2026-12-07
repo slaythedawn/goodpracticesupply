@@ -68,6 +68,60 @@ def head(path, title, desc, trail, kind='Article'):
 page_head = U.page_head
 
 
+# ------------------------------------------------------------- where to go next
+#
+# A list sends its reader away: that is what it is for. What it did not do was
+# offer anything else on this site once they had their answer. Each list now
+# names three other pages a person with that question is likely to want. They
+# are guides and other lists, never products. The rule at the top of this file
+# stands: a list that carries a product block stops reading as reference to the
+# council officer being asked to link to it. The guides carry the products.
+RELATED = {
+    'sharps': ['/learn/sharps-disposal-australia', '/directory/flying-with-needles',
+               '/directory/clinical-waste-collectors'],
+    '/directory/support-organisations': ['/directory/consumables-schemes', '/learn/storing-supplies',
+                                         '/learn/wound-dressing-types'],
+    '/directory/flying-with-needles': ['/learn/sharps-disposal-australia', '/learn/storing-supplies',
+                                       '/directory/support-organisations'],
+    '/directory/wound-care-services': ['/learn/wound-dressing-types', '/learn/bandage-types',
+                                       '/learn/medical-tape-types'],
+    '/directory/clinical-waste-collectors': ['/directory/sharps-rules-by-state',
+                                             '/learn/sharps-disposal-australia', '/learn/artg-explained'],
+    '/directory/donate-medical-supplies': ['/learn/storing-supplies', '/directory/consumables-schemes',
+                                           '/directory/support-organisations'],
+    '/directory/consumables-schemes': ['/directory/support-organisations',
+                                       '/directory/donate-medical-supplies', '/learn/wound-dressing-types'],
+    '/directory/sharps-rules-by-state': ['/directory/clinical-waste-collectors', '/learn/artg-explained',
+                                         '/learn/sharps-disposal-australia'],
+    # Nothing about equipment or technique from these pages. See the rules above them.
+    'nsp': ['/learn/sharps-disposal-australia', '/directory/flying-with-needles'],
+}
+STATE_SHARPS = {'nsw': 'sharps-disposal-sydney', 'vic': 'sharps-disposal-melbourne',
+                'qld': 'sharps-disposal-brisbane', 'wa': 'sharps-disposal-perth',
+                'sa': 'sharps-disposal-adelaide'}
+
+
+def related_rows(paths):
+    """Turn paths into the tiles and side links for 'Related on this site'."""
+    import guidecontent
+    guides = {'/learn/' + g['slug']: g for g in guidecontent.GUIDES}
+    lists = {href: (name, line) for href, name, line, _, _ in listing()}
+    if nsp_data():
+        lists.update({href: (name, line) for href, name, line in nsp_page_meta(nsp_data())})
+    rows = []
+    for p in paths:
+        if p in guides:
+            rows.append((p, 'Guide', guides[p]['title'], guides[p]['blurb'], 'doc'))
+        else:
+            name, line = lists[p]
+            rows.append((p, 'List', name, line, next(ico for key, ico in HUB_ICONS if key in p)))
+    return rows
+
+
+def related_links(paths):
+    return [('Related on this site', [(name, href) for href, _, name, _, _ in related_rows(paths)])]
+
+
 # ------------------------------------------------------------ sharps, by council
 
 SHARPS_NOTE = ('General information, not advice. Your council’s own page is the '
@@ -376,13 +430,17 @@ def sharps_page(slug):
 
     kinds = [k for k, _ in ROUTE_KINDS] + [NO_ANSWER]
     where = [(k, sum(1 for r in rows if k in sharps_kinds(r))) for k in kinds]
+    nearby = list(RELATED['sharps'])
+    state = next((code for code, s in STATE_SHARPS.items() if s == slug), None)
+    if state and nsp_data():
+        nearby.insert(1, '/directory/%s-%s' % (NSP_BASE, state))
     side = U.sidebar(
         'councils', len(rows), placeholder='Council name',
         filters=[('where', 'Where its page says sharps go', where),
                  ('cost', 'Cost', [('Free', n['free'])])],
         links=[('Other regions', [(c['short'], '/directory/' + k)
-                                  for k, c in SHARPS_REGIONS.items() if k != slug]),
-               ('The whole country', [('Sharps disposal, state by state', '/learn/sharps-disposal-australia')])])
+                                  for k, c in SHARPS_REGIONS.items() if k != slug])]
+        + related_links(nearby))
 
     named = [(k, c) for k, c in where if k != NO_ANSWER and c]
     top = max(named, key=lambda x: x[1]) if named else None
@@ -402,6 +460,7 @@ def sharps_page(slug):
                   [sharps_entry(r, data['checked'], copy.get('gap_advice', GAP_ADVICE)) for r in rows],
                   key='councils'),
         U.empty('councils'),
+        U.related(related_rows(nearby)),
         U.prose('Outside %s' % copy['short'], [
             lead + 'For anywhere else, '
             '[Sharps disposal, state by state](/learn/sharps-disposal-australia) says what '
@@ -461,7 +520,7 @@ def support_page(data, slug):
         'organisations', len(orgs), placeholder='Condition, name or place',
         filters=[('area', 'Covers', [(x, sum(1 for r in orgs if org_area(r) == x)) for x in areas])],
         nav=[(g, U.anchor(g), sum(1 for r in orgs if r['group'] == g)) for g in groups],
-        expandable=False)
+        links=related_links(RELATED[path]), expandable=False)
     blocks = [U.stats([(len(orgs), 'organisations'), (len(groups), 'conditions and needs'),
                        (sum(1 for r in orgs if org_area(r) == 'National'), 'national bodies')]),
               U.about('About this list', [
@@ -475,6 +534,7 @@ def support_page(data, slug):
                       key=lambda r: (not r['national'], r['scope'].lower(), r['name'].lower()))
         blocks.append(U.section(g, [org_entry(r) for r in mine]))
     blocks.append(U.empty('organisations'))
+    blocks.append(U.related(related_rows(RELATED[path])))
     blocks.append(U.prose('Missing, or out of date?', [
         'This list is not complete. Small groups without a website of their own are not '
         'here, and some conditions have no Australian group that we could find. If you run '
@@ -545,7 +605,8 @@ def travel_page(data, slug):
     side = U.sidebar('entries', len(rule) + len(airlines) + len(airports), placeholder='Airline or airport',
                      nav=[('The rule at checkpoints', 'the-rule', len(rule)),
                           ('Airlines', 'airlines', len(airlines)),
-                          ('Airports', 'airports', len(airports))])
+                          ('Airports', 'airports', len(airports))],
+                     links=related_links(RELATED[path]))
     a(U.shell(side, [
         U.stats([(len(airlines), 'airlines'), (len(rule), 'government pages on screening'),
                  (len(airports), 'airports with their own wording')]),
@@ -579,6 +640,7 @@ def travel_page(data, slug):
             'for %s and %s airports do not mention needles.'
             % (', '.join(data['airports_silent'][:-1]), data['airports_silent'][-1]))),
         U.empty('entries'),
+        U.related(related_rows(RELATED[path])),
         U.fine('Compiled by Good Practice Supply, an Australian supplier of medical consumables. '
                'We are not affiliated with any airline or airport.'),
     ]))
@@ -595,7 +657,7 @@ def detail(label, value):
 
 def grouped_page(*, path, title, desc, answer, note, meta, crumb, groups, rows, entry,
                  intro, closing, after='', sort_key=None, noun='entries', filters=(),
-                 placeholder='', feature_groups=(), links=(), expandable=True, figures=()):
+                 placeholder='', feature_groups=(), links=(), expandable=True, figures=(), related=None):
     """A list in groups, with search, filters and a link to each group.
 
     entry(r, facets) returns one U.item(). filters are (facet, label, fn, order):
@@ -621,15 +683,18 @@ def grouped_page(*, path, title, desc, answer, note, meta, crumb, groups, rows, 
     def built(r):
         return entry(r, {facet: fn(r) for facet, _, fn, _ in filters})
 
+    related = RELATED.get(path, []) if related is None else related
     side = U.sidebar(noun, len(rows), placeholder=placeholder, filters=chips,
                      nav=[(g, U.anchor(g), sum(1 for r in rows if r['group'] == g)) for g in used],
-                     links=links, expandable=expandable)
+                     links=list(links) + (related_links(related) if related else []),
+                     expandable=expandable)
     blocks = [U.stats(figures) if figures else '', U.about(intro[0], list(intro[1:]))]
     for g in used:
         mine = sorted([r for r in rows if r['group'] == g], key=sort_key or (lambda r: r['name'].lower()))
         blocks.append(U.section(g, [built(r) for r in mine], feature=g in feature_groups))
     blocks.append(U.empty(noun))
     blocks.append(after)
+    blocks.append(U.related(related_rows(related)))
     blocks.append(U.prose(closing[0], list(closing[1:-1]) + [U.fine(closing[-1])]))
     a(U.shell(side, blocks))
     a('  </main>')
@@ -1219,6 +1284,7 @@ def nsp_state_page(data, group):
                   [k for k in NSP_KINDS if any(r['kind'] == k for r in rows)]),
                  ('says', 'What its page says', nsp_says, [NSP_SAYS])],
         feature_groups=(NSP_KIND_HEADS[0][0],),
+        related=RELATED['nsp'] + (['/directory/' + STATE_SHARPS[code]] if code in STATE_SHARPS else []),
         links=[('Other states and territories', others),
                ('The whole country', [('Needle and syringe programs in Australia', '/directory/' + NSP_BASE)])],
         intro=tuple(intro), after=after,
@@ -1265,7 +1331,7 @@ def nsp_national_page(data):
                  ('says', 'What its page says', [(NSP_SAYS, count(nsp_says, NSP_SAYS))])],
         nav=[('National finders', 'national', len(national))]
             + [(g, U.anchor(g), sum(1 for r in rows if r['group'] == g)) for g in states],
-        expandable=False)
+        links=related_links(RELATED['nsp']), expandable=False)
 
     blocks = [U.stats([(total, 'services'), (with_program, 'state and territory programs'),
                        (count(nsp_kind, 'Outlet finder'), 'outlet lists and finders'),
@@ -1320,6 +1386,7 @@ def nsp_national_page(data):
             'injecting medical, cosmetic or therapeutic substances. The entry quotes it.'
             if any(r.get('limits') and r['group'] == 'Queensland' and r['kind'] == 'State program' for r in rows) else
             'Good Practice Supply does not supply any medicine.']))
+    blocks.append(U.related(related_rows(RELATED['nsp'])))
     blocks.append(U.prose('Missing, or out of date?', [
         'If a service here has moved, closed or changed, or you run a service that belongs on '
         'one of these pages, [tell us](/contact) and we will correct it. A service that asks to '

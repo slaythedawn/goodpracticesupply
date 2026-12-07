@@ -64,12 +64,13 @@ def actions(url, site='Website', phone=None, place=None):
     place is a name and suburb to hand to a map search. It is a search, and the
     button says so, because no street address has been checked for it.
     """
-    o = ['<a data-d="act" href="%s" rel="noopener">%s</a>' % (E(url), E(site))]
+    o = ['<a data-d="act" href="%s" target="_blank" rel="noopener">%s</a>' % (E(url), E(site))]
     number = phone_of(phone)
     if number:
         o.append('<a data-d="act" href="tel:%s">Call %s</a>' % (re.sub(r'[^0-9]', '', number), E(number)))
     if place:
-        o.append('<a data-d="act" href="https://www.google.com/maps/search/?api=1&amp;query=%s" rel="noopener">'
+        o.append('<a data-d="act" href="https://www.google.com/maps/search/?api=1&amp;query=%s" '
+                 'target="_blank" rel="noopener">'
                  'Search on a map</a>' % E(urllib.parse.quote_plus(place)))
     o.append('<a data-d="act-q" href="/contact">Report a change</a>')
     return '<div data-d="acts">%s</div>\n' % ''.join(o)
@@ -104,7 +105,9 @@ def icon(name):
 
 
 def xlink(url, label):
-    return '<a href="%s" rel="noopener">%s</a>' % (E(url), E(label))
+    """A link to somebody else's site. It opens in a new tab: a reader working
+    down a list of councils should not lose the list each time they check one."""
+    return '<a href="%s" target="_blank" rel="noopener">%s</a>' % (E(url), E(label))
 
 
 def tag(text, tone=''):
@@ -213,6 +216,14 @@ def tiles(rows, wide=False):
                       '<em>%s</em>' % E(eyebrow) if eyebrow else '', E(name),
                       '<span>%s</span>' % E(line) if line else ''))
     return '<div data-d="tiles"%s>\n%s</div>\n' % (' data-wide' if wide else '', ''.join(out))
+
+
+def related(rows):
+    """Where to go next on this site. rows are (href, kind, name, line, icon)."""
+    if not rows:
+        return ''
+    return ('<section data-d="prose" id="related" style="scroll-margin-top:136px">\n'
+            '<h2 data-d="sec-h">Related on this site</h2>\n%s</section>\n' % tiles(rows, wide=True))
 
 
 def empty(noun):
