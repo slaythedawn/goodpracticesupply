@@ -105,6 +105,11 @@ ROUTE_KINDS = [
     ('Household bin', ('general waste bin', 'garbage bin')),
 ]
 NO_ANSWER = 'No answer published'
+ROUTE_PHRASE = {'Pharmacies': 'name pharmacies', 'Public sharps bins': 'name public sharps bins',
+                'Hospitals and health services': 'name a hospital or health service',
+                'Needle and syringe programs': 'name needle and syringe programs',
+                'Council sites': 'name a council site', 'Waste facilities': 'name a waste facility',
+                'Household bin': 'allow the household bin'}
 
 
 def sharps_kinds(r):
@@ -125,7 +130,8 @@ def sharps_entry(r, checked, gap_advice=GAP_ADVICE):
                 + U.fine('Checked %s.' % checked))
         return U.item(r['council'], r['url'], tags=[(NO_ANSWER, 'mute')],
                       summary='<p data-d="gap">No instructions found on the council’s website.</p>',
-                      more=more, more_label='What we found', facets=facets, ident=r['slug'])
+                      more=more, more_label='What we found', facets=facets, ident=r['slug'],
+                      acts=U.actions(r['url'], 'Council page', r.get('phone')))
     where = E('. '.join(r['routes']) + '.')
     if r.get('listed'):
         where += ' <span data-d="k">The page listed %s.</span>' % E(r['listed'])
@@ -152,7 +158,8 @@ def sharps_entry(r, checked, gap_advice=GAP_ADVICE):
         tail += ' Council phone as published: %s.' % r['phone']
     more.append(U.fine(tail))
     return U.item(r['council'], r['url'], tags=tags, summary=summary, more=''.join(more),
-                  more_label='What the page says', facets=facets, ident=r['slug'])
+                  more_label='What the page says', facets=facets, ident=r['slug'],
+                  acts=U.actions(r['url'], 'Council page', r.get('phone')))
 
 
 # One entry per region. The words differ because the arrangements do: New South
@@ -377,12 +384,19 @@ def sharps_page(slug):
                                   for k, c in SHARPS_REGIONS.items() if k != slug]),
                ('The whole country', [('Sharps disposal, state by state', '/learn/sharps-disposal-australia')])])
 
+    named = [(k, c) for k, c in where if k != NO_ANSWER and c]
+    top = max(named, key=lambda x: x[1]) if named else None
+    figures = [(n['found'], 'of %d councils publish an answer' % n['total'])]
+    if top:
+        figures.append((top[1], ROUTE_PHRASE[top[0]]))
+    figures += [(n['free'], 'say the service is free'), (n['gaps'], 'publish no answer we could find')]
     how = [para % {'checked': data['checked']} for para in copy['how']]
     how.append('If something here is out of date, [tell us](/contact) and we will correct it.')
     how += [extra(data) for extra in copy.get('state_pages', ())]
     others = ['[%s](/directory/%s)' % (c['short'], k) for k, c in SHARPS_REGIONS.items() if k != slug]
     lead = ('The same list exists for these regions: %s. ' % ', '.join(others)) if others else 'Other regions are being added. '
     a(U.shell(side, [
+        U.stats(figures),
         U.about('How this list was made, and how to read it', how),
         U.section('Council by council',
                   [sharps_entry(r, data['checked'], copy.get('gap_advice', GAP_ADVICE)) for r in rows],
@@ -416,7 +430,7 @@ def org_entry(r):
     return U.item(r['name'], r['url'],
                   tags=[('National', 'strong')] if area == 'National' else [],
                   meta='' if area == 'National' else r['scope'],
-                  summary=U.para(r['offers']), facets={'area': [area]})
+                  summary=U.para(r['offers']), facets={'area': [area]}, acts=U.actions(r['url']))
 
 
 anchor = U.anchor
@@ -448,7 +462,9 @@ def support_page(data, slug):
         filters=[('area', 'Covers', [(x, sum(1 for r in orgs if org_area(r) == x)) for x in areas])],
         nav=[(g, U.anchor(g), sum(1 for r in orgs if r['group'] == g)) for g in groups],
         expandable=False)
-    blocks = [U.about('About this list', [
+    blocks = [U.stats([(len(orgs), 'organisations'), (len(groups), 'conditions and needs'),
+                       (sum(1 for r in orgs if org_area(r) == 'National'), 'national bodies')]),
+              U.about('About this list', [
         'Managing treatment at home is easier with people who have done it before you. '
         'These organisations exist for that. Some run a phone line or local meetings, '
         'some lend or supply equipment under a government scheme, and most publish plain '
@@ -505,7 +521,7 @@ def travel_page(data, slug):
     rule = [U.item(g['name'], g['url'], feature=True,
                    summary=quote_block(g['quote'])
                    + U.kv('What the page says it applies to', '&ldquo;%s&rdquo;' % E(g['applies_to']), raw=True)
-                   + checked)
+                   + checked, acts=U.actions(g['url'], 'Official page'))
             for g in data['government']]
     airlines = []
     for r in air:
@@ -519,8 +535,10 @@ def travel_page(data, slug):
         airlines.append(U.item(r['name'], r['url'],
                                summary=U.kv('Proof its page asks for', r['proof'])
                                + U.kv('Used needles on board', r['used']),
-                               more=more, more_label='In its own words', ident=anchor(r['name'])))
-    airports = [U.item(r['name'], r['url'], summary=quote_block(r['quote']) + checked)
+                               more=more, more_label='In its own words', ident=anchor(r['name']),
+                               acts=U.actions(r['url'], 'Airline page')))
+    airports = [U.item(r['name'], r['url'], summary=quote_block(r['quote']) + checked,
+                       acts=U.actions(r['url'], 'Airport page'))
                 for r in data['airports']]
     names = [out_link(x['url'], x['name']) for x in data['silent']]
 
@@ -529,6 +547,8 @@ def travel_page(data, slug):
                           ('Airlines', 'airlines', len(airlines)),
                           ('Airports', 'airports', len(airports))])
     a(U.shell(side, [
+        U.stats([(len(airlines), 'airlines'), (len(rule), 'government pages on screening'),
+                 (len(airports), 'airports with their own wording')]),
         U.about('How to read this', [
             'An airline’s page and the screening rule are two different things. The checkpoint '
             'applies the government rule whatever the airline says, and the airline’s conditions '
@@ -575,7 +595,7 @@ def detail(label, value):
 
 def grouped_page(*, path, title, desc, answer, note, meta, crumb, groups, rows, entry,
                  intro, closing, after='', sort_key=None, noun='entries', filters=(),
-                 placeholder='', feature_groups=(), links=(), expandable=True):
+                 placeholder='', feature_groups=(), links=(), expandable=True, figures=()):
     """A list in groups, with search, filters and a link to each group.
 
     entry(r, facets) returns one U.item(). filters are (facet, label, fn, order):
@@ -604,7 +624,7 @@ def grouped_page(*, path, title, desc, answer, note, meta, crumb, groups, rows, 
     side = U.sidebar(noun, len(rows), placeholder=placeholder, filters=chips,
                      nav=[(g, U.anchor(g), sum(1 for r in rows if r['group'] == g)) for g in used],
                      links=links, expandable=expandable)
-    blocks = [U.about(intro[0], list(intro[1:]))]
+    blocks = [U.stats(figures) if figures else '', U.about(intro[0], list(intro[1:]))]
     for g in used:
         mine = sorted([r for r in rows if r['group'] == g], key=sort_key or (lambda r: r['name'].lower()))
         blocks.append(U.section(g, [built(r) for r in mine], feature=g in feature_groups))
@@ -643,8 +663,10 @@ def wound_entry(r, facets):
         more += U.kv('Funding its site names', r['funding'])
     if r.get('referral'):
         more += U.kv('Referral', r['referral'])
+    place = None if r['group'].startswith('Australia wide') else '%s, %s' % (r['name'], r['where'])
     return U.item(r['name'], r['url'], tags=[r['kind']], meta=r['where'], summary=summary,
-                  more=more, more_label='Funding and referral', facets=facets)
+                  more=more, more_label='Funding and referral', facets=facets,
+                  acts=U.actions(r['url'], place=place))
 
 
 def wound_page(data, slug):
@@ -666,6 +688,9 @@ def wound_page(data, slug):
         meta='Directory · %d services · checked %s' % (len(rows), data['checked']),
         crumb='Wound care services', groups=data['groups'], rows=rows, entry=wound_entry,
         noun='services', placeholder='Name, suburb or kind of service',
+        figures=[(len(rows), 'services'),
+                 (sum(1 for r in rows if 'Home visits' in wound_seen(r)), 'visit patients at home'),
+                 (sum(1 for r in rows if 'Telehealth' in wound_seen(r)), 'see patients by telehealth')],
         filters=[('seen', 'How patients are seen', wound_seen,
                   ['In clinic', 'Home visits', 'Visits to care facilities', 'Telehealth']),
                  ('funding', 'Funding its site names', wound_funding, [n for n, _ in FUNDING_WORDS])],
@@ -717,7 +742,7 @@ def waste_entry(r, facets):
     if r.get('containers'):
         more += U.kv('Containers', 'Its page says it supplies them')
     return U.item(r['name'], r['url'], tags=[r['kind']], summary=summary, more=more,
-                  more_label='How it collects', facets=facets)
+                  more_label='How it collects', facets=facets, acts=U.actions(r['url']))
 
 
 def waste_page(data, slug):
@@ -740,6 +765,9 @@ def waste_page(data, slug):
         meta='Directory · %d companies · checked %s' % (len(rows), data['checked']),
         crumb='Clinical waste collectors', groups=data['groups'], rows=rows, entry=waste_entry,
         noun='companies', placeholder='Company or state',
+        figures=[(len(rows), 'companies'), (national, 'national operators'),
+                 (sum(1 for r in rows if waste_kind(r) == ['Clinical waste specialist']),
+                  'clinical waste specialists')],
         filters=[('states', 'Where its page says it collects', waste_states,
                   ['National', 'New South Wales', 'Victoria', 'Queensland', 'Western Australia',
                    'South Australia', 'Tasmania', 'ACT']),
@@ -784,7 +812,8 @@ def donate_entry(r, facets):
         more += U.fine(r['note'])
     return U.item(r['name'], r['url'], tags=[r['kind']], meta=r['where'],
                   summary=U.kv('What its page says it takes', r['takes']),
-                  more=more, more_label='What it refuses, expiry dates and how to offer', facets=facets)
+                  more=more, more_label='What it refuses, expiry dates and how to offer', facets=facets,
+                  acts=U.actions(r['url']))
 
 
 def donate_page(data, slug):
@@ -834,6 +863,8 @@ def donate_page(data, slug):
         meta='Directory · %d organisations · checked %s' % (len(rows), data['checked']),
         crumb='Donating unused supplies', groups=data['groups'], rows=rows, entry=donate_entry,
         noun='organisations', placeholder='Dressings, gloves, a place',
+        figures=[(len(rows), 'organisations'), (public, 'say an individual can donate'),
+                 (0, 'take medicines')],
         intro=('Who these are',
                'A treatment ends, or somebody dies, and there is a cupboard of unopened '
                'dressings, syringes, gloves and pads that nobody in the house needs. A clinic '
@@ -873,7 +904,8 @@ def scheme_entry(r, facets):
         more += U.fine(r['note'])
     return U.item(r['name'], r['url'], meta=r['run_by'],
                   summary=U.kv('What it covers', r['covers']) + U.kv('Who can get it', r['who']),
-                  more=more, more_label='How it works and how to apply', facets=facets)
+                  more=more, more_label='How it works and how to apply', facets=facets,
+                  acts=U.actions(r['url'], 'Official page', r.get('phone')))
 
 
 def schemes_page(data, slug):
@@ -904,6 +936,8 @@ def schemes_page(data, slug):
         meta='Directory · %d schemes · checked %s' % (len(rows), data['checked']),
         crumb='Schemes for consumables', groups=data['groups'], rows=rows, entry=scheme_entry,
         noun='schemes', placeholder='Diabetes, stoma, continence',
+        figures=[(len(rows), 'schemes'), (national, 'Australia wide'),
+                 (len(rows) - national, 'run by a state or territory')],
         intro=('What these are',
                'Somebody who uses consumables every day, for years, can spend a great deal on '
                'them. Several government schemes meet part of the cost, and they are run by '
@@ -942,7 +976,8 @@ def rule_entry(r, facets):
     if r.get('dated'):
         more += U.fine('The page is dated %s.' % r['dated'])
     return U.item(r['name'], r['url'], tags=[r['kind']], meta=r['publisher'],
-                  summary=U.para(r['covers']), more=more, facets=facets)
+                  summary=U.para(r['covers']), more=more, facets=facets,
+                  acts=U.actions(r['url'], 'Official page'))
 
 
 def rules_page(data, slug):
@@ -983,6 +1018,8 @@ def rules_page(data, slug):
         meta='Directory · %d official pages · checked %s' % (len(rows), data['checked']),
         crumb='Rules for premises that use sharps', groups=data['groups'], rows=rows, entry=rule_entry,
         noun='official pages', placeholder='Tattoo, clinical waste, a law',
+        figures=[(len(rows), 'official pages'), (len(set(r['group'] for r in rows)), 'states and territories'),
+                 (len(data['national']), 'national documents')],
         filters=[('kind', 'What the page is about', lambda r: [r['kind']],
                   ['Businesses that pierce the skin', 'Clinical waste', 'Sharps'])],
         sort_key=lambda r: r['sort'],
@@ -1063,6 +1100,7 @@ def nsp_data():
 
 NSP_FIRST = ('State program', 'Outlet finder')
 NSP_SAYS = 'Mentions performance and image enhancing drugs'
+NSP_PLACES = ('Fixed-site service', 'Supervised injecting service')
 NSP_KINDS = ['State program', 'Outlet finder', 'Supervised injecting service', 'Fixed-site service',
              'Peer organisation', 'Information service']
 
@@ -1085,9 +1123,13 @@ def nsp_entry(r, facets, brief=False, feature=None):
         summary += U.quote('On steroids and other performance and image enhancing drugs', r['pied'])
         if r.get('pied_note') and not brief:
             summary += U.fine(r['pied_note'])
+    place = None
+    if r['kind'] in NSP_PLACES and r.get('where') and 'wide' not in r['where'].lower():
+        place = '%s, %s' % (r['name'], r['where'])
+    acts = U.actions(r['url'], phone=r.get('phone'), place=place)
     if brief:
         return U.item(r['name'], r['url'], tags=[(r['kind'], 'strong' if first else '')], meta=meta,
-                      summary=summary, facets=facets)
+                      summary=summary, facets=facets, acts=acts, index=False)
     more = ''
     if r.get('access'):
         more += U.kv('Access', r['access'])
@@ -1107,7 +1149,7 @@ def nsp_entry(r, facets, brief=False, feature=None):
     if tail:
         more += U.fine(' '.join(tail))
     return U.item(r['name'], r['url'], tags=[(r['kind'], 'strong' if first else '')], meta=meta,
-                  summary=summary, more=more, facets=facets,
+                  summary=summary, more=more, facets=facets, acts=acts,
                   feature=first if feature is None else feature)
 
 
@@ -1170,6 +1212,9 @@ def nsp_state_page(data, group):
         groups=heads, rows=regrouped, entry=nsp_entry,
         sort_key=lambda r: (kind_rank.get(r['kind'], 2), r['name'].lower()),
         noun='services', placeholder='Name, suburb or word',
+        figures=[(n, 'services listed'),
+                 (sum(1 for r in rows if r['kind'] == 'Fixed-site service'), 'fixed-site services'),
+                 (sum(1 for r in rows if U.phone_of(r.get('phone'))), 'publish a phone number')],
         filters=[('kind', 'Kind of service', nsp_kind,
                   [k for k in NSP_KINDS if any(r['kind'] == k for r in rows)]),
                  ('says', 'What its page says', nsp_says, [NSP_SAYS])],
@@ -1222,7 +1267,10 @@ def nsp_national_page(data):
             + [(g, U.anchor(g), sum(1 for r in rows if r['group'] == g)) for g in states],
         expandable=False)
 
-    blocks = [U.about('What is listed here, and how it was made', [
+    blocks = [U.stats([(total, 'services'), (with_program, 'state and territory programs'),
+                       (count(nsp_kind, 'Outlet finder'), 'outlet lists and finders'),
+                       (count(nsp_kind, 'Fixed-site service'), 'fixed-site services')]),
+              U.about('What is listed here, and how it was made', [
         'A needle and syringe program supplies sterile injecting equipment and takes used '
         'equipment back for disposal. Most are run or funded by a state or territory health '
         'department, through hospitals, community health services, peer organisations and '
@@ -1374,6 +1422,12 @@ HUB_GROUPS = [
 ]
 
 
+HUB_ICONS = [('sharps-disposal-', 'container'), ('needle-and-syringe', 'pin'), ('wound-care', 'plus'),
+             ('support-organisations', 'people'), ('consumables-schemes', 'coin'),
+             ('donate-medical', 'box'), ('flying-with', 'plane'), ('clinical-waste', 'truck'),
+             ('sharps-rules', 'doc')]
+
+
 def hub_page():
     path, title = '/directory', 'Directory'
     desc = ('Plain reference lists for people who manage treatment at home and the clinics '
@@ -1388,7 +1442,11 @@ def hub_page():
                 'Every entry is taken from the organisation’s own published page and '
                 'links to it. Nothing is rated or ranked. If an entry is wrong or out of '
                 'date, [tell us](/contact) and we will correct it.'))
-    blocks = []
+    blocks = ['<div data-d="allbox">\n<label for="dir-all">Search every list at once</label>\n'
+              '<input data-d="allq" id="dir-all" type="search" autocomplete="off" '
+              'placeholder="A council, a service, a suburb, an airline">\n'
+              '<p data-d="allhint" data-idle="%s">%s</p>\n<div data-d="results"></div>\n</div>\n'
+              % ((E('%d lists. Type a name or a place to search all of them.' % len(rows)),) * 2)]
     placed = set()
     for name, belongs, lead in HUB_GROUPS:
         mine = [r for r in rows if belongs(r[0])]
@@ -1403,9 +1461,9 @@ def hub_page():
                '<p data-d="lead">%s</p>\n' % E(lead) if lead else '',
                U.tiles([(href, count if short else '%s · checked %s' % (count, checked),
                          next(c['short'] for k, c in SHARPS_REGIONS.items() if href.endswith(k)) if short else label,
-                         'Checked %s' % checked if short else line)
-                        for href, label, line, count, checked in mine]).replace(
-                   '<div data-d="tiles">', '<div data-d="tiles"%s>' % ('' if short else ' data-wide'))))
+                         'Checked %s' % checked if short else line,
+                         next(ico for key, ico in HUB_ICONS if key in href))
+                        for href, label, line, count, checked in mine], wide=not short)))
     assert len(placed) == len(rows), 'a list is missing from HUB_GROUPS: %s' % (
         sorted(set(r[0] for r in rows) - placed))
 
@@ -1471,16 +1529,31 @@ def main():
     if not os.path.isdir(out):
         os.makedirs(out)
     script = SCRIPT % (SCRIPT_OPEN, REVEAL, HEADER_VALS, LEARNCOLS, MENUCOLS)
-    built = [hub_page(),
-             *[sharps_page(k) for k in SHARPS_REGIONS],
-             support_page(load('support-organisations.json'), 'support-organisations'),
-             travel_page(load('flying-with-needles.json'), 'flying-with-needles'),
-             wound_page(load('wound-care-services.json'), 'wound-care-services'),
-             waste_page(load('clinical-waste-collectors.json'), 'clinical-waste-collectors'),
-             donate_page(load('donate-medical-supplies.json'), 'donate-medical-supplies'),
-             schemes_page(load('consumables-schemes.json'), 'consumables-schemes'),
-             rules_page(load('sharps-rules-by-state.json'), 'sharps-rules-by-state'),
-             *(nsp_pages(nsp_data()) if nsp_data() else [])]
+    nsp = nsp_data()
+    nsp_states = [g for g in nsp['groups'] if g != 'National'
+                  and any(r['group'] == g for r in nsp['services'])] if nsp else []
+    makers = [hub_page,
+              *[(lambda k=k: sharps_page(k)) for k in SHARPS_REGIONS],
+              lambda: support_page(load('support-organisations.json'), 'support-organisations'),
+              lambda: travel_page(load('flying-with-needles.json'), 'flying-with-needles'),
+              lambda: wound_page(load('wound-care-services.json'), 'wound-care-services'),
+              lambda: waste_page(load('clinical-waste-collectors.json'), 'clinical-waste-collectors'),
+              lambda: donate_page(load('donate-medical-supplies.json'), 'donate-medical-supplies'),
+              lambda: schemes_page(load('consumables-schemes.json'), 'consumables-schemes'),
+              lambda: rules_page(load('sharps-rules-by-state.json'), 'sharps-rules-by-state'),
+              *([lambda: nsp_national_page(nsp)] if nsp else []),
+              *[(lambda g=g: nsp_state_page(nsp, g)) for g in nsp_states]]
+    built, index = [], []
+    for make in makers:
+        start = U.begin()
+        made = make()
+        built.append(made)
+        for row in U.LOG[start:]:
+            index.append({'n': row['n'], 'p': '%s#%s' % (made[0], row['id']), 'l': made[1],
+                          's': row['s'], 't': row['t']})
+    io.open(DOCS + '/directory-index.json', 'w', encoding='utf-8').write(
+        json.dumps(index, ensure_ascii=False, separators=(',', ':')))
+    print('%d entries in the search index' % len(index))
     for path, title, desc, body, extra in built:
         assert 70 <= len(desc) <= 170, (path, len(desc))
         body = U.number(body.replace('  </main>', link_note(path, title) + '  </main>'))

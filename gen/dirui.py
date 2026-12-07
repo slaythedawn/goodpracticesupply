@@ -19,13 +19,88 @@
 # hides what does not match. docs/directory.css holds the styles, and the three
 # files have to agree on the data-d names.
 
-import re, sys, os
+import re, sys, os, urllib.parse
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from shop import crumbs, E
 from inline import EL
 
 HEAD_EXTRA = ('<link rel="stylesheet" href="/directory.css">\n'
               '<script src="/directory.js" defer></script>')
+
+
+# What main() needs to know about the entries on the page being built: the
+# ids already used on it, and a line for each entry for the search on the hub.
+SEEN = set()
+LOG = []
+
+
+def begin():
+    """Call before building a page. Returns where its entries start in LOG."""
+    SEEN.clear()
+    return len(LOG)
+
+
+def norm(text):
+    """The same folding docs/directory.js applies to what is typed."""
+    text = re.sub(r'<[^>]+>', ' ', text or '')
+    text = text.replace('&ldquo;', ' ').replace('&rdquo;', ' ').replace('&amp;', ' ')
+    text = text.lower().replace('\u2018', '').replace('\u2019', '').replace("'", '')
+    return re.sub(r'[^a-z0-9]+', ' ', text).strip()
+
+
+_PHONE = re.compile(r'(?<!\d)(?:\(0\d\)\s?\d{4}\s?\d{4}|0\d\s?\d{4}\s?\d{4}|04\d{2}\s?\d{3}\s?\d{3}'
+                    r'|1[38]00\s?\d{3}\s?\d{3}|13\s?\d{2}\s?\d{2})(?!\d)')
+
+
+def phone_of(text):
+    """The first telephone number in a line as a page published it, or None."""
+    m = _PHONE.search(text or '')
+    return m.group(0) if m else None
+
+
+def actions(url, site='Website', phone=None, place=None):
+    """The row of things to do with an entry.
+
+    place is a name and suburb to hand to a map search. It is a search, and the
+    button says so, because no street address has been checked for it.
+    """
+    o = ['<a data-d="act" href="%s" rel="noopener">%s</a>' % (E(url), E(site))]
+    number = phone_of(phone)
+    if number:
+        o.append('<a data-d="act" href="tel:%s">Call %s</a>' % (re.sub(r'[^0-9]', '', number), E(number)))
+    if place:
+        o.append('<a data-d="act" href="https://www.google.com/maps/search/?api=1&amp;query=%s" rel="noopener">'
+                 'Search on a map</a>' % E(urllib.parse.quote_plus(place)))
+    o.append('<a data-d="act-q" href="/contact">Report a change</a>')
+    return '<div data-d="acts">%s</div>\n' % ''.join(o)
+
+
+def stats(rows):
+    """A strip of figures at the head of a list. rows are (figure, label)."""
+    return ('<div data-d="stats">\n%s</div>\n' % ''.join(
+        '<div><b>%s</b><span>%s</span></div>\n' % (E(str(n)), E(label)) for n, label in rows))
+
+
+ICONS = {
+    'pin': '<path d="M12 21s-6-5.300-6-10a6 6 0 1 1 12 0c0 4.700-6 10-6 10z"/><circle cx="12" cy="11" r="2.200"/>',
+    'container': '<path d="M7 8h10l-1 12H8L7 8z"/><path d="M5.500 8h13M10 5h4v3h-4z"/>',
+    'people': '<circle cx="9" cy="8" r="3"/><path d="M3 20c0-3.300 2.700-6 6-6s6 2.700 6 6"/>'
+              '<circle cx="17" cy="9" r="2.300"/><path d="M16.500 14.200c2.600.500 4.500 2.800 4.500 5.800"/>',
+    'plus': '<rect x="4" y="4" width="16" height="16" rx="4"/><path d="M12 8v8M8 12h8"/>',
+    'plane': '<path d="M3 12.500l18-8.500-6.500 17-3-6.500L3 12.500z"/><path d="M11.500 14.500L21 4"/>',
+    'coin': '<circle cx="12" cy="12" r="8.500"/><path d="M12 7v10M14.500 9.600c-.400-.800-1.300-1.300-2.500-1.300'
+            '-1.400 0-2.400.700-2.400 1.800 0 2.700 5 1.300 5 4 0 1.100-1.100 1.900-2.600 1.900-1.200 0-2.200-.500-2.600-1.400"/>',
+    'box': '<path d="M4 8l8-4 8 4v8l-8 4-8-4V8z"/><path d="M4 8l8 4 8-4M12 12v8"/>',
+    'truck': '<path d="M3 7h11v9H3zM14 10h4l3 3v3h-7z"/><circle cx="7.500" cy="17.500" r="1.800"/>'
+             '<circle cx="17.500" cy="17.500" r="1.800"/>',
+    'doc': '<path d="M7 3h7l4 4v14H7z"/><path d="M14 3v4h4M10 12h5M10 16h5"/>',
+}
+
+
+def icon(name):
+    return ('<svg data-d="ico" viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" '
+            'stroke-width="1.500" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">%s</svg>'
+            % ICONS[name])
 
 
 def xlink(url, label):
@@ -59,15 +134,22 @@ def anchor(name):
 
 
 def item(name, url=None, tags=(), meta='', summary='', more='', more_label='More from its page',
-         facets=None, ident=None, feature=False):
+         facets=None, ident=None, feature=False, acts='', index=True):
     """One entry.
 
     summary and more are HTML. facets maps a facet to the values this entry
     answers to, and has to use the same words as the chips in the side column.
     """
     attrs = ['data-d="%s"' % ('feature' if feature else 'item'), 'data-i']
-    if ident:
-        attrs.append('id="%s"' % E(ident))
+    ident = ident or anchor(name)
+    while ident in SEEN:
+        ident += '-2'
+    SEEN.add(ident)
+    attrs.append('id="%s"' % E(ident))
+    labels = [t[0] if isinstance(t, tuple) else t for t in tags]
+    if index:
+        LOG.append({'n': name, 'id': ident, 's': meta or ', '.join(labels),
+                    't': norm(' '.join([name, meta, ' '.join(labels), summary]))[:260]})
     for k, vals in sorted((facets or {}).items()):
         vals = [v for v in vals if v]
         if vals:
@@ -82,6 +164,8 @@ def item(name, url=None, tags=(), meta='', summary='', more='', more_label='More
     o.append('</div>\n<div>\n')
     if summary:
         o.append('<div data-d="sum">%s</div>\n' % summary)
+    if acts:
+        o.append(acts)
     if more:
         o.append('<details data-d="more"><summary>%s</summary>\n<div data-d="more-body">%s</div>\n</details>\n'
                  % (E(more_label), more))
@@ -118,13 +202,17 @@ def prose(heading, paras, key=None):
             % (key or anchor(heading), E(heading), body))
 
 
-def tiles(rows):
-    """Big links to other pages. rows are (href, eyebrow, name, line)."""
-    return ('<div data-d="tiles">\n%s</div>\n' % ''.join(
-        '<a data-d="tile" href="%s">%s<b>%s</b>%s</a>\n'
-        % (href, '<em>%s</em>' % E(eyebrow) if eyebrow else '', E(name),
-           '<span>%s</span>' % E(line) if line else '')
-        for href, eyebrow, name, line in rows))
+def tiles(rows, wide=False):
+    """Big links to other pages. rows are (href, eyebrow, name, line) and may
+    end with the name of an icon."""
+    out = []
+    for row in rows:
+        href, eyebrow, name, line = row[:4]
+        out.append('<a data-d="tile" href="%s">%s%s<b>%s</b>%s</a>\n'
+                   % (href, icon(row[4]) if len(row) > 4 and row[4] else '',
+                      '<em>%s</em>' % E(eyebrow) if eyebrow else '', E(name),
+                      '<span>%s</span>' % E(line) if line else ''))
+    return '<div data-d="tiles"%s>\n%s</div>\n' % (' data-wide' if wide else '', ''.join(out))
 
 
 def empty(noun):

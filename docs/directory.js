@@ -128,21 +128,65 @@
     apply();
   });
 
+  // The hub searches every list at once. The index is docs/directory-index.json,
+  // written by gen/directory.py, and is fetched the first time the box is used.
+  var index = null, fetching = false;
+  function esc(t) {
+    return String(t).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');
+  }
+  function searchAll(box) {
+    var out = doc.querySelector('[data-d="results"]'), hint = doc.querySelector('[data-d="allhint"]');
+    if (!out) return;
+    var words = norm(box.value).split(' ').filter(Boolean);
+    if (!words.length) { out.innerHTML = ''; if (hint) hint.textContent = hint.getAttribute('data-idle') || ''; return; }
+    if (!index) {
+      if (!fetching) {
+        fetching = true;
+        fetch('/directory-index.json').then(function (r) { return r.json(); }).then(function (rows) {
+          index = rows; searchAll(box);
+        }).catch(function () { fetching = false; });
+      }
+      return;
+    }
+    var hits = [];
+    index.forEach(function (row) {
+      for (var i = 0; i < words.length; i++) if ((' ' + row.t).indexOf(words[i]) < 0) return;
+      var name = norm(row.n), first = words[0];
+      hits.push([name.indexOf(first) === 0 ? 0 : (' ' + name).indexOf(' ' + first) >= 0 ? 1 : 2, row]);
+    });
+    hits.sort(function (a, b) { return a[0] - b[0] || (a[1].n < b[1].n ? -1 : 1); });
+    out.innerHTML = hits.slice(0, 36).map(function (h) {
+      var r = h[1];
+      return '<a data-d="hit" href="' + esc(r.p) + '"><b>' + esc(r.n) + '</b><span>' +
+             esc(r.l) + (r.s ? ' · ' + esc(r.s) : '') + '</span></a>';
+    }).join('');
+    if (hint) hint.textContent = !hits.length ? 'Nothing in any list matches that. Try one word.'
+      : hits.length > 36 ? 'Showing 36 of ' + hits.length + ' entries. Add a word to narrow it.'
+      : hits.length + (hits.length === 1 ? ' entry' : ' entries') + ' across the lists.';
+  }
+  doc.addEventListener('input', function (e) {
+    var el = e.target;
+    if (el && el.getAttribute && el.getAttribute('data-d') === 'allq') searchAll(el);
+  });
+
   // A link to one entry opens it.
-  function openTarget() {
+  function openTarget(scroll) {
     var id = decodeURIComponent((location.hash || '').slice(1));
     if (!id) return;
     var el = doc.getElementById(id);
     if (!el) return;
     var box = el.querySelector('details[data-d="more"]');
     if (box) box.open = true;
+    // Arriving from the hub search, the page has not always settled when the
+    // browser jumps to the entry. If the reader has not scrolled, take them there.
+    if (scroll === true && window.scrollY < 40) el.scrollIntoView({ block: 'start' });
   }
   // The page component takes over the markup a moment after load and closes
   // anything opened before it did, so the target is opened again once it has.
   window.addEventListener('hashchange', openTarget);
   window.addEventListener('load', function () {
     openTarget();
-    setTimeout(openTarget, 500);
+    setTimeout(function () { openTarget(true); }, 500);
     setTimeout(openTarget, 1500);
   });
 })();
