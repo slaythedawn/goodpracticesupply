@@ -8,22 +8,22 @@
    "action_kind": "expand_shown",
    "target": "sharps bin",
    "page": "/learn/sharps-disposal-australia",
-   "score": 3111.2,
+   "score": 2990.8,
    "lead_score": 427.0,
-   "volume": 4140,
+   "volume": 3050,
    "terms": [
     "sharps bin",
     "sharps box disposal",
-    "disposal of sharps containers",
     "sharps disposal near me",
     "sharps bin disposal",
     "sharps bin collection",
-    "sharps waste disposal",
     "sharps container disposal",
     "sharps disposal bin",
     "medical sharps disposal",
     "sharps container disposal near me",
-    "sharps disposal pharmacy near me"
+    "sharps",
+    "sharps disposal",
+    "sharps disposal container"
    ],
    "rivals": [
     "diabetesaustralia.com.au"
@@ -90,35 +90,6 @@
      "why": "/learn/sharps-disposal-australia is already about this, and Google shows it for 2 other queries already",
      "score": 415.8,
      "serves_a_buyer": 0.57
-    },
-    {
-     "keyword": "disposal of sharps containers",
-     "volume": 150,
-     "difficulty": 3,
-     "traffic_potential": 1400,
-     "intents": [
-      "informational",
-      "commercial",
-      "transactional",
-      "local"
-     ],
-     "intent_weight": 1.0,
-     "rival": null,
-     "rival_lane": null,
-     "our_position": null,
-     "our_page": null,
-     "best_home": "/learn/sharps-disposal-australia",
-     "home_fit": 0.778,
-     "safe_to_target": 0.97,
-     "brand_term_is_theirs": 0.03,
-     "names_a_rival_shop": false,
-     "constraint": "Describe how to find a drop-off point and who to ask. Never publish specific addresses, opening hours or council contact details. They go stale and a stale address sends somebody with used needles to a locked door.",
-     "action": "expand",
-     "action_kind": "expand_shown",
-     "action_weight": 0.6,
-     "why": "/learn/sharps-disposal-australia is already about this, and Google shows it for 2 other queries already",
-     "score": 407.4,
-     "serves_a_buyer": 0.34
     },
     {
      "keyword": "sharps disposal near me",
@@ -201,35 +172,6 @@
      "why": "/learn/sharps-disposal-australia is already about this, and Google shows it for 2 other queries already",
      "score": 372.0,
      "serves_a_buyer": 0.32
-    },
-    {
-     "keyword": "sharps waste disposal",
-     "volume": 40,
-     "difficulty": 1,
-     "traffic_potential": 1200,
-     "intents": [
-      "informational",
-      "commercial",
-      "transactional",
-      "local"
-     ],
-     "intent_weight": 1.0,
-     "rival": null,
-     "rival_lane": null,
-     "our_position": null,
-     "our_page": null,
-     "best_home": "/learn/sharps-disposal-australia",
-     "home_fit": 0.778,
-     "safe_to_target": 0.96,
-     "brand_term_is_theirs": 0.03,
-     "names_a_rival_shop": false,
-     "constraint": "Describe how to find a drop-off point and who to ask. Never publish specific addresses, opening hours or council contact details. They go stale and a stale address sends somebody with used needles to a locked door.",
-     "action": "expand",
-     "action_kind": "expand_shown",
-     "action_weight": 0.6,
-     "why": "/learn/sharps-disposal-australia is already about this, and Google shows it for 2 other queries already",
-     "score": 356.4,
-     "serves_a_buyer": 0.49
     },
     {
      "keyword": "sharps container disposal",
@@ -343,31 +285,87 @@
      "serves_a_buyer": 0.47
     },
     {
-     "keyword": "sharps disposal pharmacy near me",
-     "volume": 500,
-     "difficulty": 2,
-     "traffic_potential": 500,
+     "keyword": "sharps",
+     "volume": 350,
+     "difficulty": 0,
+     "traffic_potential": 10,
      "intents": [
       "informational",
-      "local"
+      "commercial",
+      "transactional"
      ],
-     "intent_weight": 0.95,
+     "intent_weight": 1.017,
      "rival": null,
      "rival_lane": null,
      "our_position": null,
      "our_page": null,
      "best_home": "/learn/sharps-disposal-australia",
-     "home_fit": 0.778,
-     "safe_to_target": 0.94,
-     "brand_term_is_theirs": 0.05,
+     "home_fit": 1.0,
+     "safe_to_target": 0.86,
+     "brand_term_is_theirs": 0.07,
      "names_a_rival_shop": false,
      "constraint": "Describe how to find a drop-off point and who to ask. Never publish specific addresses, opening hours or council contact details. They go stale and a stale address sends somebody with used needles to a locked door.",
      "action": "expand",
      "action_kind": "expand_shown",
      "action_weight": 0.6,
      "why": "/learn/sharps-disposal-australia is already about this, and Google shows it for 2 other queries already",
-     "score": 279.3,
-     "serves_a_buyer": 0.25
+     "score": 213.5,
+     "serves_a_buyer": 0.58
+    },
+    {
+     "keyword": "sharps disposal",
+     "volume": 350,
+     "difficulty": 2,
+     "traffic_potential": 250,
+     "intents": [
+      "informational",
+      "local"
+     ],
+     "intent_weight": 0.95,
+     "rival": "diabetesaustralia.com.au",
+     "rival_lane": "authority",
+     "our_position": null,
+     "our_page": null,
+     "best_home": "/learn/sharps-disposal-australia",
+     "home_fit": 1.0,
+     "safe_to_target": 0.96,
+     "brand_term_is_theirs": 0.04,
+     "names_a_rival_shop": false,
+     "constraint": "Describe how to find a drop-off point and who to ask. Never publish specific addresses, opening hours or council contact details. They go stale and a stale address sends somebody with used needles to a locked door.",
+     "action": "expand",
+     "action_kind": "expand_shown",
+     "action_weight": 0.6,
+     "why": "/learn/sharps-disposal-australia is already about this, and Google shows it for 2 other queries already",
+     "score": 195.5,
+     "serves_a_buyer": 0.33
+    },
+    {
+     "keyword": "sharps disposal container",
+     "volume": 150,
+     "difficulty": 0,
+     "traffic_potential": 450,
+     "intents": [
+      "informational",
+      "commercial",
+      "transactional"
+     ],
+     "intent_weight": 1.017,
+     "rival": null,
+     "rival_lane": null,
+     "our_position": null,
+     "our_page": null,
+     "best_home": "/learn/sharps-disposal-australia",
+     "home_fit": 0.889,
+     "safe_to_target": 0.97,
+     "brand_term_is_theirs": 0.03,
+     "names_a_rival_shop": false,
+     "constraint": "Describe how to find a drop-off point and who to ask. Never publish specific addresses, opening hours or council contact details. They go stale and a stale address sends somebody with used needles to a locked door.",
+     "action": "expand",
+     "action_kind": "expand_shown",
+     "action_weight": 0.6,
+     "why": "/learn/sharps-disposal-australia is already about this, and Google shows it for 2 other queries already",
+     "score": 137.2,
+     "serves_a_buyer": 0.77
     }
    ]
   },
@@ -2553,55 +2551,6 @@
    ]
   },
   {
-   "key": "topic:plastic",
-   "kind": "topic",
-   "action": "new",
-   "action_kind": "new",
-   "target": "plastic syringe",
-   "page": "/learn/sharps-disposal-australia",
-   "score": 367.5,
-   "lead_score": 367.5,
-   "volume": 350,
-   "terms": [
-    "plastic syringe"
-   ],
-   "rivals": [],
-   "constraint": "",
-   "held": [],
-   "unjudged": 0,
-   "why": "nothing on the site covers this",
-   "in_our_catalogue": false,
-   "members": [
-    {
-     "keyword": "plastic syringe",
-     "volume": 350,
-     "difficulty": 0,
-     "traffic_potential": 50,
-     "intents": [
-      "commercial",
-      "transactional"
-     ],
-     "intent_weight": 1.05,
-     "rival": null,
-     "rival_lane": null,
-     "our_position": null,
-     "our_page": null,
-     "best_home": "/learn/sharps-disposal-australia",
-     "home_fit": 0.333,
-     "safe_to_target": 0.96,
-     "brand_term_is_theirs": 0.02,
-     "names_a_rival_shop": false,
-     "constraint": "",
-     "action": "new",
-     "action_kind": "new",
-     "action_weight": 1.0,
-     "why": "nothing on the site covers this",
-     "score": 367.5,
-     "serves_a_buyer": 0.94
-    }
-   ]
-  },
-  {
    "key": "page:/shop/syringes-needles/u-100-insulin-syringes",
    "kind": "page",
    "action": "expand",
@@ -4600,6 +4549,57 @@
    ]
   },
   {
+   "key": "page:/directory/sharps-disposal-melbourne/whittlesea",
+   "kind": "page",
+   "action": "expand",
+   "action_kind": "expand_unseen",
+   "target": "disposal of sharps containers",
+   "page": "/directory/sharps-disposal-melbourne/whittlesea",
+   "score": 67.9,
+   "lead_score": 67.9,
+   "volume": 150,
+   "terms": [
+    "disposal of sharps containers"
+   ],
+   "rivals": [],
+   "constraint": "Describe how to find a drop-off point and who to ask. Never publish specific addresses, opening hours or council contact details. They go stale and a stale address sends somebody with used needles to a locked door.",
+   "held": [],
+   "unjudged": 0,
+   "why": "/directory/sharps-disposal-melbourne/whittlesea is already about this, and Google has not shown it for anything yet, so this is a crawl problem and writing will not fix it",
+   "in_our_catalogue": true,
+   "members": [
+    {
+     "keyword": "disposal of sharps containers",
+     "volume": 150,
+     "difficulty": 3,
+     "traffic_potential": 1400,
+     "intents": [
+      "informational",
+      "commercial",
+      "transactional",
+      "local"
+     ],
+     "intent_weight": 1.0,
+     "rival": null,
+     "rival_lane": null,
+     "our_position": null,
+     "our_page": null,
+     "best_home": "/directory/sharps-disposal-melbourne/whittlesea",
+     "home_fit": 0.889,
+     "safe_to_target": 0.97,
+     "brand_term_is_theirs": 0.03,
+     "names_a_rival_shop": false,
+     "constraint": "Describe how to find a drop-off point and who to ask. Never publish specific addresses, opening hours or council contact details. They go stale and a stale address sends somebody with used needles to a locked door.",
+     "action": "expand",
+     "action_kind": "expand_unseen",
+     "action_weight": 0.1,
+     "why": "/directory/sharps-disposal-melbourne/whittlesea is already about this, and Google has not shown it for anything yet, so this is a crawl problem and writing will not fix it",
+     "score": 67.9,
+     "serves_a_buyer": 0.34
+    }
+   ]
+  },
+  {
    "key": "page:/learn/bandage-types",
    "kind": "page",
    "action": "expand",
@@ -4806,6 +4806,57 @@
    ]
   },
   {
+   "key": "page:/directory/sharps-disposal-perth/swan",
+   "kind": "page",
+   "action": "expand",
+   "action_kind": "expand_unseen",
+   "target": "sharps waste disposal",
+   "page": "/directory/sharps-disposal-perth/swan",
+   "score": 59.4,
+   "lead_score": 59.4,
+   "volume": 40,
+   "terms": [
+    "sharps waste disposal"
+   ],
+   "rivals": [],
+   "constraint": "Describe how to find a drop-off point and who to ask. Never publish specific addresses, opening hours or council contact details. They go stale and a stale address sends somebody with used needles to a locked door.",
+   "held": [],
+   "unjudged": 0,
+   "why": "/directory/sharps-disposal-perth/swan is already about this, and Google has not shown it for anything yet, so this is a crawl problem and writing will not fix it",
+   "in_our_catalogue": true,
+   "members": [
+    {
+     "keyword": "sharps waste disposal",
+     "volume": 40,
+     "difficulty": 1,
+     "traffic_potential": 1200,
+     "intents": [
+      "informational",
+      "commercial",
+      "transactional",
+      "local"
+     ],
+     "intent_weight": 1.0,
+     "rival": null,
+     "rival_lane": null,
+     "our_position": null,
+     "our_page": null,
+     "best_home": "/directory/sharps-disposal-perth/swan",
+     "home_fit": 0.889,
+     "safe_to_target": 0.96,
+     "brand_term_is_theirs": 0.03,
+     "names_a_rival_shop": false,
+     "constraint": "Describe how to find a drop-off point and who to ask. Never publish specific addresses, opening hours or council contact details. They go stale and a stale address sends somebody with used needles to a locked door.",
+     "action": "expand",
+     "action_kind": "expand_unseen",
+     "action_weight": 0.1,
+     "why": "/directory/sharps-disposal-perth/swan is already about this, and Google has not shown it for anything yet, so this is a crawl problem and writing will not fix it",
+     "score": 59.4,
+     "serves_a_buyer": 0.49
+    }
+   ]
+  },
+  {
    "key": "page:/shop/wound-care/conforming-bandages",
    "kind": "page",
    "action": "expand",
@@ -4856,6 +4907,55 @@
    ]
   },
   {
+   "key": "page:/directory/sharps-disposal-perth/cockburn",
+   "kind": "page",
+   "action": "expand",
+   "action_kind": "expand_unseen",
+   "target": "sharps disposal pharmacy near me",
+   "page": "/directory/sharps-disposal-perth/cockburn",
+   "score": 46.6,
+   "lead_score": 46.6,
+   "volume": 500,
+   "terms": [
+    "sharps disposal pharmacy near me"
+   ],
+   "rivals": [],
+   "constraint": "Describe how to find a drop-off point and who to ask. Never publish specific addresses, opening hours or council contact details. They go stale and a stale address sends somebody with used needles to a locked door.",
+   "held": [],
+   "unjudged": 0,
+   "why": "/directory/sharps-disposal-perth/cockburn is already about this, and Google has not shown it for anything yet, so this is a crawl problem and writing will not fix it",
+   "in_our_catalogue": false,
+   "members": [
+    {
+     "keyword": "sharps disposal pharmacy near me",
+     "volume": 500,
+     "difficulty": 2,
+     "traffic_potential": 500,
+     "intents": [
+      "informational",
+      "local"
+     ],
+     "intent_weight": 0.95,
+     "rival": null,
+     "rival_lane": null,
+     "our_position": null,
+     "our_page": null,
+     "best_home": "/directory/sharps-disposal-perth/cockburn",
+     "home_fit": 0.889,
+     "safe_to_target": 0.94,
+     "brand_term_is_theirs": 0.05,
+     "names_a_rival_shop": false,
+     "constraint": "Describe how to find a drop-off point and who to ask. Never publish specific addresses, opening hours or council contact details. They go stale and a stale address sends somebody with used needles to a locked door.",
+     "action": "expand",
+     "action_kind": "expand_unseen",
+     "action_weight": 0.1,
+     "why": "/directory/sharps-disposal-perth/cockburn is already about this, and Google has not shown it for anything yet, so this is a crawl problem and writing will not fix it",
+     "score": 46.6,
+     "serves_a_buyer": 0.25
+    }
+   ]
+  },
+  {
    "key": "topic:bunnings",
    "kind": "topic",
    "action": "new",
@@ -4902,6 +5002,55 @@
      "why": "nothing on the site covers this",
      "score": 39.4,
      "serves_a_buyer": 0.88
+    }
+   ]
+  },
+  {
+   "key": "page:/directory/sharps-disposal-perth/armadale",
+   "kind": "page",
+   "action": "expand",
+   "action_kind": "expand_unseen",
+   "target": "plastic syringe",
+   "page": "/directory/sharps-disposal-perth/armadale",
+   "score": 36.8,
+   "lead_score": 36.8,
+   "volume": 350,
+   "terms": [
+    "plastic syringe"
+   ],
+   "rivals": [],
+   "constraint": "",
+   "held": [],
+   "unjudged": 0,
+   "why": "/directory/sharps-disposal-perth/armadale is already about this, and Google has not shown it for anything yet, so this is a crawl problem and writing will not fix it",
+   "in_our_catalogue": false,
+   "members": [
+    {
+     "keyword": "plastic syringe",
+     "volume": 350,
+     "difficulty": 0,
+     "traffic_potential": 50,
+     "intents": [
+      "commercial",
+      "transactional"
+     ],
+     "intent_weight": 1.05,
+     "rival": null,
+     "rival_lane": null,
+     "our_position": null,
+     "our_page": null,
+     "best_home": "/directory/sharps-disposal-perth/armadale",
+     "home_fit": 0.5,
+     "safe_to_target": 0.96,
+     "brand_term_is_theirs": 0.02,
+     "names_a_rival_shop": false,
+     "constraint": "",
+     "action": "expand",
+     "action_kind": "expand_unseen",
+     "action_weight": 0.1,
+     "why": "/directory/sharps-disposal-perth/armadale is already about this, and Google has not shown it for anything yet, so this is a crawl problem and writing will not fix it",
+     "score": 36.8,
+     "serves_a_buyer": 0.94
     }
    ]
   },
@@ -4977,6 +5126,84 @@
      "why": "/learn/wound-dressing-types is already about this, and Google has not shown it for anything yet, so this is a crawl problem and writing will not fix it",
      "score": 16.3,
      "serves_a_buyer": 0.16
+    }
+   ]
+  },
+  {
+   "key": "page:/directory/sharps-disposal-adelaide/campbelltown",
+   "kind": "page",
+   "action": "expand",
+   "action_kind": "expand_unseen",
+   "target": "needle disposal near me",
+   "page": "/directory/sharps-disposal-adelaide/campbelltown",
+   "score": 31.0,
+   "lead_score": 17.0,
+   "volume": 300,
+   "terms": [
+    "needle disposal near me",
+    "needle disposal"
+   ],
+   "rivals": [],
+   "constraint": "Same as sharps: the method and the authority to ask, never a list of locations.",
+   "held": [],
+   "unjudged": 0,
+   "why": "/directory/sharps-disposal-adelaide/campbelltown is already about this, and Google has not shown it for anything yet, so this is a crawl problem and writing will not fix it",
+   "in_our_catalogue": true,
+   "members": [
+    {
+     "keyword": "needle disposal near me",
+     "volume": 150,
+     "difficulty": 1,
+     "traffic_potential": 350,
+     "intents": [
+      "informational",
+      "transactional",
+      "local"
+     ],
+     "intent_weight": 0.983,
+     "rival": null,
+     "rival_lane": null,
+     "our_position": null,
+     "our_page": null,
+     "best_home": "/directory/sharps-disposal-adelaide/campbelltown",
+     "home_fit": 0.833,
+     "safe_to_target": 0.95,
+     "brand_term_is_theirs": 0.03,
+     "names_a_rival_shop": false,
+     "constraint": "Same as sharps: the method and the authority to ask, never a list of locations.",
+     "action": "expand",
+     "action_kind": "expand_unseen",
+     "action_weight": 0.1,
+     "why": "/directory/sharps-disposal-adelaide/campbelltown is already about this, and Google has not shown it for anything yet, so this is a crawl problem and writing will not fix it",
+     "score": 17.0,
+     "serves_a_buyer": 0.2
+    },
+    {
+     "keyword": "needle disposal",
+     "volume": 150,
+     "difficulty": 2,
+     "traffic_potential": 150,
+     "intents": [
+      "informational",
+      "local"
+     ],
+     "intent_weight": 0.95,
+     "rival": null,
+     "rival_lane": null,
+     "our_position": null,
+     "our_page": null,
+     "best_home": "/directory/sharps-disposal-adelaide/campbelltown",
+     "home_fit": 0.833,
+     "safe_to_target": 0.96,
+     "brand_term_is_theirs": 0.03,
+     "names_a_rival_shop": false,
+     "constraint": "Same as sharps: the method and the authority to ask, never a list of locations.",
+     "action": "expand",
+     "action_kind": "expand_unseen",
+     "action_weight": 0.1,
+     "why": "/directory/sharps-disposal-adelaide/campbelltown is already about this, and Google has not shown it for anything yet, so this is a crawl problem and writing will not fix it",
+     "score": 14.0,
+     "serves_a_buyer": 0.3
     }
    ]
   },
@@ -5453,6 +5680,57 @@
      "why": "/shop/gloves-ppe/isolation-gowns is already about this, and Google has not shown it for anything yet, so this is a crawl problem and writing will not fix it",
      "score": 5.1,
      "serves_a_buyer": 0.74
+    }
+   ]
+  },
+  {
+   "key": "page:/directory/sharps-disposal-melbourne/yarra",
+   "kind": "page",
+   "action": "expand",
+   "action_kind": "expand_unseen",
+   "target": "medical sharps disposal service",
+   "page": "/directory/sharps-disposal-melbourne/yarra",
+   "score": 5.0,
+   "lead_score": 5.0,
+   "volume": 100,
+   "terms": [
+    "medical sharps disposal service"
+   ],
+   "rivals": [],
+   "constraint": "Describe how to find a drop-off point and who to ask. Never publish specific addresses, opening hours or council contact details. They go stale and a stale address sends somebody with used needles to a locked door.",
+   "held": [],
+   "unjudged": 0,
+   "why": "/directory/sharps-disposal-melbourne/yarra is already about this, and Google has not shown it for anything yet, so this is a crawl problem and writing will not fix it",
+   "in_our_catalogue": false,
+   "members": [
+    {
+     "keyword": "medical sharps disposal service",
+     "volume": 100,
+     "difficulty": 50,
+     "traffic_potential": 0,
+     "intents": [
+      "informational",
+      "commercial",
+      "transactional",
+      "local"
+     ],
+     "intent_weight": 1.0,
+     "rival": null,
+     "rival_lane": null,
+     "our_position": null,
+     "our_page": null,
+     "best_home": "/directory/sharps-disposal-melbourne/yarra",
+     "home_fit": 0.75,
+     "safe_to_target": 0.96,
+     "brand_term_is_theirs": 0.04,
+     "names_a_rival_shop": false,
+     "constraint": "Describe how to find a drop-off point and who to ask. Never publish specific addresses, opening hours or council contact details. They go stale and a stale address sends somebody with used needles to a locked door.",
+     "action": "expand",
+     "action_kind": "expand_unseen",
+     "action_weight": 0.1,
+     "why": "/directory/sharps-disposal-melbourne/yarra is already about this, and Google has not shown it for anything yet, so this is a crawl problem and writing will not fix it",
+     "score": 5.0,
+     "serves_a_buyer": 0.21
     }
    ]
   },

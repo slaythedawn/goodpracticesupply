@@ -73,23 +73,527 @@
    "threshold": 0.75
   },
   "/directory/sharps-disposal-adelaide.html": {
-   "hash": "4328230c8c924a25",
+   "hash": "4b950ef7776d35b7",
+   "threshold": 0.75
+  },
+  "/directory/sharps-disposal-adelaide/adelaide-hills.html": {
+   "hash": "4225e85ef61a3a04",
+   "threshold": 0.75
+  },
+  "/directory/sharps-disposal-adelaide/adelaide.html": {
+   "hash": "e19b21857a244d0d",
+   "threshold": 0.75
+  },
+  "/directory/sharps-disposal-adelaide/burnside.html": {
+   "hash": "273aeef268245b1c",
+   "threshold": 0.75
+  },
+  "/directory/sharps-disposal-adelaide/campbelltown.html": {
+   "hash": "09cf0cf6f585a19f",
+   "threshold": 0.75
+  },
+  "/directory/sharps-disposal-adelaide/charles-sturt.html": {
+   "hash": "23dac98c6798f6bd",
+   "threshold": 0.75
+  },
+  "/directory/sharps-disposal-adelaide/gawler.html": {
+   "hash": "3c33f7d5dac64862",
+   "threshold": 0.75
+  },
+  "/directory/sharps-disposal-adelaide/holdfast-bay.html": {
+   "hash": "b49463eb1768ee19",
+   "threshold": 0.75
+  },
+  "/directory/sharps-disposal-adelaide/marion.html": {
+   "hash": "c7823f0d0e20f615",
+   "threshold": 0.75
+  },
+  "/directory/sharps-disposal-adelaide/mitcham.html": {
+   "hash": "95f62263e7be99a1",
+   "threshold": 0.75
+  },
+  "/directory/sharps-disposal-adelaide/norwood-payneham-and-st-peters.html": {
+   "hash": "2e22db7fb446de85",
+   "threshold": 0.75
+  },
+  "/directory/sharps-disposal-adelaide/onkaparinga.html": {
+   "hash": "988a42657fa6553f",
+   "threshold": 0.75
+  },
+  "/directory/sharps-disposal-adelaide/playford.html": {
+   "hash": "2db600eeb7654afd",
+   "threshold": 0.75
+  },
+  "/directory/sharps-disposal-adelaide/port-adelaide-enfield.html": {
+   "hash": "adc43ec61b04fe77",
+   "threshold": 0.75
+  },
+  "/directory/sharps-disposal-adelaide/prospect.html": {
+   "hash": "cf4ee5ae065d5917",
+   "threshold": 0.75
+  },
+  "/directory/sharps-disposal-adelaide/salisbury.html": {
+   "hash": "288748e51f9f4f7b",
+   "threshold": 0.75
+  },
+  "/directory/sharps-disposal-adelaide/tea-tree-gully.html": {
+   "hash": "7c122abd11e46855",
+   "threshold": 0.75
+  },
+  "/directory/sharps-disposal-adelaide/unley.html": {
+   "hash": "4a92bf8a78dfdd6d",
+   "threshold": 0.75
+  },
+  "/directory/sharps-disposal-adelaide/walkerville.html": {
+   "hash": "fa6fbcd77c5baaa0",
+   "threshold": 0.75
+  },
+  "/directory/sharps-disposal-adelaide/west-torrens.html": {
+   "hash": "b73772300659c4cf",
    "threshold": 0.75
   },
   "/directory/sharps-disposal-brisbane.html": {
-   "hash": "9de89d2dd81370ae",
+   "hash": "2ec256c6a049b8ac",
+   "threshold": 0.75
+  },
+  "/directory/sharps-disposal-brisbane/brisbane.html": {
+   "hash": "50ab9edbc7088070",
+   "threshold": 0.75
+  },
+  "/directory/sharps-disposal-brisbane/gold-coast.html": {
+   "hash": "5de7c2ab11847731",
+   "threshold": 0.75
+  },
+  "/directory/sharps-disposal-brisbane/ipswich.html": {
+   "hash": "9726c2aa192e5ca8",
+   "threshold": 0.75
+  },
+  "/directory/sharps-disposal-brisbane/lockyer-valley.html": {
+   "hash": "314beb02294dddb5",
+   "threshold": 0.75
+  },
+  "/directory/sharps-disposal-brisbane/logan.html": {
+   "hash": "7572c608fc6fdcf4",
+   "threshold": 0.75
+  },
+  "/directory/sharps-disposal-brisbane/moreton-bay.html": {
+   "hash": "9fd1bf0a730d2bd5",
+   "threshold": 0.75
+  },
+  "/directory/sharps-disposal-brisbane/noosa.html": {
+   "hash": "977ad18358929a5d",
+   "threshold": 0.75
+  },
+  "/directory/sharps-disposal-brisbane/redland.html": {
+   "hash": "c19af5c9eba7dab8",
+   "threshold": 0.75
+  },
+  "/directory/sharps-disposal-brisbane/scenic-rim.html": {
+   "hash": "d0426d340dee18f0",
+   "threshold": 0.75
+  },
+  "/directory/sharps-disposal-brisbane/somerset.html": {
+   "hash": "636448074b35cd17",
+   "threshold": 0.75
+  },
+  "/directory/sharps-disposal-brisbane/sunshine-coast.html": {
+   "hash": "785f7f1025ace350",
+   "threshold": 0.75
+  },
+  "/directory/sharps-disposal-brisbane/toowoomba.html": {
+   "hash": "895372d6e8eeebf9",
    "threshold": 0.75
   },
   "/directory/sharps-disposal-melbourne.html": {
-   "hash": "4c77e93c560b2e61",
+   "hash": "cd5d7b5a206706d1",
+   "threshold": 0.75
+  },
+  "/directory/sharps-disposal-melbourne/banyule.html": {
+   "hash": "1e1cfe83810614d3",
+   "threshold": 0.75
+  },
+  "/directory/sharps-disposal-melbourne/bayside.html": {
+   "hash": "3d0654eb6db13596",
+   "threshold": 0.75
+  },
+  "/directory/sharps-disposal-melbourne/boroondara.html": {
+   "hash": "9b74e753ba6c7e6e",
+   "threshold": 0.75
+  },
+  "/directory/sharps-disposal-melbourne/brimbank.html": {
+   "hash": "8048bd526e63c3ec",
+   "threshold": 0.75
+  },
+  "/directory/sharps-disposal-melbourne/cardinia.html": {
+   "hash": "c3c320ed29156f75",
+   "threshold": 0.75
+  },
+  "/directory/sharps-disposal-melbourne/casey.html": {
+   "hash": "904b035d38fe0adb",
+   "threshold": 0.75
+  },
+  "/directory/sharps-disposal-melbourne/darebin.html": {
+   "hash": "21b2b6426038a0a0",
+   "threshold": 0.75
+  },
+  "/directory/sharps-disposal-melbourne/frankston.html": {
+   "hash": "80161456f1633465",
+   "threshold": 0.75
+  },
+  "/directory/sharps-disposal-melbourne/glen-eira.html": {
+   "hash": "d7bb3f9c957c4a42",
+   "threshold": 0.75
+  },
+  "/directory/sharps-disposal-melbourne/greater-dandenong.html": {
+   "hash": "a987d6d88abae246",
+   "threshold": 0.75
+  },
+  "/directory/sharps-disposal-melbourne/hobsons-bay.html": {
+   "hash": "4a399fdd71cb874e",
+   "threshold": 0.75
+  },
+  "/directory/sharps-disposal-melbourne/hume.html": {
+   "hash": "3248eb4da8816cfe",
+   "threshold": 0.75
+  },
+  "/directory/sharps-disposal-melbourne/kingston.html": {
+   "hash": "6b1239e2ed63f5bc",
+   "threshold": 0.75
+  },
+  "/directory/sharps-disposal-melbourne/knox.html": {
+   "hash": "113698ab0656af3b",
+   "threshold": 0.75
+  },
+  "/directory/sharps-disposal-melbourne/manningham.html": {
+   "hash": "d29f0219a592f52b",
+   "threshold": 0.75
+  },
+  "/directory/sharps-disposal-melbourne/maribyrnong.html": {
+   "hash": "3aadf7d4bf8786a0",
+   "threshold": 0.75
+  },
+  "/directory/sharps-disposal-melbourne/maroondah.html": {
+   "hash": "c8bf4df0de244aff",
+   "threshold": 0.75
+  },
+  "/directory/sharps-disposal-melbourne/melbourne.html": {
+   "hash": "06ab042acaf3f473",
+   "threshold": 0.75
+  },
+  "/directory/sharps-disposal-melbourne/melton.html": {
+   "hash": "0f14f7ecd981a7eb",
+   "threshold": 0.75
+  },
+  "/directory/sharps-disposal-melbourne/merri-bek.html": {
+   "hash": "d9843a5198ff8093",
+   "threshold": 0.75
+  },
+  "/directory/sharps-disposal-melbourne/monash.html": {
+   "hash": "28e989c773192c54",
+   "threshold": 0.75
+  },
+  "/directory/sharps-disposal-melbourne/moonee-valley.html": {
+   "hash": "dc69130f508c9ac0",
+   "threshold": 0.75
+  },
+  "/directory/sharps-disposal-melbourne/mornington-peninsula.html": {
+   "hash": "678fe5d4576c737e",
+   "threshold": 0.75
+  },
+  "/directory/sharps-disposal-melbourne/nillumbik.html": {
+   "hash": "fd095d1938234485",
+   "threshold": 0.75
+  },
+  "/directory/sharps-disposal-melbourne/port-phillip.html": {
+   "hash": "d839050affb822d9",
+   "threshold": 0.75
+  },
+  "/directory/sharps-disposal-melbourne/stonnington.html": {
+   "hash": "c97b0bf0fecfa3f7",
+   "threshold": 0.75
+  },
+  "/directory/sharps-disposal-melbourne/whitehorse.html": {
+   "hash": "afd9d878fb958082",
+   "threshold": 0.75
+  },
+  "/directory/sharps-disposal-melbourne/whittlesea.html": {
+   "hash": "d43e83c653bc3013",
+   "threshold": 0.75
+  },
+  "/directory/sharps-disposal-melbourne/wyndham.html": {
+   "hash": "ddaa58d52f26131c",
+   "threshold": 0.75
+  },
+  "/directory/sharps-disposal-melbourne/yarra-ranges.html": {
+   "hash": "569813a84f344368",
+   "threshold": 0.75
+  },
+  "/directory/sharps-disposal-melbourne/yarra.html": {
+   "hash": "be67aaf951347589",
    "threshold": 0.75
   },
   "/directory/sharps-disposal-perth.html": {
-   "hash": "02f8b068a3927e77",
+   "hash": "b7384ddd97eaf7f8",
+   "threshold": 0.75
+  },
+  "/directory/sharps-disposal-perth/armadale.html": {
+   "hash": "3d7045db760ab0eb",
+   "threshold": 0.75
+  },
+  "/directory/sharps-disposal-perth/bassendean.html": {
+   "hash": "d9b6ea01f1d42cf9",
+   "threshold": 0.75
+  },
+  "/directory/sharps-disposal-perth/bayswater.html": {
+   "hash": "19c58aec167ff4f5",
+   "threshold": 0.75
+  },
+  "/directory/sharps-disposal-perth/belmont.html": {
+   "hash": "56d448297fc1dc6e",
+   "threshold": 0.75
+  },
+  "/directory/sharps-disposal-perth/cambridge.html": {
+   "hash": "cb18d25738f1a282",
+   "threshold": 0.75
+  },
+  "/directory/sharps-disposal-perth/canning.html": {
+   "hash": "9118064bb9585b0e",
+   "threshold": 0.75
+  },
+  "/directory/sharps-disposal-perth/claremont.html": {
+   "hash": "3d1d03245dae3dd0",
+   "threshold": 0.75
+  },
+  "/directory/sharps-disposal-perth/cockburn.html": {
+   "hash": "847bdd12b3f013a8",
+   "threshold": 0.75
+  },
+  "/directory/sharps-disposal-perth/cottesloe.html": {
+   "hash": "ef657f13575239ea",
+   "threshold": 0.75
+  },
+  "/directory/sharps-disposal-perth/east-fremantle.html": {
+   "hash": "80ab2077389ac807",
+   "threshold": 0.75
+  },
+  "/directory/sharps-disposal-perth/fremantle.html": {
+   "hash": "cc59216e4c0ec986",
+   "threshold": 0.75
+  },
+  "/directory/sharps-disposal-perth/gosnells.html": {
+   "hash": "0fab151c7b5658a7",
+   "threshold": 0.75
+  },
+  "/directory/sharps-disposal-perth/joondalup.html": {
+   "hash": "b66b34df497b8d9d",
+   "threshold": 0.75
+  },
+  "/directory/sharps-disposal-perth/kalamunda.html": {
+   "hash": "41e88b97cc862daa",
+   "threshold": 0.75
+  },
+  "/directory/sharps-disposal-perth/kwinana.html": {
+   "hash": "79accf32ce5b3a7b",
+   "threshold": 0.75
+  },
+  "/directory/sharps-disposal-perth/mandurah.html": {
+   "hash": "b6ecfb12d8fcd782",
+   "threshold": 0.75
+  },
+  "/directory/sharps-disposal-perth/melville.html": {
+   "hash": "a221387f2b656e48",
+   "threshold": 0.75
+  },
+  "/directory/sharps-disposal-perth/mosman-park.html": {
+   "hash": "35d84d20196bcc6f",
+   "threshold": 0.75
+  },
+  "/directory/sharps-disposal-perth/mundaring.html": {
+   "hash": "51cc3922cb9b823e",
+   "threshold": 0.75
+  },
+  "/directory/sharps-disposal-perth/nedlands.html": {
+   "hash": "70db4c0e6d6ba5c5",
+   "threshold": 0.75
+  },
+  "/directory/sharps-disposal-perth/peppermint-grove.html": {
+   "hash": "45034a81afc7413b",
+   "threshold": 0.75
+  },
+  "/directory/sharps-disposal-perth/perth.html": {
+   "hash": "81586e51278bd608",
+   "threshold": 0.75
+  },
+  "/directory/sharps-disposal-perth/rockingham.html": {
+   "hash": "2216d94fdebdbc56",
+   "threshold": 0.75
+  },
+  "/directory/sharps-disposal-perth/serpentine-jarrahdale.html": {
+   "hash": "c5530af09f0e77f9",
+   "threshold": 0.75
+  },
+  "/directory/sharps-disposal-perth/south-perth.html": {
+   "hash": "010afdd75480161a",
+   "threshold": 0.75
+  },
+  "/directory/sharps-disposal-perth/stirling.html": {
+   "hash": "c8d487590f588344",
+   "threshold": 0.75
+  },
+  "/directory/sharps-disposal-perth/subiaco.html": {
+   "hash": "21114d28010329ce",
+   "threshold": 0.75
+  },
+  "/directory/sharps-disposal-perth/swan.html": {
+   "hash": "f0163422d3cb341f",
+   "threshold": 0.75
+  },
+  "/directory/sharps-disposal-perth/victoria-park.html": {
+   "hash": "e757fdb93645650f",
+   "threshold": 0.75
+  },
+  "/directory/sharps-disposal-perth/vincent.html": {
+   "hash": "e103df37c3d8f1b7",
+   "threshold": 0.75
+  },
+  "/directory/sharps-disposal-perth/wanneroo.html": {
+   "hash": "f67dde9012a93d08",
    "threshold": 0.75
   },
   "/directory/sharps-disposal-sydney.html": {
-   "hash": "0696d9bb1cb42ea9",
+   "hash": "06cee1ba94866e41",
+   "threshold": 0.75
+  },
+  "/directory/sharps-disposal-sydney/bayside.html": {
+   "hash": "05133848e3f52680",
+   "threshold": 0.75
+  },
+  "/directory/sharps-disposal-sydney/blacktown.html": {
+   "hash": "9d58a77b13af565a",
+   "threshold": 0.75
+  },
+  "/directory/sharps-disposal-sydney/blue-mountains.html": {
+   "hash": "87f26d63dcb433ae",
+   "threshold": 0.75
+  },
+  "/directory/sharps-disposal-sydney/burwood.html": {
+   "hash": "df9d046a0cd767f0",
+   "threshold": 0.75
+  },
+  "/directory/sharps-disposal-sydney/camden.html": {
+   "hash": "e94da66f86844cab",
+   "threshold": 0.75
+  },
+  "/directory/sharps-disposal-sydney/campbelltown.html": {
+   "hash": "9d0db52e1a9b5dde",
+   "threshold": 0.75
+  },
+  "/directory/sharps-disposal-sydney/canada-bay.html": {
+   "hash": "74067f5d13877e07",
+   "threshold": 0.75
+  },
+  "/directory/sharps-disposal-sydney/canterbury-bankstown.html": {
+   "hash": "d03d646908f3d87f",
+   "threshold": 0.75
+  },
+  "/directory/sharps-disposal-sydney/city-of-sydney.html": {
+   "hash": "19d8f9ea47750eb4",
+   "threshold": 0.75
+  },
+  "/directory/sharps-disposal-sydney/cumberland.html": {
+   "hash": "a95fdd83e6dc1ada",
+   "threshold": 0.75
+  },
+  "/directory/sharps-disposal-sydney/fairfield.html": {
+   "hash": "1d9ff5f0379fcbb4",
+   "threshold": 0.75
+  },
+  "/directory/sharps-disposal-sydney/georges-river.html": {
+   "hash": "0171e3c7e9cf8acb",
+   "threshold": 0.75
+  },
+  "/directory/sharps-disposal-sydney/hawkesbury.html": {
+   "hash": "5637b320e61ca65c",
+   "threshold": 0.75
+  },
+  "/directory/sharps-disposal-sydney/hornsby.html": {
+   "hash": "33babab6e8474efc",
+   "threshold": 0.75
+  },
+  "/directory/sharps-disposal-sydney/hunters-hill.html": {
+   "hash": "5d4f1dbcfdb4a246",
+   "threshold": 0.75
+  },
+  "/directory/sharps-disposal-sydney/inner-west.html": {
+   "hash": "9103af963fe7ec99",
+   "threshold": 0.75
+  },
+  "/directory/sharps-disposal-sydney/ku-ring-gai.html": {
+   "hash": "6f82317d6ebea86b",
+   "threshold": 0.75
+  },
+  "/directory/sharps-disposal-sydney/lane-cove.html": {
+   "hash": "ff090d7fcd29ee54",
+   "threshold": 0.75
+  },
+  "/directory/sharps-disposal-sydney/liverpool.html": {
+   "hash": "51ec92151bbb523d",
+   "threshold": 0.75
+  },
+  "/directory/sharps-disposal-sydney/mosman.html": {
+   "hash": "7c1349043076f805",
+   "threshold": 0.75
+  },
+  "/directory/sharps-disposal-sydney/north-sydney.html": {
+   "hash": "8034438c0b77575a",
+   "threshold": 0.75
+  },
+  "/directory/sharps-disposal-sydney/northern-beaches.html": {
+   "hash": "c9d998ea7038b7dc",
+   "threshold": 0.75
+  },
+  "/directory/sharps-disposal-sydney/parramatta.html": {
+   "hash": "ccccf8a0da002a1c",
+   "threshold": 0.75
+  },
+  "/directory/sharps-disposal-sydney/penrith.html": {
+   "hash": "6373e33d66e8f5ab",
+   "threshold": 0.75
+  },
+  "/directory/sharps-disposal-sydney/randwick.html": {
+   "hash": "4c6ab27ff7a32cc2",
+   "threshold": 0.75
+  },
+  "/directory/sharps-disposal-sydney/ryde.html": {
+   "hash": "ec20d5186a832f36",
+   "threshold": 0.75
+  },
+  "/directory/sharps-disposal-sydney/strathfield.html": {
+   "hash": "ee74539e2e6a1222",
+   "threshold": 0.75
+  },
+  "/directory/sharps-disposal-sydney/sutherland-shire.html": {
+   "hash": "7f0d360d3d983f6d",
+   "threshold": 0.75
+  },
+  "/directory/sharps-disposal-sydney/the-hills-shire.html": {
+   "hash": "eae72627a8f8bea9",
+   "threshold": 0.75
+  },
+  "/directory/sharps-disposal-sydney/waverley.html": {
+   "hash": "fb91bd8812aa8f82",
+   "threshold": 0.75
+  },
+  "/directory/sharps-disposal-sydney/willoughby.html": {
+   "hash": "1407f89d0c3018ba",
+   "threshold": 0.75
+  },
+  "/directory/sharps-disposal-sydney/wollondilly.html": {
+   "hash": "0b8c9e562a7aea1b",
+   "threshold": 0.75
+  },
+  "/directory/sharps-disposal-sydney/woollahra.html": {
+   "hash": "1c4fd7e06058ddba",
    "threshold": 0.75
   },
   "/directory/sharps-rules-by-state.html": {
@@ -488,6 +992,10 @@
    "hash": "eb19900f8178f18e",
    "threshold": 0.75
   },
+  "chrome, on all 244 pages": {
+   "hash": "eb19900f8178f18e",
+   "threshold": 0.75
+  },
   "chrome, on all 91 pages": {
    "hash": "ff78cc192cef9b8d",
    "threshold": 0.75
@@ -572,20 +1080,524 @@
    "hash": "94caa1dc620e7efd",
    "threshold": 0.75
   },
+  "description of /directory/sharps-disposal-adelaide/adelaide-hills.html": {
+   "hash": "74ce74bbd78c9182",
+   "threshold": 0.75
+  },
+  "description of /directory/sharps-disposal-adelaide/adelaide.html": {
+   "hash": "e3472d22082263be",
+   "threshold": 0.75
+  },
+  "description of /directory/sharps-disposal-adelaide/burnside.html": {
+   "hash": "36302ad4bd8786ac",
+   "threshold": 0.75
+  },
+  "description of /directory/sharps-disposal-adelaide/campbelltown.html": {
+   "hash": "d42763b01e96bb72",
+   "threshold": 0.75
+  },
+  "description of /directory/sharps-disposal-adelaide/charles-sturt.html": {
+   "hash": "6ca264de4b811ae5",
+   "threshold": 0.75
+  },
+  "description of /directory/sharps-disposal-adelaide/gawler.html": {
+   "hash": "a513f020078c9569",
+   "threshold": 0.75
+  },
+  "description of /directory/sharps-disposal-adelaide/holdfast-bay.html": {
+   "hash": "e7505cddd3c152ec",
+   "threshold": 0.75
+  },
+  "description of /directory/sharps-disposal-adelaide/marion.html": {
+   "hash": "c372cd260280f8b1",
+   "threshold": 0.75
+  },
+  "description of /directory/sharps-disposal-adelaide/mitcham.html": {
+   "hash": "7a4663840f94aa91",
+   "threshold": 0.75
+  },
+  "description of /directory/sharps-disposal-adelaide/norwood-payneham-and-st-peters.html": {
+   "hash": "afec0f22bbde7d4a",
+   "threshold": 0.75
+  },
+  "description of /directory/sharps-disposal-adelaide/onkaparinga.html": {
+   "hash": "71ad4db9b386095f",
+   "threshold": 0.75
+  },
+  "description of /directory/sharps-disposal-adelaide/playford.html": {
+   "hash": "3caa8c19ed974b65",
+   "threshold": 0.75
+  },
+  "description of /directory/sharps-disposal-adelaide/port-adelaide-enfield.html": {
+   "hash": "3d4debce1f78d6db",
+   "threshold": 0.75
+  },
+  "description of /directory/sharps-disposal-adelaide/prospect.html": {
+   "hash": "5fcbd64ddac11d9d",
+   "threshold": 0.75
+  },
+  "description of /directory/sharps-disposal-adelaide/salisbury.html": {
+   "hash": "a566edda2c518b1c",
+   "threshold": 0.75
+  },
+  "description of /directory/sharps-disposal-adelaide/tea-tree-gully.html": {
+   "hash": "539dbb91bfc85b53",
+   "threshold": 0.75
+  },
+  "description of /directory/sharps-disposal-adelaide/unley.html": {
+   "hash": "d6576060cad5c489",
+   "threshold": 0.75
+  },
+  "description of /directory/sharps-disposal-adelaide/walkerville.html": {
+   "hash": "d6632d2e37151995",
+   "threshold": 0.75
+  },
+  "description of /directory/sharps-disposal-adelaide/west-torrens.html": {
+   "hash": "df65fc8509381174",
+   "threshold": 0.75
+  },
   "description of /directory/sharps-disposal-brisbane.html": {
    "hash": "21c7c6c35ac63d65",
+   "threshold": 0.75
+  },
+  "description of /directory/sharps-disposal-brisbane/brisbane.html": {
+   "hash": "0a807cc05779c4c2",
+   "threshold": 0.75
+  },
+  "description of /directory/sharps-disposal-brisbane/gold-coast.html": {
+   "hash": "96e8cdbd145ddf5e",
+   "threshold": 0.75
+  },
+  "description of /directory/sharps-disposal-brisbane/ipswich.html": {
+   "hash": "5731fbf32518eca9",
+   "threshold": 0.75
+  },
+  "description of /directory/sharps-disposal-brisbane/lockyer-valley.html": {
+   "hash": "bea7db582fb69871",
+   "threshold": 0.75
+  },
+  "description of /directory/sharps-disposal-brisbane/logan.html": {
+   "hash": "d1a2b03c49d72e02",
+   "threshold": 0.75
+  },
+  "description of /directory/sharps-disposal-brisbane/moreton-bay.html": {
+   "hash": "cfc69a4ca6544c2e",
+   "threshold": 0.75
+  },
+  "description of /directory/sharps-disposal-brisbane/noosa.html": {
+   "hash": "69a2e2f485408c9c",
+   "threshold": 0.75
+  },
+  "description of /directory/sharps-disposal-brisbane/redland.html": {
+   "hash": "2515b283bb849ec7",
+   "threshold": 0.75
+  },
+  "description of /directory/sharps-disposal-brisbane/scenic-rim.html": {
+   "hash": "0f094d9c90ec03c4",
+   "threshold": 0.75
+  },
+  "description of /directory/sharps-disposal-brisbane/somerset.html": {
+   "hash": "aebdcef1c4da3714",
+   "threshold": 0.75
+  },
+  "description of /directory/sharps-disposal-brisbane/sunshine-coast.html": {
+   "hash": "6e8127dba7000848",
+   "threshold": 0.75
+  },
+  "description of /directory/sharps-disposal-brisbane/toowoomba.html": {
+   "hash": "fb76d4c0c8d0c8b3",
    "threshold": 0.75
   },
   "description of /directory/sharps-disposal-melbourne.html": {
    "hash": "b7e0e8a2d4ccc367",
    "threshold": 0.75
   },
+  "description of /directory/sharps-disposal-melbourne/banyule.html": {
+   "hash": "26b86b42a9fb7f8c",
+   "threshold": 0.75
+  },
+  "description of /directory/sharps-disposal-melbourne/bayside.html": {
+   "hash": "233193bcda25c411",
+   "threshold": 0.75
+  },
+  "description of /directory/sharps-disposal-melbourne/boroondara.html": {
+   "hash": "192ffa7ac7b58290",
+   "threshold": 0.75
+  },
+  "description of /directory/sharps-disposal-melbourne/brimbank.html": {
+   "hash": "ac03ab42bf3b1106",
+   "threshold": 0.75
+  },
+  "description of /directory/sharps-disposal-melbourne/cardinia.html": {
+   "hash": "04e12d45a662f6a5",
+   "threshold": 0.75
+  },
+  "description of /directory/sharps-disposal-melbourne/casey.html": {
+   "hash": "e21f0342ea4cbf4a",
+   "threshold": 0.75
+  },
+  "description of /directory/sharps-disposal-melbourne/darebin.html": {
+   "hash": "e9a3c844552b6181",
+   "threshold": 0.75
+  },
+  "description of /directory/sharps-disposal-melbourne/frankston.html": {
+   "hash": "df436ce6e1a09e99",
+   "threshold": 0.75
+  },
+  "description of /directory/sharps-disposal-melbourne/glen-eira.html": {
+   "hash": "bff4065c3d7e5918",
+   "threshold": 0.75
+  },
+  "description of /directory/sharps-disposal-melbourne/greater-dandenong.html": {
+   "hash": "6c5b392de9839108",
+   "threshold": 0.75
+  },
+  "description of /directory/sharps-disposal-melbourne/hobsons-bay.html": {
+   "hash": "b17c9083aa49ba52",
+   "threshold": 0.75
+  },
+  "description of /directory/sharps-disposal-melbourne/hume.html": {
+   "hash": "f1fb4acc8cff32a9",
+   "threshold": 0.75
+  },
+  "description of /directory/sharps-disposal-melbourne/kingston.html": {
+   "hash": "a7ebf06aab69c230",
+   "threshold": 0.75
+  },
+  "description of /directory/sharps-disposal-melbourne/knox.html": {
+   "hash": "1532175d01c2ec7e",
+   "threshold": 0.75
+  },
+  "description of /directory/sharps-disposal-melbourne/manningham.html": {
+   "hash": "30549a492a450ec0",
+   "threshold": 0.75
+  },
+  "description of /directory/sharps-disposal-melbourne/maribyrnong.html": {
+   "hash": "f39e13297278b8cb",
+   "threshold": 0.75
+  },
+  "description of /directory/sharps-disposal-melbourne/maroondah.html": {
+   "hash": "09b468394b68078a",
+   "threshold": 0.75
+  },
+  "description of /directory/sharps-disposal-melbourne/melbourne.html": {
+   "hash": "5db210ee6cc7c83a",
+   "threshold": 0.75
+  },
+  "description of /directory/sharps-disposal-melbourne/melton.html": {
+   "hash": "c91bbdb4bfd4d609",
+   "threshold": 0.75
+  },
+  "description of /directory/sharps-disposal-melbourne/merri-bek.html": {
+   "hash": "b77684596bf6c051",
+   "threshold": 0.75
+  },
+  "description of /directory/sharps-disposal-melbourne/monash.html": {
+   "hash": "fd75e2e5c982da03",
+   "threshold": 0.75
+  },
+  "description of /directory/sharps-disposal-melbourne/moonee-valley.html": {
+   "hash": "64756ac921036d0a",
+   "threshold": 0.75
+  },
+  "description of /directory/sharps-disposal-melbourne/mornington-peninsula.html": {
+   "hash": "b8996891f9e9f7dd",
+   "threshold": 0.75
+  },
+  "description of /directory/sharps-disposal-melbourne/nillumbik.html": {
+   "hash": "e383d32d4acf5b3a",
+   "threshold": 0.75
+  },
+  "description of /directory/sharps-disposal-melbourne/port-phillip.html": {
+   "hash": "24146d121ea915f0",
+   "threshold": 0.75
+  },
+  "description of /directory/sharps-disposal-melbourne/stonnington.html": {
+   "hash": "0200fa1fc7e94199",
+   "threshold": 0.75
+  },
+  "description of /directory/sharps-disposal-melbourne/whitehorse.html": {
+   "hash": "ce31c95acf6311ab",
+   "threshold": 0.75
+  },
+  "description of /directory/sharps-disposal-melbourne/whittlesea.html": {
+   "hash": "b36d4cd1e559cd28",
+   "threshold": 0.75
+  },
+  "description of /directory/sharps-disposal-melbourne/wyndham.html": {
+   "hash": "cf951e42d1f6a3d1",
+   "threshold": 0.75
+  },
+  "description of /directory/sharps-disposal-melbourne/yarra-ranges.html": {
+   "hash": "6af26d9d7dff4fe6",
+   "threshold": 0.75
+  },
+  "description of /directory/sharps-disposal-melbourne/yarra.html": {
+   "hash": "d6a787e57ef8918d",
+   "threshold": 0.75
+  },
   "description of /directory/sharps-disposal-perth.html": {
    "hash": "08756f6de1f80983",
    "threshold": 0.75
   },
+  "description of /directory/sharps-disposal-perth/armadale.html": {
+   "hash": "7c082051321070f2",
+   "threshold": 0.75
+  },
+  "description of /directory/sharps-disposal-perth/bassendean.html": {
+   "hash": "89cd59904144b299",
+   "threshold": 0.75
+  },
+  "description of /directory/sharps-disposal-perth/bayswater.html": {
+   "hash": "a1c6dc51f9d670bd",
+   "threshold": 0.75
+  },
+  "description of /directory/sharps-disposal-perth/belmont.html": {
+   "hash": "29606c4340bebbf9",
+   "threshold": 0.75
+  },
+  "description of /directory/sharps-disposal-perth/cambridge.html": {
+   "hash": "e9cf17deec7b9bff",
+   "threshold": 0.75
+  },
+  "description of /directory/sharps-disposal-perth/canning.html": {
+   "hash": "bce6d845f219cbfb",
+   "threshold": 0.75
+  },
+  "description of /directory/sharps-disposal-perth/claremont.html": {
+   "hash": "d9aa21641b100ffe",
+   "threshold": 0.75
+  },
+  "description of /directory/sharps-disposal-perth/cockburn.html": {
+   "hash": "08e0a28d78cb8ece",
+   "threshold": 0.75
+  },
+  "description of /directory/sharps-disposal-perth/cottesloe.html": {
+   "hash": "87ac3db1f6452c84",
+   "threshold": 0.75
+  },
+  "description of /directory/sharps-disposal-perth/east-fremantle.html": {
+   "hash": "30cbb900dd2911df",
+   "threshold": 0.75
+  },
+  "description of /directory/sharps-disposal-perth/fremantle.html": {
+   "hash": "2b6d0d10d5af349e",
+   "threshold": 0.75
+  },
+  "description of /directory/sharps-disposal-perth/gosnells.html": {
+   "hash": "e02554a92a37e97b",
+   "threshold": 0.75
+  },
+  "description of /directory/sharps-disposal-perth/joondalup.html": {
+   "hash": "981ebb0f3f824f77",
+   "threshold": 0.75
+  },
+  "description of /directory/sharps-disposal-perth/kalamunda.html": {
+   "hash": "120d4e23c5348bfe",
+   "threshold": 0.75
+  },
+  "description of /directory/sharps-disposal-perth/kwinana.html": {
+   "hash": "e98d1f451d7165a0",
+   "threshold": 0.75
+  },
+  "description of /directory/sharps-disposal-perth/mandurah.html": {
+   "hash": "37b9798119a5ea07",
+   "threshold": 0.75
+  },
+  "description of /directory/sharps-disposal-perth/melville.html": {
+   "hash": "2408effe5d07bc75",
+   "threshold": 0.75
+  },
+  "description of /directory/sharps-disposal-perth/mosman-park.html": {
+   "hash": "4d7a5011d681d5d7",
+   "threshold": 0.75
+  },
+  "description of /directory/sharps-disposal-perth/mundaring.html": {
+   "hash": "970c194088bf06dd",
+   "threshold": 0.75
+  },
+  "description of /directory/sharps-disposal-perth/nedlands.html": {
+   "hash": "ec73f7c3e119e9bc",
+   "threshold": 0.75
+  },
+  "description of /directory/sharps-disposal-perth/peppermint-grove.html": {
+   "hash": "5791789a96ee9b7a",
+   "threshold": 0.75
+  },
+  "description of /directory/sharps-disposal-perth/perth.html": {
+   "hash": "6b5e6446353cc637",
+   "threshold": 0.75
+  },
+  "description of /directory/sharps-disposal-perth/rockingham.html": {
+   "hash": "46049415735077e8",
+   "threshold": 0.75
+  },
+  "description of /directory/sharps-disposal-perth/serpentine-jarrahdale.html": {
+   "hash": "69099696a392d75f",
+   "threshold": 0.75
+  },
+  "description of /directory/sharps-disposal-perth/south-perth.html": {
+   "hash": "9b3c0155d7b920b0",
+   "threshold": 0.75
+  },
+  "description of /directory/sharps-disposal-perth/stirling.html": {
+   "hash": "1ad1c6af88b5c0a5",
+   "threshold": 0.75
+  },
+  "description of /directory/sharps-disposal-perth/subiaco.html": {
+   "hash": "34b4434490817b27",
+   "threshold": 0.75
+  },
+  "description of /directory/sharps-disposal-perth/swan.html": {
+   "hash": "fd14d81a3e82bd16",
+   "threshold": 0.75
+  },
+  "description of /directory/sharps-disposal-perth/victoria-park.html": {
+   "hash": "095c823ac1407d84",
+   "threshold": 0.75
+  },
+  "description of /directory/sharps-disposal-perth/vincent.html": {
+   "hash": "f591ea77bd091f27",
+   "threshold": 0.75
+  },
+  "description of /directory/sharps-disposal-perth/wanneroo.html": {
+   "hash": "e2a0773feb3b85e4",
+   "threshold": 0.75
+  },
   "description of /directory/sharps-disposal-sydney.html": {
    "hash": "06c6d9155351bf3f",
+   "threshold": 0.75
+  },
+  "description of /directory/sharps-disposal-sydney/bayside.html": {
+   "hash": "4e9bf1a583358b9c",
+   "threshold": 0.75
+  },
+  "description of /directory/sharps-disposal-sydney/blacktown.html": {
+   "hash": "16ab48a1f5d62930",
+   "threshold": 0.75
+  },
+  "description of /directory/sharps-disposal-sydney/blue-mountains.html": {
+   "hash": "b5ff07911575db1f",
+   "threshold": 0.75
+  },
+  "description of /directory/sharps-disposal-sydney/burwood.html": {
+   "hash": "4093d6c017b761be",
+   "threshold": 0.75
+  },
+  "description of /directory/sharps-disposal-sydney/camden.html": {
+   "hash": "7c4856acd0b8dc02",
+   "threshold": 0.75
+  },
+  "description of /directory/sharps-disposal-sydney/campbelltown.html": {
+   "hash": "fbc36a065dd9267c",
+   "threshold": 0.75
+  },
+  "description of /directory/sharps-disposal-sydney/canada-bay.html": {
+   "hash": "7f2f51c68e9a1ea9",
+   "threshold": 0.75
+  },
+  "description of /directory/sharps-disposal-sydney/canterbury-bankstown.html": {
+   "hash": "06d7239eae128ea7",
+   "threshold": 0.75
+  },
+  "description of /directory/sharps-disposal-sydney/city-of-sydney.html": {
+   "hash": "694edb6f45448715",
+   "threshold": 0.75
+  },
+  "description of /directory/sharps-disposal-sydney/cumberland.html": {
+   "hash": "12c881033ef2fd6e",
+   "threshold": 0.75
+  },
+  "description of /directory/sharps-disposal-sydney/fairfield.html": {
+   "hash": "87ec12aa34016e94",
+   "threshold": 0.75
+  },
+  "description of /directory/sharps-disposal-sydney/georges-river.html": {
+   "hash": "da88d2634f214874",
+   "threshold": 0.75
+  },
+  "description of /directory/sharps-disposal-sydney/hawkesbury.html": {
+   "hash": "68c7804fef3d96b8",
+   "threshold": 0.75
+  },
+  "description of /directory/sharps-disposal-sydney/hornsby.html": {
+   "hash": "fa9fbb49621a15e7",
+   "threshold": 0.75
+  },
+  "description of /directory/sharps-disposal-sydney/hunters-hill.html": {
+   "hash": "dbb9b815a6026345",
+   "threshold": 0.75
+  },
+  "description of /directory/sharps-disposal-sydney/inner-west.html": {
+   "hash": "bf67f3e5fc107d50",
+   "threshold": 0.75
+  },
+  "description of /directory/sharps-disposal-sydney/ku-ring-gai.html": {
+   "hash": "eedd8eec9ed8a578",
+   "threshold": 0.75
+  },
+  "description of /directory/sharps-disposal-sydney/lane-cove.html": {
+   "hash": "cfec7fee5fb8d526",
+   "threshold": 0.75
+  },
+  "description of /directory/sharps-disposal-sydney/liverpool.html": {
+   "hash": "d4c390122d7c3fd2",
+   "threshold": 0.75
+  },
+  "description of /directory/sharps-disposal-sydney/mosman.html": {
+   "hash": "d0ddf056738e1ad9",
+   "threshold": 0.75
+  },
+  "description of /directory/sharps-disposal-sydney/north-sydney.html": {
+   "hash": "739e8e50d9c72daa",
+   "threshold": 0.75
+  },
+  "description of /directory/sharps-disposal-sydney/northern-beaches.html": {
+   "hash": "4df684d23995cc90",
+   "threshold": 0.75
+  },
+  "description of /directory/sharps-disposal-sydney/parramatta.html": {
+   "hash": "a6a61954cb4b1a7c",
+   "threshold": 0.75
+  },
+  "description of /directory/sharps-disposal-sydney/penrith.html": {
+   "hash": "6b8f43f38f72595d",
+   "threshold": 0.75
+  },
+  "description of /directory/sharps-disposal-sydney/randwick.html": {
+   "hash": "f0ce9229b89a28a8",
+   "threshold": 0.75
+  },
+  "description of /directory/sharps-disposal-sydney/ryde.html": {
+   "hash": "5d589bb3148b9fd4",
+   "threshold": 0.75
+  },
+  "description of /directory/sharps-disposal-sydney/strathfield.html": {
+   "hash": "f42ffbcbbfe411c9",
+   "threshold": 0.75
+  },
+  "description of /directory/sharps-disposal-sydney/sutherland-shire.html": {
+   "hash": "a291cb67bcb4caad",
+   "threshold": 0.75
+  },
+  "description of /directory/sharps-disposal-sydney/the-hills-shire.html": {
+   "hash": "18e60d6bbeb27751",
+   "threshold": 0.75
+  },
+  "description of /directory/sharps-disposal-sydney/waverley.html": {
+   "hash": "6b59a30db1ebce3a",
+   "threshold": 0.75
+  },
+  "description of /directory/sharps-disposal-sydney/willoughby.html": {
+   "hash": "be2d0c53622d8f0d",
+   "threshold": 0.75
+  },
+  "description of /directory/sharps-disposal-sydney/wollondilly.html": {
+   "hash": "beff66517428364a",
+   "threshold": 0.75
+  },
+  "description of /directory/sharps-disposal-sydney/woollahra.html": {
+   "hash": "0c53d3cdb9d8cd5c",
    "threshold": 0.75
   },
   "description of /directory/sharps-rules-by-state.html": {
@@ -1044,20 +2056,524 @@
    "hash": "26de5be5a442c37a",
    "threshold": 0.75
   },
+  "title of /directory/sharps-disposal-adelaide/adelaide-hills.html": {
+   "hash": "d26617b40e6978c5",
+   "threshold": 0.75
+  },
+  "title of /directory/sharps-disposal-adelaide/adelaide.html": {
+   "hash": "7dda8c3ca78ca153",
+   "threshold": 0.75
+  },
+  "title of /directory/sharps-disposal-adelaide/burnside.html": {
+   "hash": "c88f29248d45d0fc",
+   "threshold": 0.75
+  },
+  "title of /directory/sharps-disposal-adelaide/campbelltown.html": {
+   "hash": "7ac45482a0bcab53",
+   "threshold": 0.75
+  },
+  "title of /directory/sharps-disposal-adelaide/charles-sturt.html": {
+   "hash": "30829d6d47991957",
+   "threshold": 0.75
+  },
+  "title of /directory/sharps-disposal-adelaide/gawler.html": {
+   "hash": "5152df69b9bab1f9",
+   "threshold": 0.75
+  },
+  "title of /directory/sharps-disposal-adelaide/holdfast-bay.html": {
+   "hash": "9bb8a7b7438e1a8d",
+   "threshold": 0.75
+  },
+  "title of /directory/sharps-disposal-adelaide/marion.html": {
+   "hash": "e2de5d3cf31719ea",
+   "threshold": 0.75
+  },
+  "title of /directory/sharps-disposal-adelaide/mitcham.html": {
+   "hash": "ae6bf18e3175127b",
+   "threshold": 0.75
+  },
+  "title of /directory/sharps-disposal-adelaide/norwood-payneham-and-st-peters.html": {
+   "hash": "45f6431000e4f251",
+   "threshold": 0.75
+  },
+  "title of /directory/sharps-disposal-adelaide/onkaparinga.html": {
+   "hash": "03f171907c7e1ffb",
+   "threshold": 0.75
+  },
+  "title of /directory/sharps-disposal-adelaide/playford.html": {
+   "hash": "653cc1dac5e559b6",
+   "threshold": 0.75
+  },
+  "title of /directory/sharps-disposal-adelaide/port-adelaide-enfield.html": {
+   "hash": "4454fa4a94400186",
+   "threshold": 0.75
+  },
+  "title of /directory/sharps-disposal-adelaide/prospect.html": {
+   "hash": "c36217bf5c9e4edd",
+   "threshold": 0.75
+  },
+  "title of /directory/sharps-disposal-adelaide/salisbury.html": {
+   "hash": "8325c3c213b65a29",
+   "threshold": 0.75
+  },
+  "title of /directory/sharps-disposal-adelaide/tea-tree-gully.html": {
+   "hash": "2fa241daf42d5b27",
+   "threshold": 0.75
+  },
+  "title of /directory/sharps-disposal-adelaide/unley.html": {
+   "hash": "858fb9b3a434ece3",
+   "threshold": 0.75
+  },
+  "title of /directory/sharps-disposal-adelaide/walkerville.html": {
+   "hash": "a69693fbcdac3633",
+   "threshold": 0.75
+  },
+  "title of /directory/sharps-disposal-adelaide/west-torrens.html": {
+   "hash": "cf19253c67c5d8fe",
+   "threshold": 0.75
+  },
   "title of /directory/sharps-disposal-brisbane.html": {
    "hash": "396c0e5963196353",
+   "threshold": 0.75
+  },
+  "title of /directory/sharps-disposal-brisbane/brisbane.html": {
+   "hash": "17b421bf0887bf45",
+   "threshold": 0.75
+  },
+  "title of /directory/sharps-disposal-brisbane/gold-coast.html": {
+   "hash": "e3e3caca679080f6",
+   "threshold": 0.75
+  },
+  "title of /directory/sharps-disposal-brisbane/ipswich.html": {
+   "hash": "061f1909952723f6",
+   "threshold": 0.75
+  },
+  "title of /directory/sharps-disposal-brisbane/lockyer-valley.html": {
+   "hash": "dcb110f016bb4e43",
+   "threshold": 0.75
+  },
+  "title of /directory/sharps-disposal-brisbane/logan.html": {
+   "hash": "d0f2ab74aa02279a",
+   "threshold": 0.75
+  },
+  "title of /directory/sharps-disposal-brisbane/moreton-bay.html": {
+   "hash": "938d53bd9b164d50",
+   "threshold": 0.75
+  },
+  "title of /directory/sharps-disposal-brisbane/noosa.html": {
+   "hash": "453b89771e63e539",
+   "threshold": 0.75
+  },
+  "title of /directory/sharps-disposal-brisbane/redland.html": {
+   "hash": "cecb622ad7ca72bf",
+   "threshold": 0.75
+  },
+  "title of /directory/sharps-disposal-brisbane/scenic-rim.html": {
+   "hash": "5d7d15115054854e",
+   "threshold": 0.75
+  },
+  "title of /directory/sharps-disposal-brisbane/somerset.html": {
+   "hash": "f17c262deb4fafdd",
+   "threshold": 0.75
+  },
+  "title of /directory/sharps-disposal-brisbane/sunshine-coast.html": {
+   "hash": "9a0ecf917a45b1fc",
+   "threshold": 0.75
+  },
+  "title of /directory/sharps-disposal-brisbane/toowoomba.html": {
+   "hash": "e9dd2c8791ae3a7b",
    "threshold": 0.75
   },
   "title of /directory/sharps-disposal-melbourne.html": {
    "hash": "c8d1d8e43e3c041d",
    "threshold": 0.75
   },
+  "title of /directory/sharps-disposal-melbourne/banyule.html": {
+   "hash": "30c132fcffd682e7",
+   "threshold": 0.75
+  },
+  "title of /directory/sharps-disposal-melbourne/bayside.html": {
+   "hash": "315c71cb0a1b568d",
+   "threshold": 0.75
+  },
+  "title of /directory/sharps-disposal-melbourne/boroondara.html": {
+   "hash": "b315b35412b2d916",
+   "threshold": 0.75
+  },
+  "title of /directory/sharps-disposal-melbourne/brimbank.html": {
+   "hash": "f97e5d9e00bf0f6d",
+   "threshold": 0.75
+  },
+  "title of /directory/sharps-disposal-melbourne/cardinia.html": {
+   "hash": "2e91cc608f75cfd2",
+   "threshold": 0.75
+  },
+  "title of /directory/sharps-disposal-melbourne/casey.html": {
+   "hash": "2dd5ea7fdf8e1651",
+   "threshold": 0.75
+  },
+  "title of /directory/sharps-disposal-melbourne/darebin.html": {
+   "hash": "1ebd95ad5b834c8a",
+   "threshold": 0.75
+  },
+  "title of /directory/sharps-disposal-melbourne/frankston.html": {
+   "hash": "7580f9fe3ff60681",
+   "threshold": 0.75
+  },
+  "title of /directory/sharps-disposal-melbourne/glen-eira.html": {
+   "hash": "935b0f162a4c5402",
+   "threshold": 0.75
+  },
+  "title of /directory/sharps-disposal-melbourne/greater-dandenong.html": {
+   "hash": "e746d4081698d938",
+   "threshold": 0.75
+  },
+  "title of /directory/sharps-disposal-melbourne/hobsons-bay.html": {
+   "hash": "f07598bf67c0a81d",
+   "threshold": 0.75
+  },
+  "title of /directory/sharps-disposal-melbourne/hume.html": {
+   "hash": "a1a63cdc45ee4281",
+   "threshold": 0.75
+  },
+  "title of /directory/sharps-disposal-melbourne/kingston.html": {
+   "hash": "56bf88bd6914aa9b",
+   "threshold": 0.75
+  },
+  "title of /directory/sharps-disposal-melbourne/knox.html": {
+   "hash": "4dfcaeda4306263d",
+   "threshold": 0.75
+  },
+  "title of /directory/sharps-disposal-melbourne/manningham.html": {
+   "hash": "0755ae29f66bb928",
+   "threshold": 0.75
+  },
+  "title of /directory/sharps-disposal-melbourne/maribyrnong.html": {
+   "hash": "78bc57336d1f8fa2",
+   "threshold": 0.75
+  },
+  "title of /directory/sharps-disposal-melbourne/maroondah.html": {
+   "hash": "50a016e35417e166",
+   "threshold": 0.75
+  },
+  "title of /directory/sharps-disposal-melbourne/melbourne.html": {
+   "hash": "3058e3a32049a0c9",
+   "threshold": 0.75
+  },
+  "title of /directory/sharps-disposal-melbourne/melton.html": {
+   "hash": "43590de6dbc131e6",
+   "threshold": 0.75
+  },
+  "title of /directory/sharps-disposal-melbourne/merri-bek.html": {
+   "hash": "d46fd69bc349ffd1",
+   "threshold": 0.75
+  },
+  "title of /directory/sharps-disposal-melbourne/monash.html": {
+   "hash": "1034ac6351dfde12",
+   "threshold": 0.75
+  },
+  "title of /directory/sharps-disposal-melbourne/moonee-valley.html": {
+   "hash": "5fed0df3282a8170",
+   "threshold": 0.75
+  },
+  "title of /directory/sharps-disposal-melbourne/mornington-peninsula.html": {
+   "hash": "0b60a912b48b1a2a",
+   "threshold": 0.75
+  },
+  "title of /directory/sharps-disposal-melbourne/nillumbik.html": {
+   "hash": "3ad356d488bfebd6",
+   "threshold": 0.75
+  },
+  "title of /directory/sharps-disposal-melbourne/port-phillip.html": {
+   "hash": "41dc70dc5c4fee6d",
+   "threshold": 0.75
+  },
+  "title of /directory/sharps-disposal-melbourne/stonnington.html": {
+   "hash": "e6d0842b9c04f948",
+   "threshold": 0.75
+  },
+  "title of /directory/sharps-disposal-melbourne/whitehorse.html": {
+   "hash": "ae9502b580a90a17",
+   "threshold": 0.75
+  },
+  "title of /directory/sharps-disposal-melbourne/whittlesea.html": {
+   "hash": "300d4c05b9f0b828",
+   "threshold": 0.75
+  },
+  "title of /directory/sharps-disposal-melbourne/wyndham.html": {
+   "hash": "6d8f03623bf57e2d",
+   "threshold": 0.75
+  },
+  "title of /directory/sharps-disposal-melbourne/yarra-ranges.html": {
+   "hash": "bab8ee570d93e3fb",
+   "threshold": 0.75
+  },
+  "title of /directory/sharps-disposal-melbourne/yarra.html": {
+   "hash": "1d16791e40ac5f41",
+   "threshold": 0.75
+  },
   "title of /directory/sharps-disposal-perth.html": {
    "hash": "8141ddf8b0e50470",
    "threshold": 0.75
   },
+  "title of /directory/sharps-disposal-perth/armadale.html": {
+   "hash": "a12360bcdacaa086",
+   "threshold": 0.75
+  },
+  "title of /directory/sharps-disposal-perth/bassendean.html": {
+   "hash": "65855a83ad968339",
+   "threshold": 0.75
+  },
+  "title of /directory/sharps-disposal-perth/bayswater.html": {
+   "hash": "c327a1dbe0a97f53",
+   "threshold": 0.75
+  },
+  "title of /directory/sharps-disposal-perth/belmont.html": {
+   "hash": "7f44cedf11e6183b",
+   "threshold": 0.75
+  },
+  "title of /directory/sharps-disposal-perth/cambridge.html": {
+   "hash": "9551415722236bf9",
+   "threshold": 0.75
+  },
+  "title of /directory/sharps-disposal-perth/canning.html": {
+   "hash": "526be7aa3a2e4836",
+   "threshold": 0.75
+  },
+  "title of /directory/sharps-disposal-perth/claremont.html": {
+   "hash": "5d90abcb7f83956f",
+   "threshold": 0.75
+  },
+  "title of /directory/sharps-disposal-perth/cockburn.html": {
+   "hash": "1f4f3d9c17f1922c",
+   "threshold": 0.75
+  },
+  "title of /directory/sharps-disposal-perth/cottesloe.html": {
+   "hash": "5d6291d7a7d283e6",
+   "threshold": 0.75
+  },
+  "title of /directory/sharps-disposal-perth/east-fremantle.html": {
+   "hash": "48673000405a8074",
+   "threshold": 0.75
+  },
+  "title of /directory/sharps-disposal-perth/fremantle.html": {
+   "hash": "55592dcd592f61c5",
+   "threshold": 0.75
+  },
+  "title of /directory/sharps-disposal-perth/gosnells.html": {
+   "hash": "6a33eee9e1babca8",
+   "threshold": 0.75
+  },
+  "title of /directory/sharps-disposal-perth/joondalup.html": {
+   "hash": "8e3b76d5e0bd3d21",
+   "threshold": 0.75
+  },
+  "title of /directory/sharps-disposal-perth/kalamunda.html": {
+   "hash": "02f8a6d845d98ba6",
+   "threshold": 0.75
+  },
+  "title of /directory/sharps-disposal-perth/kwinana.html": {
+   "hash": "0221cfe1180eb942",
+   "threshold": 0.75
+  },
+  "title of /directory/sharps-disposal-perth/mandurah.html": {
+   "hash": "e664afac83aa20d6",
+   "threshold": 0.75
+  },
+  "title of /directory/sharps-disposal-perth/melville.html": {
+   "hash": "8856dba4c0792aba",
+   "threshold": 0.75
+  },
+  "title of /directory/sharps-disposal-perth/mosman-park.html": {
+   "hash": "4a18591dbc057b29",
+   "threshold": 0.75
+  },
+  "title of /directory/sharps-disposal-perth/mundaring.html": {
+   "hash": "773897687d1d4466",
+   "threshold": 0.75
+  },
+  "title of /directory/sharps-disposal-perth/nedlands.html": {
+   "hash": "811158b8080e33ad",
+   "threshold": 0.75
+  },
+  "title of /directory/sharps-disposal-perth/peppermint-grove.html": {
+   "hash": "95e29f61e75bb355",
+   "threshold": 0.75
+  },
+  "title of /directory/sharps-disposal-perth/perth.html": {
+   "hash": "c663e080d446d13d",
+   "threshold": 0.75
+  },
+  "title of /directory/sharps-disposal-perth/rockingham.html": {
+   "hash": "678d99e4d167c097",
+   "threshold": 0.75
+  },
+  "title of /directory/sharps-disposal-perth/serpentine-jarrahdale.html": {
+   "hash": "7b13cdb12f1d126d",
+   "threshold": 0.75
+  },
+  "title of /directory/sharps-disposal-perth/south-perth.html": {
+   "hash": "4658c3843cb02ef1",
+   "threshold": 0.75
+  },
+  "title of /directory/sharps-disposal-perth/stirling.html": {
+   "hash": "63a5e2b0b861d28d",
+   "threshold": 0.75
+  },
+  "title of /directory/sharps-disposal-perth/subiaco.html": {
+   "hash": "5086d6bbe36711ef",
+   "threshold": 0.75
+  },
+  "title of /directory/sharps-disposal-perth/swan.html": {
+   "hash": "8259b21754cbdd54",
+   "threshold": 0.75
+  },
+  "title of /directory/sharps-disposal-perth/victoria-park.html": {
+   "hash": "b2305919a22ca205",
+   "threshold": 0.75
+  },
+  "title of /directory/sharps-disposal-perth/vincent.html": {
+   "hash": "6b59f22ede520692",
+   "threshold": 0.75
+  },
+  "title of /directory/sharps-disposal-perth/wanneroo.html": {
+   "hash": "4e67a21c2d4b2629",
+   "threshold": 0.75
+  },
   "title of /directory/sharps-disposal-sydney.html": {
    "hash": "d513a5ff7f39136d",
+   "threshold": 0.75
+  },
+  "title of /directory/sharps-disposal-sydney/bayside.html": {
+   "hash": "f95f21009ea215b9",
+   "threshold": 0.75
+  },
+  "title of /directory/sharps-disposal-sydney/blacktown.html": {
+   "hash": "4a17eeb8ce10d54e",
+   "threshold": 0.75
+  },
+  "title of /directory/sharps-disposal-sydney/blue-mountains.html": {
+   "hash": "754c6ae1b0a5b69b",
+   "threshold": 0.75
+  },
+  "title of /directory/sharps-disposal-sydney/burwood.html": {
+   "hash": "8de7831f33c9a516",
+   "threshold": 0.75
+  },
+  "title of /directory/sharps-disposal-sydney/camden.html": {
+   "hash": "b6cc62233d26b30f",
+   "threshold": 0.75
+  },
+  "title of /directory/sharps-disposal-sydney/campbelltown.html": {
+   "hash": "2aa898b341d64b53",
+   "threshold": 0.75
+  },
+  "title of /directory/sharps-disposal-sydney/canada-bay.html": {
+   "hash": "4406412648d87b95",
+   "threshold": 0.75
+  },
+  "title of /directory/sharps-disposal-sydney/canterbury-bankstown.html": {
+   "hash": "cb03e2ca2c4fc42e",
+   "threshold": 0.75
+  },
+  "title of /directory/sharps-disposal-sydney/city-of-sydney.html": {
+   "hash": "9d10d17a1d8ec23d",
+   "threshold": 0.75
+  },
+  "title of /directory/sharps-disposal-sydney/cumberland.html": {
+   "hash": "0d011f94cd01d13b",
+   "threshold": 0.75
+  },
+  "title of /directory/sharps-disposal-sydney/fairfield.html": {
+   "hash": "9da024d2573af4e8",
+   "threshold": 0.75
+  },
+  "title of /directory/sharps-disposal-sydney/georges-river.html": {
+   "hash": "331ccfe055000548",
+   "threshold": 0.75
+  },
+  "title of /directory/sharps-disposal-sydney/hawkesbury.html": {
+   "hash": "ad4b4610becb6400",
+   "threshold": 0.75
+  },
+  "title of /directory/sharps-disposal-sydney/hornsby.html": {
+   "hash": "699bc47b459dd115",
+   "threshold": 0.75
+  },
+  "title of /directory/sharps-disposal-sydney/hunters-hill.html": {
+   "hash": "7265728d7873f0cd",
+   "threshold": 0.75
+  },
+  "title of /directory/sharps-disposal-sydney/inner-west.html": {
+   "hash": "6801c64a74e5956d",
+   "threshold": 0.75
+  },
+  "title of /directory/sharps-disposal-sydney/ku-ring-gai.html": {
+   "hash": "280525b974e57aa0",
+   "threshold": 0.75
+  },
+  "title of /directory/sharps-disposal-sydney/lane-cove.html": {
+   "hash": "7b299ab0a4e8fca8",
+   "threshold": 0.75
+  },
+  "title of /directory/sharps-disposal-sydney/liverpool.html": {
+   "hash": "59bafdc87c34b8eb",
+   "threshold": 0.75
+  },
+  "title of /directory/sharps-disposal-sydney/mosman.html": {
+   "hash": "519ecc8f58451557",
+   "threshold": 0.75
+  },
+  "title of /directory/sharps-disposal-sydney/north-sydney.html": {
+   "hash": "24811389c2a17d88",
+   "threshold": 0.75
+  },
+  "title of /directory/sharps-disposal-sydney/northern-beaches.html": {
+   "hash": "a57d43b39a1eaff7",
+   "threshold": 0.75
+  },
+  "title of /directory/sharps-disposal-sydney/parramatta.html": {
+   "hash": "3354451267077673",
+   "threshold": 0.75
+  },
+  "title of /directory/sharps-disposal-sydney/penrith.html": {
+   "hash": "16c8df9cd48dd83d",
+   "threshold": 0.75
+  },
+  "title of /directory/sharps-disposal-sydney/randwick.html": {
+   "hash": "81c9f7cc891c4840",
+   "threshold": 0.75
+  },
+  "title of /directory/sharps-disposal-sydney/ryde.html": {
+   "hash": "0a683846c61efdfd",
+   "threshold": 0.75
+  },
+  "title of /directory/sharps-disposal-sydney/strathfield.html": {
+   "hash": "57cc0d822bbedffb",
+   "threshold": 0.75
+  },
+  "title of /directory/sharps-disposal-sydney/sutherland-shire.html": {
+   "hash": "228586696bd8664a",
+   "threshold": 0.75
+  },
+  "title of /directory/sharps-disposal-sydney/the-hills-shire.html": {
+   "hash": "691a622f4973f8bb",
+   "threshold": 0.75
+  },
+  "title of /directory/sharps-disposal-sydney/waverley.html": {
+   "hash": "badf58e24a8837cf",
+   "threshold": 0.75
+  },
+  "title of /directory/sharps-disposal-sydney/willoughby.html": {
+   "hash": "a3d9bd01fef4702a",
+   "threshold": 0.75
+  },
+  "title of /directory/sharps-disposal-sydney/wollondilly.html": {
+   "hash": "755dab49a0e90d21",
+   "threshold": 0.75
+  },
+  "title of /directory/sharps-disposal-sydney/woollahra.html": {
+   "hash": "38175dae82228e8e",
    "threshold": 0.75
   },
   "title of /directory/sharps-rules-by-state.html": {
