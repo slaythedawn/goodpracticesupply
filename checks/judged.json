@@ -17,91 +17,91 @@
    "threshold": 0.75
   },
   "/directory.html": {
-   "hash": "ca5915dbf75eaba8",
+   "hash": "5b4f357627a83d57",
    "threshold": 0.75
   },
   "/directory/clinical-waste-collectors.html": {
-   "hash": "3c479d37fcd66ecd",
+   "hash": "9556729ea66db27b",
    "threshold": 0.75
   },
   "/directory/consumables-schemes.html": {
-   "hash": "0efb515d2397df1c",
+   "hash": "a043fe962510866e",
    "threshold": 0.75
   },
   "/directory/donate-medical-supplies.html": {
-   "hash": "9175a69d7b63d9ff",
+   "hash": "b2506cc1c7c2192b",
    "threshold": 0.75
   },
   "/directory/flying-with-needles.html": {
-   "hash": "fd0644b24b5cb68a",
+   "hash": "3ee85dbee80b448b",
    "threshold": 0.75
   },
   "/directory/needle-and-syringe-programs-act.html": {
-   "hash": "6b93180c2106e891",
+   "hash": "9c0e56e9cc72df98",
    "threshold": 0.75
   },
   "/directory/needle-and-syringe-programs-nsw.html": {
-   "hash": "29837ef29ac2571a",
+   "hash": "29946e277a887d81",
    "threshold": 0.75
   },
   "/directory/needle-and-syringe-programs-nt.html": {
-   "hash": "2d346ae98a748d93",
+   "hash": "35c3be6ed598593b",
    "threshold": 0.75
   },
   "/directory/needle-and-syringe-programs-qld.html": {
-   "hash": "2d83af989cbad6ff",
+   "hash": "feaac2fada5aaa41",
    "threshold": 0.75
   },
   "/directory/needle-and-syringe-programs-sa.html": {
-   "hash": "d33a32289b68d3cb",
+   "hash": "b316bf11451786b7",
    "threshold": 0.75
   },
   "/directory/needle-and-syringe-programs-tas.html": {
-   "hash": "32b3333d16fe9450",
+   "hash": "9e430a29e4d9508b",
    "threshold": 0.75
   },
   "/directory/needle-and-syringe-programs-vic.html": {
-   "hash": "3b50302a693ad5f0",
+   "hash": "3aef96a0718a3f95",
    "threshold": 0.75
   },
   "/directory/needle-and-syringe-programs-wa.html": {
-   "hash": "880931e34020804b",
+   "hash": "c4189289ed56ff1a",
    "threshold": 0.75
   },
   "/directory/needle-and-syringe-programs.html": {
-   "hash": "5c6917bcb6edb18c",
+   "hash": "b5712a61a95fa1a8",
    "threshold": 0.75
   },
   "/directory/sharps-disposal-adelaide.html": {
-   "hash": "a01f1405ba5072b9",
+   "hash": "4328230c8c924a25",
    "threshold": 0.75
   },
   "/directory/sharps-disposal-brisbane.html": {
-   "hash": "7888625015ebe343",
+   "hash": "9de89d2dd81370ae",
    "threshold": 0.75
   },
   "/directory/sharps-disposal-melbourne.html": {
-   "hash": "a6336a46f6db55ef",
+   "hash": "4c77e93c560b2e61",
    "threshold": 0.75
   },
   "/directory/sharps-disposal-perth.html": {
-   "hash": "fa0e57449ff4bb4c",
+   "hash": "02f8b068a3927e77",
    "threshold": 0.75
   },
   "/directory/sharps-disposal-sydney.html": {
-   "hash": "819b387b94ac06c9",
+   "hash": "0696d9bb1cb42ea9",
    "threshold": 0.75
   },
   "/directory/sharps-rules-by-state.html": {
-   "hash": "447801a122ac16db",
+   "hash": "e4c99ff3f98630aa",
    "threshold": 0.75
   },
   "/directory/support-organisations.html": {
-   "hash": "6285cc76a83fbea1",
+   "hash": "947a135eaa297e26",
    "threshold": 0.75
   },
   "/directory/wound-care-services.html": {
-   "hash": "1018f7ba3f6f2849",
+   "hash": "5fe8374c84c6019d",
    "threshold": 0.75
   },
   "/for/clinic-fit-out.html": {
@@ -129,7 +129,7 @@
    "threshold": 0.75
   },
   "/gauge-finder.html": {
-   "hash": "83edb8471a690948",
+   "hash": "9e3979fa7b8c29d6",
    "threshold": 0.75
   },
   "/index.html": {
@@ -198,6 +198,10 @@
   },
   "/learn/wound-dressing-types.html": {
    "hash": "d1a20dd64818d1fb",
+   "threshold": 0.75
+  },
+  "/privacy.html": {
+   "hash": "58244c35f4343a0d",
    "threshold": 0.75
   },
   "/shop.html": {
@@ -480,6 +484,10 @@
    "hash": "0e345a6faee4dc4f",
    "threshold": 0.75
   },
+  "chrome, on all 118 pages": {
+   "hash": "eb19900f8178f18e",
+   "threshold": 0.75
+  },
   "chrome, on all 91 pages": {
    "hash": "ff78cc192cef9b8d",
    "threshold": 0.75
@@ -686,6 +694,10 @@
   },
   "description of /learn/wound-dressing-types.html": {
    "hash": "dffce46d2120867b",
+   "threshold": 0.75
+  },
+  "description of /privacy.html": {
+   "hash": "a3e52226c629fd6f",
    "threshold": 0.75
   },
   "description of /shop.html": {
@@ -1154,6 +1166,10 @@
   },
   "title of /learn/wound-dressing-types.html": {
    "hash": "d6b7dd653b9560e2",
+   "threshold": 0.75
+  },
+  "title of /privacy.html": {
+   "hash": "e61ace249be44b29",
    "threshold": 0.75
   },
   "title of /shop.html": {
