@@ -1118,7 +1118,8 @@ def nsp_entry(r):
     o = ['            <div style="%s">%s</div>\n' % (LABEL, E(r['kind'])),
          '            <h3 style="%s;margin-bottom:6px">%s</h3>\n' % (H3, out_link(r['url'], r['name'])),
          '            <div style="font-size:15.5px;color:#0E0E0E">%s</div>\n'
-         % E(' · '.join(x for x in (r.get('run_by'), r.get('where')) if x))]
+         % E(' · '.join(x for x in (r.get('run_by') if r.get('run_by') != r['name'] else None,
+                                    r.get('where')) if x))]
     if r.get('offers'):
         o.append('            <div style="margin-top:8px;font-size:15px;line-height:1.5;color:#3A3A38">%s</div>\n'
                  % E(r['offers']))
@@ -1133,7 +1134,7 @@ def nsp_entry(r):
         if r.get('pied_note'):
             o.append('            <div style="margin-top:6px;%s">%s</div>\n' % (SMALL, E(r['pied_note'])))
     if r.get('limits'):
-        o.append(quoted('What it says it does not cover', r['limits']))
+        o.append(quoted('A limit the page states', r['limits']))
     if r.get('note'):
         o.append('            <div style="margin-top:10px;%s">%s</div>\n' % (SMALL, E(r['note'])))
     tail = []
@@ -1179,10 +1180,9 @@ def nsp_state_page(data, group):
         regrouped.append(dict(r, group=head_for))
     has_finder = any(r['kind'] == 'Outlet finder' for r in rows)
     answer = ('This page lists %d needle and syringe services %s that have a page of their own, '
-              'starting with the government program%s. It is not every outlet. %s'
-              % (n, inwhere, ' and its outlet finder' if has_finder else '',
-                 'The outlet finder is the full and current list.' if has_finder
-                 else 'The program’s own page is the place to ask where the outlets are.'))
+              'starting with the government program%s. It is not every outlet. The program '
+              'page and the list or finder shown first are where the current outlets are.'
+              % (n, inwhere, ' and its outlet list or finder' if has_finder else ''))
     intro = ['How to read this',
              'A needle and syringe program supplies sterile injecting equipment and takes used '
              'equipment back for disposal. The services below describe themselves on their own '
@@ -1235,10 +1235,10 @@ def nsp_national_page(data):
     with_program = sum(1 for g in states if any(r['group'] == g and r['kind'] == 'State program' for r in rows))
     answer = ('Needle and syringe programs are run state by state, and each state and territory '
               'publishes its own page about its program. This page links the national finders '
-              'and, for each of the %d states and territories, the program’s page and its outlet '
-              'finder. A page for each state then lists the supervised injecting services, peer '
+              'and, for each of the %s states and territories, the program’s page and its outlet '
+              'list or finder. A page for each state then lists the supervised injecting services, peer '
               'organisations and fixed-site services we could find and read: %d services in all.'
-              % (with_program, total))
+              % ({8: 'eight'}.get(with_program, str(with_program)), total))
     desc = ('Needle and syringe programs, supervised injecting services and peer organisations '
             'in every Australian state and territory, each from its own page. %d services.' % total)
     trail = [('Home', '/'), ('Directory', '/directory'), ('Needle and syringe programs', None)]
@@ -1255,8 +1255,8 @@ def nsp_national_page(data):
         'program, the outlet finder or list, any medically supervised injecting service, the '
         'peer organisation, and fixed-site services that have a page of their own. Every '
         'entry is taken from that page, read on %s, and links to it.' % data['checked'],
-        'We do not copy opening hours or outlet lists, because they change. The finder for '
-        'each state is the full and current list. These pages are a way to reach it.']))
+        'We do not copy opening hours or outlet lists, because they change. Each state’s own '
+        'list or finder is where the current outlets are. These pages are a way to reach it.']))
     if national:
         a('    <section style="border-bottom:1px solid #E3E3E1;background:#F2F2F1">\n      <div style="%s">\n' % WRAP)
         a('        <h2 style="%s">National</h2>\n' % H2)
@@ -1292,14 +1292,15 @@ def nsp_national_page(data):
             where = 'National' if r['group'] == 'National' else NSP_STATES[r['group']][1]
             names.append('%s (%s)' % (r['name'], where))
         a(prose_section('Performance and image enhancing drugs', [
-            'Some services say on their own page that they see people who inject steroids, '
-            'peptides or other performance and image enhancing drugs, or that they keep '
-            'equipment packs for them. Where a page says so, the entry quotes it. Where a page '
-            'does not say, we have not assumed it either way, so ask the service.',
-            'On %s the pages that said so were: %s.' % (data['checked'], ', '.join(names)),
-            'One state program’s page says its outlets are not funded to supply equipment for '
+            'Some of these pages mention people who inject steroids, peptides or other '
+            'performance and image enhancing drugs. A few describe a service for them, some '
+            'list an equipment pack, and some only point elsewhere. The entry quotes the words '
+            'so you can see which. Where a page does not mention them, we have not assumed '
+            'anything either way, so ask the service.',
+            'On %s the pages that mentioned them were: %s.' % (data['checked'], ', '.join(names)),
+            'Queensland’s program page says its outlets are not funded to supply equipment for '
             'injecting medical, cosmetic or therapeutic substances. The entry quotes it.'
-            if any(r.get('limits') for r in rows) else
+            if any(r.get('limits') and r['group'] == 'Queensland' and r['kind'] == 'State program' for r in rows) else
             'Good Practice Supply does not supply any medicine.'], shaded=True))
     a(prose_section('Missing, or out of date?', [
         'If a service here has moved, closed or changed, or you run a service that belongs on '

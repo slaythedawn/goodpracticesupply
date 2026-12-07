@@ -71,6 +71,15 @@ https://goodpracticesupply.com.au/llms-full.txt
 - [Where to donate unused medical supplies](https://goodpracticesupply.com.au/directory/donate-medical-supplies): Organisations that take unused dressings, syringes, gloves and other supplies, and what each will accept.
 - [Schemes that help pay for medical consumables](https://goodpracticesupply.com.au/directory/consumables-schemes): Government schemes that subsidise or supply consumables used at home, and how to apply for each.
 - [Rules for premises that use sharps, state by state](https://goodpracticesupply.com.au/directory/sharps-rules-by-state): The official pages on skin penetration, clinical waste and sharps for businesses in each state and territory.
+- [Needle and syringe programs in Australia](https://goodpracticesupply.com.au/directory/needle-and-syringe-programs): Needle and syringe programs, supervised injecting services and peer organisations in each state and territory, from each service’s own page.
+- [Needle and syringe programs in New South Wales](https://goodpracticesupply.com.au/directory/needle-and-syringe-programs-nsw): The government program, its outlet finder and the services with a page of their own in New South Wales.
+- [Needle and syringe programs in Victoria](https://goodpracticesupply.com.au/directory/needle-and-syringe-programs-vic): The government program, its outlet finder and the services with a page of their own in Victoria.
+- [Needle and syringe programs in Queensland](https://goodpracticesupply.com.au/directory/needle-and-syringe-programs-qld): The government program, its outlet finder and the services with a page of their own in Queensland.
+- [Needle and syringe programs in Western Australia](https://goodpracticesupply.com.au/directory/needle-and-syringe-programs-wa): The government program, its outlet finder and the services with a page of their own in Western Australia.
+- [Needle and syringe programs in South Australia](https://goodpracticesupply.com.au/directory/needle-and-syringe-programs-sa): The government program, its outlet finder and the services with a page of their own in South Australia.
+- [Needle and syringe programs in Tasmania](https://goodpracticesupply.com.au/directory/needle-and-syringe-programs-tas): The government program, its outlet finder and the services with a page of their own in Tasmania.
+- [Needle and syringe programs in the ACT](https://goodpracticesupply.com.au/directory/needle-and-syringe-programs-act): The government program, its outlet finder and the services with a page of their own in the ACT.
+- [Needle and syringe programs in the NT](https://goodpracticesupply.com.au/directory/needle-and-syringe-programs-nt): The government program, its outlet finder and the services with a page of their own in the NT.
 
 ## What the catalogue covers
 

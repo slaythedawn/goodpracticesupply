@@ -139,11 +139,12 @@ One line per run: date, kind, what happened.
 
 ## The directory
 
-`/directory` is built by `gen/directory.py` from the files in `gen/data/`. Twelve
+`/directory` is built by `gen/directory.py` from the files in `gen/data/`. Thirteen
 lists as of 7 December 2026: sharps disposal by council for Greater Sydney,
 Greater Melbourne, Brisbane with South East Queensland, Greater Perth and
 Greater Adelaide (the last two added on 7 December in a working session, at
 the owner's request, after the Sydney list drew 139 impressions in five days);
+needle and syringe programs, nationally and by state;
 support
 organisations; flying with needles; private wound care services; clinical
 waste collectors; where to donate unused supplies; schemes that help pay for
@@ -159,6 +160,15 @@ Things on these lists that go out of date on a known day, so check them first:
   the figure on the page is wrong from 1 January 2027 until it is re-read.
 - Share the Dignity on the donation page is marked as between drives. Its
   boxes reopen in March 2027.
+- The needle and syringe programs list (`gen/data/needle-syringe-programs.json`,
+  one national page and a page for each state and territory, added 7 December
+  2026 at the owner's request) has three rules of its own, written at the top
+  of that section of `gen/directory.py`: titles and headings name services and
+  never a drug, nothing about how to inject, and the business supplies no
+  medicine. Pages we could not read on 7 December and should be read first at
+  any recheck: the NSW Health outlet finder, the Uniting injecting centre page,
+  the Cairns service page, Your Community Health in Victoria. A service that
+  asks to be removed is removed the same day.
 - Eighteen of the 31 Perth councils are gaps, and three Perth entries record a
   council contradicting itself or the state (Armadale, Bayswater, Stirling).
   The Recycle Right A to Z page, where seven Perth councils send residents,
