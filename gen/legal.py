@@ -121,10 +121,106 @@ def build_one(slug, title, blurb):
                 path=path)
 
 
+# The privacy notice that stands until the six documents are settled.
+#
+# The owner asked for it on 7 December 2026, the day page counting was switched
+# on, so that the site says what it collects. It is not the lawyer's privacy
+# policy and makes none of that document's undertakings. It is a list of what
+# this website does today, and every sentence was checked against the code on
+# the day it was written:
+#
+#   - no cookie and no browser storage is set anywhere under docs/
+#   - docs/search.js loads Vercel Web Analytics, drops everything after the
+#     path, and stands down for Do Not Track and Global Privacy Control
+#   - api/subscribe.js sends an address, the page and its topic to Resend
+#   - api/contact.js and api/apply.js send the form to one mailbox by email
+#   - the pages load code from unpkg and fonts from Google Fonts
+#
+# Change the code and this has to change in the same commit, for the same
+# reason as the Gauge Finder's promises. When LEGAL_LIVE is switched on the
+# lawyer's privacy policy is written to the same address and replaces it.
+PRIVACY_UPDATED = '7 December 2026'
+PRIVACY_BLURB = ('What this website collects when you visit, sign up or send us a message, '
+                 'and what happens to it. No cookies and no advertising.')
+PRIVACY = [
+    ('The short version', [
+        'We collect as little as we can. This website sets no cookies, shows no advertising '
+        'and does not sell or share personal information. This page describes the website as '
+        'it works today and was last updated on %s.' % PRIVACY_UPDATED,
+    ]),
+    ('When you visit', [
+        'We count page views with Vercel Web Analytics. It uses no cookies and does not follow '
+        'you from one website to another. It records the page viewed, the website you came '
+        'from, the kind of device and browser, and the country. When you follow a link to '
+        'another website, we count the click and the name of that website.',
+        'Anything after the page address, such as a search term, is removed before a count is '
+        'sent. If your browser sends a Do Not Track or Global Privacy Control signal, nothing '
+        'is counted.',
+        'The website is hosted by Vercel. Like any web host, it receives your IP address in '
+        'order to deliver a page, and its servers may be outside Australia. Fonts are loaded '
+        'from Google Fonts and some of the code that runs the pages from a public content '
+        'delivery network, so your browser makes requests to those services as well.',
+    ]),
+    ('The Gauge Finder, the calculator and search', [
+        'The Gauge Finder and the reconstitution calculator run in your browser. What you '
+        'enter stays in that browser tab. It is not sent to us and it is not stored.',
+        'The search on this website and the search in the directory also run in your browser. '
+        'What you type is not sent to us.',
+    ]),
+    ('When you give us your email address', [
+        'If you leave an email address in a sign-up box, we keep the address, the page you '
+        'were on and what that page was about. We use it to send restock notices and new '
+        'guides, two or three emails a month at most. Every email has a link that stops them.',
+        'The list is held by Resend, the service that sends our email. We do not sell it or '
+        'share it with anyone else.',
+    ]),
+    ('When you send us a message', [
+        'If you use the contact form or apply for a clinic account, what you put in the form '
+        'reaches us by email: your name, your email address, the name of your practice and '
+        'its ABN if you gave them, and your message. We use it to answer you.',
+    ]),
+    ('Orders, payments and health information', [
+        'This website does not take orders or payments yet, so we hold no order, delivery or '
+        'payment details. This page will be updated before that changes.',
+        'We do not ask what you are treating or what you have been prescribed, and nothing on '
+        'this website needs you to tell us.',
+    ]),
+    ('Seeing, correcting or deleting what we hold', [
+        'Write to hello@gpsupply.com.au and we will tell you what we hold about you, correct '
+        'it or delete it. To stop our emails, use the link in any of them or write to the '
+        'same address.',
+    ]),
+]
+
+
+def interim_privacy():
+    path, title = '/privacy', 'Privacy'
+    m = []
+    a = m.append
+    a('<main>\n')
+    a('    <section style="border-bottom:1px solid #E3E3E1">\n      <div style="%s">\n' % WRAP)
+    a('        %s\n' % crumbs([('Home', '/'), (title, path)]))
+    a('        <h1 style="%s;max-width:26ch">%s</h1>\n' % (H1, E(title)))
+    a('        <p style="margin:16px 0 0;font-size:17px;line-height:1.6;color:#3A3A38;'
+      'max-width:62ch">%s</p>\n' % E(PRIVACY_BLURB))
+    a('      </div>\n    </section>\n\n')
+    a(prose(PRIVACY))
+    a('  </main>')
+    # The header menus are part of the page component, so the page needs the
+    # same component script every other generated page carries.
+    from shop import LEARNCOLS, MENUCOLS, HEADER_VALS, REVEAL, SCRIPT_OPEN
+    from guides import SCRIPT
+    script = SCRIPT % (SCRIPT_OPEN, REVEAL, HEADER_VALS, LEARNCOLS, MENUCOLS)
+    head = '\n'.join([META.blocks(path, META.legal(title, PRIVACY_BLURB, path)),
+                      SEO.jsonld(SEO.breadcrumbs([('Home', '/'), (title, path)]))])
+    return page(title, ''.join(m), script, head_extra=head, path=path)
+
+
 def main():
     if not SEO.LEGAL_LIVE:
-        print('legal: LEGAL_LIVE is off, so nothing was written. '
-              'The six documents are drafts, see legal/README.md.')
+        io.open(os.path.join(DOCS, 'privacy.html'), 'w', encoding='utf-8').write(interim_privacy())
+        print('legal: LEGAL_LIVE is off. The six documents are drafts, see legal/README.md, '
+              'so only the short privacy notice was written.')
         return 0
     # Build all six, then write all six. Two reasons, and the first one bit.
     #

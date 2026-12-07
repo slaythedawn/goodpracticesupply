@@ -30,6 +30,7 @@ STATIC = [
     ('/learn', '0.6', 'monthly'),
     ('/about', '0.5', 'yearly'),
     ('/contact', '0.5', 'yearly'),
+    ('/privacy', '0.2', 'yearly'),
     ('/for/glp-1-injections', '0.8', 'monthly'),
     ('/for/trt-injections', '0.8', 'monthly'),
     ('/for/peptide-reconstitution', '0.8', 'monthly'),

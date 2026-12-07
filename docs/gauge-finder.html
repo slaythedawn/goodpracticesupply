@@ -303,8 +303,8 @@
             <div style="font-size:15.5px;line-height:1.55;color:#3A3A38">What you inject is between you and your prescriber. We only need to know enough to pick the right needle.</div>
           </div>
           <div style="background:#F2F2F1;border:1px solid #E3E3E1;border-radius:22px;padding:26px 24px">
-            <div style="font-family:'Archivo',sans-serif;font-weight:600;font-size:18px;letter-spacing:-.02em;margin-bottom:9px">No tracking, no profiling</div>
-            <div style="font-size:15.5px;line-height:1.55;color:#3A3A38">Nothing here is used for advertising, shared with a third party, or attached to your order history. Ever.</div>
+            <div style="font-family:'Archivo',sans-serif;font-weight:600;font-size:18px;letter-spacing:-.02em;margin-bottom:9px">No profiling, no advertising</div>
+            <div style="font-size:15.5px;line-height:1.55;color:#3A3A38">Your answers are never used for advertising, shared with a third party, or attached to your order history. We count visits to this page, without cookies. What you answer is not part of that count.</div>
           </div>
         </div>
         <div style="font-family:'IBM Plex Mono',monospace;font-weight:500;font-size:11.5px;color:#59595A;margin-top:28px;line-height:1.7;max-width:78ch">General guidance only, not medical advice. Your prescriber or diabetes educator sets your dose, your site and your technique. If what they told you differs from this, follow them.</div>
@@ -390,58 +390,56 @@
 
     <script>
     (function () {
+      // One listener on the document, not one on each form. Every page here is
+      // taken over by its page component a moment after it loads, and that
+      // replaces the form. A listener put on the form itself was lost when it
+      // did: the button then submitted the form the browser's own way, the page
+      // reloaded with the address in its URL, and nothing reached the list.
+      // That was the case on every page from the day this was written until
+      // 7 December 2026.
       if (window.__gpSubscribe) return;
       window.__gpSubscribe = true;
-      function wire(form) {
+      document.addEventListener('submit', function (ev) {
+        var form = ev.target && ev.target.closest ? ev.target.closest('[data-gp-subscribe]') : null;
+        if (!form) return;
+        ev.preventDefault();
         var status = form.querySelector('[data-gp-status]');
         var button = form.querySelector('button');
         function say(msg, ok) {
           status.textContent = msg;
           status.style.color = ok ? '#1C4034' : '#8A2B22';
         }
-        form.addEventListener('submit', function (ev) {
-          ev.preventDefault();
-          var email = form.querySelector('[name=email]').value.trim();
-          if (!/^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(email)) {
-            say('That does not look like an email address.', false);
-            return;
+        var email = form.querySelector('[name=email]').value.trim();
+        if (!/^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(email)) {
+          say('That does not look like an email address.', false);
+          return;
+        }
+        button.disabled = true;
+        say('Just a moment.', true);
+        fetch('/api/subscribe', {
+          method: 'POST',
+          headers: { 'Content-Type': 'application/json' },
+          body: JSON.stringify({
+            email: email,
+            source: form.getAttribute('data-gp-source') || location.pathname,
+            interest: form.getAttribute('data-gp-interest') || 'general',
+            website: form.querySelector('[name=website]').value
+          })
+        }).then(function (r) {
+          return r.json().catch(function () { return { ok: r.ok }; });
+        }).then(function (d) {
+          if (d && d.ok) {
+            form.querySelector('[name=email]').value = '';
+            say('You are on the list. Thanks.', true);
+          } else {
+            say((d && d.message) || 'Something went wrong. Try again in a minute.', false);
           }
-          button.disabled = true;
-          say('Just a moment.', true);
-          fetch('/api/subscribe', {
-            method: 'POST',
-            headers: { 'Content-Type': 'application/json' },
-            body: JSON.stringify({
-              email: email,
-              source: form.getAttribute('data-gp-source') || location.pathname,
-              interest: form.getAttribute('data-gp-interest') || 'general',
-              website: form.querySelector('[name=website]').value
-            })
-          }).then(function (r) {
-            return r.json().catch(function () { return { ok: r.ok }; });
-          }).then(function (d) {
-            if (d && d.ok) {
-              form.querySelector('[name=email]').value = '';
-              say('You are on the list. Thanks.', true);
-            } else {
-              say((d && d.message) || 'Something went wrong. Try again in a minute.', false);
-            }
-            button.disabled = false;
-          }).catch(function () {
-            say('We could not reach the server. Check your connection and try again.', false);
-            button.disabled = false;
-          });
+          button.disabled = false;
+        }).catch(function () {
+          say('We could not reach the server. Check your connection and try again.', false);
+          button.disabled = false;
         });
-      }
-      function boot() {
-        var forms = document.querySelectorAll('[data-gp-subscribe]');
-        for (var i = 0; i < forms.length; i++) wire(forms[i]);
-      }
-      if (document.readyState === 'loading') {
-        document.addEventListener('DOMContentLoaded', boot);
-      } else {
-        boot();
-      }
+      });
     })();
     </script>
 
@@ -494,6 +492,7 @@
           <a href="/clinic-portal" style="color:#B7CFC3;font-size:15px" style-hover="color:#FAFAFA">Clinic Portal</a>
           <a href="/contact" style="color:#B7CFC3;font-size:15px" style-hover="color:#FAFAFA">Contact</a>
           <a href="/contact" style="color:#B7CFC3;font-size:15px" style-hover="color:#FAFAFA">Delivery &amp; returns</a>
+          <a href="/privacy" style="color:#B7CFC3;font-size:15px" style-hover="color:#FAFAFA">Privacy</a>
         </div>
       </div>
       <div style="display:flex;justify-content:space-between;gap:24px;flex-wrap:wrap;padding-top:24px">

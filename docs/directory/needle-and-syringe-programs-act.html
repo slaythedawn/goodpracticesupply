@@ -402,6 +402,83 @@
 </div>
     </div>
 
+    <section style="background:#EDEDEB;border-top:1px solid #E3E3E1;border-bottom:1px solid #E3E3E1">
+      <div style="max-width:1440px;margin:0 auto;padding:clamp(48px,7vw,96px) clamp(20px,5vw,72px)">
+        <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(min(320px,100%),1fr));gap:clamp(24px,4vw,56px);align-items:start">
+          <div>
+            <div style="font-family:'IBM Plex Mono',monospace;font-weight:500;font-size:11px;letter-spacing:.16em;text-transform:uppercase;color:#1C4034;margin-bottom:12px">Stay in the loop</div>
+            <h2 style="font-family:'Archivo',sans-serif;font-weight:600;font-size:clamp(22px,2.4vw,30px);letter-spacing:-.025em;line-height:1.1;margin:0 0 12px">New lists and guides, by email</h2>
+            <p style="margin:0;font-size:16px;line-height:1.55;color:#3A3A38;max-width:46ch">We keep adding lists and guides. Leave an address and we will tell you what is new.</p>
+          </div>
+          <div>
+            <form data-gp-subscribe data-gp-source="/directory/needle-and-syringe-programs-act" data-gp-interest="directory" novalidate style="display:flex;flex-wrap:wrap;gap:10px">
+              <label for="gp-sub-email" style="position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap">Email address</label>
+              <input id="gp-sub-email" name="email" type="email" inputmode="email" autocomplete="email" placeholder="you@example.com.au" style="width:100%;padding:13px 15px;border:1px solid #C4C4C2;border-radius:12px;font-family:'Archivo',sans-serif;font-size:16px;background:#FFF;color:#0E0E0E;flex:1 1 240px">
+              <input name="website" type="text" tabindex="-1" autocomplete="off" aria-hidden="true" style="position:absolute;left:-9999px;width:1px;height:1px">
+              <button type="submit" style="padding:13px 26px;border:0;border-radius:12px;background:#1C4034;color:#FAFAFA;font-family:'Archivo',sans-serif;font-weight:600;font-size:16px;cursor:pointer;white-space:nowrap">Keep me posted</button>
+              <p data-gp-status role="status" aria-live="polite" style="flex:1 1 100%;margin:2px 0 0;font-size:14.5px;line-height:1.5;min-height:1.4em;color:#1C4034"></p>
+            </form>
+            <p style="margin:14px 0 0;font-size:13.5px;line-height:1.55;color:#59595A;max-width:44ch">Restock notices and new guides. Two or three emails a month at most, one click to stop, and we do not sell or share the address.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <script>
+    (function () {
+      // One listener on the document, not one on each form. Every page here is
+      // taken over by its page component a moment after it loads, and that
+      // replaces the form. A listener put on the form itself was lost when it
+      // did: the button then submitted the form the browser's own way, the page
+      // reloaded with the address in its URL, and nothing reached the list.
+      // That was the case on every page from the day this was written until
+      // 7 December 2026.
+      if (window.__gpSubscribe) return;
+      window.__gpSubscribe = true;
+      document.addEventListener('submit', function (ev) {
+        var form = ev.target && ev.target.closest ? ev.target.closest('[data-gp-subscribe]') : null;
+        if (!form) return;
+        ev.preventDefault();
+        var status = form.querySelector('[data-gp-status]');
+        var button = form.querySelector('button');
+        function say(msg, ok) {
+          status.textContent = msg;
+          status.style.color = ok ? '#1C4034' : '#8A2B22';
+        }
+        var email = form.querySelector('[name=email]').value.trim();
+        if (!/^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(email)) {
+          say('That does not look like an email address.', false);
+          return;
+        }
+        button.disabled = true;
+        say('Just a moment.', true);
+        fetch('/api/subscribe', {
+          method: 'POST',
+          headers: { 'Content-Type': 'application/json' },
+          body: JSON.stringify({
+            email: email,
+            source: form.getAttribute('data-gp-source') || location.pathname,
+            interest: form.getAttribute('data-gp-interest') || 'general',
+            website: form.querySelector('[name=website]').value
+          })
+        }).then(function (r) {
+          return r.json().catch(function () { return { ok: r.ok }; });
+        }).then(function (d) {
+          if (d && d.ok) {
+            form.querySelector('[name=email]').value = '';
+            say('You are on the list. Thanks.', true);
+          } else {
+            say((d && d.message) || 'Something went wrong. Try again in a minute.', false);
+          }
+          button.disabled = false;
+        }).catch(function () {
+          say('We could not reach the server. Check your connection and try again.', false);
+          button.disabled = false;
+        });
+      });
+    })();
+    </script>
+
     <section data-d="linknote">
 <h2>Linking to this page</h2>
 <p>You are welcome to link here from your own website, and you do not need to ask. If somebody else looks after your site, send them this.</p>
@@ -460,6 +537,7 @@
           <a href="/clinic-portal" style="color:#B7CFC3;font-size:15px" style-hover="color:#FAFAFA">Clinic Portal</a>
           <a href="/contact" style="color:#B7CFC3;font-size:15px" style-hover="color:#FAFAFA">Contact</a>
           <a href="/contact" style="color:#B7CFC3;font-size:15px" style-hover="color:#FAFAFA">Delivery &amp; returns</a>
+          <a href="/privacy" style="color:#B7CFC3;font-size:15px" style-hover="color:#FAFAFA">Privacy</a>
         </div>
       </div>
       <div style="display:flex;justify-content:space-between;gap:24px;flex-wrap:wrap;padding-top:24px">

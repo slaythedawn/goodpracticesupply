@@ -21,7 +21,7 @@ COLS = [
            ('Always Stocked','/always-stocked'),('Directory','/directory'),('All guides','/learn')]),
  ('Company', [('About','/about'),('Clinic Portal','/clinic-portal'),('Contact','/contact')] +
            ([('Shipping','/shipping'),('Refunds & returns','/refunds')] if SEO.LEGAL_LIVE
-            else [('Delivery & returns','/contact')])),
+            else [('Delivery & returns','/contact'),('Privacy','/privacy')])),
 ]
 
 def build():

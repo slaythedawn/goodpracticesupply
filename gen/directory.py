@@ -18,8 +18,12 @@
 #   - A gap is published as a gap. "We could not find it" is information, and
 #     filling it from a neighbouring council would send somebody carrying used
 #     needles to the wrong place.
-#   - No product block and no sign-up box. These pages are reference, and they
-#     have to read that way to the people being asked to link to them.
+#   - No product block. These pages are reference, and they have to read that
+#     way to the people being asked to link to them. On 7 December 2026 the
+#     owner decided two things may sit on them all the same: one line on the
+#     council lists pointing to the guide on sharps containers, never to the
+#     shop, and the email sign-up at the foot of every list, below the entries
+#     and worded about lists and guides, not about stock.
 #
 # Data lives in gen/data/*.json so a scheduled run can re-check an entry and
 # change one value without touching this file.
@@ -32,6 +36,7 @@ from shop import (LEARNCOLS, MENUCOLS, HEADER_VALS, REVEAL, SCRIPT_OPEN, MONO, W
 from inline import EL, LINKSTYLE
 from guides import SCRIPT
 import dirui as U
+import capture as CAPTURE
 
 ROOT = pathlib.Path(__file__).resolve().parent
 DOCS = str(ROOT.parent / 'docs')
@@ -455,6 +460,9 @@ def sharps_page(slug):
     lead = ('The same list exists for these regions: %s. ' % ', '.join(others)) if others else 'Other regions are being added. '
     a(U.shell(side, [
         U.stats(figures),
+        '<p data-d="tip">%s</p>\n' % EL(
+            'Not sure what counts as a sharps container? '
+            '[What one is, and what to look for](/learn/sharps-disposal-australia).'),
         U.about('How this list was made, and how to read it', how),
         U.section('Council by council',
                   [sharps_entry(r, data['checked'], copy.get('gap_advice', GAP_ADVICE)) for r in rows],
@@ -1623,7 +1631,11 @@ def main():
     print('%d entries in the search index' % len(index))
     for path, title, desc, body, extra in built:
         assert 70 <= len(desc) <= 170, (path, len(desc))
-        body = U.number(body.replace('  </main>', link_note(path, title) + '  </main>'))
+        signup = CAPTURE.block(
+            source=path, interest='directory', heading='New lists and guides, by email',
+            lead='We keep adding lists and guides. Leave an address and we will tell you '
+                 'what is new.', bg='background:#EDEDEB;border-top:1px solid #E3E3E1;')
+        body = U.number(body.replace('  </main>', signup + link_note(path, title) + '  </main>'))
         doc = page(title, body, script, extra, path)
         target = DOCS + ('/directory.html' if path == '/directory' else path + '.html')
         io.open(target, 'w', encoding='utf-8').write(doc)
