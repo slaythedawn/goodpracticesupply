@@ -165,7 +165,7 @@ not before three weeks.
 | 2026-12-07 | Slower Hiking | long-distance hiking with type 1 article, Overseas Travel section | flying with needles |
 | 2026-12-07 | Berwick Diabetes Education | Useful Links | Melbourne council sharps list |
 | 2026-12-07 | Supportd | NDIS glossary page on continence, CAPS section or Sources | consumables schemes |
-| 2026-12-07 | Jim's Hazardous Material Removal | who to call for used needle and syringe collection article | LIVE 7 Dec. Hayden replied the same day that it was done. Checked both pages: a followed link to /learn/sharps-disposal-australia with the suggested words is on the who to call article and on the what to do if you find a used needle article. Thanked him 7 Dec. This is the first site to link to us |
+| 2026-12-07 | Jim's Hazardous Material Removal | who to call for used needle and syringe collection article | sharps disposal |
 | 2026-12-07 | Pelvic Health Melbourne | Community Initiatives, Incontinence Products section | donate unused supplies |
 | 2026-12-07 | GK Home Care Services | NDIS continence funding article, What About CAPS section | consumables schemes |
 | 2026-12-07 | Carevo | used disability equipment guide, Donating mobility equipment section | donate unused supplies |
