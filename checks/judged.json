@@ -17,7 +17,7 @@
    "threshold": 0.75
   },
   "/directory.html": {
-   "hash": "e61e9ee57c121288",
+   "hash": "69212caee845f2b4",
    "threshold": 0.75
   },
   "/directory/clinical-waste-collectors.html": {
@@ -34,6 +34,42 @@
   },
   "/directory/flying-with-needles.html": {
    "hash": "854e041e9bbe140c",
+   "threshold": 0.75
+  },
+  "/directory/needle-and-syringe-programs-act.html": {
+   "hash": "157dc4ab9d708fb4",
+   "threshold": 0.75
+  },
+  "/directory/needle-and-syringe-programs-nsw.html": {
+   "hash": "0d9d1f847f566490",
+   "threshold": 0.75
+  },
+  "/directory/needle-and-syringe-programs-nt.html": {
+   "hash": "2a064583c0c37baa",
+   "threshold": 0.75
+  },
+  "/directory/needle-and-syringe-programs-qld.html": {
+   "hash": "9ff9ff95c38ae8e9",
+   "threshold": 0.75
+  },
+  "/directory/needle-and-syringe-programs-sa.html": {
+   "hash": "69610742083587d8",
+   "threshold": 0.75
+  },
+  "/directory/needle-and-syringe-programs-tas.html": {
+   "hash": "2bcb74d0880bc273",
+   "threshold": 0.75
+  },
+  "/directory/needle-and-syringe-programs-vic.html": {
+   "hash": "fa4d6d03e62977fe",
+   "threshold": 0.75
+  },
+  "/directory/needle-and-syringe-programs-wa.html": {
+   "hash": "3c6804437982605e",
+   "threshold": 0.75
+  },
+  "/directory/needle-and-syringe-programs.html": {
+   "hash": "bc64c4752db63430",
    "threshold": 0.75
   },
   "/directory/sharps-disposal-adelaide.html": {
@@ -440,6 +476,10 @@
    "hash": "0e345a6faee4dc4f",
    "threshold": 0.75
   },
+  "chrome, on all 117 pages": {
+   "hash": "0e345a6faee4dc4f",
+   "threshold": 0.75
+  },
   "chrome, on all 91 pages": {
    "hash": "ff78cc192cef9b8d",
    "threshold": 0.75
@@ -482,6 +522,42 @@
   },
   "description of /directory/flying-with-needles.html": {
    "hash": "b54fbef8e0265a25",
+   "threshold": 0.75
+  },
+  "description of /directory/needle-and-syringe-programs-act.html": {
+   "hash": "c37f785a30aeadf7",
+   "threshold": 0.75
+  },
+  "description of /directory/needle-and-syringe-programs-nsw.html": {
+   "hash": "1148f30b85065025",
+   "threshold": 0.75
+  },
+  "description of /directory/needle-and-syringe-programs-nt.html": {
+   "hash": "574bc9a5ecbe6fd4",
+   "threshold": 0.75
+  },
+  "description of /directory/needle-and-syringe-programs-qld.html": {
+   "hash": "aaf851c56edc61c6",
+   "threshold": 0.75
+  },
+  "description of /directory/needle-and-syringe-programs-sa.html": {
+   "hash": "e88099301f6d33c2",
+   "threshold": 0.75
+  },
+  "description of /directory/needle-and-syringe-programs-tas.html": {
+   "hash": "7800ef1c36965b8d",
+   "threshold": 0.75
+  },
+  "description of /directory/needle-and-syringe-programs-vic.html": {
+   "hash": "c79f2cb0343bae63",
+   "threshold": 0.75
+  },
+  "description of /directory/needle-and-syringe-programs-wa.html": {
+   "hash": "2ad5c74946d31781",
+   "threshold": 0.75
+  },
+  "description of /directory/needle-and-syringe-programs.html": {
+   "hash": "3548d21660ba992b",
    "threshold": 0.75
   },
   "description of /directory/sharps-disposal-adelaide.html": {
@@ -914,6 +990,42 @@
   },
   "title of /directory/flying-with-needles.html": {
    "hash": "60531c7162f6567b",
+   "threshold": 0.75
+  },
+  "title of /directory/needle-and-syringe-programs-act.html": {
+   "hash": "92d1847fc1d6409c",
+   "threshold": 0.75
+  },
+  "title of /directory/needle-and-syringe-programs-nsw.html": {
+   "hash": "ee11ae9bec02aa01",
+   "threshold": 0.75
+  },
+  "title of /directory/needle-and-syringe-programs-nt.html": {
+   "hash": "b39c4480cb009a47",
+   "threshold": 0.75
+  },
+  "title of /directory/needle-and-syringe-programs-qld.html": {
+   "hash": "fa82e33c7281e2cb",
+   "threshold": 0.75
+  },
+  "title of /directory/needle-and-syringe-programs-sa.html": {
+   "hash": "264793feb9e38fd3",
+   "threshold": 0.75
+  },
+  "title of /directory/needle-and-syringe-programs-tas.html": {
+   "hash": "411097cc7f7b3659",
+   "threshold": 0.75
+  },
+  "title of /directory/needle-and-syringe-programs-vic.html": {
+   "hash": "df403bbac2f2868f",
+   "threshold": 0.75
+  },
+  "title of /directory/needle-and-syringe-programs-wa.html": {
+   "hash": "5b818af9e2467715",
+   "threshold": 0.75
+  },
+  "title of /directory/needle-and-syringe-programs.html": {
+   "hash": "101c89bf04caf78e",
    "threshold": 0.75
   },
   "title of /directory/sharps-disposal-adelaide.html": {

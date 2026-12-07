@@ -1,11 +1,27 @@
 [
  {
-  "from": "/shop/diluents-swabs/sterile-water-for-injection.html",
-  "to": "/for/trt-injections.html",
-  "to_title": "Supplies for injecting testosterone at home.",
-  "confidence": 0.81,
+  "from": "/directory/sharps-disposal-adelaide.html",
+  "to": "/directory/needle-and-syringe-programs-sa.html",
+  "to_title": "Needle and syringe programs in South Australia",
+  "confidence": 0.85,
   "target_inbound_before": 1,
-  "anchor": null
+  "anchor": "Needle and syringe"
+ },
+ {
+  "from": "/directory/sharps-disposal-melbourne.html",
+  "to": "/directory/needle-and-syringe-programs-vic.html",
+  "to_title": "Needle and syringe programs in Victoria",
+  "confidence": 0.83,
+  "target_inbound_before": 1,
+  "anchor": "Needle and syringe"
+ },
+ {
+  "from": "/learn/sharps-disposal-australia.html",
+  "to": "/directory/needle-and-syringe-programs-nsw.html",
+  "to_title": "Needle and syringe programs in New South Wales",
+  "confidence": 0.8,
+  "target_inbound_before": 1,
+  "anchor": "Needle and syringe"
  },
  {
   "from": "/directory/clinical-waste-collectors.html",
@@ -19,7 +35,15 @@
   "from": "/for/diabetes-at-home.html",
   "to": "/directory/consumables-schemes.html",
   "to_title": "Schemes that help pay for medical consumables",
-  "confidence": 0.86,
+  "confidence": 0.88,
+  "target_inbound_before": 2,
+  "anchor": null
+ },
+ {
+  "from": "/shop/syringes-needles/luer-lock-syringes.html",
+  "to": "/learn/intramuscular-technique.html",
+  "to_title": "Injecting into muscle",
+  "confidence": 0.85,
   "target_inbound_before": 2,
   "anchor": null
  },
@@ -32,15 +56,7 @@
   "anchor": null
  },
  {
-  "from": "/shop/syringes-needles.html",
-  "to": "/learn/intramuscular-technique.html",
-  "to_title": "Injecting into muscle",
-  "confidence": 0.83,
-  "target_inbound_before": 2,
-  "anchor": "Into muscle"
- },
- {
-  "from": "/shop/syringes-needles/luer-lock-syringes.html",
+  "from": "/shop.html",
   "to": "/learn/intramuscular-technique.html",
   "to_title": "Injecting into muscle",
   "confidence": 0.83,
@@ -49,6 +65,22 @@
  },
  {
   "from": "/shop/syringes-needles/drawing-up-needles.html",
+  "to": "/learn/intramuscular-technique.html",
+  "to_title": "Injecting into muscle",
+  "confidence": 0.83,
+  "target_inbound_before": 2,
+  "anchor": null
+ },
+ {
+  "from": "/shop/syringes-needles.html",
+  "to": "/learn/intramuscular-technique.html",
+  "to_title": "Injecting into muscle",
+  "confidence": 0.82,
+  "target_inbound_before": 2,
+  "anchor": "Into muscle"
+ },
+ {
+  "from": "/shop/diluents-swabs/bacteriostatic-water.html",
   "to": "/learn/intramuscular-technique.html",
   "to_title": "Injecting into muscle",
   "confidence": 0.81,
@@ -67,31 +99,15 @@
   "from": "/for/glp-1-injections.html",
   "to": "/learn/first-injection.html",
   "to_title": "Your first injection, step by step",
-  "confidence": 0.91,
+  "confidence": 0.92,
   "target_inbound_before": 4,
   "anchor": "first injection"
- },
- {
-  "from": "/shop/diluents-swabs/sterile-water-for-injection.html",
-  "to": "/learn/reconstitution-basics.html",
-  "to_title": "Mixing a powder with sterile water",
-  "confidence": 0.91,
-  "target_inbound_before": 4,
-  "anchor": "Sterile water"
  },
  {
   "from": "/shop.html",
   "to": "/learn/reconstitution-basics.html",
   "to_title": "Mixing a powder with sterile water",
-  "confidence": 0.9,
-  "target_inbound_before": 4,
-  "anchor": null
- },
- {
-  "from": "/for/peptide-reconstitution.html",
-  "to": "/shop/syringes-needles/vial-access-devices.html",
-  "to_title": "Vial access devices",
-  "confidence": 0.88,
+  "confidence": 0.91,
   "target_inbound_before": 4,
   "anchor": null
  },
@@ -99,22 +115,54 @@
   "from": "/for/trt-injections.html",
   "to": "/shop/syringes-needles/luer-lock-syringes.html",
   "to_title": "Luer-lock syringes",
-  "confidence": 0.88,
+  "confidence": 0.9,
   "target_inbound_before": 4,
   "anchor": null
+ },
+ {
+  "from": "/shop/diluents-swabs/sterile-water-for-injection.html",
+  "to": "/learn/reconstitution-basics.html",
+  "to_title": "Mixing a powder with sterile water",
+  "confidence": 0.89,
+  "target_inbound_before": 4,
+  "anchor": "Sterile water"
  },
  {
   "from": "/learn/bandage-types.html",
   "to": "/shop/wound-care/cohesive-bandage.html",
   "to_title": "Cohesive bandage",
-  "confidence": 0.87,
+  "confidence": 0.88,
   "target_inbound_before": 4,
   "anchor": "Cohesive bandage"
+ },
+ {
+  "from": "/for/peptide-reconstitution.html",
+  "to": "/shop/syringes-needles/vial-access-devices.html",
+  "to_title": "Vial access devices",
+  "confidence": 0.86,
+  "target_inbound_before": 4,
+  "anchor": null
  },
  {
   "from": "/for/wound-care-at-home.html",
   "to": "/shop/diluents-swabs/sodium-chloride-sachets.html",
   "to_title": "Sodium chloride sachets",
+  "confidence": 0.86,
+  "target_inbound_before": 4,
+  "anchor": null
+ },
+ {
+  "from": "/index.html",
+  "to": "/learn/reconstitution-basics.html",
+  "to_title": "Mixing a powder with sterile water",
+  "confidence": 0.86,
+  "target_inbound_before": 4,
+  "anchor": null
+ },
+ {
+  "from": "/learn/alcohol-swabs-and-wipes.html",
+  "to": "/shop/diluents-swabs/chlorhexidine-skin-prep.html",
+  "to_title": "Chlorhexidine skin prep",
   "confidence": 0.86,
   "target_inbound_before": 4,
   "anchor": null
@@ -128,18 +176,34 @@
   "anchor": null
  },
  {
-  "from": "/shop/syringes-needles/luer-lock-syringes.html",
-  "to": "/shop/syringes-needles/luer-slip-syringes.html",
-  "to_title": "Luer-slip syringes",
-  "confidence": 0.86,
+  "from": "/shop/diluents-swabs.html",
+  "to": "/shop/syringes-needles/luer-lock-syringes.html",
+  "to_title": "Luer-lock syringes",
+  "confidence": 0.85,
   "target_inbound_before": 4,
   "anchor": null
  },
  {
-  "from": "/learn/alcohol-swabs-and-wipes.html",
-  "to": "/shop/diluents-swabs/chlorhexidine-skin-prep.html",
-  "to_title": "Chlorhexidine skin prep",
+  "from": "/shop/syringes-needles/luer-lock-syringes.html",
+  "to": "/shop/syringes-needles/luer-slip-syringes.html",
+  "to_title": "Luer-slip syringes",
   "confidence": 0.85,
+  "target_inbound_before": 4,
+  "anchor": null
+ },
+ {
+  "from": "/index.html",
+  "to": "/shop/gloves-ppe/latex-examination-gloves.html",
+  "to_title": "Latex examination gloves",
+  "confidence": 0.83,
+  "target_inbound_before": 4,
+  "anchor": null
+ },
+ {
+  "from": "/index.html",
+  "to": "/shop/syringes-needles/luer-lock-syringes.html",
+  "to_title": "Luer-lock syringes",
+  "confidence": 0.83,
   "target_inbound_before": 4,
   "anchor": null
  },
@@ -147,31 +211,7 @@
   "from": "/for/clinic-fit-out.html",
   "to": "/shop/gloves-ppe/latex-examination-gloves.html",
   "to_title": "Latex examination gloves",
-  "confidence": 0.82,
-  "target_inbound_before": 4,
-  "anchor": null
- },
- {
-  "from": "/index.html",
-  "to": "/learn/reconstitution-basics.html",
-  "to_title": "Mixing a powder with sterile water",
-  "confidence": 0.82,
-  "target_inbound_before": 4,
-  "anchor": null
- },
- {
-  "from": "/index.html",
-  "to": "/shop/syringes-needles/luer-lock-syringes.html",
-  "to_title": "Luer-lock syringes",
-  "confidence": 0.82,
-  "target_inbound_before": 4,
-  "anchor": null
- },
- {
-  "from": "/shop/diluents-swabs.html",
-  "to": "/shop/syringes-needles/luer-lock-syringes.html",
-  "to_title": "Luer-lock syringes",
-  "confidence": 0.82,
+  "confidence": 0.81,
   "target_inbound_before": 4,
   "anchor": null
  },
@@ -184,42 +224,10 @@
   "anchor": "sterile water"
  },
  {
-  "from": "/shop.html",
-  "to": "/shop/diagnostics/blood-glucose-meter.html",
-  "to_title": "Blood glucose meter",
-  "confidence": 0.81,
-  "target_inbound_before": 4,
-  "anchor": null
- },
- {
-  "from": "/gauge-finder.html",
-  "to": "/learn/first-injection.html",
-  "to_title": "Your first injection, step by step",
-  "confidence": 0.8,
-  "target_inbound_before": 4,
-  "anchor": null
- },
- {
-  "from": "/index.html",
-  "to": "/shop/gloves-ppe/latex-examination-gloves.html",
-  "to_title": "Latex examination gloves",
-  "confidence": 0.8,
-  "target_inbound_before": 4,
-  "anchor": null
- },
- {
-  "from": "/learn/reconstitution-basics.html",
-  "to": "/learn/first-injection.html",
-  "to_title": "Your first injection, step by step",
-  "confidence": 0.8,
-  "target_inbound_before": 4,
-  "anchor": null
- },
- {
   "from": "/shop/diluents-swabs/sodium-chloride-sachets.html",
   "to": "/learn/reconstitution-basics.html",
   "to_title": "Mixing a powder with sterile water",
-  "confidence": 0.8,
+  "confidence": 0.81,
   "target_inbound_before": 4,
   "anchor": null
  },
@@ -230,14 +238,6 @@
   "confidence": 0.8,
   "target_inbound_before": 4,
   "anchor": null
- },
- {
-  "from": "/shop/taping-supports/elastic-adhesive-bandage.html",
-  "to": "/learn/medical-tape-types.html",
-  "to_title": "Medical tape types: paper, zinc oxide, kinesiology",
-  "confidence": 0.8,
-  "target_inbound_before": 4,
-  "anchor": "zinc oxide"
  },
  {
   "from": "/shop/gloves-ppe/latex-examination-gloves.html",
@@ -251,7 +251,7 @@
   "from": "/shop/diluents-swabs/bacteriostatic-water.html",
   "to": "/shop/syringes-needles/drawing-up-needles.html",
   "to_title": "Drawing-up needles",
-  "confidence": 0.89,
+  "confidence": 0.88,
   "target_inbound_before": 5,
   "anchor": null
  },
@@ -267,15 +267,7 @@
   "from": "/for/clinic-fit-out.html",
   "to": "/shop/gloves-ppe/nitrile-examination-gloves.html",
   "to_title": "Nitrile examination gloves",
-  "confidence": 0.86,
-  "target_inbound_before": 5,
-  "anchor": null
- },
- {
-  "from": "/index.html",
-  "to": "/shop/gloves-ppe/nitrile-examination-gloves.html",
-  "to_title": "Nitrile examination gloves",
-  "confidence": 0.84,
+  "confidence": 0.85,
   "target_inbound_before": 5,
   "anchor": null
  },
@@ -284,6 +276,14 @@
   "to": "/shop/syringes-needles/drawing-up-needles.html",
   "to_title": "Drawing-up needles",
   "confidence": 0.84,
+  "target_inbound_before": 5,
+  "anchor": null
+ },
+ {
+  "from": "/index.html",
+  "to": "/shop/gloves-ppe/nitrile-examination-gloves.html",
+  "to_title": "Nitrile examination gloves",
+  "confidence": 0.83,
   "target_inbound_before": 5,
   "anchor": null
  },
@@ -299,15 +299,15 @@
   "from": "/shop/diluents-swabs.html",
   "to": "/shop/syringes-needles/drawing-up-needles.html",
   "to_title": "Drawing-up needles",
-  "confidence": 0.81,
+  "confidence": 0.82,
   "target_inbound_before": 5,
   "anchor": null
  },
  {
-  "from": "/for/peptide-reconstitution.html",
+  "from": "/shop.html",
   "to": "/shop/syringes-needles/drawing-up-needles.html",
   "to_title": "Drawing-up needles",
-  "confidence": 0.8,
+  "confidence": 0.81,
   "target_inbound_before": 5,
   "anchor": null
  },
@@ -320,55 +320,39 @@
   "anchor": null
  },
  {
+  "from": "/shop/diluents-swabs.html",
+  "to": "/shop/syringes-needles/hypodermic-needles.html",
+  "to_title": "Hypodermic needles",
+  "confidence": 0.91,
+  "target_inbound_before": 6,
+  "anchor": null
+ },
+ {
   "from": "/for/clinic-fit-out.html",
   "to": "/shop/clinic-disposal/sharps-container-wall-mount.html",
   "to_title": "Sharps container, wall mount",
   "confidence": 0.89,
   "target_inbound_before": 6,
   "anchor": "sharps container"
- },
- {
-  "from": "/shop/diluents-swabs.html",
-  "to": "/shop/syringes-needles/hypodermic-needles.html",
-  "to_title": "Hypodermic needles",
-  "confidence": 0.89,
-  "target_inbound_before": 6,
-  "anchor": null
- },
- {
-  "from": "/for/clinic-fit-out.html",
-  "to": "/shop/syringes-needles/hypodermic-needles.html",
-  "to_title": "Hypodermic needles",
-  "confidence": 0.87,
-  "target_inbound_before": 6,
-  "anchor": null
  },
  {
   "from": "/shop/diagnostics/safety-lancets.html",
   "to": "/shop/clinic-disposal/sharps-container-wall-mount.html",
   "to_title": "Sharps container, wall mount",
-  "confidence": 0.86,
+  "confidence": 0.87,
   "target_inbound_before": 6,
   "anchor": "sharps container"
- },
- {
-  "from": "/contact.html",
-  "to": "/shop/syringes-needles/hypodermic-needles.html",
-  "to_title": "Hypodermic needles",
-  "confidence": 0.85,
-  "target_inbound_before": 6,
-  "anchor": null
  },
  {
   "from": "/shop/clinic-disposal.html",
   "to": "/shop/syringes-needles/hypodermic-needles.html",
   "to_title": "Hypodermic needles",
-  "confidence": 0.85,
+  "confidence": 0.86,
   "target_inbound_before": 6,
   "anchor": null
  },
  {
-  "from": "/shop/syringes-needles/drawing-up-needles.html",
+  "from": "/for/clinic-fit-out.html",
   "to": "/shop/syringes-needles/hypodermic-needles.html",
   "to_title": "Hypodermic needles",
   "confidence": 0.85,
@@ -379,9 +363,33 @@
   "from": "/shop/diagnostics.html",
   "to": "/shop/clinic-disposal/sharps-container-wall-mount.html",
   "to_title": "Sharps container, wall mount",
-  "confidence": 0.84,
+  "confidence": 0.85,
   "target_inbound_before": 6,
   "anchor": "sharps container"
+ },
+ {
+  "from": "/learn/reconstitution-basics.html",
+  "to": "/shop/syringes-needles/hypodermic-needles.html",
+  "to_title": "Hypodermic needles",
+  "confidence": 0.84,
+  "target_inbound_before": 6,
+  "anchor": null
+ },
+ {
+  "from": "/shop/syringes-needles/drawing-up-needles.html",
+  "to": "/shop/syringes-needles/hypodermic-needles.html",
+  "to_title": "Hypodermic needles",
+  "confidence": 0.84,
+  "target_inbound_before": 6,
+  "anchor": null
+ },
+ {
+  "from": "/contact.html",
+  "to": "/shop/syringes-needles/hypodermic-needles.html",
+  "to_title": "Hypodermic needles",
+  "confidence": 0.83,
+  "target_inbound_before": 6,
+  "anchor": null
  },
  {
   "from": "/tools/reconstitution-calculator.html",
@@ -400,7 +408,7 @@
   "anchor": null
  },
  {
-  "from": "/learn/reconstitution-basics.html",
+  "from": "/shop/diluents-swabs/bacteriostatic-water.html",
   "to": "/shop/syringes-needles/hypodermic-needles.html",
   "to_title": "Hypodermic needles",
   "confidence": 0.81,
@@ -416,9 +424,9 @@
   "anchor": null
  },
  {
-  "from": "/shop/diluents-swabs/bacteriostatic-water.html",
-  "to": "/shop/syringes-needles/hypodermic-needles.html",
-  "to_title": "Hypodermic needles",
+  "from": "/shop/wound-care/island-dressings.html",
+  "to": "/learn/wound-dressing-types.html",
+  "to_title": "Wound dressing types, and what each one is",
   "confidence": 0.8,
   "target_inbound_before": 6,
   "anchor": null
@@ -432,26 +440,10 @@
   "anchor": "bacteriostatic water"
  },
  {
-  "from": "/shop/syringes-needles/hypodermic-needles.html",
-  "to": "/learn/subcutaneous-technique.html",
-  "to_title": "Injecting under the skin",
-  "confidence": 0.9,
-  "target_inbound_before": 7,
-  "anchor": "under the skin"
- },
- {
-  "from": "/shop.html",
-  "to": "/shop/diluents-swabs/bacteriostatic-water.html",
-  "to_title": "Bacteriostatic water",
-  "confidence": 0.89,
-  "target_inbound_before": 7,
-  "anchor": "Bacteriostatic water"
- },
- {
   "from": "/shop/diagnostics/safety-lancets.html",
   "to": "/shop/clinic-disposal/sharps-container-bench.html",
   "to_title": "Sharps container, bench",
-  "confidence": 0.89,
+  "confidence": 0.9,
   "target_inbound_before": 7,
   "anchor": "sharps container"
  },
@@ -459,7 +451,15 @@
   "from": "/gauge-finder.html",
   "to": "/learn/subcutaneous-technique.html",
   "to_title": "Injecting under the skin",
-  "confidence": 0.88,
+  "confidence": 0.89,
+  "target_inbound_before": 7,
+  "anchor": "under the skin"
+ },
+ {
+  "from": "/shop/syringes-needles/hypodermic-needles.html",
+  "to": "/learn/subcutaneous-technique.html",
+  "to_title": "Injecting under the skin",
+  "confidence": 0.89,
   "target_inbound_before": 7,
   "anchor": "under the skin"
  },
@@ -467,7 +467,7 @@
   "from": "/shop/diagnostics.html",
   "to": "/shop/clinic-disposal/sharps-container-bench.html",
   "to_title": "Sharps container, bench",
-  "confidence": 0.87,
+  "confidence": 0.88,
   "target_inbound_before": 7,
   "anchor": "sharps container"
  },
@@ -475,31 +475,15 @@
   "from": "/shop/syringes-needles/u-100-insulin-syringes.html",
   "to": "/learn/subcutaneous-technique.html",
   "to_title": "Injecting under the skin",
-  "confidence": 0.87,
+  "confidence": 0.88,
   "target_inbound_before": 7,
   "anchor": "under the skin"
- },
- {
-  "from": "/shop/syringes-needles/u-100-insulin-syringes.html",
-  "to": "/shop/clinic-disposal/sharps-container-bench.html",
-  "to_title": "Sharps container, bench",
-  "confidence": 0.85,
-  "target_inbound_before": 7,
-  "anchor": "sharps container"
- },
- {
-  "from": "/for/trt-injections.html",
-  "to": "/shop/clinic-disposal/sharps-container-bench.html",
-  "to_title": "Sharps container, bench",
-  "confidence": 0.84,
-  "target_inbound_before": 7,
-  "anchor": "sharps container"
  },
  {
   "from": "/shop/syringes-needles/luer-lock-syringes.html",
   "to": "/learn/reading-a-syringe.html",
   "to_title": "Reading a syringe",
-  "confidence": 0.84,
+  "confidence": 0.86,
   "target_inbound_before": 7,
   "anchor": null
  },
@@ -512,12 +496,12 @@
   "anchor": null
  },
  {
-  "from": "/tools/reconstitution-calculator.html",
-  "to": "/learn/reading-a-syringe.html",
-  "to_title": "Reading a syringe",
+  "from": "/shop/syringes-needles/u-100-insulin-syringes.html",
+  "to": "/shop/clinic-disposal/sharps-container-bench.html",
+  "to_title": "Sharps container, bench",
   "confidence": 0.84,
   "target_inbound_before": 7,
-  "anchor": null
+  "anchor": "sharps container"
  },
  {
   "from": "/tools/reconstitution-calculator.html",
@@ -528,12 +512,28 @@
   "anchor": "sharps container"
  },
  {
+  "from": "/for/trt-injections.html",
+  "to": "/shop/clinic-disposal/sharps-container-bench.html",
+  "to_title": "Sharps container, bench",
+  "confidence": 0.82,
+  "target_inbound_before": 7,
+  "anchor": "sharps container"
+ },
+ {
   "from": "/shop/syringes-needles.html",
   "to": "/learn/subcutaneous-technique.html",
   "to_title": "Injecting under the skin",
-  "confidence": 0.83,
+  "confidence": 0.82,
   "target_inbound_before": 7,
   "anchor": "under the skin"
+ },
+ {
+  "from": "/tools/reconstitution-calculator.html",
+  "to": "/learn/reading-a-syringe.html",
+  "to_title": "Reading a syringe",
+  "confidence": 0.82,
+  "target_inbound_before": 7,
+  "anchor": null
  },
  {
   "from": "/shop/diagnostics.html",
@@ -568,10 +568,18 @@
   "anchor": "sharps disposal"
  },
  {
+  "from": "/shop/clinic-disposal/sharps-container-bench.html",
+  "to": "/directory/sharps-disposal-adelaide.html",
+  "to_title": "Sharps disposal in Adelaide, council by council",
+  "confidence": 0.89,
+  "target_inbound_before": 8,
+  "anchor": "sharps disposal"
+ },
+ {
   "from": "/for/diabetes-at-home.html",
   "to": "/shop/syringes-needles/u-100-insulin-syringes.html",
   "to_title": "U-100 insulin syringes",
-  "confidence": 0.89,
+  "confidence": 0.88,
   "target_inbound_before": 8,
   "anchor": null
  },
@@ -579,23 +587,15 @@
   "from": "/shop/clinic-disposal/sharps-container-bench.html",
   "to": "/directory/sharps-disposal-melbourne.html",
   "to_title": "Sharps disposal in Melbourne, council by council",
-  "confidence": 0.89,
-  "target_inbound_before": 8,
-  "anchor": "sharps disposal"
- },
- {
-  "from": "/shop/clinic-disposal/sharps-container-bench.html",
-  "to": "/directory/sharps-disposal-perth.html",
-  "to_title": "Sharps disposal in Perth, council by council",
-  "confidence": 0.89,
+  "confidence": 0.88,
   "target_inbound_before": 8,
   "anchor": "sharps disposal"
  },
  {
   "from": "/shop/syringes-needles/u-100-insulin-syringes.html",
-  "to": "/directory/sharps-disposal-sydney.html",
-  "to_title": "Sharps disposal in Sydney, council by council",
-  "confidence": 0.89,
+  "to": "/directory/sharps-disposal-adelaide.html",
+  "to_title": "Sharps disposal in Adelaide, council by council",
+  "confidence": 0.87,
   "target_inbound_before": 8,
   "anchor": "sharps disposal"
  },
@@ -603,17 +603,9 @@
   "from": "/shop/syringes-needles/u-100-insulin-syringes.html",
   "to": "/directory/sharps-disposal-brisbane.html",
   "to_title": "Sharps disposal in Brisbane, council by council",
-  "confidence": 0.88,
-  "target_inbound_before": 8,
-  "anchor": "sharps disposal"
- },
- {
-  "from": "/tools/reconstitution-calculator.html",
-  "to": "/learn/gauge-comparison.html",
-  "to_title": "29G, 30G or 31G: which should I buy?",
   "confidence": 0.87,
   "target_inbound_before": 8,
-  "anchor": null
+  "anchor": "sharps disposal"
  },
  {
   "from": "/shop/diluents-swabs/chlorhexidine-skin-prep.html",
@@ -624,6 +616,22 @@
   "anchor": null
  },
  {
+  "from": "/tools/reconstitution-calculator.html",
+  "to": "/directory/sharps-disposal-melbourne.html",
+  "to_title": "Sharps disposal in Melbourne, council by council",
+  "confidence": 0.85,
+  "target_inbound_before": 8,
+  "anchor": null
+ },
+ {
+  "from": "/contact.html",
+  "to": "/learn/gauge-comparison.html",
+  "to_title": "29G, 30G or 31G: which should I buy?",
+  "confidence": 0.84,
+  "target_inbound_before": 8,
+  "anchor": null
+ },
+ {
   "from": "/learn.html",
   "to": "/directory/sharps-disposal-brisbane.html",
   "to_title": "Sharps disposal in Brisbane, council by council",
@@ -632,7 +640,15 @@
   "anchor": "Sharps disposal"
  },
  {
-  "from": "/contact.html",
+  "from": "/shop/clinic-disposal.html",
+  "to": "/directory/sharps-disposal-sydney.html",
+  "to_title": "Sharps disposal in Sydney, council by council",
+  "confidence": 0.83,
+  "target_inbound_before": 8,
+  "anchor": "sharps disposal"
+ },
+ {
+  "from": "/shop/diluents-swabs.html",
   "to": "/learn/gauge-comparison.html",
   "to_title": "29G, 30G or 31G: which should I buy?",
   "confidence": 0.83,
@@ -641,49 +657,17 @@
  },
  {
   "from": "/learn.html",
-  "to": "/directory/sharps-disposal-melbourne.html",
-  "to_title": "Sharps disposal in Melbourne, council by council",
-  "confidence": 0.82,
+  "to": "/directory/sharps-disposal-adelaide.html",
+  "to_title": "Sharps disposal in Adelaide, council by council",
+  "confidence": 0.81,
   "target_inbound_before": 8,
   "anchor": "Sharps disposal"
  },
  {
-  "from": "/shop/diluents-swabs.html",
-  "to": "/learn/gauge-comparison.html",
-  "to_title": "29G, 30G or 31G: which should I buy?",
-  "confidence": 0.82,
-  "target_inbound_before": 8,
-  "anchor": null
- },
- {
-  "from": "/for/diabetes-at-home.html",
-  "to": "/directory/sharps-disposal-brisbane.html",
-  "to_title": "Sharps disposal in Brisbane, council by council",
-  "confidence": 0.81,
-  "target_inbound_before": 8,
-  "anchor": "sharps disposal"
- },
- {
-  "from": "/shop/clinic-disposal.html",
-  "to": "/directory/sharps-disposal-brisbane.html",
-  "to_title": "Sharps disposal in Brisbane, council by council",
-  "confidence": 0.81,
-  "target_inbound_before": 8,
-  "anchor": "sharps disposal"
- },
- {
-  "from": "/shop/diagnostics/safety-lancets.html",
-  "to": "/directory/sharps-disposal-brisbane.html",
-  "to_title": "Sharps disposal in Brisbane, council by council",
-  "confidence": 0.81,
-  "target_inbound_before": 8,
-  "anchor": null
- },
- {
   "from": "/learn.html",
-  "to": "/directory/sharps-disposal-sydney.html",
-  "to_title": "Sharps disposal in Sydney, council by council",
-  "confidence": 0.8,
+  "to": "/directory/sharps-disposal-melbourne.html",
+  "to_title": "Sharps disposal in Melbourne, council by council",
+  "confidence": 0.81,
   "target_inbound_before": 8,
   "anchor": "Sharps disposal"
  },
@@ -691,14 +675,46 @@
   "from": "/shop/clinic-disposal.html",
   "to": "/directory/sharps-disposal-adelaide.html",
   "to_title": "Sharps disposal in Adelaide, council by council",
-  "confidence": 0.8,
+  "confidence": 0.81,
   "target_inbound_before": 8,
   "anchor": "sharps disposal"
  },
  {
   "from": "/shop/diagnostics/safety-lancets.html",
-  "to": "/directory/sharps-disposal-melbourne.html",
-  "to_title": "Sharps disposal in Melbourne, council by council",
+  "to": "/directory/sharps-disposal-brisbane.html",
+  "to_title": "Sharps disposal in Brisbane, council by council",
+  "confidence": 0.81,
+  "target_inbound_before": 8,
+  "anchor": null
+ },
+ {
+  "from": "/for/diabetes-at-home.html",
+  "to": "/directory/sharps-disposal-brisbane.html",
+  "to_title": "Sharps disposal in Brisbane, council by council",
+  "confidence": 0.8,
+  "target_inbound_before": 8,
+  "anchor": "sharps disposal"
+ },
+ {
+  "from": "/gauge-finder.html",
+  "to": "/shop/syringes-needles/pen-needles.html",
+  "to_title": "Pen needles",
+  "confidence": 0.8,
+  "target_inbound_before": 8,
+  "anchor": null
+ },
+ {
+  "from": "/learn/needle-numbers-explained.html",
+  "to": "/shop/syringes-needles/u-100-insulin-syringes.html",
+  "to_title": "U-100 insulin syringes",
+  "confidence": 0.8,
+  "target_inbound_before": 8,
+  "anchor": "100 insulin"
+ },
+ {
+  "from": "/shop/diagnostics/safety-lancets.html",
+  "to": "/directory/sharps-disposal-adelaide.html",
+  "to_title": "Sharps disposal in Adelaide, council by council",
   "confidence": 0.8,
   "target_inbound_before": 8,
   "anchor": null
@@ -707,7 +723,7 @@
   "from": "/contact.html",
   "to": "/for/peptide-reconstitution.html",
   "to_title": "What you need to reconstitute a powder.",
-  "confidence": 0.84,
+  "confidence": 0.81,
   "target_inbound_before": 9,
   "anchor": null
  },
@@ -715,7 +731,7 @@
   "from": "/gauge-finder.html",
   "to": "/for/glp-1-injections.html",
   "to_title": "Everything you need to inject a GLP-1 at home.",
-  "confidence": 0.82,
+  "confidence": 0.8,
   "target_inbound_before": 9,
   "anchor": null
  },
@@ -731,7 +747,7 @@
   "from": "/for/peptide-reconstitution.html",
   "to": "/learn/storing-supplies.html",
   "to_title": "Storing supplies correctly",
-  "confidence": 0.9,
+  "confidence": 0.91,
   "target_inbound_before": 11,
   "anchor": "Storing supplies"
  },
@@ -739,7 +755,7 @@
   "from": "/directory/donate-medical-supplies.html",
   "to": "/learn/storing-supplies.html",
   "to_title": "Storing supplies correctly",
-  "confidence": 0.84,
+  "confidence": 0.83,
   "target_inbound_before": 11,
   "anchor": null
  },
@@ -747,7 +763,7 @@
   "from": "/shop/diluents-swabs/bacteriostatic-water.html",
   "to": "/learn/storing-supplies.html",
   "to_title": "Storing supplies correctly",
-  "confidence": 0.81,
+  "confidence": 0.8,
   "target_inbound_before": 11,
   "anchor": null
  },
@@ -755,12 +771,20 @@
   "from": "/for/diabetes-at-home.html",
   "to": "/learn/needle-numbers-explained.html",
   "to_title": "What the numbers on a needle mean",
-  "confidence": 0.89,
+  "confidence": 0.91,
   "target_inbound_before": 12,
   "anchor": null
  },
  {
   "from": "/contact.html",
+  "to": "/learn/needle-numbers-explained.html",
+  "to_title": "What the numbers on a needle mean",
+  "confidence": 0.89,
+  "target_inbound_before": 12,
+  "anchor": null
+ },
+ {
+  "from": "/shop/syringes-needles/pen-needles.html",
   "to": "/learn/needle-numbers-explained.html",
   "to_title": "What the numbers on a needle mean",
   "confidence": 0.88,
@@ -776,14 +800,6 @@
   "anchor": null
  },
  {
-  "from": "/shop/syringes-needles/pen-needles.html",
-  "to": "/learn/needle-numbers-explained.html",
-  "to_title": "What the numbers on a needle mean",
-  "confidence": 0.86,
-  "target_inbound_before": 12,
-  "anchor": null
- },
- {
   "from": "/shop/syringes-needles/drawing-up-needles.html",
   "to": "/learn/needle-numbers-explained.html",
   "to_title": "What the numbers on a needle mean",
@@ -792,18 +808,10 @@
   "anchor": null
  },
  {
-  "from": "/shop/diluents-swabs/bacteriostatic-water.html",
+  "from": "/shop/diluents-swabs/sterile-water-for-injection.html",
   "to": "/learn/needle-numbers-explained.html",
   "to_title": "What the numbers on a needle mean",
-  "confidence": 0.84,
-  "target_inbound_before": 12,
-  "anchor": null
- },
- {
-  "from": "/learn/wound-dressing-types.html",
-  "to": "/directory.html",
-  "to_title": "The directory",
-  "confidence": 0.81,
+  "confidence": 0.83,
   "target_inbound_before": 12,
   "anchor": null
  },
@@ -811,7 +819,7 @@
   "from": "/learn/wound-dressing-types.html",
   "to": "/for/wound-care-at-home.html",
   "to_title": "Dressing a wound at home, properly.",
-  "confidence": 0.85,
+  "confidence": 0.86,
   "target_inbound_before": 14,
   "anchor": "Wound Care"
  },
@@ -819,24 +827,8 @@
   "from": "/learn/bandage-types.html",
   "to": "/for/wound-care-at-home.html",
   "to_title": "Dressing a wound at home, properly.",
-  "confidence": 0.82,
+  "confidence": 0.81,
   "target_inbound_before": 14,
-  "anchor": null
- },
- {
-  "from": "/for/glp-1-injections.html",
-  "to": "/learn/sharps-disposal-australia.html",
-  "to_title": "Sharps disposal near you, state by state",
-  "confidence": 0.88,
-  "target_inbound_before": 17,
-  "anchor": "sharps disposal"
- },
- {
-  "from": "/for/trt-injections.html",
-  "to": "/learn/sharps-disposal-australia.html",
-  "to_title": "Sharps disposal near you, state by state",
-  "confidence": 0.85,
-  "target_inbound_before": 17,
   "anchor": null
  },
  {
@@ -848,15 +840,15 @@
   "anchor": null
  },
  {
-  "from": "/learn/subcutaneous-technique.html",
+  "from": "/for/trt-injections.html",
   "to": "/learn/needle-gauge-chart.html",
   "to_title": "Needle gauge chart",
-  "confidence": 0.87,
+  "confidence": 0.86,
   "target_inbound_before": 21,
   "anchor": null
  },
  {
-  "from": "/for/trt-injections.html",
+  "from": "/learn/subcutaneous-technique.html",
   "to": "/learn/needle-gauge-chart.html",
   "to_title": "Needle gauge chart",
   "confidence": 0.86,
@@ -867,7 +859,15 @@
   "from": "/learn/intramuscular-technique.html",
   "to": "/learn/needle-gauge-chart.html",
   "to_title": "Needle gauge chart",
-  "confidence": 0.85,
+  "confidence": 0.83,
+  "target_inbound_before": 21,
+  "anchor": null
+ },
+ {
+  "from": "/learn/wound-dressing-types.html",
+  "to": "/directory.html",
+  "to_title": "The directory",
+  "confidence": 0.82,
   "target_inbound_before": 21,
   "anchor": null
  },
@@ -875,7 +875,7 @@
   "from": "/gauge-finder.html",
   "to": "/learn/needle-gauge-chart.html",
   "to_title": "Needle gauge chart",
-  "confidence": 0.82,
+  "confidence": 0.81,
   "target_inbound_before": 21,
   "anchor": null
  },
@@ -885,6 +885,30 @@
   "to_title": "Needle gauge chart",
   "confidence": 0.8,
   "target_inbound_before": 21,
+  "anchor": null
+ },
+ {
+  "from": "/shop/gloves-ppe.html",
+  "to": "/contact.html",
+  "to_title": "How can we help?",
+  "confidence": 0.8,
+  "target_inbound_before": 24,
+  "anchor": null
+ },
+ {
+  "from": "/for/glp-1-injections.html",
+  "to": "/learn/sharps-disposal-australia.html",
+  "to_title": "Sharps disposal near you, state by state",
+  "confidence": 0.88,
+  "target_inbound_before": 26,
+  "anchor": "sharps disposal"
+ },
+ {
+  "from": "/for/trt-injections.html",
+  "to": "/learn/sharps-disposal-australia.html",
+  "to_title": "Sharps disposal near you, state by state",
+  "confidence": 0.83,
+  "target_inbound_before": 26,
   "anchor": null
  },
  {

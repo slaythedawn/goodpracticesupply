@@ -138,5 +138,10 @@
   "source": "/shop/diluents-swabs/sterile-water-for-injection.html",
   "target": "/shop/diluents-swabs/bacteriostatic-water.html",
   "anchor": "bacteriostatic water"
+ },
+ {
+  "source": "/learn/sharps-disposal-australia.html",
+  "target": "/directory/needle-and-syringe-programs-nsw.html",
+  "anchor": "Needle and syringe"
  }
 ]
