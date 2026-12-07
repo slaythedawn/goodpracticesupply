@@ -127,3 +127,170 @@ again, queues whatever is still not indexed, and says how many are left.
 - https://goodpracticesupply.com.au/shop/taping-supports/rigid-strapping-tape
 - https://goodpracticesupply.com.au/shop/taping-supports/elastic-adhesive-bandage
 - https://goodpracticesupply.com.au/shop/taping-supports/compression-stockings
+
+## Council pages, added 7 December 2026
+
+One page for each council went live on 7 December 2026. They follow the batches above.
+Councils with a published answer come first. The sitemap lists all of them, so Google
+will find most without a request, and these batches can be stopped once Search Console
+shows them being picked up on their own.
+
+## Batch 9
+
+- https://goodpracticesupply.com.au/privacy
+- https://goodpracticesupply.com.au/directory/sharps-disposal-sydney/bayside
+- https://goodpracticesupply.com.au/directory/sharps-disposal-sydney/blacktown
+- https://goodpracticesupply.com.au/directory/sharps-disposal-sydney/camden
+- https://goodpracticesupply.com.au/directory/sharps-disposal-sydney/campbelltown
+- https://goodpracticesupply.com.au/directory/sharps-disposal-sydney/canada-bay
+- https://goodpracticesupply.com.au/directory/sharps-disposal-sydney/canterbury-bankstown
+- https://goodpracticesupply.com.au/directory/sharps-disposal-sydney/cumberland
+- https://goodpracticesupply.com.au/directory/sharps-disposal-sydney/fairfield
+- https://goodpracticesupply.com.au/directory/sharps-disposal-sydney/georges-river
+- https://goodpracticesupply.com.au/directory/sharps-disposal-sydney/hornsby
+- https://goodpracticesupply.com.au/directory/sharps-disposal-sydney/inner-west
+
+## Batch 10
+
+- https://goodpracticesupply.com.au/directory/sharps-disposal-sydney/ku-ring-gai
+- https://goodpracticesupply.com.au/directory/sharps-disposal-sydney/liverpool
+- https://goodpracticesupply.com.au/directory/sharps-disposal-sydney/mosman
+- https://goodpracticesupply.com.au/directory/sharps-disposal-sydney/northern-beaches
+- https://goodpracticesupply.com.au/directory/sharps-disposal-sydney/parramatta
+- https://goodpracticesupply.com.au/directory/sharps-disposal-sydney/penrith
+- https://goodpracticesupply.com.au/directory/sharps-disposal-sydney/randwick
+- https://goodpracticesupply.com.au/directory/sharps-disposal-sydney/ryde
+- https://goodpracticesupply.com.au/directory/sharps-disposal-sydney/strathfield
+- https://goodpracticesupply.com.au/directory/sharps-disposal-sydney/sutherland-shire
+- https://goodpracticesupply.com.au/directory/sharps-disposal-sydney/city-of-sydney
+- https://goodpracticesupply.com.au/directory/sharps-disposal-sydney/the-hills-shire
+
+## Batch 11
+
+- https://goodpracticesupply.com.au/directory/sharps-disposal-sydney/waverley
+- https://goodpracticesupply.com.au/directory/sharps-disposal-sydney/willoughby
+- https://goodpracticesupply.com.au/directory/sharps-disposal-sydney/wollondilly
+- https://goodpracticesupply.com.au/directory/sharps-disposal-sydney/woollahra
+- https://goodpracticesupply.com.au/directory/sharps-disposal-melbourne/banyule
+- https://goodpracticesupply.com.au/directory/sharps-disposal-melbourne/bayside
+- https://goodpracticesupply.com.au/directory/sharps-disposal-melbourne/boroondara
+- https://goodpracticesupply.com.au/directory/sharps-disposal-melbourne/brimbank
+- https://goodpracticesupply.com.au/directory/sharps-disposal-melbourne/cardinia
+- https://goodpracticesupply.com.au/directory/sharps-disposal-melbourne/casey
+- https://goodpracticesupply.com.au/directory/sharps-disposal-melbourne/darebin
+- https://goodpracticesupply.com.au/directory/sharps-disposal-melbourne/frankston
+
+## Batch 12
+
+- https://goodpracticesupply.com.au/directory/sharps-disposal-melbourne/glen-eira
+- https://goodpracticesupply.com.au/directory/sharps-disposal-melbourne/greater-dandenong
+- https://goodpracticesupply.com.au/directory/sharps-disposal-melbourne/hume
+- https://goodpracticesupply.com.au/directory/sharps-disposal-melbourne/kingston
+- https://goodpracticesupply.com.au/directory/sharps-disposal-melbourne/knox
+- https://goodpracticesupply.com.au/directory/sharps-disposal-melbourne/maribyrnong
+- https://goodpracticesupply.com.au/directory/sharps-disposal-melbourne/maroondah
+- https://goodpracticesupply.com.au/directory/sharps-disposal-melbourne/melbourne
+- https://goodpracticesupply.com.au/directory/sharps-disposal-melbourne/melton
+- https://goodpracticesupply.com.au/directory/sharps-disposal-melbourne/merri-bek
+- https://goodpracticesupply.com.au/directory/sharps-disposal-melbourne/monash
+- https://goodpracticesupply.com.au/directory/sharps-disposal-melbourne/moonee-valley
+
+## Batch 13
+
+- https://goodpracticesupply.com.au/directory/sharps-disposal-melbourne/mornington-peninsula
+- https://goodpracticesupply.com.au/directory/sharps-disposal-melbourne/nillumbik
+- https://goodpracticesupply.com.au/directory/sharps-disposal-melbourne/port-phillip
+- https://goodpracticesupply.com.au/directory/sharps-disposal-melbourne/stonnington
+- https://goodpracticesupply.com.au/directory/sharps-disposal-melbourne/whitehorse
+- https://goodpracticesupply.com.au/directory/sharps-disposal-melbourne/whittlesea
+- https://goodpracticesupply.com.au/directory/sharps-disposal-melbourne/wyndham
+- https://goodpracticesupply.com.au/directory/sharps-disposal-melbourne/yarra
+- https://goodpracticesupply.com.au/directory/sharps-disposal-melbourne/yarra-ranges
+- https://goodpracticesupply.com.au/directory/sharps-disposal-brisbane/brisbane
+- https://goodpracticesupply.com.au/directory/sharps-disposal-brisbane/gold-coast
+- https://goodpracticesupply.com.au/directory/sharps-disposal-brisbane/logan
+
+## Batch 14
+
+- https://goodpracticesupply.com.au/directory/sharps-disposal-brisbane/moreton-bay
+- https://goodpracticesupply.com.au/directory/sharps-disposal-brisbane/redland
+- https://goodpracticesupply.com.au/directory/sharps-disposal-brisbane/toowoomba
+- https://goodpracticesupply.com.au/directory/sharps-disposal-perth/armadale
+- https://goodpracticesupply.com.au/directory/sharps-disposal-perth/bayswater
+- https://goodpracticesupply.com.au/directory/sharps-disposal-perth/belmont
+- https://goodpracticesupply.com.au/directory/sharps-disposal-perth/cambridge
+- https://goodpracticesupply.com.au/directory/sharps-disposal-perth/canning
+- https://goodpracticesupply.com.au/directory/sharps-disposal-perth/cockburn
+- https://goodpracticesupply.com.au/directory/sharps-disposal-perth/cottesloe
+- https://goodpracticesupply.com.au/directory/sharps-disposal-perth/kwinana
+- https://goodpracticesupply.com.au/directory/sharps-disposal-perth/mandurah
+
+## Batch 15
+
+- https://goodpracticesupply.com.au/directory/sharps-disposal-perth/melville
+- https://goodpracticesupply.com.au/directory/sharps-disposal-perth/stirling
+- https://goodpracticesupply.com.au/directory/sharps-disposal-perth/swan
+- https://goodpracticesupply.com.au/directory/sharps-disposal-perth/victoria-park
+- https://goodpracticesupply.com.au/directory/sharps-disposal-adelaide/adelaide-hills
+- https://goodpracticesupply.com.au/directory/sharps-disposal-adelaide/burnside
+- https://goodpracticesupply.com.au/directory/sharps-disposal-adelaide/campbelltown
+- https://goodpracticesupply.com.au/directory/sharps-disposal-adelaide/charles-sturt
+- https://goodpracticesupply.com.au/directory/sharps-disposal-adelaide/holdfast-bay
+- https://goodpracticesupply.com.au/directory/sharps-disposal-adelaide/marion
+- https://goodpracticesupply.com.au/directory/sharps-disposal-adelaide/mitcham
+- https://goodpracticesupply.com.au/directory/sharps-disposal-adelaide/onkaparinga
+
+## Batch 16
+
+- https://goodpracticesupply.com.au/directory/sharps-disposal-adelaide/playford
+- https://goodpracticesupply.com.au/directory/sharps-disposal-adelaide/port-adelaide-enfield
+- https://goodpracticesupply.com.au/directory/sharps-disposal-adelaide/prospect
+- https://goodpracticesupply.com.au/directory/sharps-disposal-adelaide/salisbury
+- https://goodpracticesupply.com.au/directory/sharps-disposal-adelaide/unley
+- https://goodpracticesupply.com.au/directory/sharps-disposal-adelaide/walkerville
+- https://goodpracticesupply.com.au/directory/sharps-disposal-adelaide/west-torrens
+- https://goodpracticesupply.com.au/directory/sharps-disposal-sydney/blue-mountains
+- https://goodpracticesupply.com.au/directory/sharps-disposal-sydney/burwood
+- https://goodpracticesupply.com.au/directory/sharps-disposal-sydney/hawkesbury
+- https://goodpracticesupply.com.au/directory/sharps-disposal-sydney/hunters-hill
+- https://goodpracticesupply.com.au/directory/sharps-disposal-sydney/lane-cove
+
+## Batch 17
+
+- https://goodpracticesupply.com.au/directory/sharps-disposal-sydney/north-sydney
+- https://goodpracticesupply.com.au/directory/sharps-disposal-melbourne/hobsons-bay
+- https://goodpracticesupply.com.au/directory/sharps-disposal-melbourne/manningham
+- https://goodpracticesupply.com.au/directory/sharps-disposal-brisbane/ipswich
+- https://goodpracticesupply.com.au/directory/sharps-disposal-brisbane/lockyer-valley
+- https://goodpracticesupply.com.au/directory/sharps-disposal-brisbane/noosa
+- https://goodpracticesupply.com.au/directory/sharps-disposal-brisbane/scenic-rim
+- https://goodpracticesupply.com.au/directory/sharps-disposal-brisbane/somerset
+- https://goodpracticesupply.com.au/directory/sharps-disposal-brisbane/sunshine-coast
+- https://goodpracticesupply.com.au/directory/sharps-disposal-perth/bassendean
+- https://goodpracticesupply.com.au/directory/sharps-disposal-perth/claremont
+- https://goodpracticesupply.com.au/directory/sharps-disposal-perth/east-fremantle
+
+## Batch 18
+
+- https://goodpracticesupply.com.au/directory/sharps-disposal-perth/fremantle
+- https://goodpracticesupply.com.au/directory/sharps-disposal-perth/gosnells
+- https://goodpracticesupply.com.au/directory/sharps-disposal-perth/joondalup
+- https://goodpracticesupply.com.au/directory/sharps-disposal-perth/kalamunda
+- https://goodpracticesupply.com.au/directory/sharps-disposal-perth/mosman-park
+- https://goodpracticesupply.com.au/directory/sharps-disposal-perth/mundaring
+- https://goodpracticesupply.com.au/directory/sharps-disposal-perth/nedlands
+- https://goodpracticesupply.com.au/directory/sharps-disposal-perth/peppermint-grove
+- https://goodpracticesupply.com.au/directory/sharps-disposal-perth/perth
+- https://goodpracticesupply.com.au/directory/sharps-disposal-perth/rockingham
+- https://goodpracticesupply.com.au/directory/sharps-disposal-perth/serpentine-jarrahdale
+- https://goodpracticesupply.com.au/directory/sharps-disposal-perth/south-perth
+
+## Batch 19
+
+- https://goodpracticesupply.com.au/directory/sharps-disposal-perth/subiaco
+- https://goodpracticesupply.com.au/directory/sharps-disposal-perth/vincent
+- https://goodpracticesupply.com.au/directory/sharps-disposal-perth/wanneroo
+- https://goodpracticesupply.com.au/directory/sharps-disposal-adelaide/adelaide
+- https://goodpracticesupply.com.au/directory/sharps-disposal-adelaide/gawler
+- https://goodpracticesupply.com.au/directory/sharps-disposal-adelaide/norwood-payneham-and-st-peters
+- https://goodpracticesupply.com.au/directory/sharps-disposal-adelaide/tea-tree-gully

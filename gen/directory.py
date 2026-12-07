@@ -181,16 +181,21 @@ def sharps_kinds(r):
     return out
 
 
-def sharps_entry(r, checked, gap_advice=GAP_ADVICE):
+def sharps_entry(r, checked, gap_advice=GAP_ADVICE, own=None, alone=False):
+    """One council. own is the address of its own page, linked from the list.
+    alone is the entry on that page, where nothing is folded away."""
     facets = {'where': sharps_kinds(r), 'cost': ['Free'] if r.get('cost') == 'Free' else []}
+    acts = U.actions(r['url'], 'Council page', r.get('phone'),
+                     more=('%s in full' % r['council'], own) if own and not alone else None)
     if r['status'] != 'found':
         more = (U.para(r['note'])
                 + '<p>%s %s.</p>' % (E(gap_advice), U.xlink(r['url'], 'here'))
                 + U.fine('Checked %s.' % checked))
+        gap = '<p data-d="gap">No instructions found on the council’s website.</p>'
         return U.item(r['council'], r['url'], tags=[(NO_ANSWER, 'mute')],
-                      summary='<p data-d="gap">No instructions found on the council’s website.</p>',
-                      more=more, more_label='What we found', facets=facets, ident=r['slug'],
-                      acts=U.actions(r['url'], 'Council page', r.get('phone')))
+                      summary=gap + more if alone else gap,
+                      more='' if alone else more, more_label='What we found', facets=facets,
+                      ident=r['slug'], acts=acts, feature=alone, index=not alone)
     where = E('. '.join(r['routes']) + '.')
     if r.get('listed'):
         where += ' <span data-d="k">The page listed %s.</span>' % E(r['listed'])
@@ -216,9 +221,11 @@ def sharps_entry(r, checked, gap_advice=GAP_ADVICE):
     if r.get('phone'):
         tail += ' Council phone as published: %s.' % r['phone']
     more.append(U.fine(tail))
-    return U.item(r['council'], r['url'], tags=tags, summary=summary, more=''.join(more),
-                  more_label='What the page says', facets=facets, ident=r['slug'],
-                  acts=U.actions(r['url'], 'Council page', r.get('phone')))
+    return U.item(r['council'], r['url'], tags=tags,
+                  summary=summary + ''.join(more) if alone else summary,
+                  more='' if alone else ''.join(more),
+                  more_label='What the page says', facets=facets, ident=r['slug'], acts=acts,
+                  feature=alone, index=not alone)
 
 
 # One entry per region. The words differ because the arrangements do: New South
@@ -465,7 +472,8 @@ def sharps_page(slug):
             '[What one is, and what to look for](/learn/sharps-disposal-australia).'),
         U.about('How this list was made, and how to read it', how),
         U.section('Council by council',
-                  [sharps_entry(r, data['checked'], copy.get('gap_advice', GAP_ADVICE)) for r in rows],
+                  [sharps_entry(r, data['checked'], copy.get('gap_advice', GAP_ADVICE),
+                                own=council_path(slug, r)) for r in rows],
                   key='councils'),
         U.empty('councils'),
         U.related(related_rows(nearby)),
@@ -480,6 +488,130 @@ def sharps_page(slug):
     a('  </main>')
     return path, title, desc, ''.join(m), head(path, title, desc,
                                                [('Home', '/'), ('Directory', '/directory'), (title, path)])
+
+
+# One page for each council.
+#
+# People search by the name of their council, not their region, and a section
+# of a long list is a poor answer to "sharps disposal Randwick". The owner asked
+# for these on 7 December 2026. A page for one council is short by nature, so
+# each carries what makes the answer usable and none of it is filler: the
+# council's own words, what the state says, how the rest of the region compares,
+# and every other council in the region one click away. A council that
+# published no answer still gets a page, because "we looked on this date and
+# found nothing, so ring them" is what a resident of that council needs to know.
+STATE_NAMES = {'NSW': 'New South Wales', 'VIC': 'Victoria', 'QLD': 'Queensland',
+               'WA': 'Western Australia', 'SA': 'South Australia'}
+
+
+def council_path(slug, r):
+    return '/directory/%s/%s' % (slug, r['slug'])
+
+
+def council_title(r, state):
+    """The words in the browser tab and in a search result. Kept short: the
+    site name is added after it and the two together have to fit."""
+    return '%s sharps disposal, %s' % (r['council'], state)
+
+
+def council_heading(r, state):
+    area = r['council'] if r['council'].startswith('The ') else 'the ' + r['council']
+    return 'Sharps disposal in %s council area, %s' % (area, state)
+
+
+def council_desc(r, state, checked):
+    if r['status'] != 'found':
+        text = ('We found no instructions for household sharps on the %s council website on %s. '
+                'What to do, and what %s says.' % (r['council'], checked, STATE_NAMES[state]))
+    else:
+        routes = list(r['routes'])
+        while True:
+            text = ('Where household sharps go in the %s council area, %s, from the council’s own '
+                    'page: %s. Checked %s.' % (r['council'], state, '; '.join(routes).lower(), checked))
+            if len(text) <= 168 or len(routes) == 1:
+                break
+            routes.pop()
+        if len(text) > 168:
+            text = ('Where household sharps go in the %s council area, %s, taken from the '
+                    'council’s own page and checked on %s.' % (r['council'], state, checked))
+    return text
+
+
+def council_page(slug, r):
+    copy = SHARPS_REGIONS[slug]
+    data = load(copy['file'])
+    state = data['state']
+    rows = sorted(data['councils'], key=lambda x: x['council'].replace('City of ', '').replace('The ', ''))
+    n = sharps_counts(rows)
+    path = council_path(slug, r)
+    title = council_title(r, state)
+    desc = council_desc(r, state, data['checked'])
+    region = '/directory/' + slug
+    if r['status'] == 'found':
+        answer = ('On %s the council’s own page named these for household sharps: %s. Cost: %s.'
+                  % (data['checked'], '; '.join(r['routes']), r['cost']))
+    else:
+        answer = ('We could not find instructions for household sharps on this council’s website '
+                  'when we read it on %s. That is not the same as no service. The council is the '
+                  'one to ask.' % data['checked'])
+    trail = [('Home', '/'), ('Directory', '/directory'),
+             ('Sharps disposal, ' + copy['short'], region), (r['council'], None)]
+    m = ['<main>\n']
+    a = m.append
+    a(page_head(trail, 'Sharps disposal · %s · checked %s' % (data['region'], data['checked']),
+                council_heading(r, state), answer, SHARPS_NOTE))
+
+    nearby = list(RELATED['sharps'])
+    code = next((c for c, s in STATE_SHARPS.items() if s == slug), None)
+    if code and nsp_data():
+        nearby.insert(1, '/directory/%s-%s' % (NSP_BASE, code))
+    side = U.sidebar(
+        'councils', len(rows), search=False,
+        links=[('All of %s' % copy['short'], [('Compare all %d councils' % len(rows), region)]),
+               ('Other councils', [(x['council'], council_path(slug, x)) for x in rows
+                                   if x['slug'] != r['slug']])]
+        + related_links(nearby))
+
+    how = [para % {'checked': data['checked']} for para in copy['how']]
+    state_block = [how[0]] + ([how[2]] if len(how) > 2 else [])
+    state_block += [extra(data) for extra in copy.get('state_pages', ())]
+    state_block.append(
+        'How %s compares with the other states, and what a sharps container is, is in '
+        '[Sharps disposal, state by state](/learn/sharps-disposal-australia).' % STATE_NAMES[state])
+    after_answer = ['Arrangements change, and a council page can be out of date. Check the '
+                    'council’s page, or ring, before you travel with a full container.']
+    a(U.shell(side, [
+        U.section('What the council’s page says',
+                  [sharps_entry(r, data['checked'], copy.get('gap_advice', GAP_ADVICE), alone=True)],
+                  key='answer', feature=True, count=False),
+        '<p data-d="tip">%s</p>\n' % EL(
+            'Not sure what counts as a sharps container? '
+            '[What one is, and what to look for](/learn/sharps-disposal-australia).'),
+        U.prose('Before you go', after_answer),
+        U.prose('How it works in %s' % STATE_NAMES[state], state_block),
+        U.prose('How the rest of %s compares' % copy['short'], [
+            copy['answer'](n, rows),
+            'Every council in the region is on [%s](%s), where the answers can be searched '
+            'and filtered.' % (copy['title'], region)]),
+        U.related(related_rows(nearby)),
+        U.fine('Compiled by Good Practice Supply, an Australian supplier of medical consumables, '
+               'from the council’s public website. We are not affiliated with any council.'),
+    ]))
+    a('  </main>')
+    return path, title, desc, ''.join(m), head(path, title, desc,
+                                               [('Home', '/'), ('Directory', '/directory'),
+                                                (copy['title'], region), (title, path)])
+
+
+def council_pages_meta():
+    """Path, title and one line for every council page: sitemap and site search."""
+    out = []
+    for slug, copy in SHARPS_REGIONS.items():
+        data = load(copy['file'])
+        for r in data['councils']:
+            out.append((council_path(slug, r), council_title(r, data['state']),
+                        council_desc(r, data['state'], data['checked'])))
+    return out
 
 
 # ------------------------------------------------- organisations, grouped by topic
@@ -1617,7 +1749,9 @@ def main():
               lambda: schemes_page(load('consumables-schemes.json'), 'consumables-schemes'),
               lambda: rules_page(load('sharps-rules-by-state.json'), 'sharps-rules-by-state'),
               *([lambda: nsp_national_page(nsp)] if nsp else []),
-              *[(lambda g=g: nsp_state_page(nsp, g)) for g in nsp_states]]
+              *[(lambda g=g: nsp_state_page(nsp, g)) for g in nsp_states],
+              *[(lambda k=k, r=r: council_page(k, r))
+                for k, c in SHARPS_REGIONS.items() for r in load(c['file'])['councils']]]
     built, index = [], []
     for make in makers:
         start = U.begin()
@@ -1638,6 +1772,8 @@ def main():
         body = U.number(body.replace('  </main>', signup + link_note(path, title) + '  </main>'))
         doc = page(title, body, script, extra, path)
         target = DOCS + ('/directory.html' if path == '/directory' else path + '.html')
+        if not os.path.isdir(os.path.dirname(target)):
+            os.makedirs(os.path.dirname(target))
         io.open(target, 'w', encoding='utf-8').write(doc)
         print('%-40s %6d bytes' % (path, len(doc)))
     print('%d directory pages written' % len(built))

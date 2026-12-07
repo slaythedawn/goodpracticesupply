@@ -138,7 +138,7 @@ def build():
                      'k': ' '.join([gd['title'], gd['blurb'],
                                     gd['slug'].replace('-', ' '),
                                     GUIDE_SYNONYMS.get(gd['slug'], '')]).lower().strip()})
-    for path, name, line in DIRECTORY.pages():
+    for path, name, line in DIRECTORY.pages() + DIRECTORY.council_pages_meta():
         rows.append({'t': name, 's': line, 'u': path, 'g': 'Directory',
                      'k': (name + ' ' + line + ' sharps bin needle disposal council '
                            'pharmacy where near me support group association charity '

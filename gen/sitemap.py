@@ -39,6 +39,8 @@ STATIC = [
     ('/for/clinic-fit-out', '0.8', 'monthly'),
 ] + [
     (path, '0.7', 'monthly') for path, _, _ in DIRECTORY.pages()
+] + [
+    (path, '0.6', 'monthly') for path, _, _ in DIRECTORY.council_pages_meta()
 ]
 
 

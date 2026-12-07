@@ -58,7 +58,7 @@ def phone_of(text):
     return m.group(0) if m else None
 
 
-def actions(url, site='Website', phone=None, place=None):
+def actions(url, site='Website', phone=None, place=None, more=None):
     """The row of things to do with an entry.
 
     place is a name and suburb to hand to a map search. It is a search, and the
@@ -72,6 +72,8 @@ def actions(url, site='Website', phone=None, place=None):
         o.append('<a data-d="act" href="https://www.google.com/maps/search/?api=1&amp;query=%s" '
                  'target="_blank" rel="noopener">'
                  'Search on a map</a>' % E(urllib.parse.quote_plus(place)))
+    if more:
+        o.append('<a data-d="act" href="%s">%s</a>' % (more[1], E(more[0])))
     o.append('<a data-d="act-q" href="/contact">Report a change</a>')
     return '<div data-d="acts">%s</div>\n' % ''.join(o)
 
@@ -176,7 +178,7 @@ def item(name, url=None, tags=(), meta='', summary='', more='', more_label='More
     return ''.join(o)
 
 
-def section(title, items, key=None, lead='', feature=False, aside=None):
+def section(title, items, key=None, lead='', feature=False, aside=None, count=True):
     """A headed run of entries. items is a list of item() strings.
 
     aside is an optional (label, href) shown at the right of the heading.
@@ -184,7 +186,8 @@ def section(title, items, key=None, lead='', feature=False, aside=None):
     key = key or anchor(title)
     link = '<a data-d="sec-a" href="%s">%s</a>' % (aside[1], E(aside[0])) if aside else ''
     o = ['<section data-d="sec" data-s="%s" data-n="%d" id="%s">\n' % (key, len(items), key),
-         '<h2 data-d="sec-h">%s <span data-d="sec-n">%d</span>%s</h2>\n' % (E(title), len(items), link)]
+         '<h2 data-d="sec-h">%s%s%s</h2>\n'
+         % (E(title), ' <span data-d="sec-n">%d</span>' % len(items) if count else '', link)]
     if lead:
         o.append('<p data-d="lead">%s</p>\n' % lead)
     o.append('<div data-d="%s">\n%s</div>\n</section>\n' % ('features' if feature else 'list', ''.join(items)))
