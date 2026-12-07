@@ -58,6 +58,8 @@
 <meta name="twitter:description" content="Plain reference lists for people who manage treatment at home and the clinics that supply them: who does what, and where, from each organisation’s own page.">
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"CollectionPage","url":"https://goodpracticesupply.com.au/directory","name":"Directory","description":"Plain reference lists for people who manage treatment at home and the clinics that supply them: who does what, and where, from each organisation’s own page.","isPartOf":{"@id":"https://goodpracticesupply.com.au/#website"},"inLanguage":"en-AU"}</script>
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://goodpracticesupply.com.au/"},{"@type":"ListItem","position":2,"name":"Directory","item":"https://goodpracticesupply.com.au/directory"}]}</script>
+<link rel="stylesheet" href="/directory.css">
+<script src="/directory.js" defer></script>
 </head>
 <body>
 <x-dc>
@@ -224,113 +226,79 @@
   <div data-gp-spacer aria-hidden="true"></div>
 
   <main>
-    <section style="border-bottom:1px solid #E3E3E1">
-      <div data-gp-pagehead style="max-width:1440px;margin:0 auto;padding:clamp(32px,5vw,64px) clamp(20px,5vw,72px) clamp(44px,6vw,80px)">
+    <section>
+      <div data-gp-pagehead data-d="head">
         <div style="font-family:'IBM Plex Mono',monospace;font-weight:500;font-size:11.5px;letter-spacing:.14em;text-transform:uppercase;color:#59595A;margin-bottom:clamp(20px,3vw,28px)">
           <a href="/" style="color:#59595A">Home</a> / <span style="color:#0E0E0E">Directory</span>
         </div>
-        <div style="max-width:64ch">
-          <div style="font-family:'IBM Plex Mono',monospace;font-weight:500;font-size:11.5px;letter-spacing:.16em;text-transform:uppercase;color:#59595A;margin-bottom:16px">Directory</div>
-          <h1 style="font-family:'Archivo',sans-serif;font-weight:600;font-size:clamp(32px,3.8vw,52px);letter-spacing:-.035em;line-height:1.02;margin:0 0 16px">The directory</h1>
-          <p style="margin:18px 0 0;font-size:14.5px;line-height:1.55;color:#59595A">Every entry is taken from the organisation’s own published page and links to it. Nothing is rated or ranked. If an entry is wrong or out of date, <a href="/contact" style="color:#1C4034;text-decoration:underline;text-underline-offset:2px">tell us</a> and we will correct it.</p>
+        <div data-d="head-grid">
+          <div>
+            <div data-d="eyebrow">Directory · 13 lists</div>
+            <h1 data-d="h1">The directory</h1>
+          </div>
+          <div>
+            <div data-d="answer"><b>The short answer</b>Each list asks one question of every organisation that has an answer, and puts the answers side by side. Every list can be searched and filtered.</div>
+            <p data-d="note">Every entry is taken from the organisation’s own published page and links to it. Nothing is rated or ranked. If an entry is wrong or out of date, <a href="/contact" style="color:#1C4034;text-decoration:underline;text-underline-offset:2px">tell us</a> and we will correct it.</p>
+          </div>
         </div>
       </div>
     </section>
 
-    <section style="border-bottom:1px solid #E3E3E1">
-      <div style="max-width:1440px;margin:0 auto;padding:clamp(48px,7vw,96px) clamp(20px,5vw,72px)">
-        <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(min(320px,100%),1fr));gap:14px">
-          <a href="/directory/sharps-disposal-sydney" data-link style="background:#FAFAFA;border:1px solid #E3E3E1;border-radius:22px;padding:26px 24px;display:block">
-            <div style="font-family:'IBM Plex Mono',monospace;font-weight:500;font-size:11px;letter-spacing:.16em;text-transform:uppercase;color:#59595A;margin-bottom:10px">33 councils · checked 2 December 2026</div>
-            <div style="font-family:'Archivo',sans-serif;font-weight:600;font-size:19px;letter-spacing:-.02em;margin-bottom:8px">Sharps disposal in Sydney, council by council</div>
-            <div style="font-size:15px;line-height:1.55;color:#3A3A38">Where household sharps go in each Sydney council area, from each council’s own page.</div>
-          </a>
-          <a href="/directory/sharps-disposal-melbourne" data-link style="background:#FAFAFA;border:1px solid #E3E3E1;border-radius:22px;padding:26px 24px;display:block">
-            <div style="font-family:'IBM Plex Mono',monospace;font-weight:500;font-size:11px;letter-spacing:.16em;text-transform:uppercase;color:#59595A;margin-bottom:10px">31 councils · checked 2 December 2026</div>
-            <div style="font-family:'Archivo',sans-serif;font-weight:600;font-size:19px;letter-spacing:-.02em;margin-bottom:8px">Sharps disposal in Melbourne, council by council</div>
-            <div style="font-size:15px;line-height:1.55;color:#3A3A38">Where household sharps go in each Melbourne council area, from each council’s own page.</div>
-          </a>
-          <a href="/directory/sharps-disposal-brisbane" data-link style="background:#FAFAFA;border:1px solid #E3E3E1;border-radius:22px;padding:26px 24px;display:block">
-            <div style="font-family:'IBM Plex Mono',monospace;font-weight:500;font-size:11px;letter-spacing:.16em;text-transform:uppercase;color:#59595A;margin-bottom:10px">12 councils · checked 2 December 2026</div>
-            <div style="font-family:'Archivo',sans-serif;font-weight:600;font-size:19px;letter-spacing:-.02em;margin-bottom:8px">Sharps disposal in Brisbane, council by council</div>
-            <div style="font-size:15px;line-height:1.55;color:#3A3A38">Where household sharps go in each Brisbane and South East Queensland council area, from each council’s own page.</div>
-          </a>
-          <a href="/directory/sharps-disposal-perth" data-link style="background:#FAFAFA;border:1px solid #E3E3E1;border-radius:22px;padding:26px 24px;display:block">
-            <div style="font-family:'IBM Plex Mono',monospace;font-weight:500;font-size:11px;letter-spacing:.16em;text-transform:uppercase;color:#59595A;margin-bottom:10px">31 councils · checked 7 December 2026</div>
-            <div style="font-family:'Archivo',sans-serif;font-weight:600;font-size:19px;letter-spacing:-.02em;margin-bottom:8px">Sharps disposal in Perth, council by council</div>
-            <div style="font-size:15px;line-height:1.55;color:#3A3A38">Where household sharps go in each Perth council area, from each council’s own page.</div>
-          </a>
-          <a href="/directory/sharps-disposal-adelaide" data-link style="background:#FAFAFA;border:1px solid #E3E3E1;border-radius:22px;padding:26px 24px;display:block">
-            <div style="font-family:'IBM Plex Mono',monospace;font-weight:500;font-size:11px;letter-spacing:.16em;text-transform:uppercase;color:#59595A;margin-bottom:10px">19 councils · checked 7 December 2026</div>
-            <div style="font-family:'Archivo',sans-serif;font-weight:600;font-size:19px;letter-spacing:-.02em;margin-bottom:8px">Sharps disposal in Adelaide, council by council</div>
-            <div style="font-size:15px;line-height:1.55;color:#3A3A38">Where household sharps go in each Adelaide council area, from each council’s own page.</div>
-          </a>
-          <a href="/directory/support-organisations" data-link style="background:#FAFAFA;border:1px solid #E3E3E1;border-radius:22px;padding:26px 24px;display:block">
-            <div style="font-family:'IBM Plex Mono',monospace;font-weight:500;font-size:11px;letter-spacing:.16em;text-transform:uppercase;color:#59595A;margin-bottom:10px">84 organisations · checked 2 December 2026</div>
-            <div style="font-family:'Archivo',sans-serif;font-weight:600;font-size:19px;letter-spacing:-.02em;margin-bottom:8px">Patient and carer support organisations</div>
-            <div style="font-size:15px;line-height:1.55;color:#3A3A38">Australian support organisations for people who manage treatment at home, grouped by condition.</div>
-          </a>
-          <a href="/directory/flying-with-needles" data-link style="background:#FAFAFA;border:1px solid #E3E3E1;border-radius:22px;padding:26px 24px;display:block">
-            <div style="font-family:'IBM Plex Mono',monospace;font-weight:500;font-size:11px;letter-spacing:.16em;text-transform:uppercase;color:#59595A;margin-bottom:10px">14 airlines · checked 2 December 2026</div>
-            <div style="font-family:'Archivo',sans-serif;font-weight:600;font-size:19px;letter-spacing:-.02em;margin-bottom:8px">Flying with needles: what each airline says</div>
-            <div style="font-size:15px;line-height:1.55;color:#3A3A38">What airlines and Australian screening rules say about needles and syringes in the cabin, in their own words.</div>
-          </a>
-          <a href="/directory/wound-care-services" data-link style="background:#FAFAFA;border:1px solid #E3E3E1;border-radius:22px;padding:26px 24px;display:block">
-            <div style="font-family:'IBM Plex Mono',monospace;font-weight:500;font-size:11px;letter-spacing:.16em;text-transform:uppercase;color:#59595A;margin-bottom:10px">22 services · checked 2 December 2026</div>
-            <div style="font-family:'Archivo',sans-serif;font-weight:600;font-size:19px;letter-spacing:-.02em;margin-bottom:8px">Private wound care services in Australia</div>
-            <div style="font-size:15px;line-height:1.55;color:#3A3A38">Private wound nurses, nurse practitioners and wound clinics that can be contacted directly, by state.</div>
-          </a>
-          <a href="/directory/clinical-waste-collectors" data-link style="background:#FAFAFA;border:1px solid #E3E3E1;border-radius:22px;padding:26px 24px;display:block">
-            <div style="font-family:'IBM Plex Mono',monospace;font-weight:500;font-size:11px;letter-spacing:.16em;text-transform:uppercase;color:#59595A;margin-bottom:10px">36 companies · checked 2 December 2026</div>
-            <div style="font-family:'Archivo',sans-serif;font-weight:600;font-size:19px;letter-spacing:-.02em;margin-bottom:8px">Clinical waste and sharps collectors for clinics</div>
-            <div style="font-size:15px;line-height:1.55;color:#3A3A38">Companies that collect sharps and clinical waste from small clinics, by state.</div>
-          </a>
-          <a href="/directory/donate-medical-supplies" data-link style="background:#FAFAFA;border:1px solid #E3E3E1;border-radius:22px;padding:26px 24px;display:block">
-            <div style="font-family:'IBM Plex Mono',monospace;font-weight:500;font-size:11px;letter-spacing:.16em;text-transform:uppercase;color:#59595A;margin-bottom:10px">10 organisations · checked 2 December 2026</div>
-            <div style="font-family:'Archivo',sans-serif;font-weight:600;font-size:19px;letter-spacing:-.02em;margin-bottom:8px">Where to donate unused medical supplies</div>
-            <div style="font-size:15px;line-height:1.55;color:#3A3A38">Organisations that take unused dressings, syringes, gloves and other supplies, and what each will accept.</div>
-          </a>
-          <a href="/directory/consumables-schemes" data-link style="background:#FAFAFA;border:1px solid #E3E3E1;border-radius:22px;padding:26px 24px;display:block">
-            <div style="font-family:'IBM Plex Mono',monospace;font-weight:500;font-size:11px;letter-spacing:.16em;text-transform:uppercase;color:#59595A;margin-bottom:10px">12 schemes · checked 2 December 2026</div>
-            <div style="font-family:'Archivo',sans-serif;font-weight:600;font-size:19px;letter-spacing:-.02em;margin-bottom:8px">Schemes that help pay for medical consumables</div>
-            <div style="font-size:15px;line-height:1.55;color:#3A3A38">Government schemes that subsidise or supply consumables used at home, and how to apply for each.</div>
-          </a>
-          <a href="/directory/sharps-rules-by-state" data-link style="background:#FAFAFA;border:1px solid #E3E3E1;border-radius:22px;padding:26px 24px;display:block">
-            <div style="font-family:'IBM Plex Mono',monospace;font-weight:500;font-size:11px;letter-spacing:.16em;text-transform:uppercase;color:#59595A;margin-bottom:10px">22 official pages · checked 2 December 2026</div>
-            <div style="font-family:'Archivo',sans-serif;font-weight:600;font-size:19px;letter-spacing:-.02em;margin-bottom:8px">Rules for premises that use sharps, state by state</div>
-            <div style="font-size:15px;line-height:1.55;color:#3A3A38">The official pages on skin penetration, clinical waste and sharps for businesses in each state and territory.</div>
-          </a>
-          <a href="/directory/needle-and-syringe-programs" data-link style="background:#FAFAFA;border:1px solid #E3E3E1;border-radius:22px;padding:26px 24px;display:block">
-            <div style="font-family:'IBM Plex Mono',monospace;font-weight:500;font-size:11px;letter-spacing:.16em;text-transform:uppercase;color:#59595A;margin-bottom:10px">56 services · checked 7 December 2026</div>
-            <div style="font-family:'Archivo',sans-serif;font-weight:600;font-size:19px;letter-spacing:-.02em;margin-bottom:8px">Needle and syringe programs in Australia</div>
-            <div style="font-size:15px;line-height:1.55;color:#3A3A38">Needle and syringe programs, supervised injecting services and peer organisations in each state and territory, from each service’s own page.</div>
-          </a>
-        </div>
-      </div>
-    </section>
+    <div data-d="shell" style="display:block">
+<div data-d="main">
+<section data-d="prose" id="sharps-disposal-council-by-council" style="scroll-margin-top:136px">
+<h2 data-d="sec-h">Sharps disposal, council by council <span data-d="sec-n">5</span></h2>
+<p data-d="lead">Where a full sharps container goes in each council area, from each council’s own page.</p>
+<div data-d="tiles">
+<a data-d="tile" href="/directory/sharps-disposal-sydney"><em>33 councils</em><b>Sydney</b><span>Checked 2 December 2026</span></a>
+<a data-d="tile" href="/directory/sharps-disposal-melbourne"><em>31 councils</em><b>Melbourne</b><span>Checked 2 December 2026</span></a>
+<a data-d="tile" href="/directory/sharps-disposal-brisbane"><em>12 councils</em><b>Brisbane and South East Queensland</b><span>Checked 2 December 2026</span></a>
+<a data-d="tile" href="/directory/sharps-disposal-perth"><em>31 councils</em><b>Perth</b><span>Checked 7 December 2026</span></a>
+<a data-d="tile" href="/directory/sharps-disposal-adelaide"><em>19 councils</em><b>Adelaide</b><span>Checked 7 December 2026</span></a>
+</div>
+</section>
+<section data-d="prose" id="services-and-support" style="scroll-margin-top:136px">
+<h2 data-d="sec-h">Services and support <span data-d="sec-n">3</span></h2>
+<div data-d="tiles" data-wide>
+<a data-d="tile" href="/directory/support-organisations"><em>84 organisations · checked 2 December 2026</em><b>Patient and carer support organisations</b><span>Australian support organisations for people who manage treatment at home, grouped by condition.</span></a>
+<a data-d="tile" href="/directory/wound-care-services"><em>22 services · checked 2 December 2026</em><b>Private wound care services in Australia</b><span>Private wound nurses, nurse practitioners and wound clinics that can be contacted directly, by state.</span></a>
+<a data-d="tile" href="/directory/needle-and-syringe-programs"><em>56 services · checked 7 December 2026</em><b>Needle and syringe programs in Australia</b><span>Needle and syringe programs, supervised injecting services and peer organisations in each state and territory, from each service’s own page.</span></a>
+</div>
+</section>
+<section data-d="prose" id="paying-for-supplies-passing-them-on-and-travelling" style="scroll-margin-top:136px">
+<h2 data-d="sec-h">Paying for supplies, passing them on, and travelling <span data-d="sec-n">3</span></h2>
+<div data-d="tiles" data-wide>
+<a data-d="tile" href="/directory/flying-with-needles"><em>14 airlines · checked 2 December 2026</em><b>Flying with needles: what each airline says</b><span>What airlines and Australian screening rules say about needles and syringes in the cabin, in their own words.</span></a>
+<a data-d="tile" href="/directory/donate-medical-supplies"><em>10 organisations · checked 2 December 2026</em><b>Where to donate unused medical supplies</b><span>Organisations that take unused dressings, syringes, gloves and other supplies, and what each will accept.</span></a>
+<a data-d="tile" href="/directory/consumables-schemes"><em>12 schemes · checked 2 December 2026</em><b>Schemes that help pay for medical consumables</b><span>Government schemes that subsidise or supply consumables used at home, and how to apply for each.</span></a>
+</div>
+</section>
+<section data-d="prose" id="for-clinics-and-studios" style="scroll-margin-top:136px">
+<h2 data-d="sec-h">For clinics and studios <span data-d="sec-n">2</span></h2>
+<div data-d="tiles" data-wide>
+<a data-d="tile" href="/directory/clinical-waste-collectors"><em>36 companies · checked 2 December 2026</em><b>Clinical waste and sharps collectors for clinics</b><span>Companies that collect sharps and clinical waste from small clinics, by state.</span></a>
+<a data-d="tile" href="/directory/sharps-rules-by-state"><em>22 official pages · checked 2 December 2026</em><b>Rules for premises that use sharps, state by state</b><span>The official pages on skin penetration, clinical waste and sharps for businesses in each state and territory.</span></a>
+</div>
+</section>
+<section data-d="prose" id="how-these-lists-are-made" style="scroll-margin-top:136px">
+<h2 data-d="sec-h">How these lists are made</h2>
+<p>Some questions have no single place that answers them. Where does a full sharps container go in my council area? Who can I ring? The answers exist, spread across hundreds of separate websites, each written differently and none pointing to the others. A directory here is one question, asked of every organisation that has an answer, with the answers put side by side.</p>
+<p>Everything in an entry comes from that organisation’s own published page, read on the date shown beside it. We quote a sentence or two in its own words and link to the page, which stays the authority. Where a page says nothing, the entry says that. We do not fill a gap from a neighbouring council or from general knowledge, because a confident wrong answer is worse than an honest blank.</p>
+<p>Nothing is rated, ranked or recommended. Entries are in alphabetical order. Nobody pays to be listed and nobody can. Lists that change often, such as the pharmacies in a council scheme, are counted and linked but not copied, so that this page cannot go on naming a pharmacy that has left.</p>
+<p>Each list is checked again on a schedule and the date on it moves when it has been. If you run one of the organisations listed and something is wrong, or you would like your entry changed or removed, <a href="/contact" style="color:#1C4034;text-decoration:underline;text-underline-offset:2px">tell us</a> and we will do it.</p>
+<p>The directory is compiled by Good Practice Supply, an Australian supplier of medical consumables. We are not affiliated with any organisation listed. The guides that explain the equipment itself are under <a href="/learn" style="color:#1C4034;text-decoration:underline;text-underline-offset:2px">Guides</a>.</p>
+</section>
+</div>
+    </div>
 
-    <section style="border-bottom:1px solid #E3E3E1;background:#F2F2F1">
-      <div style="max-width:1440px;margin:0 auto;padding:clamp(48px,7vw,96px) clamp(20px,5vw,72px)">
-        <h2 style="font-family:'Archivo',sans-serif;font-weight:600;font-size:clamp(26px,3vw,40px);letter-spacing:-.03em;line-height:1.05;margin:0 0 16px">How these lists are made</h2>
-        <p style="margin:0 0 14px;font-size:16.5px;line-height:1.6;color:#3A3A38;max-width:68ch">Some questions have no single place that answers them. Where does a full sharps container go in my council area? Who can I ring? The answers exist, spread across hundreds of separate websites, each written differently and none pointing to the others. A directory here is one question, asked of every organisation that has an answer, with the answers put side by side.</p>
-        <p style="margin:0 0 14px;font-size:16.5px;line-height:1.6;color:#3A3A38;max-width:68ch">Everything in an entry comes from that organisation’s own published page, read on the date shown beside it. We quote a sentence or two in its own words and link to the page, which stays the authority. Where a page says nothing, the entry says that. We do not fill a gap from a neighbouring council or from general knowledge, because a confident wrong answer is worse than an honest blank.</p>
-        <p style="margin:0 0 14px;font-size:16.5px;line-height:1.6;color:#3A3A38;max-width:68ch">Nothing is rated, ranked or recommended. Entries are in alphabetical order. Nobody pays to be listed and nobody can. Lists that change often, such as the pharmacies in a council scheme, are counted and linked but not copied, so that this page cannot go on naming a pharmacy that has left.</p>
-        <p style="margin:0 0 14px;font-size:16.5px;line-height:1.6;color:#3A3A38;max-width:68ch">Each list is checked again on a schedule and the date on it moves when it has been. If you run one of the organisations listed and something is wrong, or you would like your entry changed or removed, <a href="/contact" style="color:#1C4034;text-decoration:underline;text-underline-offset:2px">tell us</a> and we will do it.</p>
-        <p style="margin:0 0 14px;font-size:16.5px;line-height:1.6;color:#3A3A38;max-width:68ch">The directory is compiled by Good Practice Supply, an Australian supplier of medical consumables. We are not affiliated with any organisation listed. The guides that explain the equipment itself are under <a href="/learn" style="color:#1C4034;text-decoration:underline;text-underline-offset:2px">Guides</a>.</p>
-      </div>
-    </section>
-
-    <section style="border-bottom:1px solid #E3E3E1">
-      <div style="max-width:1440px;margin:0 auto;padding:clamp(48px,7vw,96px) clamp(20px,5vw,72px)">
-        <h2 style="font-family:'Archivo',sans-serif;font-weight:600;font-size:22px;letter-spacing:-.02em;line-height:1.15;margin:0 0 14px">Linking to this page</h2>
-        <p style="margin:0 0 14px;font-size:16.5px;line-height:1.6;color:#3A3A38;max-width:68ch">You are welcome to link here from your own website, and you do not need to ask. If somebody else looks after your site, send them this.</p>
-        <div style="font-family:'IBM Plex Mono',monospace;font-weight:500;font-size:11px;letter-spacing:.14em;text-transform:uppercase;color:#59595A;margin:0 0 4px">The address</div>
-        <code style="display:block;margin:6px 0 14px;padding:10px 12px;background:#EDEDEB;border-radius:10px;font-family:'IBM Plex Mono',monospace;font-weight:500;font-size:13.5px;line-height:1.5;color:#0E0E0E;overflow-wrap:anywhere">https://goodpracticesupply.com.au/directory</code>
-        <div style="font-family:'IBM Plex Mono',monospace;font-weight:500;font-size:11px;letter-spacing:.14em;text-transform:uppercase;color:#59595A;margin:0 0 4px">Suggested words for the link</div>
-        <code style="display:block;margin:6px 0 14px;padding:10px 12px;background:#EDEDEB;border-radius:10px;font-family:'IBM Plex Mono',monospace;font-weight:500;font-size:13.5px;line-height:1.5;color:#0E0E0E;overflow-wrap:anywhere">The Good Practice Supply directory</code>
-        <div style="font-family:'IBM Plex Mono',monospace;font-weight:500;font-size:11px;letter-spacing:.14em;text-transform:uppercase;color:#59595A;margin:0 0 4px">Or as one line of code</div>
-        <code style="display:block;margin:6px 0 14px;padding:10px 12px;background:#EDEDEB;border-radius:10px;font-family:'IBM Plex Mono',monospace;font-weight:500;font-size:13.5px;line-height:1.5;color:#0E0E0E;overflow-wrap:anywhere">&lt;a href=&quot;https://goodpracticesupply.com.au/directory&quot;&gt;The Good Practice Supply directory&lt;/a&gt;</code>
-      </div>
+    <section data-d="linknote">
+<h2>Linking to this page</h2>
+<p>You are welcome to link here from your own website, and you do not need to ask. If somebody else looks after your site, send them this.</p>
+<div data-d="linkgrid">
+<div><span data-d="lab">The address</span><code>https://goodpracticesupply.com.au/directory</code></div>
+<div><span data-d="lab">Suggested words for the link</span><code>The Good Practice Supply directory</code></div>
+<div><span data-d="lab">Or as one line of code</span><code>&lt;a href=&quot;https://goodpracticesupply.com.au/directory&quot;&gt;The Good Practice Supply directory&lt;/a&gt;</code></div>
+</div>
     </section>
 
   </main>

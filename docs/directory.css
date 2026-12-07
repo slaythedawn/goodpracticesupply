@@ -1,0 +1,114 @@
+/* The directory pages under /directory/. Written by hand, linked from the head
+   of every page gen/directory.py builds. The markup is in gen/dirui.py and the
+   two files have to agree on the data-d names.
+
+   Everything hangs off data-d attributes, because the page components on this
+   site carry no class names and these pages should not be the exception. */
+
+[data-d="head"] { max-width: 1440px; margin: 0 auto; padding: clamp(32px,5vw,64px) clamp(20px,5vw,72px) clamp(22px,3vw,32px); }
+[data-d="head-grid"] { display: grid; grid-template-columns: minmax(0,1.05fr) minmax(0,1fr); gap: clamp(18px,4vw,64px); align-items: start; }
+[data-d="eyebrow"] { font-family: 'IBM Plex Mono',monospace; font-weight: 500; font-size: 11.5px; letter-spacing: .16em; text-transform: uppercase; color: #59595A; margin-bottom: 12px; }
+[data-d="h1"] { font-family: 'Archivo',sans-serif; font-weight: 600; font-size: clamp(30px,3.4vw,46px); letter-spacing: -.035em; line-height: 1.03; margin: 0; }
+[data-d="answer"] { padding: 14px 16px; background: #EDEDEB; border-radius: 14px; font-size: 15.5px; line-height: 1.5; color: #0E0E0E; }
+[data-d="answer"] b { display: block; font-family: 'IBM Plex Mono',monospace; font-weight: 500; font-size: 10.5px; letter-spacing: .16em; text-transform: uppercase; color: #1C4034; margin-bottom: 6px; }
+[data-d="note"] { margin: 10px 0 0; font-size: 13px; line-height: 1.5; color: #59595A; }
+[data-d="note"] a, [data-d="prose"] p a, [data-d="about"] a, [data-d="fine"] a, [data-d="sum"] a, [data-d="more-body"] a, [data-d="lead"] a { color: #1C4034; text-decoration: underline; text-underline-offset: 3px; }
+
+[data-d="shell"] { max-width: 1440px; margin: 0 auto; padding: clamp(20px,3vw,32px) clamp(20px,5vw,72px) clamp(36px,5vw,64px); display: grid; grid-template-columns: 268px minmax(0,1fr); gap: clamp(24px,3.5vw,56px); align-items: start; border-top: 1px solid #E3E3E1; }
+[data-d="side"] { position: sticky; top: 124px; max-height: calc(100vh - 140px); overflow-y: auto; padding-right: 4px; }
+[data-d="side"] > * + * { margin-top: 18px; }
+[data-d="main"] > * + * { margin-top: clamp(26px,3vw,40px); }
+[data-d="main"] { min-width: 0; }
+
+[data-d="lab"] { display: block; font-family: 'IBM Plex Mono',monospace; font-weight: 500; font-size: 10.5px; letter-spacing: .14em; text-transform: uppercase; color: #59595A; margin: 0 0 8px; }
+[data-d="q"] { width: 100%; box-sizing: border-box; padding: 11px 12px 11px 38px; border: 1px solid #C4C4C2; border-radius: 10px; font: inherit; font-size: 15px; color: #0E0E0E; background: #fff url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='16' height='16' fill='none' stroke='%2359595A' stroke-width='1.6'%3E%3Ccircle cx='7' cy='7' r='5'/%3E%3Cpath d='M11 11l4 4' stroke-linecap='round'/%3E%3C/svg%3E") 13px center no-repeat; }
+[data-d="q"]:focus { outline: 2px solid #1C4034; outline-offset: 1px; border-color: #1C4034; }
+[data-d="chips"] { display: flex; flex-wrap: wrap; gap: 6px; }
+[data-d="chip"] { font: inherit; font-size: 13.5px; line-height: 1.25; padding: 6px 10px; border: 1px solid #C4C4C2; border-radius: 1000px; background: #FAFAFA; color: #0E0E0E; cursor: pointer; text-align: left; }
+[data-d="chip"]:hover { border-color: #0E0E0E; }
+[data-d="chip"] i { font-style: normal; font-size: 12px; opacity: .6; margin-left: 5px; }
+[data-d="status"] { display: flex; justify-content: space-between; align-items: center; gap: 10px; font-size: 13.5px; color: #59595A; padding: 12px 0 0; border-top: 1px solid #E3E3E1; }
+[data-d="status"] strong { color: #0E0E0E; font-weight: 600; }
+[data-d="clear"], [data-d="expand"] { font: inherit; font-size: 13.5px; background: none; border: 0; padding: 0; color: #1C4034; text-decoration: underline; text-underline-offset: 3px; cursor: pointer; }
+[data-d="clear"] { display: none; }
+html:not([data-dir-js]) [data-d="tools"] { display: none; }
+
+[data-d="nav"] a { display: flex; justify-content: space-between; align-items: baseline; gap: 10px; padding: 7px 0; font-size: 14.5px; line-height: 1.3; color: #0E0E0E; text-decoration: none; border-bottom: 1px solid #EDEDEB; }
+[data-d="nav"] a:hover { color: #1C4034; }
+[data-d="nav"] a span { flex: none; font-family: 'IBM Plex Mono',monospace; font-size: 11px; color: #59595A; }
+
+[data-d="sec"] { scroll-margin-top: 136px; }
+[data-d="sec-h"] { display: flex; align-items: baseline; gap: 10px; flex-wrap: wrap; margin: 0; padding: 0 0 10px; border-bottom: 2px solid #0E0E0E; font-family: 'Archivo',sans-serif; font-weight: 600; font-size: clamp(20px,1.9vw,25px); letter-spacing: -.025em; line-height: 1.15; }
+[data-d="sec-n"] { font-family: 'IBM Plex Mono',monospace; font-weight: 500; font-size: 11.5px; letter-spacing: .08em; color: #59595A; }
+[data-d="sec-a"] { margin-left: auto; font-family: 'Archivo',sans-serif; font-weight: 500; font-size: 14px; letter-spacing: 0; color: #1C4034; text-decoration: underline; text-underline-offset: 3px; }
+[data-d="lead"] { margin: 12px 0 0; font-size: 15px; line-height: 1.55; color: #3A3A38; max-width: 72ch; }
+
+[data-d="item"] { display: grid; grid-template-columns: minmax(190px,31%) minmax(0,1fr); gap: 6px 28px; padding: 16px 0; border-bottom: 1px solid #E3E3E1; scroll-margin-top: 140px; }
+[data-d="name"] { margin: 0; font-family: 'Archivo',sans-serif; font-weight: 600; font-size: 17px; line-height: 1.3; letter-spacing: -.012em; color: #0E0E0E; }
+[data-d="name"] a { color: inherit; text-decoration: underline; text-decoration-color: #B9B9B6; text-decoration-thickness: 1px; text-underline-offset: 3px; }
+[data-d="name"] a:hover { color: #1C4034; text-decoration-color: #1C4034; }
+[data-d="meta"] { margin-top: 4px; font-size: 13.5px; line-height: 1.45; color: #59595A; }
+[data-d="tags"] { display: flex; flex-wrap: wrap; gap: 5px; margin-top: 8px; }
+[data-d="tag"] { font-family: 'IBM Plex Mono',monospace; font-weight: 500; font-size: 10.5px; letter-spacing: .08em; text-transform: uppercase; line-height: 1.3; padding: 3px 7px; border: 1px solid #C4C4C2; border-radius: 6px; color: #3A3A38; }
+[data-d="tag"][data-tone="strong"] { background: #1C4034; border-color: #1C4034; color: #FAFAFA; }
+[data-d="tag"][data-tone="good"] { background: #E3EFE8; border-color: #BFD9CB; color: #1C4034; }
+[data-d="tag"][data-tone="mute"] { border-style: dashed; color: #59595A; }
+[data-d="sum"] { font-size: 15px; line-height: 1.55; color: #3A3A38; }
+[data-d="sum"] p, [data-d="more-body"] p { margin: 0 0 6px; }
+[data-d="sum"] p:last-child, [data-d="more-body"] p:last-child { margin-bottom: 0; }
+[data-d="k"] { color: #59595A; }
+[data-d="gap"] { color: #59595A; }
+
+details[data-d="more"] { margin-top: 8px; }
+details[data-d="more"] > summary, details[data-d="about"] > summary { cursor: pointer; list-style: none; display: inline-flex; align-items: center; gap: 7px; font-size: 13.5px; font-weight: 600; color: #1C4034; }
+details[data-d="more"] > summary::-webkit-details-marker, details[data-d="about"] > summary::-webkit-details-marker { display: none; }
+details[data-d="more"] > summary::before, details[data-d="about"] > summary::before { content: "+"; display: inline-flex; align-items: center; justify-content: center; width: 16px; height: 16px; border: 1px solid currentColor; border-radius: 50%; font-family: 'IBM Plex Mono',monospace; font-size: 12px; line-height: 1; }
+details[data-d="more"][open] > summary::before, details[data-d="about"][open] > summary::before { content: "\2212"; }
+[data-d="more-body"] { margin-top: 10px; padding: 14px 16px; background: #F2F2F1; border-radius: 12px; font-size: 14.5px; line-height: 1.55; color: #3A3A38; }
+[data-d="quote"] { margin: 0 0 10px; padding-left: 12px; border-left: 3px solid #C4C4C2; }
+[data-d="fine"] { font-size: 13px; line-height: 1.5; color: #59595A; }
+
+/* The entries a reader should start with: the official program, the finder,
+   the rule. A plate, a heavier name and a rule across the top. */
+[data-d="features"] { display: grid; grid-template-columns: repeat(auto-fit,minmax(min(300px,100%),1fr)); gap: 12px; margin-top: 14px; align-items: start; }
+[data-d="feature"] { background: #EDEDEB; border-top: 3px solid #1C4034; border-radius: 4px 4px 16px 16px; padding: 18px 18px 16px; scroll-margin-top: 140px; }
+[data-d="feature"] [data-d="name"] { font-size: 19.5px; letter-spacing: -.02em; }
+[data-d="feature"] [data-d="sum"] { margin-top: 10px; }
+[data-d="feature"] [data-d="more-body"] { background: #FAFAFA; }
+
+[data-d="tiles"] { display: grid; grid-template-columns: repeat(auto-fill,minmax(min(210px,100%),1fr)); gap: 10px; margin-top: 14px; }
+[data-d="tile"] { display: block; padding: 14px 16px; border: 1px solid #C4C4C2; border-radius: 14px; color: #0E0E0E; text-decoration: none; background: #FAFAFA; }
+[data-d="tile"]:hover { border-color: #0E0E0E; background: #F2F2F1; }
+[data-d="tile"] b { display: block; font-family: 'Archivo',sans-serif; font-weight: 600; font-size: 17px; letter-spacing: -.015em; line-height: 1.25; }
+[data-d="tile"] span { display: block; margin-top: 4px; font-size: 13.5px; line-height: 1.45; color: #59595A; }
+[data-d="tile"] em { display: block; font-style: normal; font-family: 'IBM Plex Mono',monospace; font-weight: 500; font-size: 10.5px; letter-spacing: .12em; text-transform: uppercase; color: #59595A; margin-bottom: 6px; }
+
+details[data-d="about"] { border: 1px solid #E3E3E1; border-radius: 12px; padding: 12px 16px; }
+details[data-d="about"] > summary { font-size: 14.5px; }
+[data-d="about-body"] { margin-top: 12px; font-size: 15px; line-height: 1.6; color: #3A3A38; max-width: 74ch; }
+[data-d="about-body"] p { margin: 0 0 10px; }
+[data-d="about-body"] blockquote { margin: 0 0 10px; padding-left: 12px; border-left: 3px solid #C4C4C2; }
+[data-d="prose"] p { margin: 12px 0 0; font-size: 15.5px; line-height: 1.6; color: #3A3A38; max-width: 74ch; }
+[data-d="empty"] { display: none; padding: 22px; border: 1px dashed #C4C4C2; border-radius: 12px; font-size: 15px; color: #3A3A38; }
+[data-d="linknote"] { max-width: 1440px; margin: 0 auto; padding: clamp(24px,3vw,36px) clamp(20px,5vw,72px); border-top: 1px solid #E3E3E1; }
+[data-d="linknote"] h2 { margin: 0 0 8px; font-family: 'Archivo',sans-serif; font-weight: 600; font-size: 19px; letter-spacing: -.02em; }
+[data-d="linknote"] p { margin: 0 0 12px; font-size: 14.5px; line-height: 1.55; color: #3A3A38; max-width: 74ch; }
+[data-d="linkgrid"] { display: grid; grid-template-columns: repeat(auto-fit,minmax(min(280px,100%),1fr)); gap: 12px; }
+[data-d="linkgrid"] code { display: block; margin-top: 2px; padding: 9px 11px; background: #EDEDEB; border-radius: 10px; font-family: 'IBM Plex Mono',monospace; font-weight: 500; font-size: 12.5px; line-height: 1.5; color: #0E0E0E; overflow-wrap: anywhere; }
+
+@media (max-width: 980px) {
+  [data-d="head-grid"] { grid-template-columns: 1fr; align-items: start; }
+  [data-d="shell"] { grid-template-columns: minmax(0,1fr); }
+  [data-d="side"] { position: static; max-height: none; overflow: visible; padding: 0; }
+  [data-d="nav"] { display: flex; gap: 6px; overflow-x: auto; padding-bottom: 6px; -webkit-overflow-scrolling: touch; }
+  [data-d="nav"] a { flex: none; gap: 7px; padding: 6px 11px; border: 1px solid #C4C4C2; border-radius: 1000px; white-space: nowrap; font-size: 13.5px; }
+}
+@media (max-width: 700px) {
+  [data-d="item"] { grid-template-columns: minmax(0,1fr); padding: 14px 0; }
+}
+@media print {
+  [data-d="side"] { display: none; }
+  [data-d="shell"] { display: block; }
+}
+
+[data-d="tiles"][data-wide] { grid-template-columns: repeat(auto-fill,minmax(min(290px,100%),1fr)); }

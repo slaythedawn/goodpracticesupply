@@ -31,6 +31,7 @@ from shop import (LEARNCOLS, MENUCOLS, HEADER_VALS, REVEAL, SCRIPT_OPEN, MONO, W
                   H1, H2, CARD, crumbs, page, E)
 from inline import EL, LINKSTYLE
 from guides import SCRIPT
+import dirui as U
 
 ROOT = pathlib.Path(__file__).resolve().parent
 DOCS = str(ROOT.parent / 'docs')
@@ -60,31 +61,11 @@ def head(path, title, desc, trail, kind='Article'):
                       kind='article' if kind == 'Article' else 'website'),
         SEO.jsonld(first),
         SEO.jsonld(SEO.breadcrumbs(trail)),
+        U.HEAD_EXTRA,
     ])
 
 
-def page_head(trail, meta, title, answer, note):
-    o = []
-    a = o.append
-    a('    <section style="border-bottom:1px solid #E3E3E1">\n')
-    a('      <div data-gp-pagehead style="max-width:1440px;margin:0 auto;'
-      'padding:clamp(32px,5vw,64px) clamp(20px,5vw,72px) clamp(44px,6vw,80px)">\n')
-    a(crumbs(trail))
-    a('        <div style="max-width:64ch">\n')
-    a('          <div style="%s;font-size:11.5px;letter-spacing:.16em;text-transform:uppercase;'
-      'color:#59595A;margin-bottom:16px">%s</div>\n' % (MONO, E(meta)))
-    a('          <h1 style="%s">%s</h1>\n' % (H1, E(title)))
-    if answer:
-        a('          <div style="margin-top:22px;padding:18px 20px;background:#EDEDEB;'
-          'border-radius:16px">\n')
-        a('            <div style="%s;font-size:11px;letter-spacing:.16em;text-transform:uppercase;'
-          'color:#1C4034;margin-bottom:8px">The short answer</div>\n' % MONO)
-        a('            <p style="margin:0;font-size:16.5px;line-height:1.5;color:#0E0E0E">%s</p>\n'
-          % E(answer))
-        a('          </div>\n')
-    a('          <p style="margin:18px 0 0;%s">%s</p>\n' % (SMALL, EL(note)))
-    a('        </div>\n      </div>\n    </section>\n\n')
-    return ''.join(o)
+page_head = U.page_head
 
 
 # ------------------------------------------------------------ sharps, by council
@@ -106,82 +87,72 @@ def sharps_counts(rows):
         gaps=len(rows) - len(found))
 
 
-def sharps_table(rows):
-    o = []
-    a = o.append
-    cell = 'padding:12px 14px;border-bottom:1px solid #E3E3E1;font-size:15px;line-height:1.45;vertical-align:top'
-    a('    <section style="border-bottom:1px solid #E3E3E1">\n      <div style="%s">\n' % WRAP)
-    a('        <h2 style="%s">Every council at a glance</h2>\n' % H2)
-    a('        <div style="overflow-x:auto;margin-top:clamp(20px,3vw,32px)">\n')
-    a('          <table style="border-collapse:collapse;width:100%;min-width:640px;text-align:left">\n')
-    a('            <thead>\n              <tr>\n')
-    for h in ('Council', 'Where its page says sharps go', 'Cost', 'Council page'):
-        a('                <th scope="col" style="%s;%s;font-size:11px;letter-spacing:.14em;'
-          'text-transform:uppercase;color:#59595A">%s</th>\n' % (cell, MONO, h))
-    a('              </tr>\n            </thead>\n            <tbody>\n')
-    for r in rows:
-        a('              <tr>\n')
-        a('                <th scope="row" style="%s;font-weight:600"><a href="#%s" style="%s">%s</a></th>\n'
-          % (cell, r['slug'], LINKSTYLE, E(r['council'])))
-        if r['status'] == 'found':
-            a('                <td style="%s">%s</td>\n' % (cell, E('. '.join(r['routes']))))
-            a('                <td style="%s">%s</td>\n' % (cell, E(r['cost'])))
-        else:
-            a('                <td style="%s;color:#59595A" colspan="2">No instructions found on the council’s website</td>\n' % cell)
-        a('                <td style="%s">%s</td>\n' % (cell, out_link(r['url'], 'Open')))
-        a('              </tr>\n')
-    a('            </tbody>\n          </table>\n        </div>\n')
-    a('      </div>\n    </section>\n\n')
-    return ''.join(o)
-
-
 GAP_ADVICE = ('Ring the council, or ask a local pharmacy whether it takes sharps. '
               'The council’s waste page is')
 
 
-def sharps_entry(r, checked, gap_advice=GAP_ADVICE):
-    o = []
-    a = o.append
-    a('          <article id="%s" style="%s;scroll-margin-top:140px">\n' % (r['slug'], CARD))
-    a('            <h3 style="%s">%s</h3>\n' % (H3, E(r['council'])))
+# The chips beside a council list. A council's route is its own words, and there
+# are sixty different ones, so each is sorted into a few kinds by what it
+# mentions. A route can be two kinds: a sharps bin at a council site is both.
+ROUTE_KINDS = [
+    ('Pharmacies', ('pharmac', 'chemist')),
+    ('Public sharps bins', ('sharps bin', 'sharps disposal bin', 'syringe disposal')),
+    ('Hospitals and health services', ('hospital', 'health', 'medical practice', 'drug and alcohol')),
+    ('Needle and syringe programs', ('needle and syringe',)),
+    ('Council sites', ('council', 'civic', 'community centre', 'community hub', 'community sites',
+                       'community link')),
+    ('Waste facilities', ('waste facilit', 'landfill', 'recycling centre')),
+    ('Household bin', ('general waste bin', 'garbage bin')),
+]
+NO_ANSWER = 'No answer published'
+
+
+def sharps_kinds(r):
     if r['status'] != 'found':
-        a('            <p style="%s">%s</p>\n' % (P, E(r['note'])))
-        a('            <p style="%s">%s %s.</p>\n' % (P, E(gap_advice), out_link(r['url'], 'here')))
-        a('            <p style="margin:0;%s">Checked %s.</p>\n' % (SMALL, E(checked)))
-        a('          </article>\n')
-        return ''.join(o)
+        return [NO_ANSWER]
+    text = ' | '.join(r['routes']).lower()
+    out = [name for name, words in ROUTE_KINDS if any(w in text for w in words)]
+    if r.get('bin') and 'Household bin' not in out:
+        out.append('Household bin')
+    return out
 
-    def row(label, value):
-        a('            <div style="margin:0 0 14px">\n')
-        a('              <div style="%s">%s</div>\n' % (LABEL, label))
-        a('              <div style="font-size:16px;line-height:1.5;color:#0E0E0E">%s</div>\n' % value)
-        a('            </div>\n')
 
+def sharps_entry(r, checked, gap_advice=GAP_ADVICE):
+    facets = {'where': sharps_kinds(r), 'cost': ['Free'] if r.get('cost') == 'Free' else []}
+    if r['status'] != 'found':
+        more = (U.para(r['note'])
+                + '<p>%s %s.</p>' % (E(gap_advice), U.xlink(r['url'], 'here'))
+                + U.fine('Checked %s.' % checked))
+        return U.item(r['council'], r['url'], tags=[(NO_ANSWER, 'mute')],
+                      summary='<p data-d="gap">No instructions found on the council’s website.</p>',
+                      more=more, more_label='What we found', facets=facets, ident=r['slug'])
     where = E('. '.join(r['routes']) + '.')
     if r.get('listed'):
-        where += ' <span style="color:#59595A">The page listed %s.</span>' % E(r['listed'])
-    row('Where sharps go', where)
-    row('Cost', E(r['cost'] + '.'))
+        where += ' <span data-d="k">The page listed %s.</span>' % E(r['listed'])
+    summary = '<p>%s</p>' % where
+    tags = []
+    if r['cost'] == 'Free':
+        tags.append(('Free', 'good'))
+    else:
+        summary += U.kv('Cost', r['cost'] + '.')
+    more = []
     if r.get('who'):
-        row('Who it is for', E(r['who']))
+        more.append(U.kv('Who it is for', r['who']))
     if r.get('container'):
-        row('What the page says about the container', '&ldquo;%s&rdquo;' % E(r['container']))
+        more.append(U.quote('On the container', r['container']))
     if r.get('quote'):
-        a('            <blockquote style="margin:4px 0 16px;padding:2px 0 2px 16px;'
-          'border-left:3px solid #C4C4C2;font-size:15.5px;line-height:1.55;color:#3A3A38">%s</blockquote>\n'
-          % E(r['quote']))
+        more.append(U.quote('In its own words', r['quote']))
     if r.get('note'):
-        a('            <p style="%s">%s</p>\n' % (P, E(r['note'])))
-    tail = 'Checked %s.' % E(checked)
+        more.append(U.para(r['note']))
+    more.append('<p>%s</p>' % U.xlink(r['url'], 'Read it on the council’s page: ' + r['page_title']))
+    tail = 'Checked %s.' % checked
     if r.get('updated'):
-        tail = 'The council’s page is dated %s. ' % E(r['updated']) + tail
+        tail = 'The council’s page is dated %s. ' % r['updated'] + tail
     if r.get('phone'):
-        tail += ' Council phone as published: %s.' % E(r['phone'])
-    a('            <p style="margin:0 0 6px;font-size:16px">%s</p>\n'
-      % out_link(r['url'], 'Read it on the council’s page: ' + r['page_title']))
-    a('            <p style="margin:0;%s">%s</p>\n' % (SMALL, tail))
-    a('          </article>\n')
-    return ''.join(o)
+        tail += ' Council phone as published: %s.' % r['phone']
+    more.append(U.fine(tail))
+    return U.item(r['council'], r['url'], tags=tags, summary=summary, more=''.join(more),
+                  more_label='What the page says', facets=facets, ident=r['slug'])
 
 
 # One entry per region. The words differ because the arrangements do: New South
@@ -396,36 +367,35 @@ def sharps_page(slug):
     a(page_head(trail, 'Directory · %d councils · checked %s' % (n['total'], data['checked']),
                 title, answer, SHARPS_NOTE))
 
-    a('    <section style="border-bottom:1px solid #E3E3E1">\n      <div style="%s">\n' % WRAP)
-    a('        <h2 style="%s">How to read this</h2>\n' % H2)
-    for para in copy['how'] + ('If something here is out of date, [tell us](/contact) and we will correct it.',):
-        a('        <p style="%s">%s</p>\n' % (P, EL(para % {'checked': data['checked']})))
-    for extra in copy.get('state_pages', ()):
-        a(extra(data))
-    a('      </div>\n    </section>\n\n')
+    kinds = [k for k, _ in ROUTE_KINDS] + [NO_ANSWER]
+    where = [(k, sum(1 for r in rows if k in sharps_kinds(r))) for k in kinds]
+    side = U.sidebar(
+        'councils', len(rows), placeholder='Council name',
+        filters=[('where', 'Where its page says sharps go', where),
+                 ('cost', 'Cost', [('Free', n['free'])])],
+        links=[('Other regions', [(c['short'], '/directory/' + k)
+                                  for k, c in SHARPS_REGIONS.items() if k != slug]),
+               ('The whole country', [('Sharps disposal, state by state', '/learn/sharps-disposal-australia')])])
 
-    a(sharps_table(rows))
-
-    a('    <section style="border-bottom:1px solid #E3E3E1;background:#F2F2F1">\n      <div style="%s">\n' % WRAP)
-    a('        <h2 style="%s">Council by council</h2>\n' % H2)
-    a('        <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(min(420px,100%),1fr));'
-      'gap:14px;margin-top:clamp(24px,3vw,36px);align-items:start">\n')
-    for r in rows:
-        a(sharps_entry(r, data['checked'], copy.get('gap_advice', GAP_ADVICE)))
-    a('        </div>\n      </div>\n    </section>\n\n')
-
+    how = [para % {'checked': data['checked']} for para in copy['how']]
+    how.append('If something here is out of date, [tell us](/contact) and we will correct it.')
+    how += [extra(data) for extra in copy.get('state_pages', ())]
     others = ['[%s](/directory/%s)' % (c['short'], k) for k, c in SHARPS_REGIONS.items() if k != slug]
-    a('    <section style="border-bottom:1px solid #E3E3E1">\n      <div style="%s">\n' % WRAP)
-    a('        <h2 style="%s">Outside %s</h2>\n' % (H2, E(copy['short'])))
     lead = ('The same list exists for these regions: %s. ' % ', '.join(others)) if others else 'Other regions are being added. '
-    a('        <p style="%s">%s</p>\n' % (P, EL(
-        lead + 'For anywhere else, '
-        '[Sharps disposal, state by state](/learn/sharps-disposal-australia) says what '
-        'each state’s pages say and how to find the answer for your own council.')))
-    a('        <p style="margin:0;%s">Compiled by Good Practice Supply, an Australian '
-      'supplier of medical consumables, from each council’s public website. '
-      'We are not affiliated with any council.</p>\n' % SMALL)
-    a('      </div>\n    </section>\n\n')
+    a(U.shell(side, [
+        U.about('How this list was made, and how to read it', how),
+        U.section('Council by council',
+                  [sharps_entry(r, data['checked'], copy.get('gap_advice', GAP_ADVICE)) for r in rows],
+                  key='councils'),
+        U.empty('councils'),
+        U.prose('Outside %s' % copy['short'], [
+            lead + 'For anywhere else, '
+            '[Sharps disposal, state by state](/learn/sharps-disposal-australia) says what '
+            'each state’s pages say and how to find the answer for your own council.',
+            U.fine('Compiled by Good Practice Supply, an Australian supplier of medical '
+                   'consumables, from each council’s public website. We are not affiliated '
+                   'with any council.')]),
+    ]))
     a('  </main>')
     return path, title, desc, ''.join(m), head(path, title, desc,
                                                [('Home', '/'), ('Directory', '/directory'), (title, path)])
@@ -433,21 +403,23 @@ def sharps_page(slug):
 
 # ------------------------------------------------- organisations, grouped by topic
 
+STATE_CODES = ('NSW', 'VIC', 'QLD', 'WA', 'SA', 'TAS', 'ACT', 'NT')
+
+
+def org_area(r):
+    first = r['scope'].split(' ')[0].strip('(),')
+    return 'National' if r['national'] or first.lower() == 'national' else first
+
+
 def org_entry(r):
-    o = []
-    a = o.append
-    a('          <div style="padding:16px 0;border-bottom:1px solid #E3E3E1">\n')
-    a('            <div style="font-size:17px;font-weight:600;line-height:1.35">%s'
-      ' <span style="%s;font-weight:400">%s</span></div>\n'
-      % (out_link(r['url'], r['name']), SMALL, E(r['scope'])))
-    a('            <div style="margin-top:6px;font-size:15.5px;line-height:1.55;color:#3A3A38;'
-      'max-width:74ch">%s</div>\n' % E(r['offers']))
-    a('          </div>\n')
-    return ''.join(o)
+    area = org_area(r)
+    return U.item(r['name'], r['url'],
+                  tags=[('National', 'strong')] if area == 'National' else [],
+                  meta='' if area == 'National' else r['scope'],
+                  summary=U.para(r['offers']), facets={'area': [area]})
 
 
-def anchor(name):
-    return ''.join(ch if ch.isalnum() else '-' for ch in name.lower()).strip('-').replace('--', '-')
+anchor = U.anchor
 
 
 def support_page(data, slug):
@@ -470,46 +442,34 @@ def support_page(data, slug):
                 'organisation listed and none has paid to be here. The one line about '
                 'each is our summary of what its own site says it offers.'))
 
-    a('    <section style="border-bottom:1px solid #E3E3E1">\n      <div style="%s">\n' % WRAP)
-    a('        <h2 style="%s">Find a group</h2>\n' % H2)
-    a('        <p style="%s">%s</p>\n' % (P, EL(
+    areas = ['National'] + list(STATE_CODES)
+    side = U.sidebar(
+        'organisations', len(orgs), placeholder='Condition, name or place',
+        filters=[('area', 'Covers', [(x, sum(1 for r in orgs if org_area(r) == x)) for x in areas])],
+        nav=[(g, U.anchor(g), sum(1 for r in orgs if r['group'] == g)) for g in groups],
+        expandable=False)
+    blocks = [U.about('About this list', [
         'Managing treatment at home is easier with people who have done it before you. '
         'These organisations exist for that. Some run a phone line or local meetings, '
         'some lend or supply equipment under a government scheme, and most publish plain '
         'information written by people living with the condition. National bodies are '
-        'listed first in each group, then state and local ones in alphabetical order.')))
-    a('        <div style="display:flex;flex-wrap:wrap;gap:8px;margin-top:8px">\n')
+        'listed first in each group, then state and local ones in alphabetical order.'])]
     for g in groups:
-        a('          <a href="#%s" style="font-size:14.5px;padding:8px 13px;border:1px solid #C4C4C2;'
-          'border-radius:1000px;color:#0E0E0E">%s</a>\n' % (anchor(g), E(g)))
-    a('        </div>\n      </div>\n    </section>\n\n')
-
-    for i, g in enumerate(groups):
         mine = sorted([r for r in orgs if r['group'] == g],
                       key=lambda r: (not r['national'], r['scope'].lower(), r['name'].lower()))
-        bg = 'background:#F2F2F1;' if i % 2 else ''
-        a('    <section id="%s" style="border-bottom:1px solid #E3E3E1;%sscroll-margin-top:130px">\n'
-          '      <div style="%s">\n' % (anchor(g), bg, WRAP))
-        a('        <h2 style="%s">%s</h2>\n' % (H2, E(g)))
-        a('        <div style="border-top:1px solid #E3E3E1;margin-top:clamp(16px,2vw,24px)">\n')
-        for r in mine:
-            a(org_entry(r))
-        a('        </div>\n      </div>\n    </section>\n\n')
-
-    a('    <section style="border-bottom:1px solid #E3E3E1">\n      <div style="%s">\n' % WRAP)
-    a('        <h2 style="%s">Missing, or out of date?</h2>\n' % H2)
-    for para in (
+        blocks.append(U.section(g, [org_entry(r) for r in mine]))
+    blocks.append(U.empty('organisations'))
+    blocks.append(U.prose('Missing, or out of date?', [
         'This list is not complete. Small groups without a website of their own are not '
         'here, and some conditions have no Australian group that we could find. If you run '
         'or belong to one that should be listed, or an entry here is wrong, '
         '[tell us](/contact) and we will add or correct it.',
         'For the equipment itself, the [guides](/learn) explain needles, syringes, '
         'dressings, tape and sharps disposal in plain terms. Your own treating team comes '
-        'first on anything about your treatment.'):
-        a('        <p style="%s">%s</p>\n' % (P, EL(para)))
-    a('        <p style="margin:0;%s">Compiled by Good Practice Supply, an Australian '
-      'supplier of medical consumables. Checked %s.</p>\n' % (SMALL, E(data['checked'])))
-    a('      </div>\n    </section>\n\n')
+        'first on anything about your treatment.',
+        U.fine('Compiled by Good Practice Supply, an Australian supplier of medical '
+               'consumables. Checked %s.' % data['checked'])]))
+    a(U.shell(side, blocks))
     a('  </main>')
     return path, title, desc, ''.join(m), head(path, title, desc,
                                                [('Home', '/'), ('Directory', '/directory'), (title, path)])
@@ -518,10 +478,7 @@ def support_page(data, slug):
 # --------------------------------------------------- flying with needles and sharps
 
 def quote_block(parts):
-    return ''.join(
-        '            <blockquote style="margin:4px 0 12px;padding:2px 0 2px 16px;'
-        'border-left:3px solid #C4C4C2;font-size:15.5px;line-height:1.55;color:#3A3A38">%s</blockquote>\n'
-        % E(q) for q in parts)
+    return ''.join(U.quote('', q) for q in parts)
 
 
 def travel_page(data, slug):
@@ -544,110 +501,67 @@ def travel_page(data, slug):
                 'beside it. Policies change and screening officers have the final say, so '
                 'read your airline’s page before you fly.'))
 
-    a('    <section style="border-bottom:1px solid #E3E3E1">\n      <div style="%s">\n' % WRAP)
-    a('        <h2 style="%s">The rule at Australian checkpoints</h2>\n' % H2)
-    a('        <p style="%s">%s</p>\n' % (P, E(
-        'Security screening in Australia is set by the Department of Home Affairs, not by '
-        'the airline. Two of its pages cover needles, and they are worded differently, so '
-        'both are here with the flights each says it applies to.')))
-    a('        <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(min(420px,100%),1fr));'
-      'gap:14px;margin-top:clamp(18px,2vw,28px);align-items:start">\n')
-    for g in data['government']:
-        a('          <article style="%s">\n' % CARD)
-        a('            <h3 style="%s">%s</h3>\n' % (H3, E(g['name'])))
-        a(quote_block(g['quote']))
-        a('            <div style="margin:0 0 14px">\n              <div style="%s">What the page says it applies to</div>\n'
-          '              <div style="font-size:15.5px;line-height:1.5;color:#0E0E0E">&ldquo;%s&rdquo;</div>\n'
-          '            </div>\n' % (LABEL, E(g['applies_to'])))
-        a('            <p style="margin:0 0 6px;font-size:16px">%s</p>\n' % out_link(g['url'], 'Read the page'))
-        a('            <p style="margin:0;%s">Checked %s.</p>\n' % (SMALL, E(data['checked'])))
-        a('          </article>\n')
-    a('        </div>\n      </div>\n    </section>\n\n')
-
-    cell = 'padding:12px 14px;border-bottom:1px solid #E3E3E1;font-size:15px;line-height:1.45;vertical-align:top'
-    a('    <section style="border-bottom:1px solid #E3E3E1">\n      <div style="%s">\n' % WRAP)
-    a('        <h2 style="%s">Airlines at a glance</h2>\n' % H2)
-    a('        <div style="overflow-x:auto;margin-top:clamp(20px,3vw,32px)">\n')
-    a('          <table style="border-collapse:collapse;width:100%;min-width:680px;text-align:left">\n')
-    a('            <thead>\n              <tr>\n')
-    for h in ('Airline', 'Proof its page asks for', 'Used needles on board', 'Airline page'):
-        a('                <th scope="col" style="%s;%s;font-size:11px;letter-spacing:.14em;'
-          'text-transform:uppercase;color:#59595A">%s</th>\n' % (cell, MONO, h))
-    a('              </tr>\n            </thead>\n            <tbody>\n')
+    checked = U.fine('Checked %s.' % data['checked'])
+    rule = [U.item(g['name'], g['url'], feature=True,
+                   summary=quote_block(g['quote'])
+                   + U.kv('What the page says it applies to', '&ldquo;%s&rdquo;' % E(g['applies_to']), raw=True)
+                   + checked)
+            for g in data['government']]
+    airlines = []
     for r in air:
-        a('              <tr>\n')
-        a('                <th scope="row" style="%s;font-weight:600"><a href="#%s" style="%s">%s</a></th>\n'
-          % (cell, anchor(r['name']), LINKSTYLE, E(r['name'])))
-        a('                <td style="%s">%s</td>\n' % (cell, E(r['proof'])))
-        a('                <td style="%s">%s</td>\n' % (cell, E(r['used'])))
-        a('                <td style="%s">%s</td>\n' % (cell, out_link(r['url'], 'Open')))
-        a('              </tr>\n')
-    a('            </tbody>\n          </table>\n        </div>\n')
-    a('        <p style="margin:18px 0 0;%s">The two middle columns are our short summary. '
-      'The airline’s own words are below.</p>\n' % SMALL)
-    a('      </div>\n    </section>\n\n')
-
-    a('    <section style="border-bottom:1px solid #E3E3E1;background:#F2F2F1">\n      <div style="%s">\n' % WRAP)
-    a('        <h2 style="%s">In each airline’s own words</h2>\n' % H2)
-    a('        <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(min(420px,100%),1fr));'
-      'gap:14px;margin-top:clamp(24px,3vw,36px);align-items:start">\n')
-    for r in air:
-        a('          <article id="%s" style="%s;scroll-margin-top:140px">\n' % (anchor(r['name']), CARD))
-        a('            <h3 style="%s">%s</h3>\n' % (H3, E(r['name'])))
+        more = ''
         if r.get('section'):
-            a('            <div style="%s;margin-bottom:10px">From the section headed %s</div>\n'
-              % (LABEL, E(r['section'])))
-        a(quote_block(r['quote']))
+            more += U.fine('From the section headed %s' % r['section'])
+        more += quote_block(r['quote'])
         if r.get('note'):
-            a('            <p style="%s">%s</p>\n' % (P, E(r['note'])))
-        a('            <p style="margin:0 0 6px;font-size:16px">%s</p>\n'
-          % out_link(r['url'], 'Read it on the airline’s page'))
-        a('            <p style="margin:0;%s">Checked %s.</p>\n' % (SMALL, E(data['checked'])))
-        a('          </article>\n')
-    a('        </div>\n      </div>\n    </section>\n\n')
-
-    a('    <section style="border-bottom:1px solid #E3E3E1">\n      <div style="%s">\n' % WRAP)
-    a('        <h2 style="%s">Pages that say nothing about needles</h2>\n' % H2)
+            more += U.para(r['note'])
+        more += '<p>%s</p>' % U.xlink(r['url'], 'Read it on the airline’s page') + checked
+        airlines.append(U.item(r['name'], r['url'],
+                               summary=U.kv('Proof its page asks for', r['proof'])
+                               + U.kv('Used needles on board', r['used']),
+                               more=more, more_label='In its own words', ident=anchor(r['name'])))
+    airports = [U.item(r['name'], r['url'], summary=quote_block(r['quote']) + checked)
+                for r in data['airports']]
     names = [out_link(x['url'], x['name']) for x in data['silent']]
-    a('        <p style="%s">The pages we read for %s and %s do not mention needles, syringes or '
-      'sharps at all. That is not the same as a ban. It means the airline has to be asked.</p>\n'
-      % (P, ', '.join(names[:-1]), names[-1]))
-    a('        <h2 style="%s;margin-top:clamp(36px,5vw,56px)">Airports</h2>\n' % H2)
-    a('        <p style="%s">%s</p>\n' % (P, E(
-        'Two airports publish their own wording on needles at screening. We found nothing '
-        'about sharps disposal bins on the website of any of the ten major airports. That '
-        'tells you what the websites say, not what is in the terminals.')))
-    a('        <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(min(420px,100%),1fr));'
-      'gap:14px;margin-top:clamp(18px,2vw,28px);align-items:start">\n')
-    for r in data['airports']:
-        a('          <article style="%s">\n            <h3 style="%s">%s</h3>\n' % (CARD, H3, E(r['name'])))
-        a(quote_block(r['quote']))
-        a('            <p style="margin:0 0 6px;font-size:16px">%s</p>\n' % out_link(r['url'], 'Read the page'))
-        a('            <p style="margin:0;%s">Checked %s.</p>\n          </article>\n' % (SMALL, E(data['checked'])))
-    a('        </div>\n')
-    a('        <p style="margin:18px 0 0;%s">%s</p>\n' % (P, E(
-        'The pages we read for %s and %s airports do not mention needles.'
-        % (', '.join(data['airports_silent'][:-1]), data['airports_silent'][-1]))))
-    a('      </div>\n    </section>\n\n')
 
-    a('    <section style="border-bottom:1px solid #E3E3E1;background:#F2F2F1">\n      <div style="%s">\n' % WRAP)
-    a('        <h2 style="%s">How to read this</h2>\n' % H2)
-    for para in (
-        'An airline’s page and the screening rule are two different things. The checkpoint '
-        'applies the government rule whatever the airline says, and the airline’s conditions '
-        'apply once you are on board. Overseas airports apply their own rules, which this page '
-        'does not cover.',
-        'Where a page is silent on something, the table says not stated. Not stated does '
-        'not mean not allowed. No page we read covers a passenger’s own sharps container '
-        'on board, and only one names lancets.',
-        'What a sharps container is, and where a full one goes once you are home, is in '
-        '[Sharps disposal, state by state](/learn/sharps-disposal-australia). What to carry '
-        'and how much is a question for your prescriber. If a quote here no longer matches '
-        'the airline’s page, [tell us](/contact) and we will correct it.'):
-        a('        <p style="%s">%s</p>\n' % (P, EL(para)))
-    a('        <p style="margin:0;%s">Compiled by Good Practice Supply, an Australian supplier of '
-      'medical consumables. We are not affiliated with any airline or airport.</p>\n' % SMALL)
-    a('      </div>\n    </section>\n\n')
+    side = U.sidebar('entries', len(rule) + len(airlines) + len(airports), placeholder='Airline or airport',
+                     nav=[('The rule at checkpoints', 'the-rule', len(rule)),
+                          ('Airlines', 'airlines', len(airlines)),
+                          ('Airports', 'airports', len(airports))])
+    a(U.shell(side, [
+        U.about('How to read this', [
+            'An airline’s page and the screening rule are two different things. The checkpoint '
+            'applies the government rule whatever the airline says, and the airline’s conditions '
+            'apply once you are on board. Overseas airports apply their own rules, which this page '
+            'does not cover.',
+            'Where a page is silent on something, the entry says not stated. Not stated does '
+            'not mean not allowed. No page we read covers a passenger’s own sharps container '
+            'on board, and only one names lancets.',
+            'What a sharps container is, and where a full one goes once you are home, is in '
+            '[Sharps disposal, state by state](/learn/sharps-disposal-australia). What to carry '
+            'and how much is a question for your prescriber. If a quote here no longer matches '
+            'the airline’s page, [tell us](/contact) and we will correct it.']),
+        U.section('The rule at Australian checkpoints', rule, key='the-rule', feature=True, lead=E(
+            'Security screening in Australia is set by the Department of Home Affairs, not by '
+            'the airline. Two of its pages cover needles, and they are worded differently, so '
+            'both are here with the flights each says it applies to.')),
+        U.section('Airlines', airlines, key='airlines', lead=E(
+            'The two lines beside each airline are our short summary. The airline’s own '
+            'words are under In its own words.')),
+        U.prose('Pages that say nothing about needles', [
+            '<p>The pages we read for %s and %s do not mention needles, syringes or sharps at all. '
+            'That is not the same as a ban. It means the airline has to be asked.</p>\n'
+            % (', '.join(names[:-1]), names[-1])]),
+        U.section('Airports', airports, key='airports', lead=E(
+            'Two airports publish their own wording on needles at screening. We found nothing '
+            'about sharps disposal bins on the website of any of the ten major airports. That '
+            'tells you what the websites say, not what is in the terminals. The pages we read '
+            'for %s and %s airports do not mention needles.'
+            % (', '.join(data['airports_silent'][:-1]), data['airports_silent'][-1]))),
+        U.empty('entries'),
+        U.fine('Compiled by Good Practice Supply, an Australian supplier of medical consumables. '
+               'We are not affiliated with any airline or airport.'),
+    ]))
     a('  </main>')
     return path, title, desc, ''.join(m), head(path, title, desc,
                                                [('Home', '/'), ('Directory', '/directory'), (title, path)])
@@ -656,63 +570,81 @@ def travel_page(data, slug):
 # ------------------------------------------------ services and companies, by place
 
 def detail(label, value):
-    return ('            <div style="margin-top:8px;font-size:15px;line-height:1.5;color:#3A3A38">'
-            '<span style="color:#59595A">%s:</span> %s</div>\n' % (label, E(value)))
+    return U.kv(label, value)
 
 
 def grouped_page(*, path, title, desc, answer, note, meta, crumb, groups, rows, entry,
-                 intro, closing, after='', sort_key=None):
+                 intro, closing, after='', sort_key=None, noun='entries', filters=(),
+                 placeholder='', feature_groups=(), links=(), expandable=True):
+    """A list in groups, with search, filters and a link to each group.
+
+    entry(r, facets) returns one U.item(). filters are (facet, label, fn, order):
+    fn(r) gives the values a row answers to, and order lists the chips, or is
+    None to take them most common first. A group named in feature_groups is the
+    one to start with, and is set apart from the rest.
+    """
     used = [g for g in groups if any(r['group'] == g for r in rows)]
     trail = [('Home', '/'), ('Directory', '/directory'), (crumb, None)]
     m = ['<main>\n']
     a = m.append
     a(page_head(trail, meta, title, answer, note))
-    a('    <section style="border-bottom:1px solid #E3E3E1">\n      <div style="%s">\n' % WRAP)
-    a('        <h2 style="%s">%s</h2>\n' % (H2, E(intro[0])))
-    for para in intro[1:]:
-        a('        <p style="%s">%s</p>\n' % (P, EL(para)))
-    a('        <div style="display:flex;flex-wrap:wrap;gap:8px;margin-top:8px">\n')
+
+    chips = []
+    for facet, label, fn, order in filters:
+        seen = {}
+        for r in rows:
+            for v in fn(r):
+                seen[v] = seen.get(v, 0) + 1
+        names = order or sorted(seen, key=lambda v: (-seen[v], v))
+        chips.append((facet, label, [(v, seen.get(v, 0)) for v in names]))
+
+    def built(r):
+        return entry(r, {facet: fn(r) for facet, _, fn, _ in filters})
+
+    side = U.sidebar(noun, len(rows), placeholder=placeholder, filters=chips,
+                     nav=[(g, U.anchor(g), sum(1 for r in rows if r['group'] == g)) for g in used],
+                     links=links, expandable=expandable)
+    blocks = [U.about(intro[0], list(intro[1:]))]
     for g in used:
-        a('          <a href="#%s" style="font-size:14.5px;padding:8px 13px;border:1px solid #C4C4C2;'
-          'border-radius:1000px;color:#0E0E0E">%s</a>\n' % (anchor(g), E(g)))
-    a('        </div>\n      </div>\n    </section>\n\n')
-    for i, g in enumerate(used):
         mine = sorted([r for r in rows if r['group'] == g], key=sort_key or (lambda r: r['name'].lower()))
-        bg = 'background:#F2F2F1;' if i % 2 == 0 else ''
-        a('    <section id="%s" style="border-bottom:1px solid #E3E3E1;%sscroll-margin-top:130px">\n'
-          '      <div style="%s">\n' % (anchor(g), bg, WRAP))
-        a('        <h2 style="%s">%s</h2>\n' % (H2, E(g)))
-        a('        <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(min(400px,100%),1fr));'
-          'gap:14px;margin-top:clamp(18px,2vw,28px);align-items:start">\n')
-        for r in mine:
-            a('          <article style="%s">\n' % CARD)
-            a(entry(r))
-            a('          </article>\n')
-        a('        </div>\n      </div>\n    </section>\n\n')
-    a(after)
-    a('    <section style="border-bottom:1px solid #E3E3E1">\n      <div style="%s">\n' % WRAP)
-    a('        <h2 style="%s">%s</h2>\n' % (H2, E(closing[0])))
-    for para in closing[1:-1]:
-        a('        <p style="%s">%s</p>\n' % (P, EL(para)))
-    a('        <p style="margin:0;%s">%s</p>\n' % (SMALL, E(closing[-1])))
-    a('      </div>\n    </section>\n\n')
+        blocks.append(U.section(g, [built(r) for r in mine], feature=g in feature_groups))
+    blocks.append(U.empty(noun))
+    blocks.append(after)
+    blocks.append(U.prose(closing[0], list(closing[1:-1]) + [U.fine(closing[-1])]))
+    a(U.shell(side, blocks))
     a('  </main>')
     return path, title, desc, ''.join(m), head(path, title, desc,
                                                [('Home', '/'), ('Directory', '/directory'), (title, path)])
 
 
-def wound_entry(r):
-    o = ['            <h3 style="%s;margin-bottom:6px">%s</h3>\n' % (H3, out_link(r['url'], r['name'])),
-         '            <div style="font-size:15.5px;color:#0E0E0E">%s · %s</div>\n' % (E(r['where']), E(r['kind']))]
+FUNDING_WORDS = [('Medicare', ('medicare',)), ('NDIS', ('ndis',)), ('DVA', ('dva', 'veteran')),
+                 ('Aged care packages', ('home care', 'aged care')),
+                 ('Private health insurance', ('private health',)),
+                 ('Workers compensation', ('workcover', 'worksafe', 'workers compensation'))]
+
+
+def wound_seen(r):
+    return [x.strip()[:1].upper() + x.strip()[1:] for x in (r.get('seen') or '').split(',') if x.strip()]
+
+
+def wound_funding(r):
+    text = (r.get('funding') or '').lower()
+    return [name for name, words in FUNDING_WORDS if any(w in text for w in words)]
+
+
+def wound_entry(r, facets):
+    summary = ''
     if r.get('seen'):
-        o.append(detail('How patients are seen', r['seen']))
+        summary += U.kv('How patients are seen', r['seen'])
     if r.get('areas'):
-        o.append(detail('Area, as its site puts it', r['areas']))
+        summary += U.kv('Area, as its site puts it', r['areas'])
+    more = ''
     if r.get('funding'):
-        o.append(detail('Funding its site names', r['funding']))
+        more += U.kv('Funding its site names', r['funding'])
     if r.get('referral'):
-        o.append(detail('Referral', r['referral']))
-    return ''.join(o)
+        more += U.kv('Referral', r['referral'])
+    return U.item(r['name'], r['url'], tags=[r['kind']], meta=r['where'], summary=summary,
+                  more=more, more_label='Funding and referral', facets=facets)
 
 
 def wound_page(data, slug):
@@ -733,6 +665,10 @@ def wound_page(data, slug):
               'that it is taking new patients.'),
         meta='Directory · %d services · checked %s' % (len(rows), data['checked']),
         crumb='Wound care services', groups=data['groups'], rows=rows, entry=wound_entry,
+        noun='services', placeholder='Name, suburb or kind of service',
+        filters=[('seen', 'How patients are seen', wound_seen,
+                  ['In clinic', 'Home visits', 'Visits to care facilities', 'Telehealth']),
+                 ('funding', 'Funding its site names', wound_funding, [n for n, _ in FUNDING_WORDS])],
         intro=('Who these are',
                'A wound that is slow to heal needs somebody to look at it, and outside a '
                'hospital that somebody is often hard to find. These are services whose own '
@@ -754,18 +690,34 @@ def wound_page(data, slug):
                  'consumables. Checked %s.' % data['checked']))
 
 
-def waste_entry(r):
-    o = ['            <h3 style="%s;margin-bottom:6px">%s</h3>\n' % (H3, out_link(r['url'], r['name'])),
-         '            <div style="font-size:15.5px;color:#0E0E0E">%s</div>\n' % E(r['kind'])]
+def waste_kind(r):
+    k = r['kind'].lower()
+    if 'specialist' in k or 'hazardous' in k:
+        return ['Clinical waste specialist']
+    if 'hygiene' in k:
+        return ['Washroom hygiene company']
+    return ['General waste company']
+
+
+def waste_states(r):
+    if r['group'] == 'National operators':
+        return ['National']
+    return [x.strip() for x in (r.get('states') or '').split(',') if x.strip()]
+
+
+def waste_entry(r, facets):
+    summary = ''
     if r.get('states'):
-        o.append(detail('States its page names', r['states']))
+        summary += U.kv('States its page names', r['states'])
     if r.get('waste'):
-        o.append(detail('Waste its page names', r['waste']))
+        summary += U.kv('Waste its page names', r['waste'])
+    more = ''
     if r.get('model'):
-        o.append(detail('How it collects', r['model']))
+        more += U.kv('How it collects', r['model'])
     if r.get('containers'):
-        o.append(detail('Containers', 'Its page says it supplies them'))
-    return ''.join(o)
+        more += U.kv('Containers', 'Its page says it supplies them')
+    return U.item(r['name'], r['url'], tags=[r['kind']], summary=summary, more=more,
+                  more_label='How it collects', facets=facets)
 
 
 def waste_page(data, slug):
@@ -787,6 +739,12 @@ def waste_page(data, slug):
               'for your state environment regulator, so ask any collector for its licence.'),
         meta='Directory · %d companies · checked %s' % (len(rows), data['checked']),
         crumb='Clinical waste collectors', groups=data['groups'], rows=rows, entry=waste_entry,
+        noun='companies', placeholder='Company or state',
+        filters=[('states', 'Where its page says it collects', waste_states,
+                  ['National', 'New South Wales', 'Victoria', 'Queensland', 'Western Australia',
+                   'South Australia', 'Tasmania', 'ACT']),
+                 ('kind', 'Kind of company', waste_kind,
+                  ['Clinical waste specialist', 'Washroom hygiene company', 'General waste company'])],
         intro=('Who these are',
                'Household sharps go back through a council or pharmacy scheme. A business '
                'cannot use those. A clinic arranges its own collection, and most small '
@@ -811,29 +769,22 @@ def waste_page(data, slug):
 
 
 def prose_section(heading, paras, shaded=False):
-    o = ['    <section style="border-bottom:1px solid #E3E3E1;%s">\n      <div style="%s">\n'
-         % ('background:#F2F2F1' if shaded else '', WRAP),
-         '        <h2 style="%s">%s</h2>\n' % (H2, E(heading))]
-    for para in paras:
-        o.append('        <p style="%s">%s</p>\n' % (P, para if para.startswith('<') else EL(para)))
-    o.append('      </div>\n    </section>\n\n')
-    return ''.join(o)
+    return U.prose(heading, paras)
 
 
 # ------------------------------------------------------ where unused supplies can go
 
-def donate_entry(r):
-    o = ['            <h3 style="%s;margin-bottom:6px">%s</h3>\n' % (H3, out_link(r['url'], r['name'])),
-         '            <div style="font-size:15.5px;color:#0E0E0E">%s · %s</div>\n' % (E(r['where']), E(r['kind']))]
-    o.append(detail('What its page says it takes', r['takes']))
+def donate_entry(r, facets):
+    more = ''
     if r.get('wont'):
-        o.append(detail('What it will not take', r['wont']))
-    o.append(detail('Expiry dates', r['expiry']))
-    o.append(detail('How to offer something', r['how']))
-    o.append(detail('Where it goes', r['goes']))
+        more += U.kv('What it will not take', r['wont'])
+    more += U.kv('Expiry dates', r['expiry']) + U.kv('How to offer something', r['how'])
+    more += U.kv('Where it goes', r['goes'])
     if r.get('note'):
-        o.append('            <div style="margin-top:10px;%s">%s</div>\n' % (SMALL, E(r['note'])))
-    return ''.join(o)
+        more += U.fine(r['note'])
+    return U.item(r['name'], r['url'], tags=[r['kind']], meta=r['where'],
+                  summary=U.kv('What its page says it takes', r['takes']),
+                  more=more, more_label='What it refuses, expiry dates and how to offer', facets=facets)
 
 
 def donate_page(data, slug):
@@ -882,6 +833,7 @@ def donate_page(data, slug):
               'you send anything.'),
         meta='Directory · %d organisations · checked %s' % (len(rows), data['checked']),
         crumb='Donating unused supplies', groups=data['groups'], rows=rows, entry=donate_entry,
+        noun='organisations', placeholder='Dressings, gloves, a place',
         intro=('Who these are',
                'A treatment ends, or somebody dies, and there is a cupboard of unopened '
                'dressings, syringes, gloves and pads that nobody in the house needs. A clinic '
@@ -908,25 +860,20 @@ def donate_page(data, slug):
 # ------------------------------------------------ schemes that help pay for consumables
 
 def quoted(label, text):
-    return ('            <div style="margin-top:10px;padding-left:14px;border-left:3px solid #C4C4C2;'
-            'font-size:15px;line-height:1.5;color:#3A3A38"><span style="color:#59595A">%s:</span> '
-            '&ldquo;%s&rdquo;</div>\n' % (label, E(text)))
+    return U.quote(label, text)
 
 
-def scheme_entry(r):
-    o = ['            <h3 style="%s;margin-bottom:6px">%s</h3>\n' % (H3, out_link(r['url'], r['name'])),
-         '            <div style="font-size:15.5px;color:#0E0E0E">%s</div>\n' % E(r['run_by']),
-         detail('What it covers', r['covers']),
-         detail('Who can get it', r['who']),
-         detail('How it works', r['how']),
-         detail('How to apply', r['apply'])]
+def scheme_entry(r, facets):
+    more = U.kv('How it works', r['how']) + U.kv('How to apply', r['apply'])
     if r.get('amount'):
-        o.append(quoted('In its own words', r['amount']))
+        more += U.quote('In its own words', r['amount'])
     if r.get('phone'):
-        o.append(detail('Phone, as published', r['phone']))
+        more += U.kv('Phone, as published', r['phone'])
     if r.get('note'):
-        o.append('            <div style="margin-top:10px;%s">%s</div>\n' % (SMALL, E(r['note'])))
-    return ''.join(o)
+        more += U.fine(r['note'])
+    return U.item(r['name'], r['url'], meta=r['run_by'],
+                  summary=U.kv('What it covers', r['covers']) + U.kv('Who can get it', r['who']),
+                  more=more, more_label='How it works and how to apply', facets=facets)
 
 
 def schemes_page(data, slug):
@@ -956,6 +903,7 @@ def schemes_page(data, slug):
               'date shown and change from year to year.'),
         meta='Directory · %d schemes · checked %s' % (len(rows), data['checked']),
         crumb='Schemes for consumables', groups=data['groups'], rows=rows, entry=scheme_entry,
+        noun='schemes', placeholder='Diabetes, stoma, continence',
         intro=('What these are',
                'Somebody who uses consumables every day, for years, can spend a great deal on '
                'them. Several government schemes meet part of the cost, and they are run by '
@@ -981,23 +929,20 @@ def schemes_page(data, slug):
 
 # ---------------------------------------------- rules for premises that use sharps
 
-def rule_entry(r):
-    o = ['            <div style="%s">%s</div>\n' % (LABEL, E(r['kind'])),
-         '            <h3 style="%s;margin-bottom:6px">%s</h3>\n' % (H3, out_link(r['url'], r['name'])),
-         '            <div style="font-size:15.5px;color:#0E0E0E">%s</div>\n' % E(r['publisher']),
-         '            <div style="margin-top:8px;font-size:15px;line-height:1.5;color:#3A3A38">%s</div>\n'
-         % E(r['covers'])]
+def rule_entry(r, facets):
+    more = ''
     if r.get('names'):
-        o.append(detail('It names', '; '.join(r['names'])))
+        more += U.kv('It names', '; '.join(r['names']))
     if r.get('registration'):
-        o.append(quoted('On registering', r['registration']))
+        more += U.quote('On registering', r['registration'])
     if r.get('sharps'):
-        o.append(quoted('On sharps', r['sharps']))
+        more += U.quote('On sharps', r['sharps'])
     if r.get('note'):
-        o.append('            <div style="margin-top:10px;%s">%s</div>\n' % (SMALL, E(r['note'])))
+        more += U.fine(r['note'])
     if r.get('dated'):
-        o.append('            <div style="margin-top:10px;%s">The page is dated %s.</div>\n' % (SMALL, E(r['dated'])))
-    return ''.join(o)
+        more += U.fine('The page is dated %s.' % r['dated'])
+    return U.item(r['name'], r['url'], tags=[r['kind']], meta=r['publisher'],
+                  summary=U.para(r['covers']), more=more, facets=facets)
 
 
 def rules_page(data, slug):
@@ -1006,10 +951,9 @@ def rules_page(data, slug):
     for i, r in enumerate(rows):
         r['sort'] = '%d %02d' % (order[r['kind']], i)
     nat = ''.join(
-        '        <p style="%s">%s, %s. %s</p>\n' % (P, out_link(n['url'], n['name']), E(n['publisher']), E(n['covers']))
+        '<p>%s, %s. %s</p>\n' % (U.xlink(n['url'], n['name']), E(n['publisher']), E(n['covers']))
         for n in data['national'])
-    after = ('    <section style="border-bottom:1px solid #E3E3E1">\n      <div style="%s">\n'
-             '        <h2 style="%s">National documents</h2>\n%s      </div>\n    </section>\n\n' % (WRAP, H2, nat))
+    after = U.prose('National documents', [nat])
     after += prose_section('The pages do not agree on the container standard', [
         'Three of the official pages above name the Australian standards for sharps containers '
         'as AS 4031 and AS/NZS 4261. Tasmania’s tattooing guidelines, reissued in October 2026, '
@@ -1038,6 +982,9 @@ def rules_page(data, slug):
               'can tell you what applies to your premises.'),
         meta='Directory · %d official pages · checked %s' % (len(rows), data['checked']),
         crumb='Rules for premises that use sharps', groups=data['groups'], rows=rows, entry=rule_entry,
+        noun='official pages', placeholder='Tattoo, clinical waste, a law',
+        filters=[('kind', 'What the page is about', lambda r: [r['kind']],
+                  ['Businesses that pierce the skin', 'Clinical waste', 'Sharps'])],
         sort_key=lambda r: r['sort'],
         intro=('Who this is for',
                'A tattoo or piercing studio, a cosmetic or beauty practice, an acupuncture or '
@@ -1114,46 +1061,54 @@ def nsp_data():
     return load(NSP_FILE) if (DATA / NSP_FILE).exists() else None
 
 
-def nsp_entry(r):
-    o = ['            <div style="%s">%s</div>\n' % (LABEL, E(r['kind'])),
-         '            <h3 style="%s;margin-bottom:6px">%s</h3>\n' % (H3, out_link(r['url'], r['name'])),
-         '            <div style="font-size:15.5px;color:#0E0E0E">%s</div>\n'
-         % E(' · '.join(x for x in (r.get('run_by') if r.get('run_by') != r['name'] else None,
-                                    r.get('where')) if x))]
-    if r.get('offers'):
-        o.append('            <div style="margin-top:8px;font-size:15px;line-height:1.5;color:#3A3A38">%s</div>\n'
-                 % E(r['offers']))
-    if r.get('access'):
-        o.append(detail('Access', r['access']))
-    if r.get('outlets'):
-        o.append(detail('Outlets', r['outlets']))
-    if r.get('quote'):
-        o.append(quoted('In its own words', r['quote']))
+NSP_FIRST = ('State program', 'Outlet finder')
+NSP_SAYS = 'Mentions performance and image enhancing drugs'
+NSP_KINDS = ['State program', 'Outlet finder', 'Supervised injecting service', 'Fixed-site service',
+             'Peer organisation', 'Information service']
+
+
+def nsp_kind(r):
+    return [r['kind']]
+
+
+def nsp_says(r):
+    return [NSP_SAYS] if r.get('pied') else []
+
+
+def nsp_entry(r, facets, brief=False, feature=None):
+    """One service. brief is the one line version used on the national page."""
+    first = r['kind'] in NSP_FIRST
+    meta = ' · '.join(x for x in (r.get('run_by') if r.get('run_by') != r['name'] else None,
+                                  r.get('where')) if x)
+    summary = U.para(r['offers']) if r.get('offers') else ''
     if r.get('pied'):
-        o.append(quoted('On steroids and other performance and image enhancing drugs', r['pied']))
-        if r.get('pied_note'):
-            o.append('            <div style="margin-top:6px;%s">%s</div>\n' % (SMALL, E(r['pied_note'])))
+        summary += U.quote('On steroids and other performance and image enhancing drugs', r['pied'])
+        if r.get('pied_note') and not brief:
+            summary += U.fine(r['pied_note'])
+    if brief:
+        return U.item(r['name'], r['url'], tags=[(r['kind'], 'strong' if first else '')], meta=meta,
+                      summary=summary, facets=facets)
+    more = ''
+    if r.get('access'):
+        more += U.kv('Access', r['access'])
+    if r.get('outlets'):
+        more += U.kv('Outlets', r['outlets'])
+    if r.get('quote'):
+        more += U.quote('In its own words', r['quote'])
     if r.get('limits'):
-        o.append(quoted('A limit the page states', r['limits']))
+        more += U.quote('A limit the page states', r['limits'])
     if r.get('note'):
-        o.append('            <div style="margin-top:10px;%s">%s</div>\n' % (SMALL, E(r['note'])))
+        more += U.fine(r['note'])
     tail = []
     if r.get('phone'):
         tail.append('Phone as published: %s.' % r['phone'])
     if r.get('dated'):
         tail.append('The page is dated %s.' % r['dated'])
     if tail:
-        o.append('            <div style="margin-top:10px;%s">%s</div>\n' % (SMALL, E(' '.join(tail))))
-    return ''.join(o)
-
-
-def _nsp_cards(rows):
-    o = ['        <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(min(400px,100%),1fr));'
-         'gap:14px;margin-top:clamp(18px,2vw,28px);align-items:start">\n']
-    for r in rows:
-        o.append('          <article style="%s">\n%s          </article>\n' % (CARD, nsp_entry(r)))
-    o.append('        </div>\n')
-    return ''.join(o)
+        more += U.fine(' '.join(tail))
+    return U.item(r['name'], r['url'], tags=[(r['kind'], 'strong' if first else '')], meta=meta,
+                  summary=summary, more=more, facets=facets,
+                  feature=first if feature is None else feature)
 
 
 def nsp_state_path(group):
@@ -1198,15 +1153,14 @@ def nsp_state_page(data, group):
         intro.append(' '.join(notes))
     after = ''
     if national:
-        links = ''.join('        <p style="%s">%s, %s. %s</p>\n'
-                        % (P, out_link(r['url'], r['name']), E(r['run_by']), E(r.get('offers') or ''))
-                        for r in national)
-        after = ('    <section style="border-bottom:1px solid #E3E3E1">\n      <div style="%s">\n'
-                 '        <h2 style="%s">National finders</h2>\n%s'
-                 '        <p style="%s">%s</p>\n      </div>\n    </section>\n\n'
-                 % (WRAP, H2, links, P,
-                    EL('Every other state and territory is on '
-                       '[Needle and syringe programs in Australia](/directory/%s).' % NSP_BASE)))
+        links = ['<p>%s, %s. %s</p>\n' % (U.xlink(r['url'], r['name']), E(r['run_by']), E(r.get('offers') or ''))
+                 for r in national]
+        after = U.prose('National finders', links + [
+            'Every other state and territory is on '
+            '[Needle and syringe programs in Australia](/directory/%s).' % NSP_BASE])
+    others = [(NSP_STATES[g][1][:1].upper() + NSP_STATES[g][1][1:], nsp_state_path(g))
+              for g in data['groups'] if g in NSP_STATES and g != group
+              and any(r['group'] == g for r in data['services'])]
     desc = ('Needle and syringe programs %s: the government program, its outlet finder and %d '
             'services with a page of their own, each in its own words.' % (inwhere, n))
     return grouped_page(
@@ -1215,6 +1169,13 @@ def nsp_state_page(data, group):
         crumb='Needle and syringe programs, %s' % short,
         groups=heads, rows=regrouped, entry=nsp_entry,
         sort_key=lambda r: (kind_rank.get(r['kind'], 2), r['name'].lower()),
+        noun='services', placeholder='Name, suburb or word',
+        filters=[('kind', 'Kind of service', nsp_kind,
+                  [k for k in NSP_KINDS if any(r['kind'] == k for r in rows)]),
+                 ('says', 'What its page says', nsp_says, [NSP_SAYS])],
+        feature_groups=(NSP_KIND_HEADS[0][0],),
+        links=[('Other states and territories', others),
+               ('The whole country', [('Needle and syringe programs in Australia', '/directory/' + NSP_BASE)])],
         intro=tuple(intro), after=after,
         closing=('Missing, or out of date?',
                  'If a service here has moved, closed or changed, or you run a service that '
@@ -1246,7 +1207,22 @@ def nsp_national_page(data):
     a = m.append
     a(page_head(trail, 'Directory · %d services · checked %s' % (total, data['checked']),
                 title, answer, NSP_NOTE))
-    a(prose_section('What is listed here', [
+
+    def facets(r):
+        return {'kind': nsp_kind(r), 'says': nsp_says(r)}
+
+    def count(fn, v):
+        return sum(1 for r in rows if v in fn(r))
+
+    side = U.sidebar(
+        'services', total, placeholder='Name, suburb or word',
+        filters=[('kind', 'Kind of service', [(k, count(nsp_kind, k)) for k in NSP_KINDS]),
+                 ('says', 'What its page says', [(NSP_SAYS, count(nsp_says, NSP_SAYS))])],
+        nav=[('National finders', 'national', len(national))]
+            + [(g, U.anchor(g), sum(1 for r in rows if r['group'] == g)) for g in states],
+        expandable=False)
+
+    blocks = [U.about('What is listed here, and how it was made', [
         'A needle and syringe program supplies sterile injecting equipment and takes used '
         'equipment back for disposal. Most are run or funded by a state or territory health '
         'department, through hospitals, community health services, peer organisations and '
@@ -1256,59 +1232,54 @@ def nsp_national_page(data):
         'peer organisation, and fixed-site services that have a page of their own. Every '
         'entry is taken from that page, read on %s, and links to it.' % data['checked'],
         'We do not copy opening hours or outlet lists, because they change. Each state’s own '
-        'list or finder is where the current outlets are. These pages are a way to reach it.']))
-    if national:
-        a('    <section style="border-bottom:1px solid #E3E3E1;background:#F2F2F1">\n      <div style="%s">\n' % WRAP)
-        a('        <h2 style="%s">National</h2>\n' % H2)
-        a(_nsp_cards(national))
-        a('      </div>\n    </section>\n\n')
-    a('    <section style="border-bottom:1px solid #E3E3E1">\n      <div style="%s">\n' % WRAP)
-    a('        <h2 style="%s">By state and territory</h2>\n' % H2)
-    a('        <div style="display:flex;flex-wrap:wrap;gap:8px;margin-top:8px">\n')
+        'list or finder is where the current outlets are. These pages are a way to reach it.'])]
+
+    tiles = []
     for g in states:
-        a('          <a href="%s" style="font-size:14.5px;padding:8px 13px;border:1px solid #C4C4C2;'
-          'border-radius:1000px;color:#0E0E0E">%s</a>\n' % (nsp_state_path(g), E(g)))
-    a('        </div>\n      </div>\n    </section>\n\n')
-    for i, g in enumerate(states):
         mine = [r for r in rows if r['group'] == g]
-        top = sorted([r for r in mine if r['kind'] in ('State program', 'Outlet finder')],
-                     key=lambda r: (r['kind'] != 'State program', r['name'].lower()))
-        bg = 'background:#F2F2F1;' if i % 2 == 0 else ''
-        a('    <section id="%s" style="border-bottom:1px solid #E3E3E1;%sscroll-margin-top:130px">\n'
-          '      <div style="%s">\n' % (anchor(g), bg, WRAP))
-        a('        <h2 style="%s">%s</h2>\n' % (H2, E(g)))
-        rest = len(mine) - len(top)
-        a('        <p style="%s">%s</p>\n' % (P, EL(
-            '[Every service we list %s](%s): %d in all%s.'
-            % (NSP_STATES[g][2], nsp_state_path(g), len(mine),
-               (', including %d beyond the program and finder shown here' % rest) if rest else ''))))
-        if top:
-            a(_nsp_cards(top))
-        a('      </div>\n    </section>\n\n')
+        rest = sum(1 for r in mine if r['kind'] not in NSP_FIRST)
+        tiles.append((nsp_state_path(g), '%d services' % len(mine), g,
+                      'The program, its outlet list%s' % (' and %d more' % rest if rest else '')))
+    blocks.append('<section data-d="prose" id="states" style="scroll-margin-top:136px">\n'
+                  '<h2 data-d="sec-h">Choose a state or territory</h2>\n'
+                  '<p data-d="lead">Each has a page of its own with the full detail for every service: '
+                  'access, outlets and what the service says in its own words.</p>\n%s</section>\n'
+                  % U.tiles(tiles))
+    if national:
+        blocks.append(U.section('National finders', [nsp_entry(r, facets(r), feature=True) for r in national],
+                                key='national', feature=True))
+    for g in states:
+        mine = sorted([r for r in rows if r['group'] == g],
+                      key=lambda r: (NSP_KINDS.index(r['kind']), r['name'].lower()))
+        blocks.append(U.section(g, [nsp_entry(r, facets(r), brief=True) for r in mine],
+                                aside=('Full detail for %s' % NSP_STATES[g][1], nsp_state_path(g))))
+    blocks.append(U.empty('services'))
+
     pied = nsp_pied_services(data)
     if pied:
         names = []
         for r in sorted(pied, key=lambda r: (data['groups'].index(r['group']), r['name'].lower())):
             where = 'National' if r['group'] == 'National' else NSP_STATES[r['group']][1]
             names.append('%s (%s)' % (r['name'], where))
-        a(prose_section('Performance and image enhancing drugs', [
+        blocks.append(U.prose('Performance and image enhancing drugs', [
             'Some of these pages mention people who inject steroids, peptides or other '
             'performance and image enhancing drugs. A few describe a service for them, some '
-            'list an equipment pack, and some only point elsewhere. The entry quotes the words '
-            'so you can see which. Where a page does not mention them, we have not assumed '
-            'anything either way, so ask the service.',
+            'list an equipment pack, and some only point elsewhere. The entry on the state page '
+            'quotes the words so you can see which. Where a page does not mention them, we have '
+            'not assumed anything either way, so ask the service.',
             'On %s the pages that mentioned them were: %s.' % (data['checked'], ', '.join(names)),
             'Queensland’s program page says its outlets are not funded to supply equipment for '
             'injecting medical, cosmetic or therapeutic substances. The entry quotes it.'
             if any(r.get('limits') and r['group'] == 'Queensland' and r['kind'] == 'State program' for r in rows) else
-            'Good Practice Supply does not supply any medicine.'], shaded=True))
-    a(prose_section('Missing, or out of date?', [
+            'Good Practice Supply does not supply any medicine.']))
+    blocks.append(U.prose('Missing, or out of date?', [
         'If a service here has moved, closed or changed, or you run a service that belongs on '
         'one of these pages, [tell us](/contact) and we will correct it. A service that asks to '
         'be removed is removed.',
         'Where a full sharps container goes is a separate question, answered council by council '
         'in [Sharps disposal, state by state](/learn/sharps-disposal-australia).',
-        '<p style="margin:0;%s">%s</p>' % (SMALL, E(NSP_US % data['checked']))]))
+        U.fine(NSP_US % data['checked'])]))
+    a(U.shell(side, blocks))
     a('  </main>')
     return path, title, desc, ''.join(m), head(path, title, desc,
                                                [('Home', '/'), ('Directory', '/directory'), (title, path)])
@@ -1388,6 +1359,21 @@ def listing():
     return out
 
 
+# The hub sorts the lists by who is looking, because fourteen equal cards in the
+# order they were written told nobody where to start.
+HUB_GROUPS = [
+    ('Sharps disposal, council by council', lambda p: p.startswith('/directory/sharps-disposal-'),
+     'Where a full sharps container goes in each council area, from each council’s own page.'),
+    ('Services and support', lambda p: p in ('/directory/' + NSP_BASE, '/directory/wound-care-services',
+                                             '/directory/support-organisations'), ''),
+    ('Paying for supplies, passing them on, and travelling',
+     lambda p: p in ('/directory/consumables-schemes', '/directory/donate-medical-supplies',
+                     '/directory/flying-with-needles'), ''),
+    ('For clinics and studios', lambda p: p in ('/directory/clinical-waste-collectors',
+                                                '/directory/sharps-rules-by-state'), ''),
+]
+
+
 def hub_page():
     path, title = '/directory', 'Directory'
     desc = ('Plain reference lists for people who manage treatment at home and the clinics '
@@ -1395,28 +1381,38 @@ def hub_page():
     trail = [('Home', '/'), ('Directory', None)]
     m = ['<main>\n']
     a = m.append
-    a(page_head(trail, 'Directory', 'The directory', None,
+    rows = listing()
+    a(page_head(trail, 'Directory · %d lists' % len(rows), 'The directory',
+                'Each list asks one question of every organisation that has an answer, and puts '
+                'the answers side by side. Every list can be searched and filtered.',
                 'Every entry is taken from the organisation’s own published page and '
                 'links to it. Nothing is rated or ranked. If an entry is wrong or out of '
                 'date, [tell us](/contact) and we will correct it.'))
-    a('    <section style="border-bottom:1px solid #E3E3E1">\n      <div style="%s">\n' % WRAP)
-    a('        <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(min(320px,100%),1fr));gap:14px">\n')
-    for href, name, line, count, checked in listing():
-        a('          <a href="%s" data-link style="%s;display:block">\n' % (href, CARD))
-        a('            <div style="%s;font-size:11px;letter-spacing:.16em;text-transform:uppercase;'
-          'color:#59595A;margin-bottom:10px">%s · checked %s</div>\n' % (MONO, E(count), E(checked)))
-        a('            <div style="font-family:\'Archivo\',sans-serif;font-weight:600;font-size:19px;'
-          'letter-spacing:-.02em;margin-bottom:8px">%s</div>\n' % E(name))
-        a('            <div style="font-size:15px;line-height:1.55;color:#3A3A38">%s</div>\n' % E(line))
-        a('          </a>\n')
-    a('        </div>\n      </div>\n    </section>\n\n')
+    blocks = []
+    placed = set()
+    for name, belongs, lead in HUB_GROUPS:
+        mine = [r for r in rows if belongs(r[0])]
+        placed.update(r[0] for r in mine)
+        if not mine:
+            continue
+        short = name.startswith('Sharps disposal')
+        blocks.append(
+            '<section data-d="prose" id="%s" style="scroll-margin-top:136px">\n<h2 data-d="sec-h">%s '
+            '<span data-d="sec-n">%d</span></h2>\n%s%s</section>\n'
+            % (U.anchor(name), E(name), len(mine),
+               '<p data-d="lead">%s</p>\n' % E(lead) if lead else '',
+               U.tiles([(href, count if short else '%s · checked %s' % (count, checked),
+                         next(c['short'] for k, c in SHARPS_REGIONS.items() if href.endswith(k)) if short else label,
+                         'Checked %s' % checked if short else line)
+                        for href, label, line, count, checked in mine]).replace(
+                   '<div data-d="tiles">', '<div data-d="tiles"%s>' % ('' if short else ' data-wide'))))
+    assert len(placed) == len(rows), 'a list is missing from HUB_GROUPS: %s' % (
+        sorted(set(r[0] for r in rows) - placed))
 
     # How the lists are made. It is the part a council officer or a charity
     # reads before deciding whether to link, so it is on the page, not in a
     # footnote.
-    a('    <section style="border-bottom:1px solid #E3E3E1;background:#F2F2F1">\n      <div style="%s">\n' % WRAP)
-    a('        <h2 style="%s">How these lists are made</h2>\n' % H2)
-    for para in (
+    blocks.append(U.prose('How these lists are made', [
         'Some questions have no single place that answers them. Where does a full sharps '
         'container go in my council area? Who can I ring? The answers exist, spread across '
         'hundreds of separate websites, each written differently and none pointing to the '
@@ -1436,9 +1432,8 @@ def hub_page():
         'would like your entry changed or removed, [tell us](/contact) and we will do it.',
         'The directory is compiled by Good Practice Supply, an Australian supplier of '
         'medical consumables. We are not affiliated with any organisation listed. The '
-        'guides that explain the equipment itself are under [Guides](/learn).'):
-        a('        <p style="%s">%s</p>\n' % (P, EL(para)))
-    a('      </div>\n    </section>\n\n')
+        'guides that explain the equipment itself are under [Guides](/learn).']))
+    a('    <div data-d="shell" style="display:block">\n<div data-d="main">\n%s</div>\n    </div>\n\n' % ''.join(blocks))
     a('  </main>')
     return path, title, desc, ''.join(m), head(path, title, desc,
                                                [('Home', '/'), ('Directory', path)],
@@ -1462,17 +1457,13 @@ def link_note(path, title):
     url = SEO.ORIGIN + path
     name = 'The Good Practice Supply directory' if path == '/directory' else title
     code = '<a href="%s">%s</a>' % (url, name)
-    box = ('display:block;margin:6px 0 14px;padding:10px 12px;background:#EDEDEB;border-radius:10px;'
-           '%s;font-size:13.5px;line-height:1.5;color:#0E0E0E;overflow-wrap:anywhere' % MONO)
-    return ('    <section style="border-bottom:1px solid #E3E3E1">\n      <div style="%s">\n'
-            '        <h2 style="%s">Linking to this page</h2>\n'
-            '        <p style="%s">You are welcome to link here from your own website, and you do not '
-            'need to ask. If somebody else looks after your site, send them this.</p>\n'
-            '        <div style="%s">The address</div>\n        <code style="%s">%s</code>\n'
-            '        <div style="%s">Suggested words for the link</div>\n        <code style="%s">%s</code>\n'
-            '        <div style="%s">Or as one line of code</div>\n        <code style="%s">%s</code>\n'
-            '      </div>\n    </section>\n\n'
-            % (WRAP, H3, P, LABEL, box, E(url), LABEL, box, E(name), LABEL, box, E(code)))
+    cells = ''.join('<div><span data-d="lab">%s</span><code>%s</code></div>\n' % (label, E(value))
+                    for label, value in (('The address', url), ('Suggested words for the link', name),
+                                         ('Or as one line of code', code)))
+    return ('    <section data-d="linknote">\n<h2>Linking to this page</h2>\n'
+            '<p>You are welcome to link here from your own website, and you do not need to ask. '
+            'If somebody else looks after your site, send them this.</p>\n'
+            '<div data-d="linkgrid">\n%s</div>\n    </section>\n\n' % cells)
 
 
 def main():
@@ -1492,7 +1483,7 @@ def main():
              *(nsp_pages(nsp_data()) if nsp_data() else [])]
     for path, title, desc, body, extra in built:
         assert 70 <= len(desc) <= 170, (path, len(desc))
-        body = body.replace('  </main>', link_note(path, title) + '  </main>')
+        body = U.number(body.replace('  </main>', link_note(path, title) + '  </main>'))
         doc = page(title, body, script, extra, path)
         target = DOCS + ('/directory.html' if path == '/directory' else path + '.html')
         io.open(target, 'w', encoding='utf-8').write(doc)

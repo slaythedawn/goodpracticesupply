@@ -143,5 +143,15 @@
   "source": "/learn/sharps-disposal-australia.html",
   "target": "/directory/needle-and-syringe-programs-nsw.html",
   "anchor": "Needle and syringe"
+ },
+ {
+  "source": "/directory/sharps-disposal-adelaide.html",
+  "target": "/directory/needle-and-syringe-programs-sa.html",
+  "anchor": "Needle and syringe"
+ },
+ {
+  "source": "/directory/sharps-disposal-melbourne.html",
+  "target": "/directory/needle-and-syringe-programs-vic.html",
+  "anchor": "Needle and syringe"
  }
 ]

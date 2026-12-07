@@ -29,6 +29,7 @@ the fifty-eight pages come out of these scripts, so a change made by hand in
 | `capture.py` | nothing | the email sign-up block. Self contained HTML and one script, so it works on a static page as well as a streaming component. Posts to `/api/subscribe` |
 | `feature.py` | nothing | the one product or tool a page points at. `FEATURED` is the table; a page asking for a key that is not in it fails the build |
 | `directory.py` | `docs/directory.html`, `docs/directory/*.html` | reference lists built from `gen/data/*.json`; every fact is from the listed organisation's own page |
+| `dirui.py` | nothing on its own | the parts every directory page is built from: head, side column with search and filters, entries. Pairs with the hand-written `docs/directory.css` and `docs/directory.js`, and the three have to agree on the `data-d` names |
 | `learnindex.py` | the card grid in `docs/learn.html` | fenced, generated from `GUIDES` so it cannot drift |
 | `legal.py` | the 6 legal pages | reads `legal/*.txt`, writes nothing while `SEO.LEGAL_LIVE` is off, and refuses to build a page with an unresolved `!!` highlight, a missing source file or no content |
 | `signup.py` | the sign-up on the 5 hand-written pages | fenced and idempotent, for the pages no generator owns. The generated pages carry it from their own generator, and `contact.html` and `clinic-portal.html` are left out on purpose: both already ask for an email, for something else |
