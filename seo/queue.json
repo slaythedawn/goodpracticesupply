@@ -4981,12 +4981,12 @@
    ]
   },
   {
-   "key": "page:/directory/needle-and-syringe-programs-vic",
+   "key": "page:/directory/needle-and-syringe-programs",
    "kind": "page",
    "action": "expand",
    "action_kind": "expand_unseen",
    "target": "dental syringe",
-   "page": "/directory/needle-and-syringe-programs-vic",
+   "page": "/directory/needle-and-syringe-programs",
    "score": 30.5,
    "lead_score": 30.5,
    "volume": 300,
@@ -4997,7 +4997,7 @@
    "constraint": "",
    "held": [],
    "unjudged": 0,
-   "why": "/directory/needle-and-syringe-programs-vic is already about this, and Google has not shown it for anything yet, so this is a crawl problem and writing will not fix it",
+   "why": "/directory/needle-and-syringe-programs is already about this, and Google has not shown it for anything yet, so this is a crawl problem and writing will not fix it",
    "in_our_catalogue": false,
    "members": [
     {
@@ -5015,7 +5015,7 @@
      "rival_lane": null,
      "our_position": null,
      "our_page": null,
-     "best_home": "/directory/needle-and-syringe-programs-vic",
+     "best_home": "/directory/needle-and-syringe-programs",
      "home_fit": 0.667,
      "safe_to_target": 0.93,
      "brand_term_is_theirs": 0.03,
@@ -5024,7 +5024,7 @@
      "action": "expand",
      "action_kind": "expand_unseen",
      "action_weight": 0.1,
-     "why": "/directory/needle-and-syringe-programs-vic is already about this, and Google has not shown it for anything yet, so this is a crawl problem and writing will not fix it",
+     "why": "/directory/needle-and-syringe-programs is already about this, and Google has not shown it for anything yet, so this is a crawl problem and writing will not fix it",
      "score": 30.5,
      "serves_a_buyer": 0.65
     }
