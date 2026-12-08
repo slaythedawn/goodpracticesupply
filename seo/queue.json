@@ -1,7 +1,7 @@
 {
  "date": "2026-12-08",
- "job": "page:/shop/syringes-needles",
- "brief": "seo/briefs/2026-12-08-insulin-needles.md",
+ "job": "page:/learn/alcohol-swabs-and-wipes",
+ "brief": "seo/briefs/2026-12-08-alcohol-wipes.md",
  "clusters": [
   {
    "key": "page:/shop/syringes-needles",
@@ -5540,8 +5540,6 @@
   }
  ],
  "actionable": [
-  "page:/shop/syringes-needles",
-  "page:/shop/diluents-swabs/bacteriostatic-water",
   "page:/learn/alcohol-swabs-and-wipes",
   "page:/learn/bandage-types",
   "page:/learn/wound-dressing-types"

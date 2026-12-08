@@ -168,5 +168,10 @@
   "source": "/for/glp-1-injections.html",
   "target": "/directory/sharps-disposal-sydney/city-of-sydney.html",
   "anchor": "sharps disposal"
+ },
+ {
+  "source": "/directory/flying-with-needles.html",
+  "target": "/directory/sharps-disposal-brisbane/gold-coast.html",
+  "anchor": "Gold Coast"
  }
 ]

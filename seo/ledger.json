@@ -2,6 +2,28 @@
  "entries": [
   {
    "date": "2026-12-08",
+   "cluster": "page:/learn/alcohol-swabs-and-wipes",
+   "target": "alcohol wipes",
+   "action": "expand",
+   "page": "/learn/alcohol-swabs-and-wipes",
+   "brief": "seo/briefs/2026-12-08-alcohol-wipes.md",
+   "page_hash": "0f9ff36e5d20cb9b",
+   "prose_hash": "045a82ff86b53437",
+   "score_when_chosen": 4620.0
+  },
+  {
+   "date": "2026-12-08",
+   "cluster": "page:/shop/diluents-swabs/bacteriostatic-water",
+   "target": "bacteriostatic water",
+   "action": "expand",
+   "page": "/shop/diluents-swabs/bacteriostatic-water",
+   "brief": "seo/briefs/2026-12-08-bacteriostatic-water.md",
+   "page_hash": "64fc793dc87ad572",
+   "prose_hash": "ccff4a496e1d2c0a",
+   "score_when_chosen": 7205.1
+  },
+  {
+   "date": "2026-12-08",
    "cluster": "page:/shop/syringes-needles",
    "target": "insulin needles",
    "action": "expand",
