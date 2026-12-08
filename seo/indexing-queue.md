@@ -42,7 +42,7 @@ again, queues whatever is still not indexed, and says how many are left.
 - https://goodpracticesupply.com.au/directory/needle-and-syringe-programs-nt
 - https://goodpracticesupply.com.au/directory/wound-care-services
 
-## Batch 3
+## Batch 3 (sent 2026-12-09)
 
 - https://goodpracticesupply.com.au/directory/clinical-waste-collectors
 - https://goodpracticesupply.com.au/directory/sharps-rules-by-state
