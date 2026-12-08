@@ -1,29 +1,641 @@
 {
  "date": "2026-12-08",
+ "job": "page:/shop/syringes-needles",
+ "brief": "seo/briefs/2026-12-08-insulin-needles.md",
  "clusters": [
   {
-   "key": "page:/learn/sharps-disposal-australia",
+   "key": "page:/shop/syringes-needles",
    "kind": "page",
    "action": "expand",
    "action_kind": "expand_shown",
-   "target": "sharps bin",
-   "page": "/learn/sharps-disposal-australia",
-   "score": 2990.8,
-   "lead_score": 427.0,
-   "volume": 3050,
+   "target": "insulin needles",
+   "page": "/shop/syringes-needles",
+   "score": 15474.0,
+   "lead_score": 7644.0,
+   "volume": 21600,
    "terms": [
-    "sharps bin",
-    "sharps box disposal",
+    "insulin needles",
+    "syringe",
+    "syringe needle",
+    "needle syringe",
+    "1ml syringe",
+    "3ml syringe",
+    "10ml syringe",
+    "5ml syringe",
+    "2ml syringe",
+    "20ml syringe"
+   ],
+   "rivals": [
+    "medshop.com.au"
+   ],
+   "constraint": "The syringe and the needle, not the medicine. U-100 graduation is a fact about the barrel. Never a dose and never a site for a named product.",
+   "held": [],
+   "unjudged": 0,
+   "why": "/shop/syringes-needles is already about this, and Google shows it for 6 other queries already",
+   "in_our_catalogue": true,
+   "members": [
+    {
+     "keyword": "insulin needles",
+     "volume": 9800,
+     "difficulty": 0,
+     "traffic_potential": 600,
+     "intents": [
+      "commercial",
+      "informational",
+      "transactional"
+     ],
+     "intent_weight": 1.0,
+     "rival": "medshop.com.au",
+     "rival_lane": "retailer",
+     "our_position": null,
+     "our_page": null,
+     "best_home": "/shop/syringes-needles",
+     "home_fit": 0.833,
+     "safe_to_target": 0.93,
+     "brand_term_is_theirs": 0.03,
+     "names_a_rival_shop": false,
+     "constraint": "The syringe and the needle, not the medicine. U-100 graduation is a fact about the barrel. Never a dose and never a site for a named product.",
+     "action": "expand",
+     "action_kind": "expand_shown",
+     "action_weight": 0.6,
+     "why": "/shop/syringes-needles is already about this, and Google shows it for 6 other queries already",
+     "score": 7644.0,
+     "serves_a_buyer": 0.77
+    },
+    {
+     "keyword": "syringe",
+     "volume": 7800,
+     "difficulty": 0,
+     "traffic_potential": 2700,
+     "intents": [
+      "commercial",
+      "informational",
+      "transactional"
+     ],
+     "intent_weight": 1.0,
+     "rival": null,
+     "rival_lane": null,
+     "our_position": null,
+     "our_page": null,
+     "best_home": "/shop/syringes-needles",
+     "home_fit": 1.0,
+     "safe_to_target": 0.94,
+     "brand_term_is_theirs": 0.03,
+     "names_a_rival_shop": false,
+     "constraint": "",
+     "action": "expand",
+     "action_kind": "expand_shown",
+     "action_weight": 0.6,
+     "why": "/shop/syringes-needles is already about this, and Google shows it for 6 other queries already",
+     "score": 4680.0,
+     "serves_a_buyer": 0.58
+    },
+    {
+     "keyword": "syringe needle",
+     "volume": 1000,
+     "difficulty": 0,
+     "traffic_potential": 2900,
+     "intents": [
+      "informational",
+      "commercial",
+      "transactional"
+     ],
+     "intent_weight": 1.0,
+     "rival": null,
+     "rival_lane": null,
+     "our_position": null,
+     "our_page": null,
+     "best_home": "/shop/syringes-needles",
+     "home_fit": 1.0,
+     "safe_to_target": 0.95,
+     "brand_term_is_theirs": 0.03,
+     "names_a_rival_shop": false,
+     "constraint": "",
+     "action": "expand",
+     "action_kind": "expand_shown",
+     "action_weight": 0.6,
+     "why": "/shop/syringes-needles is already about this, and Google shows it for 6 other queries already",
+     "score": 870.0,
+     "serves_a_buyer": 0.7
+    },
+    {
+     "keyword": "needle syringe",
+     "volume": 300,
+     "difficulty": 0,
+     "traffic_potential": 2900,
+     "intents": [
+      "informational",
+      "commercial",
+      "transactional"
+     ],
+     "intent_weight": 1.0,
+     "rival": null,
+     "rival_lane": null,
+     "our_position": null,
+     "our_page": null,
+     "best_home": "/shop/syringes-needles",
+     "home_fit": 1.0,
+     "safe_to_target": 0.93,
+     "brand_term_is_theirs": 0.02,
+     "names_a_rival_shop": false,
+     "constraint": "",
+     "action": "expand",
+     "action_kind": "expand_shown",
+     "action_weight": 0.6,
+     "why": "/shop/syringes-needles is already about this, and Google shows it for 6 other queries already",
+     "score": 870.0,
+     "serves_a_buyer": 0.67
+    },
+    {
+     "keyword": "1ml syringe",
+     "volume": 1300,
+     "difficulty": 0,
+     "traffic_potential": 150,
+     "intents": [
+      "commercial",
+      "transactional"
+     ],
+     "intent_weight": 1.0,
+     "rival": null,
+     "rival_lane": null,
+     "our_position": null,
+     "our_page": null,
+     "best_home": "/shop/syringes-needles",
+     "home_fit": 1.0,
+     "safe_to_target": 0.95,
+     "brand_term_is_theirs": 0.03,
+     "names_a_rival_shop": false,
+     "constraint": "",
+     "action": "expand",
+     "action_kind": "expand_shown",
+     "action_weight": 0.6,
+     "why": "/shop/syringes-needles is already about this, and Google shows it for 6 other queries already",
+     "score": 780.0,
+     "serves_a_buyer": 0.94
+    },
+    {
+     "keyword": "3ml syringe",
+     "volume": 450,
+     "difficulty": 0,
+     "traffic_potential": 100,
+     "intents": [
+      "commercial",
+      "transactional"
+     ],
+     "intent_weight": 1.0,
+     "rival": null,
+     "rival_lane": null,
+     "our_position": null,
+     "our_page": null,
+     "best_home": "/shop/syringes-needles",
+     "home_fit": 1.0,
+     "safe_to_target": 0.95,
+     "brand_term_is_theirs": 0.03,
+     "names_a_rival_shop": false,
+     "constraint": "",
+     "action": "expand",
+     "action_kind": "expand_shown",
+     "action_weight": 0.6,
+     "why": "/shop/syringes-needles is already about this, and Google shows it for 6 other queries already",
+     "score": 270.0,
+     "serves_a_buyer": 0.94
+    },
+    {
+     "keyword": "10ml syringe",
+     "volume": 350,
+     "difficulty": 0,
+     "traffic_potential": 300,
+     "intents": [
+      "commercial",
+      "transactional"
+     ],
+     "intent_weight": 1.0,
+     "rival": null,
+     "rival_lane": null,
+     "our_position": null,
+     "our_page": null,
+     "best_home": "/shop/syringes-needles",
+     "home_fit": 1.0,
+     "safe_to_target": 0.95,
+     "brand_term_is_theirs": 0.03,
+     "names_a_rival_shop": false,
+     "constraint": "",
+     "action": "expand",
+     "action_kind": "expand_shown",
+     "action_weight": 0.6,
+     "why": "/shop/syringes-needles is already about this, and Google shows it for 6 other queries already",
+     "score": 210.0,
+     "serves_a_buyer": 0.94
+    },
+    {
+     "keyword": "5ml syringe",
+     "volume": 250,
+     "difficulty": 0,
+     "traffic_potential": 250,
+     "intents": [
+      "commercial",
+      "transactional"
+     ],
+     "intent_weight": 1.0,
+     "rival": null,
+     "rival_lane": null,
+     "our_position": null,
+     "our_page": null,
+     "best_home": "/shop/syringes-needles",
+     "home_fit": 1.0,
+     "safe_to_target": 0.95,
+     "brand_term_is_theirs": 0.03,
+     "names_a_rival_shop": false,
+     "constraint": "",
+     "action": "expand",
+     "action_kind": "expand_shown",
+     "action_weight": 0.6,
+     "why": "/shop/syringes-needles is already about this, and Google shows it for 6 other queries already",
+     "score": 150.0,
+     "serves_a_buyer": 0.93
+    },
+    {
+     "keyword": "2ml syringe",
+     "volume": 200,
+     "difficulty": 0,
+     "traffic_potential": 30,
+     "intents": [
+      "commercial",
+      "transactional"
+     ],
+     "intent_weight": 1.0,
+     "rival": null,
+     "rival_lane": null,
+     "our_position": null,
+     "our_page": null,
+     "best_home": "/shop/syringes-needles",
+     "home_fit": 1.0,
+     "safe_to_target": 0.95,
+     "brand_term_is_theirs": 0.03,
+     "names_a_rival_shop": false,
+     "constraint": "",
+     "action": "expand",
+     "action_kind": "expand_shown",
+     "action_weight": 0.6,
+     "why": "/shop/syringes-needles is already about this, and Google shows it for 6 other queries already",
+     "score": 120.0,
+     "serves_a_buyer": 0.94
+    },
+    {
+     "keyword": "20ml syringe",
+     "volume": 150,
+     "difficulty": 0,
+     "traffic_potential": 60,
+     "intents": [
+      "informational",
+      "commercial",
+      "transactional"
+     ],
+     "intent_weight": 1.0,
+     "rival": null,
+     "rival_lane": null,
+     "our_position": null,
+     "our_page": null,
+     "best_home": "/shop/syringes-needles",
+     "home_fit": 1.0,
+     "safe_to_target": 0.95,
+     "brand_term_is_theirs": 0.02,
+     "names_a_rival_shop": false,
+     "constraint": "",
+     "action": "expand",
+     "action_kind": "expand_shown",
+     "action_weight": 0.6,
+     "why": "/shop/syringes-needles is already about this, and Google shows it for 6 other queries already",
+     "score": 90.0,
+     "serves_a_buyer": 0.79
+    }
+   ]
+  },
+  {
+   "key": "page:/shop/diluents-swabs/bacteriostatic-water",
+   "kind": "page",
+   "action": "expand",
+   "action_kind": "expand_shown",
+   "target": "bacteriostatic water",
+   "page": "/shop/diluents-swabs/bacteriostatic-water",
+   "score": 7205.1,
+   "lead_score": 6002.1,
+   "volume": 11050,
+   "terms": [
+    "bacteriostatic water",
+    "bacteriostatic water for injection",
+    "bacteriostatic water australia",
+    "what is bacteriostatic water",
+    "buy bacteriostatic water",
+    "bacteriostatic water 10ml"
+   ],
+   "rivals": [
+    "livingstone.com.au"
+   ],
+   "constraint": "Sterile diluent, sold as a consumable. Never describe what it is mixed with, never name a peptide, hormone or medicine, and never imply we supply one.",
+   "held": [],
+   "unjudged": 0,
+   "why": "/shop/diluents-swabs/bacteriostatic-water is already about this, and Google shows it for 10 other queries already",
+   "in_our_catalogue": true,
+   "members": [
+    {
+     "keyword": "bacteriostatic water",
+     "volume": 9500,
+     "difficulty": 19,
+     "traffic_potential": 10,
+     "intents": [
+      "commercial",
+      "informational",
+      "transactional"
+     ],
+     "intent_weight": 1.0,
+     "rival": "livingstone.com.au",
+     "rival_lane": "retailer",
+     "our_position": null,
+     "our_page": null,
+     "best_home": "/shop/diluents-swabs/bacteriostatic-water",
+     "home_fit": 1.0,
+     "safe_to_target": 0.84,
+     "brand_term_is_theirs": 0.03,
+     "names_a_rival_shop": false,
+     "constraint": "Sterile diluent, sold as a consumable. Never describe what it is mixed with, never name a peptide, hormone or medicine, and never imply we supply one.",
+     "action": "expand",
+     "action_kind": "expand_shown",
+     "action_weight": 0.6,
+     "why": "/shop/diluents-swabs/bacteriostatic-water is already about this, and Google shows it for 10 other queries already",
+     "score": 6002.1,
+     "serves_a_buyer": 0.67
+    },
+    {
+     "keyword": "bacteriostatic water for injection",
+     "volume": 300,
+     "difficulty": 3,
+     "traffic_potential": 1600,
+     "intents": [
+      "informational",
+      "commercial",
+      "transactional"
+     ],
+     "intent_weight": 1.0,
+     "rival": null,
+     "rival_lane": null,
+     "our_position": 61.2,
+     "our_page": "/shop/diluents-swabs/bacteriostatic-water",
+     "best_home": "/shop/diluents-swabs/bacteriostatic-water",
+     "home_fit": 0.889,
+     "safe_to_target": 0.84,
+     "brand_term_is_theirs": 0.03,
+     "names_a_rival_shop": false,
+     "constraint": "Sterile diluent, sold as a consumable. Never describe what it is mixed with, never name a peptide, hormone or medicine, and never imply we supply one.",
+     "action": "expand",
+     "action_kind": "expand_shown",
+     "action_weight": 0.6,
+     "why": "Google shows /shop/diluents-swabs/bacteriostatic-water for this at 61, so the page is on the subject and not answering it",
+     "score": 465.6,
+     "serves_a_buyer": 0.67
+    },
+    {
+     "keyword": "bacteriostatic water australia",
+     "volume": 500,
+     "difficulty": 0,
+     "traffic_potential": 600,
+     "intents": [
+      "informational",
+      "commercial",
+      "transactional"
+     ],
+     "intent_weight": 1.0,
+     "rival": null,
+     "rival_lane": null,
+     "our_position": null,
+     "our_page": null,
+     "best_home": "/shop/diluents-swabs/bacteriostatic-water",
+     "home_fit": 1.0,
+     "safe_to_target": 0.85,
+     "brand_term_is_theirs": 0.04,
+     "names_a_rival_shop": false,
+     "constraint": "Sterile diluent, sold as a consumable. Never describe what it is mixed with, never name a peptide, hormone or medicine, and never imply we supply one.",
+     "action": "expand",
+     "action_kind": "expand_shown",
+     "action_weight": 0.6,
+     "why": "/shop/diluents-swabs/bacteriostatic-water is already about this, and Google shows it for 10 other queries already",
+     "score": 300.0,
+     "serves_a_buyer": 0.76
+    },
+    {
+     "keyword": "what is bacteriostatic water",
+     "volume": 350,
+     "difficulty": 6,
+     "traffic_potential": 30,
+     "intents": [
+      "informational"
+     ],
+     "intent_weight": 1.0,
+     "rival": null,
+     "rival_lane": null,
+     "our_position": null,
+     "our_page": null,
+     "best_home": "/shop/diluents-swabs/bacteriostatic-water",
+     "home_fit": 1.0,
+     "safe_to_target": 0.87,
+     "brand_term_is_theirs": 0.02,
+     "names_a_rival_shop": false,
+     "constraint": "Sterile diluent, sold as a consumable. Never describe what it is mixed with, never name a peptide, hormone or medicine, and never imply we supply one.",
+     "action": "expand",
+     "action_kind": "expand_shown",
+     "action_weight": 0.6,
+     "why": "/shop/diluents-swabs/bacteriostatic-water is already about this, and Google shows it for 10 other queries already",
+     "score": 197.4,
+     "serves_a_buyer": 0.1
+    },
+    {
+     "keyword": "buy bacteriostatic water",
+     "volume": 250,
+     "difficulty": 0,
+     "traffic_potential": 350,
+     "intents": [
+      "commercial",
+      "transactional"
+     ],
+     "intent_weight": 1.0,
+     "rival": null,
+     "rival_lane": null,
+     "our_position": null,
+     "our_page": null,
+     "best_home": "/shop/diluents-swabs/bacteriostatic-water",
+     "home_fit": 1.0,
+     "safe_to_target": 0.84,
+     "brand_term_is_theirs": 0.03,
+     "names_a_rival_shop": false,
+     "constraint": "Sterile diluent, sold as a consumable. Never describe what it is mixed with, never name a peptide, hormone or medicine, and never imply we supply one.",
+     "action": "expand",
+     "action_kind": "expand_shown",
+     "action_weight": 0.6,
+     "why": "/shop/diluents-swabs/bacteriostatic-water is already about this, and Google shows it for 10 other queries already",
+     "score": 150.0,
+     "serves_a_buyer": 0.95
+    },
+    {
+     "keyword": "bacteriostatic water 10ml",
+     "volume": 150,
+     "difficulty": 0,
+     "traffic_potential": 30,
+     "intents": [
+      "informational",
+      "commercial",
+      "transactional"
+     ],
+     "intent_weight": 1.0,
+     "rival": null,
+     "rival_lane": null,
+     "our_position": null,
+     "our_page": null,
+     "best_home": "/shop/diluents-swabs/bacteriostatic-water",
+     "home_fit": 1.0,
+     "safe_to_target": 0.86,
+     "brand_term_is_theirs": 0.03,
+     "names_a_rival_shop": false,
+     "constraint": "Sterile diluent, sold as a consumable. Never describe what it is mixed with, never name a peptide, hormone or medicine, and never imply we supply one.",
+     "action": "expand",
+     "action_kind": "expand_shown",
+     "action_weight": 0.6,
+     "why": "/shop/diluents-swabs/bacteriostatic-water is already about this, and Google shows it for 10 other queries already",
+     "score": 90.0,
+     "serves_a_buyer": 0.83
+    }
+   ]
+  },
+  {
+   "key": "page:/learn/alcohol-swabs-and-wipes",
+   "kind": "page",
+   "action": "expand",
+   "action_kind": "expand_shown",
+   "target": "alcohol wipes",
+   "page": "/learn/alcohol-swabs-and-wipes",
+   "score": 4620.0,
+   "lead_score": 3180.0,
+   "volume": 6900,
+   "terms": [
+    "alcohol wipes",
+    "alcohol swabs",
+    "alcohol swab"
+   ],
+   "rivals": [],
+   "constraint": "",
+   "held": [],
+   "unjudged": 0,
+   "why": "/learn/alcohol-swabs-and-wipes is already about this, and Google shows it for 7 other queries already",
+   "in_our_catalogue": true,
+   "members": [
+    {
+     "keyword": "alcohol wipes",
+     "volume": 5300,
+     "difficulty": 0,
+     "traffic_potential": 1100,
+     "intents": [
+      "commercial",
+      "informational",
+      "transactional"
+     ],
+     "intent_weight": 1.0,
+     "rival": null,
+     "rival_lane": null,
+     "our_position": null,
+     "our_page": null,
+     "best_home": "/learn/alcohol-swabs-and-wipes",
+     "home_fit": 1.0,
+     "safe_to_target": 0.98,
+     "brand_term_is_theirs": 0.03,
+     "names_a_rival_shop": false,
+     "constraint": "",
+     "action": "expand",
+     "action_kind": "expand_shown",
+     "action_weight": 0.6,
+     "why": "/learn/alcohol-swabs-and-wipes is already about this, and Google shows it for 7 other queries already",
+     "score": 3180.0,
+     "serves_a_buyer": 0.81
+    },
+    {
+     "keyword": "alcohol swabs",
+     "volume": 1300,
+     "difficulty": 0,
+     "traffic_potential": 500,
+     "intents": [
+      "commercial",
+      "informational",
+      "transactional"
+     ],
+     "intent_weight": 1.0,
+     "rival": null,
+     "rival_lane": null,
+     "our_position": 11.7,
+     "our_page": "/learn/alcohol-swabs-and-wipes",
+     "best_home": "/learn/alcohol-swabs-and-wipes",
+     "home_fit": 1.0,
+     "safe_to_target": 0.97,
+     "brand_term_is_theirs": 0.03,
+     "names_a_rival_shop": false,
+     "constraint": "",
+     "action": "optimise",
+     "action_kind": "optimise",
+     "action_weight": 0.9,
+     "why": "we already sit at 12 for this on /learn/alcohol-swabs-and-wipes",
+     "score": 1170.0,
+     "serves_a_buyer": 0.78
+    },
+    {
+     "keyword": "alcohol swab",
+     "volume": 300,
+     "difficulty": 0,
+     "traffic_potential": 600,
+     "intents": [
+      "informational",
+      "commercial",
+      "transactional"
+     ],
+     "intent_weight": 1.0,
+     "rival": null,
+     "rival_lane": null,
+     "our_position": 16.5,
+     "our_page": "/learn/alcohol-swabs-and-wipes",
+     "best_home": "/learn/alcohol-swabs-and-wipes",
+     "home_fit": 1.0,
+     "safe_to_target": 0.97,
+     "brand_term_is_theirs": 0.03,
+     "names_a_rival_shop": false,
+     "constraint": "",
+     "action": "optimise",
+     "action_kind": "optimise",
+     "action_weight": 0.9,
+     "why": "we already sit at 16 for this on /learn/alcohol-swabs-and-wipes",
+     "score": 270.0,
+     "serves_a_buyer": 0.7
+    }
+   ]
+  },
+  {
+   "key": "page:/directory/sharps-disposal-sydney",
+   "kind": "page",
+   "action": "optimise",
+   "action_kind": "optimise",
+   "target": "how to dispose of sharps container",
+   "page": "/directory/sharps-disposal-sydney",
+   "score": 3714.9,
+   "lead_score": 611.1,
+   "volume": 3230,
+   "terms": [
+    "how to dispose of sharps container",
     "sharps disposal near me",
-    "sharps bin disposal",
-    "sharps bin collection",
+    "where to dispose of sharps container",
+    "sharps waste disposal",
+    "sharps disposal pharmacy near me",
     "sharps container disposal",
-    "sharps disposal bin",
+    "safe sharps disposal",
     "medical sharps disposal",
-    "sharps container disposal near me",
-    "sharps",
     "sharps disposal",
-    "sharps disposal container"
+    "sharps",
+    "free sharps containers australia",
+    "needle disposal"
    ],
    "rivals": [
     "diabetesaustralia.com.au"
@@ -31,65 +643,34 @@
    "constraint": "Describe how to find a drop-off point and who to ask. Never publish specific addresses, opening hours or council contact details. They go stale and a stale address sends somebody with used needles to a locked door.",
    "held": [],
    "unjudged": 0,
-   "why": "/learn/sharps-disposal-australia is already about this, and Google shows it for 2 other queries already",
+   "why": "we already sit at 9 for this on /directory/sharps-disposal-sydney",
    "in_our_catalogue": true,
    "members": [
     {
-     "keyword": "sharps bin",
-     "volume": 700,
-     "difficulty": 0,
-     "traffic_potential": 800,
-     "intents": [
-      "commercial",
-      "informational",
-      "transactional"
-     ],
-     "intent_weight": 1.017,
-     "rival": null,
-     "rival_lane": null,
-     "our_position": null,
-     "our_page": null,
-     "best_home": "/learn/sharps-disposal-australia",
-     "home_fit": 0.833,
-     "safe_to_target": 0.97,
-     "brand_term_is_theirs": 0.03,
-     "names_a_rival_shop": false,
-     "constraint": "Describe how to find a drop-off point and who to ask. Never publish specific addresses, opening hours or council contact details. They go stale and a stale address sends somebody with used needles to a locked door.",
-     "action": "expand",
-     "action_kind": "expand_shown",
-     "action_weight": 0.6,
-     "why": "/learn/sharps-disposal-australia is already about this, and Google shows it for 2 other queries already",
-     "score": 427.0,
-     "serves_a_buyer": 0.75
-    },
-    {
-     "keyword": "sharps box disposal",
-     "volume": 40,
-     "difficulty": 1,
+     "keyword": "how to dispose of sharps container",
+     "volume": 150,
+     "difficulty": 3,
      "traffic_potential": 1400,
      "intents": [
-      "informational",
-      "commercial",
-      "transactional",
-      "local"
+      "informational"
      ],
      "intent_weight": 1.0,
      "rival": null,
      "rival_lane": null,
-     "our_position": null,
-     "our_page": null,
-     "best_home": "/learn/sharps-disposal-australia",
+     "our_position": 9,
+     "our_page": "/directory/sharps-disposal-sydney",
+     "best_home": "/shop/clinic-disposal/sharps-container-bench",
      "home_fit": 0.778,
      "safe_to_target": 0.97,
-     "brand_term_is_theirs": 0.04,
+     "brand_term_is_theirs": 0.02,
      "names_a_rival_shop": false,
      "constraint": "Describe how to find a drop-off point and who to ask. Never publish specific addresses, opening hours or council contact details. They go stale and a stale address sends somebody with used needles to a locked door.",
-     "action": "expand",
-     "action_kind": "expand_shown",
-     "action_weight": 0.6,
-     "why": "/learn/sharps-disposal-australia is already about this, and Google shows it for 2 other queries already",
-     "score": 415.8,
-     "serves_a_buyer": 0.57
+     "action": "optimise",
+     "action_kind": "optimise",
+     "action_weight": 0.9,
+     "why": "we already sit at 9 for this on /directory/sharps-disposal-sydney",
+     "score": 611.1,
+     "serves_a_buyer": 0.06
     },
     {
      "keyword": "sharps disposal near me",
@@ -103,20 +684,572 @@
      "intent_weight": 0.95,
      "rival": null,
      "rival_lane": null,
-     "our_position": null,
-     "our_page": null,
-     "best_home": "/learn/sharps-disposal-australia",
+     "our_position": 9.7,
+     "our_page": "/directory/sharps-disposal-sydney",
+     "best_home": "/directory/sharps-disposal-sydney",
      "home_fit": 1.0,
      "safe_to_target": 0.95,
+     "brand_term_is_theirs": 0.03,
+     "names_a_rival_shop": false,
+     "constraint": "Describe how to find a drop-off point and who to ask. Never publish specific addresses, opening hours or council contact details. They go stale and a stale address sends somebody with used needles to a locked door.",
+     "action": "optimise",
+     "action_kind": "optimise",
+     "action_weight": 0.9,
+     "why": "we already sit at 10 for this on /directory/sharps-disposal-sydney",
+     "score": 598.5,
+     "serves_a_buyer": 0.27
+    },
+    {
+     "keyword": "where to dispose of sharps container",
+     "volume": 250,
+     "difficulty": 1,
+     "traffic_potential": 1400,
+     "intents": [
+      "informational",
+      "local"
+     ],
+     "intent_weight": 0.95,
+     "rival": null,
+     "rival_lane": null,
+     "our_position": 3.5,
+     "our_page": "/directory/sharps-disposal-sydney",
+     "best_home": "/shop/clinic-disposal/sharps-container-bench",
+     "home_fit": 0.778,
+     "safe_to_target": 0.96,
+     "brand_term_is_theirs": 0.03,
+     "names_a_rival_shop": false,
+     "constraint": "Describe how to find a drop-off point and who to ask. Never publish specific addresses, opening hours or council contact details. They go stale and a stale address sends somebody with used needles to a locked door.",
+     "action": "optimise",
+     "action_kind": "optimise",
+     "action_weight": 0.9,
+     "why": "we already sit at 4 for this on /directory/sharps-disposal-sydney",
+     "score": 592.5,
+     "serves_a_buyer": 0.06
+    },
+    {
+     "keyword": "sharps waste disposal",
+     "volume": 40,
+     "difficulty": 1,
+     "traffic_potential": 1200,
+     "intents": [
+      "informational",
+      "commercial",
+      "transactional",
+      "local"
+     ],
+     "intent_weight": 0.975,
+     "rival": null,
+     "rival_lane": null,
+     "our_position": 18,
+     "our_page": "/directory/sharps-disposal-sydney",
+     "best_home": "/directory/sharps-disposal-perth/swan",
+     "home_fit": 0.889,
+     "safe_to_target": 0.96,
+     "brand_term_is_theirs": 0.03,
+     "names_a_rival_shop": false,
+     "constraint": "Describe how to find a drop-off point and who to ask. Never publish specific addresses, opening hours or council contact details. They go stale and a stale address sends somebody with used needles to a locked door.",
+     "action": "optimise",
+     "action_kind": "optimise",
+     "action_weight": 0.9,
+     "why": "we already sit at 18 for this on /directory/sharps-disposal-sydney",
+     "score": 521.2,
+     "serves_a_buyer": 0.49
+    },
+    {
+     "keyword": "sharps disposal pharmacy near me",
+     "volume": 500,
+     "difficulty": 2,
+     "traffic_potential": 500,
+     "intents": [
+      "informational",
+      "local"
+     ],
+     "intent_weight": 0.95,
+     "rival": null,
+     "rival_lane": null,
+     "our_position": 8,
+     "our_page": "/directory/sharps-disposal-sydney",
+     "best_home": "/directory/sharps-disposal-perth/cockburn",
+     "home_fit": 0.889,
+     "safe_to_target": 0.94,
+     "brand_term_is_theirs": 0.05,
+     "names_a_rival_shop": false,
+     "constraint": "Describe how to find a drop-off point and who to ask. Never publish specific addresses, opening hours or council contact details. They go stale and a stale address sends somebody with used needles to a locked door.",
+     "action": "optimise",
+     "action_kind": "optimise",
+     "action_weight": 0.9,
+     "why": "we already sit at 8 for this on /directory/sharps-disposal-sydney",
+     "score": 418.9,
+     "serves_a_buyer": 0.25
+    },
+    {
+     "keyword": "sharps container disposal",
+     "volume": 450,
+     "difficulty": 1,
+     "traffic_potential": 1200,
+     "intents": [
+      "informational",
+      "local"
+     ],
+     "intent_weight": 0.95,
+     "rival": null,
+     "rival_lane": null,
+     "our_position": 34.6,
+     "our_page": "/directory/sharps-disposal-sydney",
+     "best_home": "/learn/sharps-disposal-australia",
+     "home_fit": 0.889,
+     "safe_to_target": 0.97,
+     "brand_term_is_theirs": 0.04,
+     "names_a_rival_shop": false,
+     "constraint": "Describe how to find a drop-off point and who to ask. Never publish specific addresses, opening hours or council contact details. They go stale and a stale address sends somebody with used needles to a locked door.",
+     "action": "expand",
+     "action_kind": "expand_shown",
+     "action_weight": 0.6,
+     "why": "Google shows /directory/sharps-disposal-sydney for this at 35, so the page is on the subject and not answering it",
+     "score": 338.6,
+     "serves_a_buyer": 0.34
+    },
+    {
+     "keyword": "safe sharps disposal",
+     "volume": 50,
+     "difficulty": 6,
+     "traffic_potential": 1200,
+     "intents": [
+      "informational",
+      "local"
+     ],
+     "intent_weight": 0.95,
+     "rival": null,
+     "rival_lane": null,
+     "our_position": null,
+     "our_page": null,
+     "best_home": "/directory/sharps-disposal-sydney",
+     "home_fit": 0.778,
+     "safe_to_target": 0.96,
      "brand_term_is_theirs": 0.03,
      "names_a_rival_shop": false,
      "constraint": "Describe how to find a drop-off point and who to ask. Never publish specific addresses, opening hours or council contact details. They go stale and a stale address sends somebody with used needles to a locked door.",
      "action": "expand",
      "action_kind": "expand_shown",
      "action_weight": 0.6,
-     "why": "/learn/sharps-disposal-australia is already about this, and Google shows it for 2 other queries already",
-     "score": 399.0,
-     "serves_a_buyer": 0.27
+     "why": "/directory/sharps-disposal-sydney is already about this, and Google shows it for 35 other queries already",
+     "score": 321.5,
+     "serves_a_buyer": 0.36
+    },
+    {
+     "keyword": "medical sharps disposal",
+     "volume": 90,
+     "difficulty": 2,
+     "traffic_potential": 1100,
+     "intents": [
+      "informational",
+      "transactional",
+      "local"
+     ],
+     "intent_weight": 0.967,
+     "rival": null,
+     "rival_lane": null,
+     "our_position": null,
+     "our_page": null,
+     "best_home": "/directory/sharps-disposal-sydney",
+     "home_fit": 0.778,
+     "safe_to_target": 0.96,
+     "brand_term_is_theirs": 0.04,
+     "names_a_rival_shop": false,
+     "constraint": "Describe how to find a drop-off point and who to ask. Never publish specific addresses, opening hours or council contact details. They go stale and a stale address sends somebody with used needles to a locked door.",
+     "action": "expand",
+     "action_kind": "expand_shown",
+     "action_weight": 0.6,
+     "why": "/directory/sharps-disposal-sydney is already about this, and Google shows it for 35 other queries already",
+     "score": 312.6,
+     "serves_a_buyer": 0.54
+    },
+    {
+     "keyword": "sharps disposal",
+     "volume": 350,
+     "difficulty": 2,
+     "traffic_potential": 250,
+     "intents": [
+      "informational",
+      "local"
+     ],
+     "intent_weight": 0.95,
+     "rival": "diabetesaustralia.com.au",
+     "rival_lane": "authority",
+     "our_position": 10,
+     "our_page": "/directory/sharps-disposal-sydney",
+     "best_home": "/directory/sharps-disposal-sydney",
+     "home_fit": 1.0,
+     "safe_to_target": 0.96,
+     "brand_term_is_theirs": 0.04,
+     "names_a_rival_shop": false,
+     "constraint": "Describe how to find a drop-off point and who to ask. Never publish specific addresses, opening hours or council contact details. They go stale and a stale address sends somebody with used needles to a locked door.",
+     "action": "optimise",
+     "action_kind": "optimise",
+     "action_weight": 0.9,
+     "why": "we already sit at 10 for this on /directory/sharps-disposal-sydney",
+     "score": 293.3,
+     "serves_a_buyer": 0.33
+    },
+    {
+     "keyword": "sharps",
+     "volume": 350,
+     "difficulty": 0,
+     "traffic_potential": 10,
+     "intents": [
+      "informational",
+      "commercial",
+      "transactional"
+     ],
+     "intent_weight": 1.0,
+     "rival": null,
+     "rival_lane": null,
+     "our_position": null,
+     "our_page": null,
+     "best_home": "/directory/sharps-disposal-sydney",
+     "home_fit": 1.0,
+     "safe_to_target": 0.86,
+     "brand_term_is_theirs": 0.07,
+     "names_a_rival_shop": false,
+     "constraint": "Describe how to find a drop-off point and who to ask. Never publish specific addresses, opening hours or council contact details. They go stale and a stale address sends somebody with used needles to a locked door.",
+     "action": "expand",
+     "action_kind": "expand_shown",
+     "action_weight": 0.6,
+     "why": "/directory/sharps-disposal-sydney is already about this, and Google shows it for 35 other queries already",
+     "score": 210.0,
+     "serves_a_buyer": 0.58
+    },
+    {
+     "keyword": "free sharps containers australia",
+     "volume": 200,
+     "difficulty": 2,
+     "traffic_potential": 250,
+     "intents": [
+      "informational",
+      "local"
+     ],
+     "intent_weight": 0.95,
+     "rival": null,
+     "rival_lane": null,
+     "our_position": 1,
+     "our_page": "/directory/sharps-disposal-sydney",
+     "best_home": "/shop/clinic-disposal/sharps-container-bench",
+     "home_fit": 0.833,
+     "safe_to_target": 0.97,
+     "brand_term_is_theirs": 0.04,
+     "names_a_rival_shop": false,
+     "constraint": "Describe how to find a drop-off point and who to ask. Never publish specific addresses, opening hours or council contact details. They go stale and a stale address sends somebody with used needles to a locked door.",
+     "action": "optimise",
+     "action_kind": "optimise",
+     "action_weight": 0.9,
+     "why": "we already sit at 1 for this on /directory/sharps-disposal-sydney",
+     "score": 167.6,
+     "serves_a_buyer": 0.82
+    },
+    {
+     "keyword": "needle disposal",
+     "volume": 150,
+     "difficulty": 2,
+     "traffic_potential": 150,
+     "intents": [
+      "informational",
+      "local"
+     ],
+     "intent_weight": 0.95,
+     "rival": null,
+     "rival_lane": null,
+     "our_position": 7,
+     "our_page": "/directory/sharps-disposal-sydney",
+     "best_home": "/directory/sharps-disposal-adelaide/campbelltown",
+     "home_fit": 0.833,
+     "safe_to_target": 0.96,
+     "brand_term_is_theirs": 0.03,
+     "names_a_rival_shop": false,
+     "constraint": "Same as sharps: the method and the authority to ask, never a list of locations.",
+     "action": "optimise",
+     "action_kind": "optimise",
+     "action_weight": 0.9,
+     "why": "we already sit at 7 for this on /directory/sharps-disposal-sydney",
+     "score": 125.7,
+     "serves_a_buyer": 0.3
+    }
+   ]
+  },
+  {
+   "key": "page:/learn/bandage-types",
+   "kind": "page",
+   "action": "expand",
+   "action_kind": "expand_shown",
+   "target": "crepe bandage",
+   "page": "/learn/bandage-types",
+   "score": 2969.1,
+   "lead_score": 1320.0,
+   "volume": 4950,
+   "terms": [
+    "crepe bandage",
+    "gauze bandage",
+    "cohesive bandage",
+    "conforming bandage",
+    "triangular bandage",
+    "types of bandages"
+   ],
+   "rivals": [],
+   "constraint": "",
+   "held": [],
+   "unjudged": 0,
+   "why": "/learn/bandage-types is already about this, and Google shows it for 17 other queries already",
+   "in_our_catalogue": true,
+   "members": [
+    {
+     "keyword": "crepe bandage",
+     "volume": 2200,
+     "difficulty": 0,
+     "traffic_potential": 40,
+     "intents": [
+      "commercial",
+      "informational",
+      "transactional"
+     ],
+     "intent_weight": 1.0,
+     "rival": null,
+     "rival_lane": null,
+     "our_position": null,
+     "our_page": null,
+     "best_home": "/learn/bandage-types",
+     "home_fit": 1.0,
+     "safe_to_target": 0.99,
+     "brand_term_is_theirs": 0.03,
+     "names_a_rival_shop": false,
+     "constraint": "",
+     "action": "expand",
+     "action_kind": "expand_shown",
+     "action_weight": 0.6,
+     "why": "/learn/bandage-types is already about this, and Google shows it for 17 other queries already",
+     "score": 1320.0,
+     "serves_a_buyer": 0.75
+    },
+    {
+     "keyword": "gauze bandage",
+     "volume": 800,
+     "difficulty": 0,
+     "traffic_potential": 60,
+     "intents": [
+      "commercial",
+      "informational",
+      "transactional"
+     ],
+     "intent_weight": 1.0,
+     "rival": null,
+     "rival_lane": null,
+     "our_position": null,
+     "our_page": null,
+     "best_home": "/learn/bandage-types",
+     "home_fit": 0.667,
+     "safe_to_target": 0.99,
+     "brand_term_is_theirs": 0.02,
+     "names_a_rival_shop": false,
+     "constraint": "",
+     "action": "expand",
+     "action_kind": "expand_shown",
+     "action_weight": 0.6,
+     "why": "/learn/bandage-types is already about this, and Google shows it for 17 other queries already",
+     "score": 480.0,
+     "serves_a_buyer": 0.76
+    },
+    {
+     "keyword": "cohesive bandage",
+     "volume": 800,
+     "difficulty": 0,
+     "traffic_potential": 20,
+     "intents": [
+      "commercial",
+      "informational",
+      "transactional"
+     ],
+     "intent_weight": 1.0,
+     "rival": null,
+     "rival_lane": null,
+     "our_position": null,
+     "our_page": null,
+     "best_home": "/learn/bandage-types",
+     "home_fit": 1.0,
+     "safe_to_target": 0.99,
+     "brand_term_is_theirs": 0.03,
+     "names_a_rival_shop": false,
+     "constraint": "",
+     "action": "expand",
+     "action_kind": "expand_shown",
+     "action_weight": 0.6,
+     "why": "/learn/bandage-types is already about this, and Google shows it for 17 other queries already",
+     "score": 480.0,
+     "serves_a_buyer": 0.79
+    },
+    {
+     "keyword": "conforming bandage",
+     "volume": 500,
+     "difficulty": 0,
+     "traffic_potential": 70,
+     "intents": [
+      "commercial",
+      "informational",
+      "transactional"
+     ],
+     "intent_weight": 1.0,
+     "rival": null,
+     "rival_lane": null,
+     "our_position": null,
+     "our_page": null,
+     "best_home": "/learn/bandage-types",
+     "home_fit": 1.0,
+     "safe_to_target": 0.98,
+     "brand_term_is_theirs": 0.03,
+     "names_a_rival_shop": false,
+     "constraint": "",
+     "action": "expand",
+     "action_kind": "expand_shown",
+     "action_weight": 0.6,
+     "why": "/learn/bandage-types is already about this, and Google shows it for 17 other queries already",
+     "score": 300.0,
+     "serves_a_buyer": 0.77
+    },
+    {
+     "keyword": "triangular bandage",
+     "volume": 500,
+     "difficulty": 0,
+     "traffic_potential": 10,
+     "intents": [
+      "commercial",
+      "informational",
+      "transactional"
+     ],
+     "intent_weight": 1.0,
+     "rival": null,
+     "rival_lane": null,
+     "our_position": null,
+     "our_page": null,
+     "best_home": "/learn/bandage-types",
+     "home_fit": 0.833,
+     "safe_to_target": 0.99,
+     "brand_term_is_theirs": 0.02,
+     "names_a_rival_shop": false,
+     "constraint": "",
+     "action": "expand",
+     "action_kind": "expand_shown",
+     "action_weight": 0.6,
+     "why": "/learn/bandage-types is already about this, and Google shows it for 17 other queries already",
+     "score": 300.0,
+     "serves_a_buyer": 0.63
+    },
+    {
+     "keyword": "types of bandages",
+     "volume": 150,
+     "difficulty": 1,
+     "traffic_potential": 60,
+     "intents": [
+      "informational"
+     ],
+     "intent_weight": 1.0,
+     "rival": null,
+     "rival_lane": null,
+     "our_position": 74,
+     "our_page": "/learn/bandage-types",
+     "best_home": "/learn/bandage-types",
+     "home_fit": 0.833,
+     "safe_to_target": 0.99,
+     "brand_term_is_theirs": 0.01,
+     "names_a_rival_shop": false,
+     "constraint": "",
+     "action": "expand",
+     "action_kind": "expand_shown",
+     "action_weight": 0.6,
+     "why": "Google shows /learn/bandage-types for this at 74, so the page is on the subject and not answering it",
+     "score": 89.1,
+     "serves_a_buyer": 0.2
+    }
+   ]
+  },
+  {
+   "key": "page:/learn/sharps-disposal-australia",
+   "kind": "page",
+   "action": "expand",
+   "action_kind": "expand_shown",
+   "target": "sharps bin",
+   "page": "/learn/sharps-disposal-australia",
+   "score": 2353.8,
+   "lead_score": 420.0,
+   "volume": 1360,
+   "terms": [
+    "sharps bin",
+    "sharps box disposal",
+    "sharps bin disposal",
+    "sharps bin collection",
+    "sharps disposal bin",
+    "sharps container disposal near me",
+    "sharps disposal container"
+   ],
+   "rivals": [],
+   "constraint": "Describe how to find a drop-off point and who to ask. Never publish specific addresses, opening hours or council contact details. They go stale and a stale address sends somebody with used needles to a locked door.",
+   "held": [],
+   "unjudged": 0,
+   "why": "/learn/sharps-disposal-australia is already about this, and Google shows it for 3 other queries already",
+   "in_our_catalogue": true,
+   "members": [
+    {
+     "keyword": "sharps bin",
+     "volume": 700,
+     "difficulty": 0,
+     "traffic_potential": 800,
+     "intents": [
+      "commercial",
+      "informational",
+      "transactional"
+     ],
+     "intent_weight": 1.0,
+     "rival": null,
+     "rival_lane": null,
+     "our_position": null,
+     "our_page": null,
+     "best_home": "/learn/sharps-disposal-australia",
+     "home_fit": 0.833,
+     "safe_to_target": 0.97,
+     "brand_term_is_theirs": 0.03,
+     "names_a_rival_shop": false,
+     "constraint": "Describe how to find a drop-off point and who to ask. Never publish specific addresses, opening hours or council contact details. They go stale and a stale address sends somebody with used needles to a locked door.",
+     "action": "expand",
+     "action_kind": "expand_shown",
+     "action_weight": 0.6,
+     "why": "/learn/sharps-disposal-australia is already about this, and Google shows it for 3 other queries already",
+     "score": 420.0,
+     "serves_a_buyer": 0.75
+    },
+    {
+     "keyword": "sharps box disposal",
+     "volume": 40,
+     "difficulty": 1,
+     "traffic_potential": 1400,
+     "intents": [
+      "informational",
+      "commercial",
+      "transactional",
+      "local"
+     ],
+     "intent_weight": 0.975,
+     "rival": null,
+     "rival_lane": null,
+     "our_position": null,
+     "our_page": null,
+     "best_home": "/learn/sharps-disposal-australia",
+     "home_fit": 0.778,
+     "safe_to_target": 0.97,
+     "brand_term_is_theirs": 0.04,
+     "names_a_rival_shop": false,
+     "constraint": "Describe how to find a drop-off point and who to ask. Never publish specific addresses, opening hours or council contact details. They go stale and a stale address sends somebody with used needles to a locked door.",
+     "action": "expand",
+     "action_kind": "expand_shown",
+     "action_weight": 0.6,
+     "why": "/learn/sharps-disposal-australia is already about this, and Google shows it for 3 other queries already",
+     "score": 405.4,
+     "serves_a_buyer": 0.57
     },
     {
      "keyword": "sharps bin disposal",
@@ -141,7 +1274,7 @@
      "action": "expand",
      "action_kind": "expand_shown",
      "action_weight": 0.6,
-     "why": "/learn/sharps-disposal-australia is already about this, and Google shows it for 2 other queries already",
+     "why": "/learn/sharps-disposal-australia is already about this, and Google shows it for 3 other queries already",
      "score": 395.0,
      "serves_a_buyer": 0.29
     },
@@ -155,7 +1288,7 @@
       "commercial",
       "local"
      ],
-     "intent_weight": 0.983,
+     "intent_weight": 0.967,
      "rival": null,
      "rival_lane": null,
      "our_position": null,
@@ -169,36 +1302,9 @@
      "action": "expand",
      "action_kind": "expand_shown",
      "action_weight": 0.6,
-     "why": "/learn/sharps-disposal-australia is already about this, and Google shows it for 2 other queries already",
-     "score": 372.0,
+     "why": "/learn/sharps-disposal-australia is already about this, and Google shows it for 3 other queries already",
+     "score": 365.7,
      "serves_a_buyer": 0.32
-    },
-    {
-     "keyword": "sharps container disposal",
-     "volume": 450,
-     "difficulty": 1,
-     "traffic_potential": 1200,
-     "intents": [
-      "informational",
-      "local"
-     ],
-     "intent_weight": 0.95,
-     "rival": null,
-     "rival_lane": null,
-     "our_position": null,
-     "our_page": null,
-     "best_home": "/learn/sharps-disposal-australia",
-     "home_fit": 0.889,
-     "safe_to_target": 0.97,
-     "brand_term_is_theirs": 0.04,
-     "names_a_rival_shop": false,
-     "constraint": "Describe how to find a drop-off point and who to ask. Never publish specific addresses, opening hours or council contact details. They go stale and a stale address sends somebody with used needles to a locked door.",
-     "action": "expand",
-     "action_kind": "expand_shown",
-     "action_weight": 0.6,
-     "why": "/learn/sharps-disposal-australia is already about this, and Google shows it for 2 other queries already",
-     "score": 338.6,
-     "serves_a_buyer": 0.34
     },
     {
      "keyword": "sharps disposal bin",
@@ -210,7 +1316,7 @@
       "commercial",
       "transactional"
      ],
-     "intent_weight": 1.017,
+     "intent_weight": 1.0,
      "rival": null,
      "rival_lane": null,
      "our_position": null,
@@ -224,37 +1330,9 @@
      "action": "expand",
      "action_kind": "expand_shown",
      "action_weight": 0.6,
-     "why": "/learn/sharps-disposal-australia is already about this, and Google shows it for 2 other queries already",
-     "score": 325.4,
+     "why": "/learn/sharps-disposal-australia is already about this, and Google shows it for 3 other queries already",
+     "score": 320.1,
      "serves_a_buyer": 0.73
-    },
-    {
-     "keyword": "medical sharps disposal",
-     "volume": 90,
-     "difficulty": 2,
-     "traffic_potential": 1100,
-     "intents": [
-      "informational",
-      "transactional",
-      "local"
-     ],
-     "intent_weight": 0.983,
-     "rival": null,
-     "rival_lane": null,
-     "our_position": null,
-     "our_page": null,
-     "best_home": "/learn/sharps-disposal-australia",
-     "home_fit": 0.778,
-     "safe_to_target": 0.96,
-     "brand_term_is_theirs": 0.04,
-     "names_a_rival_shop": false,
-     "constraint": "Describe how to find a drop-off point and who to ask. Never publish specific addresses, opening hours or council contact details. They go stale and a stale address sends somebody with used needles to a locked door.",
-     "action": "expand",
-     "action_kind": "expand_shown",
-     "action_weight": 0.6,
-     "why": "/learn/sharps-disposal-australia is already about this, and Google shows it for 2 other queries already",
-     "score": 318.0,
-     "serves_a_buyer": 0.54
     },
     {
      "keyword": "sharps container disposal near me",
@@ -266,7 +1344,7 @@
       "transactional",
       "local"
      ],
-     "intent_weight": 0.983,
+     "intent_weight": 0.967,
      "rival": null,
      "rival_lane": null,
      "our_position": null,
@@ -280,64 +1358,9 @@
      "action": "expand",
      "action_kind": "expand_shown",
      "action_weight": 0.6,
-     "why": "/learn/sharps-disposal-australia is already about this, and Google shows it for 2 other queries already",
-     "score": 318.0,
+     "why": "/learn/sharps-disposal-australia is already about this, and Google shows it for 3 other queries already",
+     "score": 312.6,
      "serves_a_buyer": 0.47
-    },
-    {
-     "keyword": "sharps",
-     "volume": 350,
-     "difficulty": 0,
-     "traffic_potential": 10,
-     "intents": [
-      "informational",
-      "commercial",
-      "transactional"
-     ],
-     "intent_weight": 1.017,
-     "rival": null,
-     "rival_lane": null,
-     "our_position": null,
-     "our_page": null,
-     "best_home": "/learn/sharps-disposal-australia",
-     "home_fit": 1.0,
-     "safe_to_target": 0.86,
-     "brand_term_is_theirs": 0.07,
-     "names_a_rival_shop": false,
-     "constraint": "Describe how to find a drop-off point and who to ask. Never publish specific addresses, opening hours or council contact details. They go stale and a stale address sends somebody with used needles to a locked door.",
-     "action": "expand",
-     "action_kind": "expand_shown",
-     "action_weight": 0.6,
-     "why": "/learn/sharps-disposal-australia is already about this, and Google shows it for 2 other queries already",
-     "score": 213.5,
-     "serves_a_buyer": 0.58
-    },
-    {
-     "keyword": "sharps disposal",
-     "volume": 350,
-     "difficulty": 2,
-     "traffic_potential": 250,
-     "intents": [
-      "informational",
-      "local"
-     ],
-     "intent_weight": 0.95,
-     "rival": "diabetesaustralia.com.au",
-     "rival_lane": "authority",
-     "our_position": null,
-     "our_page": null,
-     "best_home": "/learn/sharps-disposal-australia",
-     "home_fit": 1.0,
-     "safe_to_target": 0.96,
-     "brand_term_is_theirs": 0.04,
-     "names_a_rival_shop": false,
-     "constraint": "Describe how to find a drop-off point and who to ask. Never publish specific addresses, opening hours or council contact details. They go stale and a stale address sends somebody with used needles to a locked door.",
-     "action": "expand",
-     "action_kind": "expand_shown",
-     "action_weight": 0.6,
-     "why": "/learn/sharps-disposal-australia is already about this, and Google shows it for 2 other queries already",
-     "score": 195.5,
-     "serves_a_buyer": 0.33
     },
     {
      "keyword": "sharps disposal container",
@@ -349,7 +1372,7 @@
       "commercial",
       "transactional"
      ],
-     "intent_weight": 1.017,
+     "intent_weight": 1.0,
      "rival": null,
      "rival_lane": null,
      "our_position": null,
@@ -363,8 +1386,8 @@
      "action": "expand",
      "action_kind": "expand_shown",
      "action_weight": 0.6,
-     "why": "/learn/sharps-disposal-australia is already about this, and Google shows it for 2 other queries already",
-     "score": 137.2,
+     "why": "/learn/sharps-disposal-australia is already about this, and Google shows it for 3 other queries already",
+     "score": 135.0,
      "serves_a_buyer": 0.77
     }
    ]
@@ -376,8 +1399,8 @@
    "action_kind": "new",
    "target": "ear syringe",
    "page": "/directory/sharps-rules-by-state",
-   "score": 1626.7,
-   "lead_score": 1626.7,
+   "score": 1600.0,
+   "lead_score": 1600.0,
    "volume": 1600,
    "terms": [
     "ear syringe"
@@ -399,7 +1422,7 @@
       "commercial",
       "transactional"
      ],
-     "intent_weight": 1.017,
+     "intent_weight": 1.0,
      "rival": null,
      "rival_lane": null,
      "our_position": null,
@@ -414,117 +1437,7 @@
      "action_kind": "new",
      "action_weight": 1.0,
      "why": "nothing on the site covers this",
-     "score": 1626.7,
-     "serves_a_buyer": 0.67
-    }
-   ]
-  },
-  {
-   "key": "page:/shop/syringes-needles",
-   "kind": "page",
-   "action": "expand",
-   "action_kind": "expand_unseen",
-   "target": "insulin needles",
-   "page": "/shop/syringes-needles",
-   "score": 1590.0,
-   "lead_score": 1295.2,
-   "volume": 11100,
-   "terms": [
-    "insulin needles",
-    "syringe needle",
-    "needle syringe"
-   ],
-   "rivals": [
-    "medshop.com.au"
-   ],
-   "constraint": "The syringe and the needle, not the medicine. U-100 graduation is a fact about the barrel. Never a dose and never a site for a named product.",
-   "held": [],
-   "unjudged": 0,
-   "why": "/shop/syringes-needles is already about this, and Google has not shown it for anything yet, so this is a crawl problem and writing will not fix it",
-   "in_our_catalogue": true,
-   "members": [
-    {
-     "keyword": "insulin needles",
-     "volume": 9800,
-     "difficulty": 0,
-     "traffic_potential": 600,
-     "intents": [
-      "commercial",
-      "informational",
-      "transactional"
-     ],
-     "intent_weight": 1.017,
-     "rival": "medshop.com.au",
-     "rival_lane": "retailer",
-     "our_position": null,
-     "our_page": null,
-     "best_home": "/shop/syringes-needles",
-     "home_fit": 0.833,
-     "safe_to_target": 0.93,
-     "brand_term_is_theirs": 0.03,
-     "names_a_rival_shop": false,
-     "constraint": "The syringe and the needle, not the medicine. U-100 graduation is a fact about the barrel. Never a dose and never a site for a named product.",
-     "action": "expand",
-     "action_kind": "expand_unseen",
-     "action_weight": 0.1,
-     "why": "/shop/syringes-needles is already about this, and Google has not shown it for anything yet, so this is a crawl problem and writing will not fix it",
-     "score": 1295.2,
-     "serves_a_buyer": 0.77
-    },
-    {
-     "keyword": "syringe needle",
-     "volume": 1000,
-     "difficulty": 0,
-     "traffic_potential": 2900,
-     "intents": [
-      "informational",
-      "commercial",
-      "transactional"
-     ],
-     "intent_weight": 1.017,
-     "rival": null,
-     "rival_lane": null,
-     "our_position": null,
-     "our_page": null,
-     "best_home": "/shop/syringes-needles",
-     "home_fit": 1.0,
-     "safe_to_target": 0.95,
-     "brand_term_is_theirs": 0.03,
-     "names_a_rival_shop": false,
-     "constraint": "",
-     "action": "expand",
-     "action_kind": "expand_unseen",
-     "action_weight": 0.1,
-     "why": "/shop/syringes-needles is already about this, and Google has not shown it for anything yet, so this is a crawl problem and writing will not fix it",
-     "score": 147.4,
-     "serves_a_buyer": 0.7
-    },
-    {
-     "keyword": "needle syringe",
-     "volume": 300,
-     "difficulty": 0,
-     "traffic_potential": 2900,
-     "intents": [
-      "informational",
-      "commercial",
-      "transactional"
-     ],
-     "intent_weight": 1.017,
-     "rival": null,
-     "rival_lane": null,
-     "our_position": null,
-     "our_page": null,
-     "best_home": "/shop/syringes-needles",
-     "home_fit": 1.0,
-     "safe_to_target": 0.93,
-     "brand_term_is_theirs": 0.02,
-     "names_a_rival_shop": false,
-     "constraint": "",
-     "action": "expand",
-     "action_kind": "expand_unseen",
-     "action_weight": 0.1,
-     "why": "/shop/syringes-needles is already about this, and Google has not shown it for anything yet, so this is a crawl problem and writing will not fix it",
-     "score": 147.4,
+     "score": 1600.0,
      "serves_a_buyer": 0.67
     }
    ]
@@ -536,8 +1449,8 @@
    "action_kind": "new",
    "target": "bd ultra fine insulin syringe 1ml",
    "page": null,
-   "score": 1248.5,
-   "lead_score": 472.5,
+   "score": 1202.9,
+   "lead_score": 450.0,
    "volume": 1200,
    "terms": [
     "bd ultra fine insulin syringe 1ml",
@@ -562,7 +1475,7 @@
       "transactional",
       "branded"
      ],
-     "intent_weight": 1.05,
+     "intent_weight": 1.0,
      "rival": null,
      "rival_lane": null,
      "our_position": null,
@@ -577,7 +1490,7 @@
      "action_kind": "new",
      "action_weight": 1.0,
      "why": "nothing on the site covers this",
-     "score": 472.5,
+     "score": 450.0,
      "serves_a_buyer": 0.97
     },
     {
@@ -591,7 +1504,7 @@
       "transactional",
       "branded"
      ],
-     "intent_weight": 1.017,
+     "intent_weight": 1.0,
      "rival": null,
      "rival_lane": null,
      "our_position": null,
@@ -606,7 +1519,7 @@
      "action_kind": "new",
      "action_weight": 1.0,
      "why": "nothing on the site covers this",
-     "score": 457.5,
+     "score": 450.0,
      "serves_a_buyer": 0.9
     },
     {
@@ -620,7 +1533,7 @@
       "branded",
       "local"
      ],
-     "intent_weight": 1.017,
+     "intent_weight": 0.967,
      "rival": null,
      "rival_lane": null,
      "our_position": null,
@@ -635,7 +1548,7 @@
      "action_kind": "new",
      "action_weight": 1.0,
      "why": "nothing on the site covers this",
-     "score": 292.3,
+     "score": 277.9,
      "serves_a_buyer": 0.96
     },
     {
@@ -648,7 +1561,7 @@
       "transactional",
       "branded"
      ],
-     "intent_weight": 1.05,
+     "intent_weight": 1.0,
      "rival": null,
      "rival_lane": null,
      "our_position": null,
@@ -663,202 +1576,8 @@
      "action_kind": "new",
      "action_weight": 1.0,
      "why": "nothing on the site covers this",
-     "score": 26.2,
+     "score": 25.0,
      "serves_a_buyer": 0.96
-    }
-   ]
-  },
-  {
-   "key": "page:/shop/diluents-swabs/bacteriostatic-water",
-   "kind": "page",
-   "action": "expand",
-   "action_kind": "expand_unseen",
-   "target": "bacteriostatic water",
-   "page": "/shop/diluents-swabs/bacteriostatic-water",
-   "score": 1219.4,
-   "lead_score": 1017.0,
-   "volume": 11050,
-   "terms": [
-    "bacteriostatic water",
-    "bacteriostatic water for injection",
-    "bacteriostatic water australia",
-    "what is bacteriostatic water",
-    "buy bacteriostatic water",
-    "bacteriostatic water 10ml"
-   ],
-   "rivals": [
-    "livingstone.com.au"
-   ],
-   "constraint": "Sterile diluent, sold as a consumable. Never describe what it is mixed with, never name a peptide, hormone or medicine, and never imply we supply one.",
-   "held": [],
-   "unjudged": 0,
-   "why": "/shop/diluents-swabs/bacteriostatic-water is already about this, and Google has not shown it for anything yet, so this is a crawl problem and writing will not fix it",
-   "in_our_catalogue": true,
-   "members": [
-    {
-     "keyword": "bacteriostatic water",
-     "volume": 9500,
-     "difficulty": 19,
-     "traffic_potential": 10,
-     "intents": [
-      "commercial",
-      "informational",
-      "transactional"
-     ],
-     "intent_weight": 1.017,
-     "rival": "livingstone.com.au",
-     "rival_lane": "retailer",
-     "our_position": null,
-     "our_page": null,
-     "best_home": "/shop/diluents-swabs/bacteriostatic-water",
-     "home_fit": 1.0,
-     "safe_to_target": 0.84,
-     "brand_term_is_theirs": 0.03,
-     "names_a_rival_shop": false,
-     "constraint": "Sterile diluent, sold as a consumable. Never describe what it is mixed with, never name a peptide, hormone or medicine, and never imply we supply one.",
-     "action": "expand",
-     "action_kind": "expand_unseen",
-     "action_weight": 0.1,
-     "why": "/shop/diluents-swabs/bacteriostatic-water is already about this, and Google has not shown it for anything yet, so this is a crawl problem and writing will not fix it",
-     "score": 1017.0,
-     "serves_a_buyer": 0.67
-    },
-    {
-     "keyword": "bacteriostatic water for injection",
-     "volume": 300,
-     "difficulty": 3,
-     "traffic_potential": 1600,
-     "intents": [
-      "informational",
-      "commercial",
-      "transactional"
-     ],
-     "intent_weight": 1.017,
-     "rival": null,
-     "rival_lane": null,
-     "our_position": null,
-     "our_page": null,
-     "best_home": "/shop/diluents-swabs/bacteriostatic-water",
-     "home_fit": 0.889,
-     "safe_to_target": 0.84,
-     "brand_term_is_theirs": 0.03,
-     "names_a_rival_shop": false,
-     "constraint": "Sterile diluent, sold as a consumable. Never describe what it is mixed with, never name a peptide, hormone or medicine, and never imply we supply one.",
-     "action": "expand",
-     "action_kind": "expand_unseen",
-     "action_weight": 0.1,
-     "why": "/shop/diluents-swabs/bacteriostatic-water is already about this, and Google has not shown it for anything yet, so this is a crawl problem and writing will not fix it",
-     "score": 78.9,
-     "serves_a_buyer": 0.67
-    },
-    {
-     "keyword": "bacteriostatic water australia",
-     "volume": 500,
-     "difficulty": 0,
-     "traffic_potential": 600,
-     "intents": [
-      "informational",
-      "commercial",
-      "transactional"
-     ],
-     "intent_weight": 1.017,
-     "rival": null,
-     "rival_lane": null,
-     "our_position": null,
-     "our_page": null,
-     "best_home": "/shop/diluents-swabs/bacteriostatic-water",
-     "home_fit": 1.0,
-     "safe_to_target": 0.85,
-     "brand_term_is_theirs": 0.04,
-     "names_a_rival_shop": false,
-     "constraint": "Sterile diluent, sold as a consumable. Never describe what it is mixed with, never name a peptide, hormone or medicine, and never imply we supply one.",
-     "action": "expand",
-     "action_kind": "expand_unseen",
-     "action_weight": 0.1,
-     "why": "/shop/diluents-swabs/bacteriostatic-water is already about this, and Google has not shown it for anything yet, so this is a crawl problem and writing will not fix it",
-     "score": 50.8,
-     "serves_a_buyer": 0.76
-    },
-    {
-     "keyword": "what is bacteriostatic water",
-     "volume": 350,
-     "difficulty": 6,
-     "traffic_potential": 30,
-     "intents": [
-      "informational"
-     ],
-     "intent_weight": 0.95,
-     "rival": null,
-     "rival_lane": null,
-     "our_position": null,
-     "our_page": null,
-     "best_home": "/shop/diluents-swabs/bacteriostatic-water",
-     "home_fit": 1.0,
-     "safe_to_target": 0.87,
-     "brand_term_is_theirs": 0.02,
-     "names_a_rival_shop": false,
-     "constraint": "Sterile diluent, sold as a consumable. Never describe what it is mixed with, never name a peptide, hormone or medicine, and never imply we supply one.",
-     "action": "expand",
-     "action_kind": "expand_unseen",
-     "action_weight": 0.1,
-     "why": "/shop/diluents-swabs/bacteriostatic-water is already about this, and Google has not shown it for anything yet, so this is a crawl problem and writing will not fix it",
-     "score": 31.3,
-     "serves_a_buyer": 0.1
-    },
-    {
-     "keyword": "buy bacteriostatic water",
-     "volume": 250,
-     "difficulty": 0,
-     "traffic_potential": 350,
-     "intents": [
-      "commercial",
-      "transactional"
-     ],
-     "intent_weight": 1.05,
-     "rival": null,
-     "rival_lane": null,
-     "our_position": null,
-     "our_page": null,
-     "best_home": "/shop/diluents-swabs/bacteriostatic-water",
-     "home_fit": 1.0,
-     "safe_to_target": 0.84,
-     "brand_term_is_theirs": 0.03,
-     "names_a_rival_shop": false,
-     "constraint": "Sterile diluent, sold as a consumable. Never describe what it is mixed with, never name a peptide, hormone or medicine, and never imply we supply one.",
-     "action": "expand",
-     "action_kind": "expand_unseen",
-     "action_weight": 0.1,
-     "why": "/shop/diluents-swabs/bacteriostatic-water is already about this, and Google has not shown it for anything yet, so this is a crawl problem and writing will not fix it",
-     "score": 26.2,
-     "serves_a_buyer": 0.95
-    },
-    {
-     "keyword": "bacteriostatic water 10ml",
-     "volume": 150,
-     "difficulty": 0,
-     "traffic_potential": 30,
-     "intents": [
-      "informational",
-      "commercial",
-      "transactional"
-     ],
-     "intent_weight": 1.017,
-     "rival": null,
-     "rival_lane": null,
-     "our_position": null,
-     "our_page": null,
-     "best_home": "/shop/diluents-swabs/bacteriostatic-water",
-     "home_fit": 1.0,
-     "safe_to_target": 0.86,
-     "brand_term_is_theirs": 0.03,
-     "names_a_rival_shop": false,
-     "constraint": "Sterile diluent, sold as a consumable. Never describe what it is mixed with, never name a peptide, hormone or medicine, and never imply we supply one.",
-     "action": "expand",
-     "action_kind": "expand_unseen",
-     "action_weight": 0.1,
-     "why": "/shop/diluents-swabs/bacteriostatic-water is already about this, and Google has not shown it for anything yet, so this is a crawl problem and writing will not fix it",
-     "score": 15.2,
-     "serves_a_buyer": 0.83
     }
    ]
   },
@@ -869,8 +1588,8 @@
    "action_kind": "expand_shown",
    "target": "25 gauge needle",
    "page": "/learn/needle-gauge-chart",
-   "score": 1212.2,
-   "lead_score": 220.5,
+   "score": 1182.6,
+   "lead_score": 210.0,
    "volume": 3050,
    "terms": [
     "25 gauge needle",
@@ -882,15 +1601,15 @@
     "16 gauge needle",
     "needle gauge sizes",
     "21 gauge needle",
+    "29 gauge needle",
     "31 gauge needle",
-    "14 gauge needle",
-    "30 gauge needle"
+    "14 gauge needle"
    ],
    "rivals": [],
    "constraint": "",
    "held": [],
    "unjudged": 0,
-   "why": "/learn/needle-gauge-chart is already about this, and Google shows it for 1 other query already",
+   "why": "/learn/needle-gauge-chart is already about this, and Google shows it for 100 other queries already",
    "in_our_catalogue": false,
    "members": [
     {
@@ -901,116 +1620,6 @@
      "intents": [
       "commercial",
       "transactional"
-     ],
-     "intent_weight": 1.05,
-     "rival": null,
-     "rival_lane": null,
-     "our_position": null,
-     "our_page": null,
-     "best_home": "/learn/needle-gauge-chart",
-     "home_fit": 1.0,
-     "safe_to_target": 0.96,
-     "brand_term_is_theirs": 0.03,
-     "names_a_rival_shop": false,
-     "constraint": "",
-     "action": "expand",
-     "action_kind": "expand_shown",
-     "action_weight": 0.6,
-     "why": "/learn/needle-gauge-chart is already about this, and Google shows it for 1 other query already",
-     "score": 220.5,
-     "serves_a_buyer": 0.93
-    },
-    {
-     "keyword": "23 gauge needle",
-     "volume": 300,
-     "difficulty": 0,
-     "traffic_potential": 100,
-     "intents": [
-      "informational",
-      "commercial",
-      "transactional"
-     ],
-     "intent_weight": 1.017,
-     "rival": null,
-     "rival_lane": null,
-     "our_position": null,
-     "our_page": null,
-     "best_home": "/learn/needle-gauge-chart",
-     "home_fit": 1.0,
-     "safe_to_target": 0.95,
-     "brand_term_is_theirs": 0.03,
-     "names_a_rival_shop": false,
-     "constraint": "",
-     "action": "expand",
-     "action_kind": "expand_shown",
-     "action_weight": 0.6,
-     "why": "/learn/needle-gauge-chart is already about this, and Google shows it for 1 other query already",
-     "score": 183.0,
-     "serves_a_buyer": 0.71
-    },
-    {
-     "keyword": "27 gauge needle",
-     "volume": 250,
-     "difficulty": 0,
-     "traffic_potential": 50,
-     "intents": [
-      "commercial",
-      "transactional"
-     ],
-     "intent_weight": 1.05,
-     "rival": null,
-     "rival_lane": null,
-     "our_position": null,
-     "our_page": null,
-     "best_home": "/learn/needle-gauge-chart",
-     "home_fit": 1.0,
-     "safe_to_target": 0.95,
-     "brand_term_is_theirs": 0.03,
-     "names_a_rival_shop": false,
-     "constraint": "",
-     "action": "expand",
-     "action_kind": "expand_shown",
-     "action_weight": 0.6,
-     "why": "/learn/needle-gauge-chart is already about this, and Google shows it for 1 other query already",
-     "score": 157.5,
-     "serves_a_buyer": 0.92
-    },
-    {
-     "keyword": "18 gauge needle",
-     "volume": 250,
-     "difficulty": 0,
-     "traffic_potential": 70,
-     "intents": [
-      "informational",
-      "commercial",
-      "transactional"
-     ],
-     "intent_weight": 1.017,
-     "rival": null,
-     "rival_lane": null,
-     "our_position": null,
-     "our_page": null,
-     "best_home": "/learn/needle-gauge-chart",
-     "home_fit": 1.0,
-     "safe_to_target": 0.95,
-     "brand_term_is_theirs": 0.02,
-     "names_a_rival_shop": false,
-     "constraint": "",
-     "action": "expand",
-     "action_kind": "expand_shown",
-     "action_weight": 0.6,
-     "why": "/learn/needle-gauge-chart is already about this, and Google shows it for 1 other query already",
-     "score": 152.5,
-     "serves_a_buyer": 0.69
-    },
-    {
-     "keyword": "needle gauge",
-     "volume": 250,
-     "difficulty": 10,
-     "traffic_potential": 90,
-     "intents": [
-      "informational",
-      "commercial"
      ],
      "intent_weight": 1.0,
      "rival": null,
@@ -1026,20 +1635,21 @@
      "action": "expand",
      "action_kind": "expand_shown",
      "action_weight": 0.6,
-     "why": "/learn/needle-gauge-chart is already about this, and Google shows it for 1 other query already",
-     "score": 135.0,
-     "serves_a_buyer": 0.49
+     "why": "/learn/needle-gauge-chart is already about this, and Google shows it for 100 other queries already",
+     "score": 210.0,
+     "serves_a_buyer": 0.93
     },
     {
-     "keyword": "22 gauge needle",
-     "volume": 200,
+     "keyword": "23 gauge needle",
+     "volume": 300,
      "difficulty": 0,
-     "traffic_potential": 40,
+     "traffic_potential": 100,
      "intents": [
+      "informational",
       "commercial",
       "transactional"
      ],
-     "intent_weight": 1.05,
+     "intent_weight": 1.0,
      "rival": null,
      "rival_lane": null,
      "our_position": null,
@@ -1053,8 +1663,117 @@
      "action": "expand",
      "action_kind": "expand_shown",
      "action_weight": 0.6,
-     "why": "/learn/needle-gauge-chart is already about this, and Google shows it for 1 other query already",
-     "score": 126.0,
+     "why": "/learn/needle-gauge-chart is already about this, and Google shows it for 100 other queries already",
+     "score": 180.0,
+     "serves_a_buyer": 0.71
+    },
+    {
+     "keyword": "27 gauge needle",
+     "volume": 250,
+     "difficulty": 0,
+     "traffic_potential": 50,
+     "intents": [
+      "commercial",
+      "transactional"
+     ],
+     "intent_weight": 1.0,
+     "rival": null,
+     "rival_lane": null,
+     "our_position": null,
+     "our_page": null,
+     "best_home": "/learn/needle-gauge-chart",
+     "home_fit": 1.0,
+     "safe_to_target": 0.95,
+     "brand_term_is_theirs": 0.03,
+     "names_a_rival_shop": false,
+     "constraint": "",
+     "action": "expand",
+     "action_kind": "expand_shown",
+     "action_weight": 0.6,
+     "why": "/learn/needle-gauge-chart is already about this, and Google shows it for 100 other queries already",
+     "score": 150.0,
+     "serves_a_buyer": 0.92
+    },
+    {
+     "keyword": "18 gauge needle",
+     "volume": 250,
+     "difficulty": 0,
+     "traffic_potential": 70,
+     "intents": [
+      "informational",
+      "commercial",
+      "transactional"
+     ],
+     "intent_weight": 1.0,
+     "rival": null,
+     "rival_lane": null,
+     "our_position": null,
+     "our_page": null,
+     "best_home": "/learn/needle-gauge-chart",
+     "home_fit": 1.0,
+     "safe_to_target": 0.95,
+     "brand_term_is_theirs": 0.02,
+     "names_a_rival_shop": false,
+     "constraint": "",
+     "action": "expand",
+     "action_kind": "expand_shown",
+     "action_weight": 0.6,
+     "why": "/learn/needle-gauge-chart is already about this, and Google shows it for 100 other queries already",
+     "score": 150.0,
+     "serves_a_buyer": 0.69
+    },
+    {
+     "keyword": "needle gauge",
+     "volume": 250,
+     "difficulty": 10,
+     "traffic_potential": 90,
+     "intents": [
+      "informational",
+      "commercial"
+     ],
+     "intent_weight": 1.0,
+     "rival": null,
+     "rival_lane": null,
+     "our_position": 44.2,
+     "our_page": "/learn/needle-gauge-chart",
+     "best_home": "/learn/needle-gauge-chart",
+     "home_fit": 1.0,
+     "safe_to_target": 0.96,
+     "brand_term_is_theirs": 0.03,
+     "names_a_rival_shop": false,
+     "constraint": "",
+     "action": "expand",
+     "action_kind": "expand_shown",
+     "action_weight": 0.6,
+     "why": "Google shows /learn/needle-gauge-chart for this at 44, so the page is on the subject and not answering it",
+     "score": 135.0,
+     "serves_a_buyer": 0.49
+    },
+    {
+     "keyword": "22 gauge needle",
+     "volume": 200,
+     "difficulty": 0,
+     "traffic_potential": 40,
+     "intents": [
+      "commercial",
+      "transactional"
+     ],
+     "intent_weight": 1.0,
+     "rival": null,
+     "rival_lane": null,
+     "our_position": null,
+     "our_page": null,
+     "best_home": "/learn/needle-gauge-chart",
+     "home_fit": 1.0,
+     "safe_to_target": 0.95,
+     "brand_term_is_theirs": 0.03,
+     "names_a_rival_shop": false,
+     "constraint": "",
+     "action": "expand",
+     "action_kind": "expand_shown",
+     "action_weight": 0.6,
+     "why": "/learn/needle-gauge-chart is already about this, and Google shows it for 100 other queries already",
+     "score": 120.0,
      "serves_a_buyer": 0.93
     },
     {
@@ -1066,7 +1785,7 @@
       "commercial",
       "transactional"
      ],
-     "intent_weight": 1.05,
+     "intent_weight": 1.0,
      "rival": null,
      "rival_lane": null,
      "our_position": null,
@@ -1080,8 +1799,8 @@
      "action": "expand",
      "action_kind": "expand_shown",
      "action_weight": 0.6,
-     "why": "/learn/needle-gauge-chart is already about this, and Google shows it for 1 other query already",
-     "score": 126.0,
+     "why": "/learn/needle-gauge-chart is already about this, and Google shows it for 100 other queries already",
+     "score": 120.0,
      "serves_a_buyer": 0.92
     },
     {
@@ -1092,11 +1811,11 @@
      "intents": [
       "informational"
      ],
-     "intent_weight": 0.95,
+     "intent_weight": 1.0,
      "rival": null,
      "rival_lane": null,
-     "our_position": null,
-     "our_page": null,
+     "our_position": 37.3,
+     "our_page": "/learn/needle-gauge-chart",
      "best_home": "/learn/needle-gauge-chart",
      "home_fit": 1.0,
      "safe_to_target": 0.96,
@@ -1106,8 +1825,8 @@
      "action": "expand",
      "action_kind": "expand_shown",
      "action_weight": 0.6,
-     "why": "/learn/needle-gauge-chart is already about this, and Google shows it for 1 other query already",
-     "score": 111.7,
+     "why": "Google shows /learn/needle-gauge-chart for this at 37, so the page is on the subject and not answering it",
+     "score": 117.6,
      "serves_a_buyer": 0.18
     },
     {
@@ -1119,7 +1838,7 @@
       "commercial",
       "transactional"
      ],
-     "intent_weight": 1.05,
+     "intent_weight": 1.0,
      "rival": null,
      "rival_lane": null,
      "our_position": null,
@@ -1133,20 +1852,21 @@
      "action": "expand",
      "action_kind": "expand_shown",
      "action_weight": 0.6,
-     "why": "/learn/needle-gauge-chart is already about this, and Google shows it for 1 other query already",
-     "score": 94.5,
+     "why": "/learn/needle-gauge-chart is already about this, and Google shows it for 100 other queries already",
+     "score": 90.0,
      "serves_a_buyer": 0.92
     },
     {
-     "keyword": "31 gauge needle",
+     "keyword": "29 gauge needle",
      "volume": 150,
      "difficulty": 0,
-     "traffic_potential": 300,
+     "traffic_potential": 150,
      "intents": [
+      "informational",
       "commercial",
       "transactional"
      ],
-     "intent_weight": 1.05,
+     "intent_weight": 1.0,
      "rival": null,
      "rival_lane": null,
      "our_position": null,
@@ -1160,8 +1880,35 @@
      "action": "expand",
      "action_kind": "expand_shown",
      "action_weight": 0.6,
-     "why": "/learn/needle-gauge-chart is already about this, and Google shows it for 1 other query already",
-     "score": 94.5,
+     "why": "/learn/needle-gauge-chart is already about this, and Google shows it for 100 other queries already",
+     "score": 90.0,
+     "serves_a_buyer": 0.74
+    },
+    {
+     "keyword": "31 gauge needle",
+     "volume": 150,
+     "difficulty": 0,
+     "traffic_potential": 300,
+     "intents": [
+      "commercial",
+      "transactional"
+     ],
+     "intent_weight": 1.0,
+     "rival": null,
+     "rival_lane": null,
+     "our_position": null,
+     "our_page": null,
+     "best_home": "/learn/needle-gauge-chart",
+     "home_fit": 1.0,
+     "safe_to_target": 0.94,
+     "brand_term_is_theirs": 0.03,
+     "names_a_rival_shop": false,
+     "constraint": "",
+     "action": "expand",
+     "action_kind": "expand_shown",
+     "action_weight": 0.6,
+     "why": "/learn/needle-gauge-chart is already about this, and Google shows it for 100 other queries already",
+     "score": 90.0,
      "serves_a_buyer": 0.93
     },
     {
@@ -1173,7 +1920,7 @@
       "commercial",
       "transactional"
      ],
-     "intent_weight": 1.05,
+     "intent_weight": 1.0,
      "rival": null,
      "rival_lane": null,
      "our_position": null,
@@ -1187,35 +1934,8 @@
      "action": "expand",
      "action_kind": "expand_shown",
      "action_weight": 0.6,
-     "why": "/learn/needle-gauge-chart is already about this, and Google shows it for 1 other query already",
-     "score": 94.5,
-     "serves_a_buyer": 0.93
-    },
-    {
-     "keyword": "30 gauge needle",
-     "volume": 150,
-     "difficulty": 0,
-     "traffic_potential": 40,
-     "intents": [
-      "commercial",
-      "transactional"
-     ],
-     "intent_weight": 1.05,
-     "rival": null,
-     "rival_lane": null,
-     "our_position": null,
-     "our_page": null,
-     "best_home": "/learn/needle-gauge-chart",
-     "home_fit": 1.0,
-     "safe_to_target": 0.95,
-     "brand_term_is_theirs": 0.03,
-     "names_a_rival_shop": false,
-     "constraint": "",
-     "action": "expand",
-     "action_kind": "expand_shown",
-     "action_weight": 0.6,
-     "why": "/learn/needle-gauge-chart is already about this, and Google shows it for 1 other query already",
-     "score": 94.5,
+     "why": "/learn/needle-gauge-chart is already about this, and Google shows it for 100 other queries already",
+     "score": 90.0,
      "serves_a_buyer": 0.93
     }
    ]
@@ -1227,8 +1947,8 @@
    "action_kind": "new",
    "target": "syringe chemist warehouse",
    "page": null,
-   "score": 1127.8,
-   "lead_score": 368.5,
+   "score": 1082.4,
+   "lead_score": 350.4,
    "volume": 2100,
    "terms": [
     "syringe chemist warehouse",
@@ -1257,7 +1977,7 @@
       "branded",
       "local"
      ],
-     "intent_weight": 1.017,
+     "intent_weight": 0.967,
      "rival": null,
      "rival_lane": null,
      "our_position": null,
@@ -1272,7 +1992,7 @@
      "action_kind": "new",
      "action_weight": 1.0,
      "why": "nothing on the site covers this",
-     "score": 368.5,
+     "score": 350.4,
      "serves_a_buyer": 0.78
     },
     {
@@ -1286,7 +2006,7 @@
       "branded",
       "local"
      ],
-     "intent_weight": 1.017,
+     "intent_weight": 0.967,
      "rival": null,
      "rival_lane": null,
      "our_position": null,
@@ -1301,7 +2021,7 @@
      "action_kind": "new",
      "action_weight": 1.0,
      "why": "nothing on the site covers this",
-     "score": 317.7,
+     "score": 302.1,
      "serves_a_buyer": 0.91
     },
     {
@@ -1314,7 +2034,7 @@
       "commercial",
       "transactional"
      ],
-     "intent_weight": 1.017,
+     "intent_weight": 1.0,
      "rival": null,
      "rival_lane": null,
      "our_position": null,
@@ -1329,7 +2049,7 @@
      "action_kind": "new",
      "action_weight": 1.0,
      "why": "nothing on the site covers this",
-     "score": 301.9,
+     "score": 297.0,
      "serves_a_buyer": 0.48
     },
     {
@@ -1343,7 +2063,7 @@
       "branded",
       "local"
      ],
-     "intent_weight": 1.017,
+     "intent_weight": 0.967,
      "rival": null,
      "rival_lane": null,
      "our_position": null,
@@ -1358,7 +2078,7 @@
      "action_kind": "new",
      "action_weight": 1.0,
      "why": "nothing on the site covers this",
-     "score": 76.2,
+     "score": 72.5,
      "serves_a_buyer": 0.67
     },
     {
@@ -1372,7 +2092,7 @@
       "branded",
       "local"
      ],
-     "intent_weight": 1.017,
+     "intent_weight": 0.967,
      "rival": null,
      "rival_lane": null,
      "our_position": null,
@@ -1387,227 +2107,8 @@
      "action_kind": "new",
      "action_weight": 1.0,
      "why": "nothing on the site covers this",
-     "score": 63.5,
+     "score": 60.4,
      "serves_a_buyer": 0.9
-    }
-   ]
-  },
-  {
-   "key": "page:/shop/syringes-needles/luer-slip-syringes",
-   "kind": "page",
-   "action": "expand",
-   "action_kind": "expand_unseen",
-   "target": "syringe",
-   "page": "/shop/syringes-needles/luer-slip-syringes",
-   "score": 1075.9,
-   "lead_score": 793.0,
-   "volume": 10500,
-   "terms": [
-    "syringe",
-    "1ml syringe",
-    "3ml syringe",
-    "10ml syringe",
-    "5ml syringe",
-    "2ml syringe",
-    "20ml syringe"
-   ],
-   "rivals": [],
-   "constraint": "",
-   "held": [],
-   "unjudged": 0,
-   "why": "/shop/syringes-needles/luer-slip-syringes is already about this, and Google has not shown it for anything yet, so this is a crawl problem and writing will not fix it",
-   "in_our_catalogue": true,
-   "members": [
-    {
-     "keyword": "syringe",
-     "volume": 7800,
-     "difficulty": 0,
-     "traffic_potential": 2700,
-     "intents": [
-      "commercial",
-      "informational",
-      "transactional"
-     ],
-     "intent_weight": 1.017,
-     "rival": null,
-     "rival_lane": null,
-     "our_position": null,
-     "our_page": null,
-     "best_home": "/shop/syringes-needles/luer-slip-syringes",
-     "home_fit": 1.0,
-     "safe_to_target": 0.94,
-     "brand_term_is_theirs": 0.03,
-     "names_a_rival_shop": false,
-     "constraint": "",
-     "action": "expand",
-     "action_kind": "expand_unseen",
-     "action_weight": 0.1,
-     "why": "/shop/syringes-needles/luer-slip-syringes is already about this, and Google has not shown it for anything yet, so this is a crawl problem and writing will not fix it",
-     "score": 793.0,
-     "serves_a_buyer": 0.58
-    },
-    {
-     "keyword": "1ml syringe",
-     "volume": 1300,
-     "difficulty": 0,
-     "traffic_potential": 150,
-     "intents": [
-      "commercial",
-      "transactional"
-     ],
-     "intent_weight": 1.05,
-     "rival": null,
-     "rival_lane": null,
-     "our_position": null,
-     "our_page": null,
-     "best_home": "/shop/syringes-needles/luer-slip-syringes",
-     "home_fit": 1.0,
-     "safe_to_target": 0.95,
-     "brand_term_is_theirs": 0.03,
-     "names_a_rival_shop": false,
-     "constraint": "",
-     "action": "expand",
-     "action_kind": "expand_unseen",
-     "action_weight": 0.1,
-     "why": "/shop/syringes-needles/luer-slip-syringes is already about this, and Google has not shown it for anything yet, so this is a crawl problem and writing will not fix it",
-     "score": 136.5,
-     "serves_a_buyer": 0.94
-    },
-    {
-     "keyword": "3ml syringe",
-     "volume": 450,
-     "difficulty": 0,
-     "traffic_potential": 100,
-     "intents": [
-      "commercial",
-      "transactional"
-     ],
-     "intent_weight": 1.05,
-     "rival": null,
-     "rival_lane": null,
-     "our_position": null,
-     "our_page": null,
-     "best_home": "/shop/syringes-needles/luer-slip-syringes",
-     "home_fit": 1.0,
-     "safe_to_target": 0.95,
-     "brand_term_is_theirs": 0.03,
-     "names_a_rival_shop": false,
-     "constraint": "",
-     "action": "expand",
-     "action_kind": "expand_unseen",
-     "action_weight": 0.1,
-     "why": "/shop/syringes-needles/luer-slip-syringes is already about this, and Google has not shown it for anything yet, so this is a crawl problem and writing will not fix it",
-     "score": 47.2,
-     "serves_a_buyer": 0.94
-    },
-    {
-     "keyword": "10ml syringe",
-     "volume": 350,
-     "difficulty": 0,
-     "traffic_potential": 300,
-     "intents": [
-      "commercial",
-      "transactional"
-     ],
-     "intent_weight": 1.05,
-     "rival": null,
-     "rival_lane": null,
-     "our_position": null,
-     "our_page": null,
-     "best_home": "/shop/syringes-needles/luer-slip-syringes",
-     "home_fit": 1.0,
-     "safe_to_target": 0.95,
-     "brand_term_is_theirs": 0.03,
-     "names_a_rival_shop": false,
-     "constraint": "",
-     "action": "expand",
-     "action_kind": "expand_unseen",
-     "action_weight": 0.1,
-     "why": "/shop/syringes-needles/luer-slip-syringes is already about this, and Google has not shown it for anything yet, so this is a crawl problem and writing will not fix it",
-     "score": 36.8,
-     "serves_a_buyer": 0.94
-    },
-    {
-     "keyword": "5ml syringe",
-     "volume": 250,
-     "difficulty": 0,
-     "traffic_potential": 250,
-     "intents": [
-      "commercial",
-      "transactional"
-     ],
-     "intent_weight": 1.05,
-     "rival": null,
-     "rival_lane": null,
-     "our_position": null,
-     "our_page": null,
-     "best_home": "/shop/syringes-needles/luer-slip-syringes",
-     "home_fit": 1.0,
-     "safe_to_target": 0.95,
-     "brand_term_is_theirs": 0.03,
-     "names_a_rival_shop": false,
-     "constraint": "",
-     "action": "expand",
-     "action_kind": "expand_unseen",
-     "action_weight": 0.1,
-     "why": "/shop/syringes-needles/luer-slip-syringes is already about this, and Google has not shown it for anything yet, so this is a crawl problem and writing will not fix it",
-     "score": 26.2,
-     "serves_a_buyer": 0.93
-    },
-    {
-     "keyword": "2ml syringe",
-     "volume": 200,
-     "difficulty": 0,
-     "traffic_potential": 30,
-     "intents": [
-      "commercial",
-      "transactional"
-     ],
-     "intent_weight": 1.05,
-     "rival": null,
-     "rival_lane": null,
-     "our_position": null,
-     "our_page": null,
-     "best_home": "/shop/syringes-needles/luer-slip-syringes",
-     "home_fit": 1.0,
-     "safe_to_target": 0.95,
-     "brand_term_is_theirs": 0.03,
-     "names_a_rival_shop": false,
-     "constraint": "",
-     "action": "expand",
-     "action_kind": "expand_unseen",
-     "action_weight": 0.1,
-     "why": "/shop/syringes-needles/luer-slip-syringes is already about this, and Google has not shown it for anything yet, so this is a crawl problem and writing will not fix it",
-     "score": 21.0,
-     "serves_a_buyer": 0.94
-    },
-    {
-     "keyword": "20ml syringe",
-     "volume": 150,
-     "difficulty": 0,
-     "traffic_potential": 60,
-     "intents": [
-      "informational",
-      "commercial",
-      "transactional"
-     ],
-     "intent_weight": 1.017,
-     "rival": null,
-     "rival_lane": null,
-     "our_position": null,
-     "our_page": null,
-     "best_home": "/shop/syringes-needles/luer-slip-syringes",
-     "home_fit": 1.0,
-     "safe_to_target": 0.95,
-     "brand_term_is_theirs": 0.02,
-     "names_a_rival_shop": false,
-     "constraint": "",
-     "action": "expand",
-     "action_kind": "expand_unseen",
-     "action_weight": 0.1,
-     "why": "/shop/syringes-needles/luer-slip-syringes is already about this, and Google has not shown it for anything yet, so this is a crawl problem and writing will not fix it",
-     "score": 15.2,
-     "serves_a_buyer": 0.79
     }
    ]
   },
@@ -1618,8 +2119,8 @@
    "action_kind": "new",
    "target": "bacteriostatic water chemist warehouse",
    "page": null,
-   "score": 931.2,
-   "lead_score": 700.0,
+   "score": 905.0,
+   "lead_score": 682.5,
    "volume": 3500,
    "terms": [
     "bacteriostatic water chemist warehouse",
@@ -1645,7 +2146,7 @@
       "branded",
       "local"
      ],
-     "intent_weight": 1.0,
+     "intent_weight": 0.975,
      "rival": null,
      "rival_lane": null,
      "our_position": null,
@@ -1660,7 +2161,7 @@
      "action_kind": "new",
      "action_weight": 1.0,
      "why": "nothing on the site covers this",
-     "score": 700.0,
+     "score": 682.5,
      "serves_a_buyer": 0.83
     },
     {
@@ -1673,7 +2174,7 @@
       "transactional",
       "branded"
      ],
-     "intent_weight": 1.05,
+     "intent_weight": 1.0,
      "rival": null,
      "rival_lane": null,
      "our_position": null,
@@ -1688,7 +2189,7 @@
      "action_kind": "new",
      "action_weight": 1.0,
      "why": "nothing on the site covers this",
-     "score": 131.2,
+     "score": 125.0,
      "serves_a_buyer": 0.86
     },
     {
@@ -1702,7 +2203,7 @@
       "transactional",
       "local"
      ],
-     "intent_weight": 1.0,
+     "intent_weight": 0.975,
      "rival": null,
      "rival_lane": null,
      "our_position": null,
@@ -1717,7 +2218,7 @@
      "action_kind": "new",
      "action_weight": 1.0,
      "why": "nothing on the site covers this",
-     "score": 100.0,
+     "score": 97.5,
      "serves_a_buyer": 0.8
     }
    ]
@@ -1729,8 +2230,8 @@
    "action_kind": "optimise",
    "target": "insulin needles australia",
    "page": "/for/diabetes-at-home",
-   "score": 642.4,
-   "lead_score": 327.4,
+   "score": 611.9,
+   "lead_score": 311.9,
    "volume": 700,
    "terms": [
     "insulin needles australia",
@@ -1752,7 +2253,7 @@
       "commercial",
       "transactional"
      ],
-     "intent_weight": 1.05,
+     "intent_weight": 1.0,
      "rival": null,
      "rival_lane": null,
      "our_position": 15,
@@ -1767,7 +2268,7 @@
      "action_kind": "optimise",
      "action_weight": 0.9,
      "why": "we already sit at 15 for this on /for/diabetes-at-home",
-     "score": 327.4,
+     "score": 311.9,
      "serves_a_buyer": 0.95
     },
     {
@@ -1779,7 +2280,7 @@
       "commercial",
       "transactional"
      ],
-     "intent_weight": 1.05,
+     "intent_weight": 1.0,
      "rival": null,
      "rival_lane": null,
      "our_position": 69,
@@ -1794,274 +2295,8 @@
      "action_kind": "expand_shown",
      "action_weight": 0.6,
      "why": "Google shows /for/diabetes-at-home for this at 69, so the page is on the subject and not answering it",
-     "score": 315.0,
+     "score": 300.0,
      "serves_a_buyer": 0.96
-    }
-   ]
-  },
-  {
-   "key": "topic:artg",
-   "kind": "topic",
-   "action": "new",
-   "action_kind": "new",
-   "target": "artg search",
-   "page": "/learn/sharps-disposal-australia",
-   "score": 641.2,
-   "lead_score": 641.2,
-   "volume": 300,
-   "terms": [
-    "artg search"
-   ],
-   "rivals": [],
-   "constraint": "",
-   "held": [
-    "artg search"
-   ],
-   "unjudged": 0,
-   "why": "nothing on the site covers this",
-   "in_our_catalogue": false,
-   "members": [
-    {
-     "keyword": "artg search",
-     "volume": 300,
-     "difficulty": 25,
-     "traffic_potential": 1800,
-     "intents": [
-      "branded",
-      "informational",
-      "navigational"
-     ],
-     "intent_weight": 0.95,
-     "rival": null,
-     "rival_lane": null,
-     "our_position": null,
-     "our_page": null,
-     "best_home": "/learn/sharps-disposal-australia",
-     "home_fit": 0.333,
-     "safe_to_target": 0.47,
-     "brand_term_is_theirs": 0.56,
-     "names_a_rival_shop": false,
-     "constraint": "",
-     "action": "new",
-     "action_kind": "new",
-     "action_weight": 1.0,
-     "why": "nothing on the site covers this",
-     "score": 641.2,
-     "serves_a_buyer": 0.12
-    }
-   ]
-  },
-  {
-   "key": "page:/learn/alcohol-swabs-and-wipes",
-   "kind": "page",
-   "action": "expand",
-   "action_kind": "expand_unseen",
-   "target": "alcohol wipes",
-   "page": "/learn/alcohol-swabs-and-wipes",
-   "score": 538.8,
-   "lead_score": 538.8,
-   "volume": 5300,
-   "terms": [
-    "alcohol wipes"
-   ],
-   "rivals": [],
-   "constraint": "",
-   "held": [],
-   "unjudged": 0,
-   "why": "/learn/alcohol-swabs-and-wipes is already about this, and Google has not shown it for anything yet, so this is a crawl problem and writing will not fix it",
-   "in_our_catalogue": true,
-   "members": [
-    {
-     "keyword": "alcohol wipes",
-     "volume": 5300,
-     "difficulty": 0,
-     "traffic_potential": 1100,
-     "intents": [
-      "commercial",
-      "informational",
-      "transactional"
-     ],
-     "intent_weight": 1.017,
-     "rival": null,
-     "rival_lane": null,
-     "our_position": null,
-     "our_page": null,
-     "best_home": "/learn/alcohol-swabs-and-wipes",
-     "home_fit": 1.0,
-     "safe_to_target": 0.98,
-     "brand_term_is_theirs": 0.03,
-     "names_a_rival_shop": false,
-     "constraint": "",
-     "action": "expand",
-     "action_kind": "expand_unseen",
-     "action_weight": 0.1,
-     "why": "/learn/alcohol-swabs-and-wipes is already about this, and Google has not shown it for anything yet, so this is a crawl problem and writing will not fix it",
-     "score": 538.8,
-     "serves_a_buyer": 0.81
-    }
-   ]
-  },
-  {
-   "key": "page:/shop/clinic-disposal/sharps-container-bench",
-   "kind": "page",
-   "action": "expand",
-   "action_kind": "expand_unseen",
-   "target": "sharps container",
-   "page": "/shop/clinic-disposal/sharps-container-bench",
-   "score": 488.5,
-   "lead_score": 304.0,
-   "volume": 3200,
-   "terms": [
-    "sharps container",
-    "where to dispose of sharps container",
-    "how to dispose of sharps container",
-    "sharps containers",
-    "free sharps containers australia"
-   ],
-   "rivals": [
-    "allmedicalwaste.com.au"
-   ],
-   "constraint": "Describe how to find a drop-off point and who to ask. Never publish specific addresses, opening hours or council contact details. They go stale and a stale address sends somebody with used needles to a locked door.",
-   "held": [],
-   "unjudged": 0,
-   "why": "/shop/clinic-disposal/sharps-container-bench is already about this, and Google has not shown it for anything yet, so this is a crawl problem and writing will not fix it",
-   "in_our_catalogue": true,
-   "members": [
-    {
-     "keyword": "sharps container",
-     "volume": 2300,
-     "difficulty": 0,
-     "traffic_potential": 1400,
-     "intents": [
-      "commercial",
-      "informational",
-      "transactional"
-     ],
-     "intent_weight": 1.017,
-     "rival": "allmedicalwaste.com.au",
-     "rival_lane": "retailer",
-     "our_position": null,
-     "our_page": null,
-     "best_home": "/shop/clinic-disposal/sharps-container-bench",
-     "home_fit": 1.0,
-     "safe_to_target": 0.97,
-     "brand_term_is_theirs": 0.03,
-     "names_a_rival_shop": false,
-     "constraint": "Describe how to find a drop-off point and who to ask. Never publish specific addresses, opening hours or council contact details. They go stale and a stale address sends somebody with used needles to a locked door.",
-     "action": "expand",
-     "action_kind": "expand_unseen",
-     "action_weight": 0.1,
-     "why": "/shop/clinic-disposal/sharps-container-bench is already about this, and Google has not shown it for anything yet, so this is a crawl problem and writing will not fix it",
-     "score": 304.0,
-     "serves_a_buyer": 0.76
-    },
-    {
-     "keyword": "where to dispose of sharps container",
-     "volume": 250,
-     "difficulty": 1,
-     "traffic_potential": 1400,
-     "intents": [
-      "informational",
-      "local"
-     ],
-     "intent_weight": 0.95,
-     "rival": null,
-     "rival_lane": null,
-     "our_position": null,
-     "our_page": null,
-     "best_home": "/shop/clinic-disposal/sharps-container-bench",
-     "home_fit": 0.778,
-     "safe_to_target": 0.96,
-     "brand_term_is_theirs": 0.03,
-     "names_a_rival_shop": false,
-     "constraint": "Describe how to find a drop-off point and who to ask. Never publish specific addresses, opening hours or council contact details. They go stale and a stale address sends somebody with used needles to a locked door.",
-     "action": "expand",
-     "action_kind": "expand_unseen",
-     "action_weight": 0.1,
-     "why": "/shop/clinic-disposal/sharps-container-bench is already about this, and Google has not shown it for anything yet, so this is a crawl problem and writing will not fix it",
-     "score": 65.8,
-     "serves_a_buyer": 0.06
-    },
-    {
-     "keyword": "how to dispose of sharps container",
-     "volume": 150,
-     "difficulty": 3,
-     "traffic_potential": 1400,
-     "intents": [
-      "informational"
-     ],
-     "intent_weight": 0.95,
-     "rival": null,
-     "rival_lane": null,
-     "our_position": null,
-     "our_page": null,
-     "best_home": "/shop/clinic-disposal/sharps-container-bench",
-     "home_fit": 0.778,
-     "safe_to_target": 0.97,
-     "brand_term_is_theirs": 0.02,
-     "names_a_rival_shop": false,
-     "constraint": "Describe how to find a drop-off point and who to ask. Never publish specific addresses, opening hours or council contact details. They go stale and a stale address sends somebody with used needles to a locked door.",
-     "action": "expand",
-     "action_kind": "expand_unseen",
-     "action_weight": 0.1,
-     "why": "/shop/clinic-disposal/sharps-container-bench is already about this, and Google has not shown it for anything yet, so this is a crawl problem and writing will not fix it",
-     "score": 64.5,
-     "serves_a_buyer": 0.06
-    },
-    {
-     "keyword": "sharps containers",
-     "volume": 300,
-     "difficulty": 0,
-     "traffic_potential": 700,
-     "intents": [
-      "informational",
-      "commercial",
-      "transactional"
-     ],
-     "intent_weight": 1.017,
-     "rival": null,
-     "rival_lane": null,
-     "our_position": null,
-     "our_page": null,
-     "best_home": "/shop/clinic-disposal/sharps-container-bench",
-     "home_fit": 0.833,
-     "safe_to_target": 0.97,
-     "brand_term_is_theirs": 0.03,
-     "names_a_rival_shop": false,
-     "constraint": "Describe how to find a drop-off point and who to ask. Never publish specific addresses, opening hours or council contact details. They go stale and a stale address sends somebody with used needles to a locked door.",
-     "action": "expand",
-     "action_kind": "expand_unseen",
-     "action_weight": 0.1,
-     "why": "/shop/clinic-disposal/sharps-container-bench is already about this, and Google has not shown it for anything yet, so this is a crawl problem and writing will not fix it",
-     "score": 35.6,
-     "serves_a_buyer": 0.78
-    },
-    {
-     "keyword": "free sharps containers australia",
-     "volume": 200,
-     "difficulty": 2,
-     "traffic_potential": 250,
-     "intents": [
-      "informational",
-      "local"
-     ],
-     "intent_weight": 0.95,
-     "rival": null,
-     "rival_lane": null,
-     "our_position": null,
-     "our_page": null,
-     "best_home": "/shop/clinic-disposal/sharps-container-bench",
-     "home_fit": 0.833,
-     "safe_to_target": 0.97,
-     "brand_term_is_theirs": 0.04,
-     "names_a_rival_shop": false,
-     "constraint": "Describe how to find a drop-off point and who to ask. Never publish specific addresses, opening hours or council contact details. They go stale and a stale address sends somebody with used needles to a locked door.",
-     "action": "expand",
-     "action_kind": "expand_unseen",
-     "action_weight": 0.1,
-     "why": "/shop/clinic-disposal/sharps-container-bench is already about this, and Google has not shown it for anything yet, so this is a crawl problem and writing will not fix it",
-     "score": 18.6,
-     "serves_a_buyer": 0.82
     }
    ]
   },
@@ -2072,8 +2307,8 @@
    "action_kind": "new",
    "target": "nitrile disposable gloves",
    "page": "/shop/gloves-ppe/isolation-gowns",
-   "score": 473.0,
-   "lead_score": 254.2,
+   "score": 465.0,
+   "lead_score": 250.0,
    "volume": 590,
    "terms": [
     "nitrile disposable gloves",
@@ -2098,7 +2333,7 @@
       "commercial",
       "transactional"
      ],
-     "intent_weight": 1.017,
+     "intent_weight": 1.0,
      "rival": null,
      "rival_lane": null,
      "our_position": null,
@@ -2113,7 +2348,7 @@
      "action_kind": "new",
      "action_weight": 1.0,
      "why": "nothing on the site covers this",
-     "score": 254.2,
+     "score": 250.0,
      "serves_a_buyer": 0.88
     },
     {
@@ -2126,7 +2361,7 @@
       "transactional",
       "branded"
      ],
-     "intent_weight": 1.05,
+     "intent_weight": 1.0,
      "rival": null,
      "rival_lane": null,
      "our_position": null,
@@ -2141,7 +2376,7 @@
      "action_kind": "new",
      "action_weight": 1.0,
      "why": "nothing on the site covers this",
-     "score": 78.8,
+     "score": 75.0,
      "serves_a_buyer": 0.96
     },
     {
@@ -2207,8 +2442,8 @@
    "action_kind": "expand_unseen",
    "target": "nitrile gloves",
    "page": "/shop/gloves-ppe/nitrile-examination-gloves",
-   "score": 457.4,
-   "lead_score": 416.8,
+   "score": 449.3,
+   "lead_score": 410.0,
    "volume": 4450,
    "terms": [
     "nitrile gloves",
@@ -2232,7 +2467,7 @@
       "informational",
       "transactional"
      ],
-     "intent_weight": 1.017,
+     "intent_weight": 1.0,
      "rival": null,
      "rival_lane": null,
      "our_position": null,
@@ -2247,7 +2482,7 @@
      "action_kind": "expand_unseen",
      "action_weight": 0.1,
      "why": "/shop/gloves-ppe/nitrile-examination-gloves is already about this, and Google has not shown it for anything yet, so this is a crawl problem and writing will not fix it",
-     "score": 416.8,
+     "score": 410.0,
      "serves_a_buyer": 0.81
     },
     {
@@ -2260,7 +2495,7 @@
       "commercial",
       "transactional"
      ],
-     "intent_weight": 1.017,
+     "intent_weight": 1.0,
      "rival": null,
      "rival_lane": null,
      "our_position": null,
@@ -2275,7 +2510,7 @@
      "action_kind": "expand_unseen",
      "action_weight": 0.1,
      "why": "/shop/gloves-ppe/nitrile-examination-gloves is already about this, and Google has not shown it for anything yet, so this is a crawl problem and writing will not fix it",
-     "score": 20.3,
+     "score": 20.0,
      "serves_a_buyer": 0.87
     },
     {
@@ -2288,7 +2523,7 @@
       "transactional",
       "local"
      ],
-     "intent_weight": 1.017,
+     "intent_weight": 0.967,
      "rival": null,
      "rival_lane": null,
      "our_position": null,
@@ -2303,7 +2538,7 @@
      "action_kind": "expand_unseen",
      "action_weight": 0.1,
      "why": "/shop/gloves-ppe/nitrile-examination-gloves is already about this, and Google has not shown it for anything yet, so this is a crawl problem and writing will not fix it",
-     "score": 20.3,
+     "score": 19.3,
      "serves_a_buyer": 0.98
     }
    ]
@@ -2315,8 +2550,8 @@
    "action_kind": "new",
    "target": "1ml syringe chemist warehouse",
    "page": null,
-   "score": 434.1,
-   "lead_score": 368.5,
+   "score": 412.9,
+   "lead_score": 350.4,
    "volume": 700,
    "terms": [
     "1ml syringe chemist warehouse",
@@ -2340,7 +2575,7 @@
       "branded",
       "local"
      ],
-     "intent_weight": 1.017,
+     "intent_weight": 0.967,
      "rival": null,
      "rival_lane": null,
      "our_position": null,
@@ -2355,7 +2590,7 @@
      "action_kind": "new",
      "action_weight": 1.0,
      "why": "nothing on the site covers this",
-     "score": 368.5,
+     "score": 350.4,
      "serves_a_buyer": 0.92
     },
     {
@@ -2369,7 +2604,7 @@
       "transactional",
       "branded"
      ],
-     "intent_weight": 1.05,
+     "intent_weight": 1.0,
      "rival": null,
      "rival_lane": null,
      "our_position": null,
@@ -2384,7 +2619,7 @@
      "action_kind": "new",
      "action_weight": 1.0,
      "why": "nothing on the site covers this",
-     "score": 65.6,
+     "score": 62.5,
      "serves_a_buyer": 0.93
     }
    ]
@@ -2396,8 +2631,8 @@
    "action_kind": "new",
    "target": "chemist warehouse syringe",
    "page": null,
-   "score": 380.6,
-   "lead_score": 317.7,
+   "score": 362.9,
+   "lead_score": 302.1,
    "volume": 600,
    "terms": [
     "chemist warehouse syringe",
@@ -2422,7 +2657,7 @@
       "branded",
       "local"
      ],
-     "intent_weight": 1.017,
+     "intent_weight": 0.967,
      "rival": null,
      "rival_lane": null,
      "our_position": null,
@@ -2437,7 +2672,7 @@
      "action_kind": "new",
      "action_weight": 1.0,
      "why": "nothing on the site covers this",
-     "score": 317.7,
+     "score": 302.1,
      "serves_a_buyer": 0.91
     },
     {
@@ -2452,7 +2687,7 @@
       "branded",
       "local"
      ],
-     "intent_weight": 1.0,
+     "intent_weight": 0.975,
      "rival": null,
      "rival_lane": null,
      "our_position": null,
@@ -2467,7 +2702,7 @@
      "action_kind": "new",
      "action_weight": 1.0,
      "why": "nothing on the site covers this",
-     "score": 43.8,
+     "score": 42.7,
      "serves_a_buyer": 0.31
     },
     {
@@ -2481,7 +2716,7 @@
       "branded",
       "local"
      ],
-     "intent_weight": 1.017,
+     "intent_weight": 0.967,
      "rival": null,
      "rival_lane": null,
      "our_position": null,
@@ -2496,57 +2731,85 @@
      "action_kind": "new",
      "action_weight": 1.0,
      "why": "nothing on the site covers this",
-     "score": 19.1,
+     "score": 18.1,
      "serves_a_buyer": 0.94
     }
    ]
   },
   {
-   "key": "topic:disposable",
-   "kind": "topic",
-   "action": "new",
-   "action_kind": "new",
-   "target": "disposable nitrile gloves",
-   "page": "/shop/gloves-ppe/isolation-gowns",
-   "score": 367.5,
-   "lead_score": 367.5,
-   "volume": 350,
+   "key": "page:/shop/wound-care/hydrocolloid-foam-dressings",
+   "kind": "page",
+   "action": "expand",
+   "action_kind": "expand_unseen",
+   "target": "hydrocolloid dressing",
+   "page": "/shop/wound-care/hydrocolloid-foam-dressings",
+   "score": 358.0,
+   "lead_score": 288.0,
+   "volume": 3700,
    "terms": [
-    "disposable nitrile gloves"
+    "hydrocolloid dressing",
+    "foam dressing"
    ],
    "rivals": [],
    "constraint": "",
    "held": [],
    "unjudged": 0,
-   "why": "nothing on the site covers this",
+   "why": "/shop/wound-care/hydrocolloid-foam-dressings is already about this, and Google has not shown it for anything yet, so this is a crawl problem and writing will not fix it",
    "in_our_catalogue": true,
    "members": [
     {
-     "keyword": "disposable nitrile gloves",
-     "volume": 350,
-     "difficulty": 0,
-     "traffic_potential": 300,
+     "keyword": "hydrocolloid dressing",
+     "volume": 3000,
+     "difficulty": 4,
+     "traffic_potential": 500,
      "intents": [
-      "commercial",
-      "transactional"
+      "informational"
      ],
-     "intent_weight": 1.05,
+     "intent_weight": 1.0,
      "rival": null,
      "rival_lane": null,
      "our_position": null,
      "our_page": null,
-     "best_home": "/shop/gloves-ppe/isolation-gowns",
-     "home_fit": 0.333,
-     "safe_to_target": 0.97,
+     "best_home": "/shop/wound-care/hydrocolloid-foam-dressings",
+     "home_fit": 1.0,
+     "safe_to_target": 0.98,
      "brand_term_is_theirs": 0.02,
      "names_a_rival_shop": false,
      "constraint": "",
-     "action": "new",
-     "action_kind": "new",
-     "action_weight": 1.0,
-     "why": "nothing on the site covers this",
-     "score": 367.5,
-     "serves_a_buyer": 0.96
+     "action": "expand",
+     "action_kind": "expand_unseen",
+     "action_weight": 0.1,
+     "why": "/shop/wound-care/hydrocolloid-foam-dressings is already about this, and Google has not shown it for anything yet, so this is a crawl problem and writing will not fix it",
+     "score": 288.0,
+     "serves_a_buyer": 0.34
+    },
+    {
+     "keyword": "foam dressing",
+     "volume": 700,
+     "difficulty": 0,
+     "traffic_potential": 100,
+     "intents": [
+      "commercial",
+      "informational",
+      "transactional"
+     ],
+     "intent_weight": 1.0,
+     "rival": null,
+     "rival_lane": null,
+     "our_position": null,
+     "our_page": null,
+     "best_home": "/shop/wound-care/hydrocolloid-foam-dressings",
+     "home_fit": 1.0,
+     "safe_to_target": 0.98,
+     "brand_term_is_theirs": 0.03,
+     "names_a_rival_shop": false,
+     "constraint": "",
+     "action": "expand",
+     "action_kind": "expand_unseen",
+     "action_weight": 0.1,
+     "why": "/shop/wound-care/hydrocolloid-foam-dressings is already about this, and Google has not shown it for anything yet, so this is a crawl problem and writing will not fix it",
+     "score": 70.0,
+     "serves_a_buyer": 0.71
     }
    ]
   },
@@ -2557,8 +2820,8 @@
    "action_kind": "expand_unseen",
    "target": "insulin syringe",
    "page": "/shop/syringes-needles/u-100-insulin-syringes",
-   "score": 366.8,
-   "lead_score": 277.6,
+   "score": 358.0,
+   "lead_score": 273.0,
    "volume": 2950,
    "terms": [
     "insulin syringe",
@@ -2584,7 +2847,7 @@
       "informational",
       "transactional"
      ],
-     "intent_weight": 1.017,
+     "intent_weight": 1.0,
      "rival": "medshop.com.au",
      "rival_lane": "retailer",
      "our_position": null,
@@ -2599,7 +2862,7 @@
      "action_kind": "expand_unseen",
      "action_weight": 0.1,
      "why": "/shop/syringes-needles/u-100-insulin-syringes is already about this, and Google has not shown it for anything yet, so this is a crawl problem and writing will not fix it",
-     "score": 277.6,
+     "score": 273.0,
      "serves_a_buyer": 0.72
     },
     {
@@ -2611,7 +2874,7 @@
       "commercial",
       "transactional"
      ],
-     "intent_weight": 1.05,
+     "intent_weight": 1.0,
      "rival": null,
      "rival_lane": null,
      "our_position": null,
@@ -2626,7 +2889,7 @@
      "action_kind": "expand_unseen",
      "action_weight": 0.1,
      "why": "/shop/syringes-needles/u-100-insulin-syringes is already about this, and Google has not shown it for anything yet, so this is a crawl problem and writing will not fix it",
-     "score": 63.0,
+     "score": 60.0,
      "serves_a_buyer": 0.95
     },
     {
@@ -2638,7 +2901,7 @@
       "commercial",
       "transactional"
      ],
-     "intent_weight": 1.05,
+     "intent_weight": 1.0,
      "rival": null,
      "rival_lane": null,
      "our_position": null,
@@ -2653,8 +2916,205 @@
      "action_kind": "expand_unseen",
      "action_weight": 0.1,
      "why": "/shop/syringes-needles/u-100-insulin-syringes is already about this, and Google has not shown it for anything yet, so this is a crawl problem and writing will not fix it",
-     "score": 26.2,
+     "score": 25.0,
      "serves_a_buyer": 0.95
+    }
+   ]
+  },
+  {
+   "key": "topic:disposable",
+   "kind": "topic",
+   "action": "new",
+   "action_kind": "new",
+   "target": "disposable nitrile gloves",
+   "page": "/shop/gloves-ppe/isolation-gowns",
+   "score": 350.0,
+   "lead_score": 350.0,
+   "volume": 350,
+   "terms": [
+    "disposable nitrile gloves"
+   ],
+   "rivals": [],
+   "constraint": "",
+   "held": [],
+   "unjudged": 0,
+   "why": "nothing on the site covers this",
+   "in_our_catalogue": true,
+   "members": [
+    {
+     "keyword": "disposable nitrile gloves",
+     "volume": 350,
+     "difficulty": 0,
+     "traffic_potential": 300,
+     "intents": [
+      "commercial",
+      "transactional"
+     ],
+     "intent_weight": 1.0,
+     "rival": null,
+     "rival_lane": null,
+     "our_position": null,
+     "our_page": null,
+     "best_home": "/shop/gloves-ppe/isolation-gowns",
+     "home_fit": 0.333,
+     "safe_to_target": 0.97,
+     "brand_term_is_theirs": 0.02,
+     "names_a_rival_shop": false,
+     "constraint": "",
+     "action": "new",
+     "action_kind": "new",
+     "action_weight": 1.0,
+     "why": "nothing on the site covers this",
+     "score": 350.0,
+     "serves_a_buyer": 0.96
+    }
+   ]
+  },
+  {
+   "key": "topic:oral",
+   "kind": "topic",
+   "action": "new",
+   "action_kind": "new",
+   "target": "oral syringe",
+   "page": null,
+   "score": 350.0,
+   "lead_score": 350.0,
+   "volume": 350,
+   "terms": [
+    "oral syringe"
+   ],
+   "rivals": [],
+   "constraint": "",
+   "held": [],
+   "unjudged": 0,
+   "why": "nothing on the site covers this",
+   "in_our_catalogue": false,
+   "members": [
+    {
+     "keyword": "oral syringe",
+     "volume": 350,
+     "difficulty": 0,
+     "traffic_potential": 30,
+     "intents": [
+      "informational",
+      "commercial",
+      "transactional"
+     ],
+     "intent_weight": 1.0,
+     "rival": null,
+     "rival_lane": null,
+     "our_position": null,
+     "our_page": null,
+     "best_home": null,
+     "home_fit": 0.0,
+     "safe_to_target": 0.92,
+     "brand_term_is_theirs": 0.03,
+     "names_a_rival_shop": false,
+     "constraint": "",
+     "action": "new",
+     "action_kind": "new",
+     "action_weight": 1.0,
+     "why": "nothing on the site covers this",
+     "score": 350.0,
+     "serves_a_buyer": 0.71
+    }
+   ]
+  },
+  {
+   "key": "topic:first",
+   "kind": "topic",
+   "action": "new",
+   "action_kind": "new",
+   "target": "first aid kit checklist",
+   "page": null,
+   "score": 350.0,
+   "lead_score": 350.0,
+   "volume": 200,
+   "terms": [
+    "first aid kit checklist"
+   ],
+   "rivals": [],
+   "constraint": "",
+   "held": [],
+   "unjudged": 0,
+   "why": "nothing on the site covers this",
+   "in_our_catalogue": false,
+   "members": [
+    {
+     "keyword": "first aid kit checklist",
+     "volume": 200,
+     "difficulty": 0,
+     "traffic_potential": 700,
+     "intents": [
+      "informational"
+     ],
+     "intent_weight": 1.0,
+     "rival": null,
+     "rival_lane": null,
+     "our_position": null,
+     "our_page": null,
+     "best_home": null,
+     "home_fit": 0.0,
+     "safe_to_target": 0.99,
+     "brand_term_is_theirs": 0.02,
+     "names_a_rival_shop": false,
+     "constraint": "",
+     "action": "new",
+     "action_kind": "new",
+     "action_weight": 1.0,
+     "why": "nothing on the site covers this",
+     "score": 350.0,
+     "serves_a_buyer": 0.2
+    }
+   ]
+  },
+  {
+   "key": "page:/shop/taping-supports/kinesiology-tape",
+   "kind": "page",
+   "action": "expand",
+   "action_kind": "expand_unseen",
+   "target": "kinesiology tape",
+   "page": "/shop/taping-supports/kinesiology-tape",
+   "score": 340.0,
+   "lead_score": 340.0,
+   "volume": 3400,
+   "terms": [
+    "kinesiology tape"
+   ],
+   "rivals": [],
+   "constraint": "",
+   "held": [],
+   "unjudged": 0,
+   "why": "/shop/taping-supports/kinesiology-tape is already about this, and Google has not shown it for anything yet, so this is a crawl problem and writing will not fix it",
+   "in_our_catalogue": true,
+   "members": [
+    {
+     "keyword": "kinesiology tape",
+     "volume": 3400,
+     "difficulty": 0,
+     "traffic_potential": 1500,
+     "intents": [
+      "commercial",
+      "informational",
+      "transactional"
+     ],
+     "intent_weight": 1.0,
+     "rival": null,
+     "rival_lane": null,
+     "our_position": null,
+     "our_page": null,
+     "best_home": "/shop/taping-supports/kinesiology-tape",
+     "home_fit": 1.0,
+     "safe_to_target": 0.98,
+     "brand_term_is_theirs": 0.03,
+     "names_a_rival_shop": false,
+     "constraint": "",
+     "action": "expand",
+     "action_kind": "expand_unseen",
+     "action_weight": 0.1,
+     "why": "/shop/taping-supports/kinesiology-tape is already about this, and Google has not shown it for anything yet, so this is a crawl problem and writing will not fix it",
+     "score": 340.0,
+     "serves_a_buyer": 0.7
     }
    ]
   },
@@ -2665,8 +3125,8 @@
    "action_kind": "new",
    "target": "insulin needles chemist warehouse",
    "page": null,
-   "score": 355.9,
-   "lead_score": 254.2,
+   "score": 338.4,
+   "lead_score": 241.7,
    "volume": 1400,
    "terms": [
     "insulin needles chemist warehouse",
@@ -2690,7 +3150,7 @@
       "branded",
       "local"
      ],
-     "intent_weight": 1.017,
+     "intent_weight": 0.967,
      "rival": null,
      "rival_lane": null,
      "our_position": null,
@@ -2705,7 +3165,7 @@
      "action_kind": "new",
      "action_weight": 1.0,
      "why": "nothing on the site covers this",
-     "score": 254.2,
+     "score": 241.7,
      "serves_a_buyer": 0.93
     },
     {
@@ -2719,7 +3179,7 @@
       "branded",
       "local"
      ],
-     "intent_weight": 1.017,
+     "intent_weight": 0.967,
      "rival": null,
      "rival_lane": null,
      "our_position": null,
@@ -2734,233 +3194,89 @@
      "action_kind": "new",
      "action_weight": 1.0,
      "why": "nothing on the site covers this",
-     "score": 101.7,
+     "score": 96.7,
      "serves_a_buyer": 0.92
     }
    ]
   },
   {
-   "key": "topic:oral",
-   "kind": "topic",
-   "action": "new",
-   "action_kind": "new",
-   "target": "oral syringe",
-   "page": null,
-   "score": 355.8,
-   "lead_score": 355.8,
-   "volume": 350,
-   "terms": [
-    "oral syringe"
-   ],
-   "rivals": [],
-   "constraint": "",
-   "held": [],
-   "unjudged": 0,
-   "why": "nothing on the site covers this",
-   "in_our_catalogue": false,
-   "members": [
-    {
-     "keyword": "oral syringe",
-     "volume": 350,
-     "difficulty": 0,
-     "traffic_potential": 30,
-     "intents": [
-      "informational",
-      "commercial",
-      "transactional"
-     ],
-     "intent_weight": 1.017,
-     "rival": null,
-     "rival_lane": null,
-     "our_position": null,
-     "our_page": null,
-     "best_home": null,
-     "home_fit": 0.0,
-     "safe_to_target": 0.92,
-     "brand_term_is_theirs": 0.03,
-     "names_a_rival_shop": false,
-     "constraint": "",
-     "action": "new",
-     "action_kind": "new",
-     "action_weight": 1.0,
-     "why": "nothing on the site covers this",
-     "score": 355.8,
-     "serves_a_buyer": 0.71
-    }
-   ]
-  },
-  {
-   "key": "page:/shop/taping-supports/kinesiology-tape",
+   "key": "page:/shop/clinic-disposal/sharps-container-bench",
    "kind": "page",
    "action": "expand",
    "action_kind": "expand_unseen",
-   "target": "kinesiology tape",
-   "page": "/shop/taping-supports/kinesiology-tape",
-   "score": 345.7,
-   "lead_score": 345.7,
-   "volume": 3400,
+   "target": "sharps container",
+   "page": "/shop/clinic-disposal/sharps-container-bench",
+   "score": 334.0,
+   "lead_score": 299.0,
+   "volume": 2600,
    "terms": [
-    "kinesiology tape"
+    "sharps container",
+    "sharps containers"
    ],
-   "rivals": [],
-   "constraint": "",
+   "rivals": [
+    "allmedicalwaste.com.au"
+   ],
+   "constraint": "Describe how to find a drop-off point and who to ask. Never publish specific addresses, opening hours or council contact details. They go stale and a stale address sends somebody with used needles to a locked door.",
    "held": [],
    "unjudged": 0,
-   "why": "/shop/taping-supports/kinesiology-tape is already about this, and Google has not shown it for anything yet, so this is a crawl problem and writing will not fix it",
+   "why": "/shop/clinic-disposal/sharps-container-bench is already about this, and Google has not shown it for anything yet, so this is a crawl problem and writing will not fix it",
    "in_our_catalogue": true,
    "members": [
     {
-     "keyword": "kinesiology tape",
-     "volume": 3400,
+     "keyword": "sharps container",
+     "volume": 2300,
      "difficulty": 0,
-     "traffic_potential": 1500,
+     "traffic_potential": 1400,
      "intents": [
       "commercial",
       "informational",
       "transactional"
      ],
-     "intent_weight": 1.017,
-     "rival": null,
-     "rival_lane": null,
+     "intent_weight": 1.0,
+     "rival": "allmedicalwaste.com.au",
+     "rival_lane": "retailer",
      "our_position": null,
      "our_page": null,
-     "best_home": "/shop/taping-supports/kinesiology-tape",
+     "best_home": "/shop/clinic-disposal/sharps-container-bench",
      "home_fit": 1.0,
-     "safe_to_target": 0.98,
+     "safe_to_target": 0.97,
      "brand_term_is_theirs": 0.03,
      "names_a_rival_shop": false,
-     "constraint": "",
+     "constraint": "Describe how to find a drop-off point and who to ask. Never publish specific addresses, opening hours or council contact details. They go stale and a stale address sends somebody with used needles to a locked door.",
      "action": "expand",
      "action_kind": "expand_unseen",
      "action_weight": 0.1,
-     "why": "/shop/taping-supports/kinesiology-tape is already about this, and Google has not shown it for anything yet, so this is a crawl problem and writing will not fix it",
-     "score": 345.7,
-     "serves_a_buyer": 0.7
-    }
-   ]
-  },
-  {
-   "key": "page:/shop/wound-care/hydrocolloid-foam-dressings",
-   "kind": "page",
-   "action": "expand",
-   "action_kind": "expand_unseen",
-   "target": "hydrocolloid dressing",
-   "page": "/shop/wound-care/hydrocolloid-foam-dressings",
-   "score": 344.8,
-   "lead_score": 273.6,
-   "volume": 3700,
-   "terms": [
-    "hydrocolloid dressing",
-    "foam dressing"
-   ],
-   "rivals": [],
-   "constraint": "",
-   "held": [],
-   "unjudged": 0,
-   "why": "/shop/wound-care/hydrocolloid-foam-dressings is already about this, and Google has not shown it for anything yet, so this is a crawl problem and writing will not fix it",
-   "in_our_catalogue": true,
-   "members": [
-    {
-     "keyword": "hydrocolloid dressing",
-     "volume": 3000,
-     "difficulty": 4,
-     "traffic_potential": 500,
-     "intents": [
-      "informational"
-     ],
-     "intent_weight": 0.95,
-     "rival": null,
-     "rival_lane": null,
-     "our_position": null,
-     "our_page": null,
-     "best_home": "/shop/wound-care/hydrocolloid-foam-dressings",
-     "home_fit": 1.0,
-     "safe_to_target": 0.98,
-     "brand_term_is_theirs": 0.02,
-     "names_a_rival_shop": false,
-     "constraint": "",
-     "action": "expand",
-     "action_kind": "expand_unseen",
-     "action_weight": 0.1,
-     "why": "/shop/wound-care/hydrocolloid-foam-dressings is already about this, and Google has not shown it for anything yet, so this is a crawl problem and writing will not fix it",
-     "score": 273.6,
-     "serves_a_buyer": 0.34
+     "why": "/shop/clinic-disposal/sharps-container-bench is already about this, and Google has not shown it for anything yet, so this is a crawl problem and writing will not fix it",
+     "score": 299.0,
+     "serves_a_buyer": 0.76
     },
     {
-     "keyword": "foam dressing",
-     "volume": 700,
-     "difficulty": 0,
-     "traffic_potential": 100,
-     "intents": [
-      "commercial",
-      "informational",
-      "transactional"
-     ],
-     "intent_weight": 1.017,
-     "rival": null,
-     "rival_lane": null,
-     "our_position": null,
-     "our_page": null,
-     "best_home": "/shop/wound-care/hydrocolloid-foam-dressings",
-     "home_fit": 1.0,
-     "safe_to_target": 0.98,
-     "brand_term_is_theirs": 0.03,
-     "names_a_rival_shop": false,
-     "constraint": "",
-     "action": "expand",
-     "action_kind": "expand_unseen",
-     "action_weight": 0.1,
-     "why": "/shop/wound-care/hydrocolloid-foam-dressings is already about this, and Google has not shown it for anything yet, so this is a crawl problem and writing will not fix it",
-     "score": 71.2,
-     "serves_a_buyer": 0.71
-    }
-   ]
-  },
-  {
-   "key": "topic:first",
-   "kind": "topic",
-   "action": "new",
-   "action_kind": "new",
-   "target": "first aid kit checklist",
-   "page": null,
-   "score": 332.5,
-   "lead_score": 332.5,
-   "volume": 200,
-   "terms": [
-    "first aid kit checklist"
-   ],
-   "rivals": [],
-   "constraint": "",
-   "held": [],
-   "unjudged": 0,
-   "why": "nothing on the site covers this",
-   "in_our_catalogue": false,
-   "members": [
-    {
-     "keyword": "first aid kit checklist",
-     "volume": 200,
+     "keyword": "sharps containers",
+     "volume": 300,
      "difficulty": 0,
      "traffic_potential": 700,
      "intents": [
-      "informational"
+      "informational",
+      "commercial",
+      "transactional"
      ],
-     "intent_weight": 0.95,
+     "intent_weight": 1.0,
      "rival": null,
      "rival_lane": null,
      "our_position": null,
      "our_page": null,
-     "best_home": null,
-     "home_fit": 0.0,
-     "safe_to_target": 0.99,
-     "brand_term_is_theirs": 0.02,
+     "best_home": "/shop/clinic-disposal/sharps-container-bench",
+     "home_fit": 0.833,
+     "safe_to_target": 0.97,
+     "brand_term_is_theirs": 0.03,
      "names_a_rival_shop": false,
-     "constraint": "",
-     "action": "new",
-     "action_kind": "new",
-     "action_weight": 1.0,
-     "why": "nothing on the site covers this",
-     "score": 332.5,
-     "serves_a_buyer": 0.2
+     "constraint": "Describe how to find a drop-off point and who to ask. Never publish specific addresses, opening hours or council contact details. They go stale and a stale address sends somebody with used needles to a locked door.",
+     "action": "expand",
+     "action_kind": "expand_unseen",
+     "action_weight": 0.1,
+     "why": "/shop/clinic-disposal/sharps-container-bench is already about this, and Google has not shown it for anything yet, so this is a crawl problem and writing will not fix it",
+     "score": 35.0,
+     "serves_a_buyer": 0.78
     }
    ]
   },
@@ -2971,8 +3287,8 @@
    "action_kind": "expand_unseen",
    "target": "micropore tape",
    "page": "/learn/medical-tape-types",
-   "score": 320.3,
-   "lead_score": 274.5,
+   "score": 315.0,
+   "lead_score": 270.0,
    "volume": 3150,
    "terms": [
     "micropore tape",
@@ -2995,7 +3311,7 @@
       "informational",
       "transactional"
      ],
-     "intent_weight": 1.017,
+     "intent_weight": 1.0,
      "rival": null,
      "rival_lane": null,
      "our_position": null,
@@ -3010,7 +3326,7 @@
      "action_kind": "expand_unseen",
      "action_weight": 0.1,
      "why": "/learn/medical-tape-types is already about this, and Google has not shown it for anything yet, so this is a crawl problem and writing will not fix it",
-     "score": 274.5,
+     "score": 270.0,
      "serves_a_buyer": 0.81
     },
     {
@@ -3023,7 +3339,7 @@
       "informational",
       "transactional"
      ],
-     "intent_weight": 1.017,
+     "intent_weight": 1.0,
      "rival": null,
      "rival_lane": null,
      "our_position": null,
@@ -3038,58 +3354,8 @@
      "action_kind": "expand_unseen",
      "action_weight": 0.1,
      "why": "/learn/medical-tape-types is already about this, and Google has not shown it for anything yet, so this is a crawl problem and writing will not fix it",
-     "score": 45.8,
+     "score": 45.0,
      "serves_a_buyer": 0.81
-    }
-   ]
-  },
-  {
-   "key": "topic:bodichek",
-   "kind": "topic",
-   "action": "new",
-   "action_kind": "new",
-   "target": "bodichek alcohol swabs",
-   "page": null,
-   "score": 315.0,
-   "lead_score": 315.0,
-   "volume": 200,
-   "terms": [
-    "bodichek alcohol swabs"
-   ],
-   "rivals": [],
-   "constraint": "",
-   "held": [],
-   "unjudged": 0,
-   "why": "nothing on the site covers this",
-   "in_our_catalogue": false,
-   "members": [
-    {
-     "keyword": "bodichek alcohol swabs",
-     "volume": 200,
-     "difficulty": 0,
-     "traffic_potential": 600,
-     "intents": [
-      "commercial",
-      "transactional",
-      "branded"
-     ],
-     "intent_weight": 1.05,
-     "rival": null,
-     "rival_lane": null,
-     "our_position": null,
-     "our_page": null,
-     "best_home": null,
-     "home_fit": 0.0,
-     "safe_to_target": 0.95,
-     "brand_term_is_theirs": 0.46,
-     "names_a_rival_shop": false,
-     "constraint": "",
-     "action": "new",
-     "action_kind": "new",
-     "action_weight": 1.0,
-     "why": "nothing on the site covers this",
-     "score": 315.0,
-     "serves_a_buyer": 0.95
     }
    ]
   },
@@ -3100,8 +3366,8 @@
    "action_kind": "new",
    "target": "monoject syringe",
    "page": null,
-   "score": 305.0,
-   "lead_score": 305.0,
+   "score": 300.0,
+   "lead_score": 300.0,
    "volume": 300,
    "terms": [
     "monoject syringe"
@@ -3124,7 +3390,7 @@
       "transactional",
       "branded"
      ],
-     "intent_weight": 1.017,
+     "intent_weight": 1.0,
      "rival": null,
      "rival_lane": null,
      "our_position": null,
@@ -3139,8 +3405,58 @@
      "action_kind": "new",
      "action_weight": 1.0,
      "why": "nothing on the site covers this",
-     "score": 305.0,
+     "score": 300.0,
      "serves_a_buyer": 0.78
+    }
+   ]
+  },
+  {
+   "key": "topic:bodichek",
+   "kind": "topic",
+   "action": "new",
+   "action_kind": "new",
+   "target": "bodichek alcohol swabs",
+   "page": null,
+   "score": 300.0,
+   "lead_score": 300.0,
+   "volume": 200,
+   "terms": [
+    "bodichek alcohol swabs"
+   ],
+   "rivals": [],
+   "constraint": "",
+   "held": [],
+   "unjudged": 0,
+   "why": "nothing on the site covers this",
+   "in_our_catalogue": false,
+   "members": [
+    {
+     "keyword": "bodichek alcohol swabs",
+     "volume": 200,
+     "difficulty": 0,
+     "traffic_potential": 600,
+     "intents": [
+      "commercial",
+      "transactional",
+      "branded"
+     ],
+     "intent_weight": 1.0,
+     "rival": null,
+     "rival_lane": null,
+     "our_position": null,
+     "our_page": null,
+     "best_home": null,
+     "home_fit": 0.0,
+     "safe_to_target": 0.95,
+     "brand_term_is_theirs": 0.46,
+     "names_a_rival_shop": false,
+     "constraint": "",
+     "action": "new",
+     "action_kind": "new",
+     "action_weight": 1.0,
+     "why": "nothing on the site covers this",
+     "score": 300.0,
+     "serves_a_buyer": 0.95
     }
    ]
   },
@@ -3151,8 +3467,8 @@
    "action_kind": "new",
    "target": "sharps disposal chemist warehouse",
    "page": null,
-   "score": 262.5,
-   "lead_score": 100.0,
+   "score": 255.9,
+   "lead_score": 97.5,
    "volume": 400,
    "terms": [
     "sharps disposal chemist warehouse",
@@ -3178,7 +3494,7 @@
       "branded",
       "local"
      ],
-     "intent_weight": 1.0,
+     "intent_weight": 0.975,
      "rival": null,
      "rival_lane": null,
      "our_position": null,
@@ -3193,7 +3509,7 @@
      "action_kind": "new",
      "action_weight": 1.0,
      "why": "nothing on the site covers this",
-     "score": 100.0,
+     "score": 97.5,
      "serves_a_buyer": 0.62
     },
     {
@@ -3208,7 +3524,7 @@
       "branded",
       "local"
      ],
-     "intent_weight": 1.0,
+     "intent_weight": 0.975,
      "rival": null,
      "rival_lane": null,
      "our_position": null,
@@ -3223,7 +3539,7 @@
      "action_kind": "new",
      "action_weight": 1.0,
      "why": "nothing on the site covers this",
-     "score": 100.0,
+     "score": 97.5,
      "serves_a_buyer": 0.75
     },
     {
@@ -3238,7 +3554,7 @@
       "branded",
       "local"
      ],
-     "intent_weight": 1.0,
+     "intent_weight": 0.975,
      "rival": null,
      "rival_lane": null,
      "our_position": null,
@@ -3253,7 +3569,7 @@
      "action_kind": "new",
      "action_weight": 1.0,
      "why": "nothing on the site covers this",
-     "score": 62.5,
+     "score": 60.9,
      "serves_a_buyer": 0.77
     }
    ]
@@ -3265,8 +3581,8 @@
    "action_kind": "new",
    "target": "large syringe",
    "page": "/learn/needle-gauge-chart",
-   "score": 254.2,
-   "lead_score": 254.2,
+   "score": 250.0,
+   "lead_score": 250.0,
    "volume": 250,
    "terms": [
     "large syringe"
@@ -3288,7 +3604,7 @@
       "commercial",
       "transactional"
      ],
-     "intent_weight": 1.017,
+     "intent_weight": 1.0,
      "rival": null,
      "rival_lane": null,
      "our_position": null,
@@ -3303,58 +3619,83 @@
      "action_kind": "new",
      "action_weight": 1.0,
      "why": "nothing on the site covers this",
-     "score": 254.2,
+     "score": 250.0,
      "serves_a_buyer": 0.72
     }
    ]
   },
   {
-   "key": "page:/shop/wound-care/crepe-bandages",
+   "key": "page:/learn/wound-dressing-types",
    "kind": "page",
    "action": "expand",
-   "action_kind": "expand_unseen",
-   "target": "crepe bandage",
-   "page": "/shop/wound-care/crepe-bandages",
-   "score": 223.7,
-   "lead_score": 223.7,
-   "volume": 2200,
+   "action_kind": "expand_shown",
+   "target": "wound dressing types",
+   "page": "/learn/wound-dressing-types",
+   "score": 216.9,
+   "lead_score": 114.0,
+   "volume": 300,
    "terms": [
-    "crepe bandage"
+    "wound dressing types",
+    "types of dressings"
    ],
    "rivals": [],
    "constraint": "",
    "held": [],
    "unjudged": 0,
-   "why": "/shop/wound-care/crepe-bandages is already about this, and Google has not shown it for anything yet, so this is a crawl problem and writing will not fix it",
-   "in_our_catalogue": true,
+   "why": "Google shows /learn/wound-dressing-types for this at 93, so the page is on the subject and not answering it",
+   "in_our_catalogue": false,
    "members": [
     {
-     "keyword": "crepe bandage",
-     "volume": 2200,
-     "difficulty": 0,
-     "traffic_potential": 40,
+     "keyword": "wound dressing types",
+     "volume": 200,
+     "difficulty": 5,
+     "traffic_potential": 350,
      "intents": [
-      "commercial",
-      "informational",
-      "transactional"
+      "informational"
      ],
-     "intent_weight": 1.017,
+     "intent_weight": 1.0,
+     "rival": null,
+     "rival_lane": null,
+     "our_position": 93,
+     "our_page": "/learn/wound-dressing-types",
+     "best_home": "/learn/wound-dressing-types",
+     "home_fit": 1.0,
+     "safe_to_target": 0.99,
+     "brand_term_is_theirs": 0.02,
+     "names_a_rival_shop": false,
+     "constraint": "",
+     "action": "expand",
+     "action_kind": "expand_shown",
+     "action_weight": 0.6,
+     "why": "Google shows /learn/wound-dressing-types for this at 93, so the page is on the subject and not answering it",
+     "score": 114.0,
+     "serves_a_buyer": 0.23
+    },
+    {
+     "keyword": "types of dressings",
+     "volume": 100,
+     "difficulty": 2,
+     "traffic_potential": 350,
+     "intents": [
+      "informational"
+     ],
+     "intent_weight": 1.0,
      "rival": null,
      "rival_lane": null,
      "our_position": null,
      "our_page": null,
-     "best_home": "/shop/wound-care/crepe-bandages",
-     "home_fit": 1.0,
-     "safe_to_target": 0.99,
-     "brand_term_is_theirs": 0.03,
+     "best_home": "/learn/wound-dressing-types",
+     "home_fit": 0.833,
+     "safe_to_target": 0.94,
+     "brand_term_is_theirs": 0.02,
      "names_a_rival_shop": false,
      "constraint": "",
      "action": "expand",
-     "action_kind": "expand_unseen",
-     "action_weight": 0.1,
-     "why": "/shop/wound-care/crepe-bandages is already about this, and Google has not shown it for anything yet, so this is a crawl problem and writing will not fix it",
-     "score": 223.7,
-     "serves_a_buyer": 0.75
+     "action_kind": "expand_shown",
+     "action_weight": 0.6,
+     "why": "/learn/wound-dressing-types is already about this, and Google shows it for 9 other queries already",
+     "score": 102.9,
+     "serves_a_buyer": 0.16
     }
    ]
   },
@@ -3365,8 +3706,8 @@
    "action_kind": "new",
    "target": "terumo syringe",
    "page": null,
-   "score": 203.3,
-   "lead_score": 203.3,
+   "score": 200.0,
+   "lead_score": 200.0,
    "volume": 200,
    "terms": [
     "terumo syringe"
@@ -3389,7 +3730,7 @@
       "transactional",
       "branded"
      ],
-     "intent_weight": 1.017,
+     "intent_weight": 1.0,
      "rival": null,
      "rival_lane": null,
      "our_position": null,
@@ -3404,7 +3745,7 @@
      "action_kind": "new",
      "action_weight": 1.0,
      "why": "nothing on the site covers this",
-     "score": 203.3,
+     "score": 200.0,
      "serves_a_buyer": 0.8
     }
    ]
@@ -3416,8 +3757,8 @@
    "action_kind": "new",
    "target": "alcohol swabs coles",
    "page": null,
-   "score": 190.7,
-   "lead_score": 101.7,
+   "score": 181.3,
+   "lead_score": 96.7,
    "volume": 500,
    "terms": [
     "alcohol swabs coles",
@@ -3441,7 +3782,7 @@
       "branded",
       "local"
      ],
-     "intent_weight": 1.017,
+     "intent_weight": 0.967,
      "rival": null,
      "rival_lane": null,
      "our_position": null,
@@ -3456,7 +3797,7 @@
      "action_kind": "new",
      "action_weight": 1.0,
      "why": "nothing on the site covers this",
-     "score": 101.7,
+     "score": 96.7,
      "serves_a_buyer": 0.92
     },
     {
@@ -3470,7 +3811,7 @@
       "branded",
       "local"
      ],
-     "intent_weight": 1.017,
+     "intent_weight": 0.967,
      "rival": null,
      "rival_lane": null,
      "our_position": null,
@@ -3485,7 +3826,7 @@
      "action_kind": "new",
      "action_weight": 1.0,
      "why": "nothing on the site covers this",
-     "score": 89.0,
+     "score": 84.6,
      "serves_a_buyer": 0.93
     }
    ]
@@ -3497,8 +3838,8 @@
    "action_kind": "expand_unseen",
    "target": "cotton balls",
    "page": "/shop/diluents-swabs/cotton-wool-balls",
-   "score": 183.0,
-   "lead_score": 183.0,
+   "score": 180.0,
+   "lead_score": 180.0,
    "volume": 1800,
    "terms": [
     "cotton balls"
@@ -3520,7 +3861,7 @@
       "informational",
       "transactional"
      ],
-     "intent_weight": 1.017,
+     "intent_weight": 1.0,
      "rival": null,
      "rival_lane": null,
      "our_position": null,
@@ -3535,87 +3876,8 @@
      "action_kind": "expand_unseen",
      "action_weight": 0.1,
      "why": "/shop/diluents-swabs/cotton-wool-balls is already about this, and Google has not shown it for anything yet, so this is a crawl problem and writing will not fix it",
-     "score": 183.0,
+     "score": 180.0,
      "serves_a_buyer": 0.8
-    }
-   ]
-  },
-  {
-   "key": "page:/shop/diluents-swabs/alcohol-swabs",
-   "kind": "page",
-   "action": "expand",
-   "action_kind": "expand_unseen",
-   "target": "alcohol swabs",
-   "page": "/shop/diluents-swabs/alcohol-swabs",
-   "score": 162.7,
-   "lead_score": 132.2,
-   "volume": 1600,
-   "terms": [
-    "alcohol swabs",
-    "alcohol swab"
-   ],
-   "rivals": [],
-   "constraint": "",
-   "held": [],
-   "unjudged": 0,
-   "why": "/shop/diluents-swabs/alcohol-swabs is already about this, and Google has not shown it for anything yet, so this is a crawl problem and writing will not fix it",
-   "in_our_catalogue": true,
-   "members": [
-    {
-     "keyword": "alcohol swabs",
-     "volume": 1300,
-     "difficulty": 0,
-     "traffic_potential": 500,
-     "intents": [
-      "commercial",
-      "informational",
-      "transactional"
-     ],
-     "intent_weight": 1.017,
-     "rival": null,
-     "rival_lane": null,
-     "our_position": null,
-     "our_page": null,
-     "best_home": "/shop/diluents-swabs/alcohol-swabs",
-     "home_fit": 1.0,
-     "safe_to_target": 0.97,
-     "brand_term_is_theirs": 0.03,
-     "names_a_rival_shop": false,
-     "constraint": "",
-     "action": "expand",
-     "action_kind": "expand_unseen",
-     "action_weight": 0.1,
-     "why": "/shop/diluents-swabs/alcohol-swabs is already about this, and Google has not shown it for anything yet, so this is a crawl problem and writing will not fix it",
-     "score": 132.2,
-     "serves_a_buyer": 0.78
-    },
-    {
-     "keyword": "alcohol swab",
-     "volume": 300,
-     "difficulty": 0,
-     "traffic_potential": 600,
-     "intents": [
-      "informational",
-      "commercial",
-      "transactional"
-     ],
-     "intent_weight": 1.017,
-     "rival": null,
-     "rival_lane": null,
-     "our_position": null,
-     "our_page": null,
-     "best_home": "/shop/diluents-swabs/alcohol-swabs",
-     "home_fit": 1.0,
-     "safe_to_target": 0.97,
-     "brand_term_is_theirs": 0.03,
-     "names_a_rival_shop": false,
-     "constraint": "",
-     "action": "expand",
-     "action_kind": "expand_unseen",
-     "action_weight": 0.1,
-     "why": "/shop/diluents-swabs/alcohol-swabs is already about this, and Google has not shown it for anything yet, so this is a crawl problem and writing will not fix it",
-     "score": 30.5,
-     "serves_a_buyer": 0.7
     }
    ]
   },
@@ -3626,8 +3888,8 @@
    "action_kind": "new",
    "target": "ultra fine pen needles",
    "page": null,
-   "score": 152.5,
-   "lead_score": 152.5,
+   "score": 150.0,
+   "lead_score": 150.0,
    "volume": 150,
    "terms": [
     "ultra fine pen needles"
@@ -3650,7 +3912,7 @@
       "transactional",
       "branded"
      ],
-     "intent_weight": 1.017,
+     "intent_weight": 1.0,
      "rival": null,
      "rival_lane": null,
      "our_position": null,
@@ -3665,7 +3927,7 @@
      "action_kind": "new",
      "action_weight": 1.0,
      "why": "nothing on the site covers this",
-     "score": 152.5,
+     "score": 150.0,
      "serves_a_buyer": 0.83
     }
    ]
@@ -3726,8 +3988,8 @@
    "action_kind": "expand_unseen",
    "target": "gauze swabs",
    "page": "/shop/wound-care/sterile-gauze-swabs",
-   "score": 127.1,
-   "lead_score": 81.3,
+   "score": 125.0,
+   "lead_score": 80.0,
    "volume": 1250,
    "terms": [
     "gauze swabs",
@@ -3750,7 +4012,7 @@
       "informational",
       "transactional"
      ],
-     "intent_weight": 1.017,
+     "intent_weight": 1.0,
      "rival": null,
      "rival_lane": null,
      "our_position": null,
@@ -3765,7 +4027,7 @@
      "action_kind": "expand_unseen",
      "action_weight": 0.1,
      "why": "/shop/wound-care/sterile-gauze-swabs is already about this, and Google has not shown it for anything yet, so this is a crawl problem and writing will not fix it",
-     "score": 81.3,
+     "score": 80.0,
      "serves_a_buyer": 0.84
     },
     {
@@ -3778,7 +4040,7 @@
       "informational",
       "transactional"
      ],
-     "intent_weight": 1.017,
+     "intent_weight": 1.0,
      "rival": null,
      "rival_lane": null,
      "our_position": null,
@@ -3793,7 +4055,7 @@
      "action_kind": "expand_unseen",
      "action_weight": 0.1,
      "why": "/shop/wound-care/sterile-gauze-swabs is already about this, and Google has not shown it for anything yet, so this is a crawl problem and writing will not fix it",
-     "score": 45.8,
+     "score": 45.0,
      "serves_a_buyer": 0.83
     }
    ]
@@ -3805,8 +4067,8 @@
    "action_kind": "expand_unseen",
    "target": "black nitrile gloves",
    "page": "/shop/gloves-ppe",
-   "score": 126.1,
-   "lead_score": 94.5,
+   "score": 120.0,
+   "lead_score": 90.0,
    "volume": 1200,
    "terms": [
     "black nitrile gloves",
@@ -3829,7 +4091,7 @@
       "commercial",
       "transactional"
      ],
-     "intent_weight": 1.05,
+     "intent_weight": 1.0,
      "rival": null,
      "rival_lane": null,
      "our_position": null,
@@ -3844,7 +4106,7 @@
      "action_kind": "expand_unseen",
      "action_weight": 0.1,
      "why": "/shop/gloves-ppe is already about this, and Google has not shown it for anything yet, so this is a crawl problem and writing will not fix it",
-     "score": 94.5,
+     "score": 90.0,
      "serves_a_buyer": 0.97
     },
     {
@@ -3856,7 +4118,7 @@
       "commercial",
       "transactional"
      ],
-     "intent_weight": 1.05,
+     "intent_weight": 1.0,
      "rival": null,
      "rival_lane": null,
      "our_position": null,
@@ -3871,7 +4133,7 @@
      "action_kind": "expand_unseen",
      "action_weight": 0.1,
      "why": "/shop/gloves-ppe is already about this, and Google has not shown it for anything yet, so this is a crawl problem and writing will not fix it",
-     "score": 15.8,
+     "score": 15.0,
      "serves_a_buyer": 0.97
     },
     {
@@ -3883,7 +4145,7 @@
       "commercial",
       "transactional"
      ],
-     "intent_weight": 1.05,
+     "intent_weight": 1.0,
      "rival": null,
      "rival_lane": null,
      "our_position": null,
@@ -3898,7 +4160,7 @@
      "action_kind": "expand_unseen",
      "action_weight": 0.1,
      "why": "/shop/gloves-ppe is already about this, and Google has not shown it for anything yet, so this is a crawl problem and writing will not fix it",
-     "score": 15.8,
+     "score": 15.0,
      "serves_a_buyer": 0.97
     }
    ]
@@ -3910,8 +4172,8 @@
    "action_kind": "expand_unseen",
    "target": "sharps disposal melbourne",
    "page": "/directory/sharps-disposal-melbourne",
-   "score": 108.4,
-   "lead_score": 68.6,
+   "score": 106.2,
+   "lead_score": 66.9,
    "volume": 490,
    "terms": [
     "sharps disposal melbourne",
@@ -3937,7 +4199,7 @@
       "transactional",
       "local"
      ],
-     "intent_weight": 1.0,
+     "intent_weight": 0.975,
      "rival": null,
      "rival_lane": null,
      "our_position": null,
@@ -3952,7 +4214,7 @@
      "action_kind": "expand_unseen",
      "action_weight": 0.1,
      "why": "/directory/sharps-disposal-melbourne is already about this, and Google has not shown it for anything yet, so this is a crawl problem and writing will not fix it",
-     "score": 68.6,
+     "score": 66.9,
      "serves_a_buyer": 0.4
     },
     {
@@ -3965,7 +4227,7 @@
       "commercial",
       "transactional"
      ],
-     "intent_weight": 1.017,
+     "intent_weight": 1.0,
      "rival": null,
      "rival_lane": null,
      "our_position": null,
@@ -3980,7 +4242,7 @@
      "action_kind": "expand_unseen",
      "action_weight": 0.1,
      "why": "/directory/sharps-disposal-melbourne is already about this, and Google has not shown it for anything yet, so this is a crawl problem and writing will not fix it",
-     "score": 25.4,
+     "score": 25.0,
      "serves_a_buyer": 0.75
     },
     {
@@ -4020,7 +4282,7 @@
       "transactional",
       "local"
      ],
-     "intent_weight": 0.983,
+     "intent_weight": 0.967,
      "rival": null,
      "rival_lane": null,
      "our_position": null,
@@ -4035,7 +4297,7 @@
      "action_kind": "expand_unseen",
      "action_weight": 0.1,
      "why": "/directory/sharps-disposal-melbourne is already about this, and Google has not shown it for anything yet, so this is a crawl problem and writing will not fix it",
-     "score": 4.9,
+     "score": 4.8,
      "serves_a_buyer": 0.49
     }
    ]
@@ -4047,8 +4309,8 @@
    "action_kind": "new",
    "target": "tgc nitrile gloves",
    "page": null,
-   "score": 101.7,
-   "lead_score": 101.7,
+   "score": 100.0,
+   "lead_score": 100.0,
    "volume": 100,
    "terms": [
     "tgc nitrile gloves"
@@ -4071,7 +4333,7 @@
       "transactional",
       "branded"
      ],
-     "intent_weight": 1.017,
+     "intent_weight": 1.0,
      "rival": null,
      "rival_lane": null,
      "our_position": null,
@@ -4086,58 +4348,8 @@
      "action_kind": "new",
      "action_weight": 1.0,
      "why": "nothing on the site covers this",
-     "score": 101.7,
+     "score": 100.0,
      "serves_a_buyer": 0.9
-    }
-   ]
-  },
-  {
-   "key": "page:/shop/gloves-ppe/surgical-masks-level-2",
-   "kind": "page",
-   "action": "expand",
-   "action_kind": "expand_unseen",
-   "target": "surgical mask",
-   "page": "/shop/gloves-ppe/surgical-masks-level-2",
-   "score": 91.5,
-   "lead_score": 91.5,
-   "volume": 900,
-   "terms": [
-    "surgical mask"
-   ],
-   "rivals": [],
-   "constraint": "",
-   "held": [],
-   "unjudged": 0,
-   "why": "/shop/gloves-ppe/surgical-masks-level-2 is already about this, and Google has not shown it for anything yet, so this is a crawl problem and writing will not fix it",
-   "in_our_catalogue": true,
-   "members": [
-    {
-     "keyword": "surgical mask",
-     "volume": 900,
-     "difficulty": 0,
-     "traffic_potential": 1100,
-     "intents": [
-      "commercial",
-      "informational",
-      "transactional"
-     ],
-     "intent_weight": 1.017,
-     "rival": null,
-     "rival_lane": null,
-     "our_position": null,
-     "our_page": null,
-     "best_home": "/shop/gloves-ppe/surgical-masks-level-2",
-     "home_fit": 1.0,
-     "safe_to_target": 0.99,
-     "brand_term_is_theirs": 0.02,
-     "names_a_rival_shop": false,
-     "constraint": "",
-     "action": "expand",
-     "action_kind": "expand_unseen",
-     "action_weight": 0.1,
-     "why": "/shop/gloves-ppe/surgical-masks-level-2 is already about this, and Google has not shown it for anything yet, so this is a crawl problem and writing will not fix it",
-     "score": 91.5,
-     "serves_a_buyer": 0.74
     }
    ]
   },
@@ -4148,8 +4360,8 @@
    "action_kind": "expand_unseen",
    "target": "peptide reconstitution calculator",
    "page": "/tools/reconstitution-calculator",
-   "score": 87.3,
-   "lead_score": 65.8,
+   "score": 91.5,
+   "lead_score": 69.3,
    "volume": 1200,
    "terms": [
     "peptide reconstitution calculator",
@@ -4174,7 +4386,7 @@
      "intents": [
       "informational"
      ],
-     "intent_weight": 0.95,
+     "intent_weight": 1.0,
      "rival": null,
      "rival_lane": null,
      "our_position": null,
@@ -4189,7 +4401,7 @@
      "action_kind": "expand_unseen",
      "action_weight": 0.1,
      "why": "/tools/reconstitution-calculator is already about this, and Google has not shown it for anything yet, so this is a crawl problem and writing will not fix it",
-     "score": 65.8,
+     "score": 69.3,
      "serves_a_buyer": 0.05
     },
     {
@@ -4200,7 +4412,7 @@
      "intents": [
       "informational"
      ],
-     "intent_weight": 0.95,
+     "intent_weight": 1.0,
      "rival": null,
      "rival_lane": null,
      "our_position": null,
@@ -4215,7 +4427,7 @@
      "action_kind": "expand_unseen",
      "action_weight": 0.1,
      "why": "/tools/reconstitution-calculator is already about this, and Google has not shown it for anything yet, so this is a crawl problem and writing will not fix it",
-     "score": 14.0,
+     "score": 14.7,
      "serves_a_buyer": 0.06
     },
     {
@@ -4248,14 +4460,64 @@
    ]
   },
   {
+   "key": "page:/shop/gloves-ppe/surgical-masks-level-2",
+   "kind": "page",
+   "action": "expand",
+   "action_kind": "expand_unseen",
+   "target": "surgical mask",
+   "page": "/shop/gloves-ppe/surgical-masks-level-2",
+   "score": 90.0,
+   "lead_score": 90.0,
+   "volume": 900,
+   "terms": [
+    "surgical mask"
+   ],
+   "rivals": [],
+   "constraint": "",
+   "held": [],
+   "unjudged": 0,
+   "why": "/shop/gloves-ppe/surgical-masks-level-2 is already about this, and Google has not shown it for anything yet, so this is a crawl problem and writing will not fix it",
+   "in_our_catalogue": true,
+   "members": [
+    {
+     "keyword": "surgical mask",
+     "volume": 900,
+     "difficulty": 0,
+     "traffic_potential": 1100,
+     "intents": [
+      "commercial",
+      "informational",
+      "transactional"
+     ],
+     "intent_weight": 1.0,
+     "rival": null,
+     "rival_lane": null,
+     "our_position": null,
+     "our_page": null,
+     "best_home": "/shop/gloves-ppe/surgical-masks-level-2",
+     "home_fit": 1.0,
+     "safe_to_target": 0.99,
+     "brand_term_is_theirs": 0.02,
+     "names_a_rival_shop": false,
+     "constraint": "",
+     "action": "expand",
+     "action_kind": "expand_unseen",
+     "action_weight": 0.1,
+     "why": "/shop/gloves-ppe/surgical-masks-level-2 is already about this, and Google has not shown it for anything yet, so this is a crawl problem and writing will not fix it",
+     "score": 90.0,
+     "serves_a_buyer": 0.74
+    }
+   ]
+  },
+  {
    "key": "page:/shop/wound-care/island-dressings",
    "kind": "page",
    "action": "expand",
    "action_kind": "expand_unseen",
    "target": "island dressing",
    "page": "/shop/wound-care/island-dressings",
-   "score": 81.3,
-   "lead_score": 81.3,
+   "score": 80.0,
+   "lead_score": 80.0,
    "volume": 800,
    "terms": [
     "island dressing"
@@ -4277,7 +4539,7 @@
       "informational",
       "transactional"
      ],
-     "intent_weight": 1.017,
+     "intent_weight": 1.0,
      "rival": null,
      "rival_lane": null,
      "our_position": null,
@@ -4292,108 +4554,8 @@
      "action_kind": "expand_unseen",
      "action_weight": 0.1,
      "why": "/shop/wound-care/island-dressings is already about this, and Google has not shown it for anything yet, so this is a crawl problem and writing will not fix it",
-     "score": 81.3,
+     "score": 80.0,
      "serves_a_buyer": 0.63
-    }
-   ]
-  },
-  {
-   "key": "page:/shop/wound-care",
-   "kind": "page",
-   "action": "expand",
-   "action_kind": "expand_unseen",
-   "target": "gauze bandage",
-   "page": "/shop/wound-care",
-   "score": 81.3,
-   "lead_score": 81.3,
-   "volume": 800,
-   "terms": [
-    "gauze bandage"
-   ],
-   "rivals": [],
-   "constraint": "",
-   "held": [],
-   "unjudged": 0,
-   "why": "/shop/wound-care is already about this, and Google has not shown it for anything yet, so this is a crawl problem and writing will not fix it",
-   "in_our_catalogue": true,
-   "members": [
-    {
-     "keyword": "gauze bandage",
-     "volume": 800,
-     "difficulty": 0,
-     "traffic_potential": 60,
-     "intents": [
-      "commercial",
-      "informational",
-      "transactional"
-     ],
-     "intent_weight": 1.017,
-     "rival": null,
-     "rival_lane": null,
-     "our_position": null,
-     "our_page": null,
-     "best_home": "/shop/wound-care",
-     "home_fit": 0.667,
-     "safe_to_target": 0.99,
-     "brand_term_is_theirs": 0.02,
-     "names_a_rival_shop": false,
-     "constraint": "",
-     "action": "expand",
-     "action_kind": "expand_unseen",
-     "action_weight": 0.1,
-     "why": "/shop/wound-care is already about this, and Google has not shown it for anything yet, so this is a crawl problem and writing will not fix it",
-     "score": 81.3,
-     "serves_a_buyer": 0.76
-    }
-   ]
-  },
-  {
-   "key": "page:/shop/wound-care/cohesive-bandage",
-   "kind": "page",
-   "action": "expand",
-   "action_kind": "expand_unseen",
-   "target": "cohesive bandage",
-   "page": "/shop/wound-care/cohesive-bandage",
-   "score": 81.3,
-   "lead_score": 81.3,
-   "volume": 800,
-   "terms": [
-    "cohesive bandage"
-   ],
-   "rivals": [],
-   "constraint": "",
-   "held": [],
-   "unjudged": 0,
-   "why": "/shop/wound-care/cohesive-bandage is already about this, and Google has not shown it for anything yet, so this is a crawl problem and writing will not fix it",
-   "in_our_catalogue": true,
-   "members": [
-    {
-     "keyword": "cohesive bandage",
-     "volume": 800,
-     "difficulty": 0,
-     "traffic_potential": 20,
-     "intents": [
-      "commercial",
-      "informational",
-      "transactional"
-     ],
-     "intent_weight": 1.017,
-     "rival": null,
-     "rival_lane": null,
-     "our_position": null,
-     "our_page": null,
-     "best_home": "/shop/wound-care/cohesive-bandage",
-     "home_fit": 1.0,
-     "safe_to_target": 0.99,
-     "brand_term_is_theirs": 0.03,
-     "names_a_rival_shop": false,
-     "constraint": "",
-     "action": "expand",
-     "action_kind": "expand_unseen",
-     "action_weight": 0.1,
-     "why": "/shop/wound-care/cohesive-bandage is already about this, and Google has not shown it for anything yet, so this is a crawl problem and writing will not fix it",
-     "score": 81.3,
-     "serves_a_buyer": 0.79
     }
    ]
   },
@@ -4404,8 +4566,8 @@
    "action_kind": "new",
    "target": ".5ml insulin syringe",
    "page": null,
-   "score": 76.2,
-   "lead_score": 76.2,
+   "score": 75.0,
+   "lead_score": 75.0,
    "volume": 150,
    "terms": [
     ".5ml insulin syringe"
@@ -4427,7 +4589,7 @@
       "commercial",
       "transactional"
      ],
-     "intent_weight": 1.017,
+     "intent_weight": 1.0,
      "rival": null,
      "rival_lane": null,
      "our_position": null,
@@ -4442,7 +4604,7 @@
      "action_kind": "new",
      "action_weight": 1.0,
      "why": "nothing on the site covers this",
-     "score": 76.2,
+     "score": 75.0,
      "serves_a_buyer": 0.83
     }
    ]
@@ -4454,8 +4616,8 @@
    "action_kind": "new",
    "target": "hospira bacteriostatic water",
    "page": null,
-   "score": 76.2,
-   "lead_score": 76.2,
+   "score": 75.0,
+   "lead_score": 75.0,
    "volume": 150,
    "terms": [
     "hospira bacteriostatic water"
@@ -4478,7 +4640,7 @@
       "transactional",
       "branded"
      ],
-     "intent_weight": 1.017,
+     "intent_weight": 1.0,
      "rival": null,
      "rival_lane": null,
      "our_position": null,
@@ -4493,7 +4655,7 @@
      "action_kind": "new",
      "action_weight": 1.0,
      "why": "nothing on the site covers this",
-     "score": 76.2,
+     "score": 75.0,
      "serves_a_buyer": 0.79
     }
    ]
@@ -4505,8 +4667,8 @@
    "action_kind": "expand_unseen",
    "target": "non adherent dressing",
    "page": "/shop/wound-care/non-adherent-dressings",
-   "score": 71.2,
-   "lead_score": 71.2,
+   "score": 70.0,
+   "lead_score": 70.0,
    "volume": 700,
    "terms": [
     "non adherent dressing"
@@ -4528,7 +4690,7 @@
       "informational",
       "transactional"
      ],
-     "intent_weight": 1.017,
+     "intent_weight": 1.0,
      "rival": null,
      "rival_lane": null,
      "our_position": null,
@@ -4543,8 +4705,60 @@
      "action_kind": "expand_unseen",
      "action_weight": 0.1,
      "why": "/shop/wound-care/non-adherent-dressings is already about this, and Google has not shown it for anything yet, so this is a crawl problem and writing will not fix it",
-     "score": 71.2,
+     "score": 70.0,
      "serves_a_buyer": 0.72
+    }
+   ]
+  },
+  {
+   "key": "page:/learn/artg-explained",
+   "kind": "page",
+   "action": "expand",
+   "action_kind": "expand_unseen",
+   "target": "artg search",
+   "page": "/learn/artg-explained",
+   "score": 67.5,
+   "lead_score": 67.5,
+   "volume": 300,
+   "terms": [
+    "artg search"
+   ],
+   "rivals": [],
+   "constraint": "",
+   "held": [
+    "artg search"
+   ],
+   "unjudged": 0,
+   "why": "/learn/artg-explained is already about this, and Google has not shown it for anything yet, so this is a crawl problem and writing will not fix it",
+   "in_our_catalogue": false,
+   "members": [
+    {
+     "keyword": "artg search",
+     "volume": 300,
+     "difficulty": 25,
+     "traffic_potential": 1800,
+     "intents": [
+      "branded",
+      "informational",
+      "navigational"
+     ],
+     "intent_weight": 1.0,
+     "rival": null,
+     "rival_lane": null,
+     "our_position": null,
+     "our_page": null,
+     "best_home": "/learn/artg-explained",
+     "home_fit": 1.0,
+     "safe_to_target": 0.47,
+     "brand_term_is_theirs": 0.56,
+     "names_a_rival_shop": false,
+     "constraint": "",
+     "action": "expand",
+     "action_kind": "expand_unseen",
+     "action_weight": 0.1,
+     "why": "/learn/artg-explained is already about this, and Google has not shown it for anything yet, so this is a crawl problem and writing will not fix it",
+     "score": 67.5,
+     "serves_a_buyer": 0.12
     }
    ]
   },
@@ -4555,8 +4769,8 @@
    "action_kind": "expand_unseen",
    "target": "disposal of sharps containers",
    "page": "/directory/sharps-disposal-melbourne/whittlesea",
-   "score": 67.9,
-   "lead_score": 67.9,
+   "score": 66.2,
+   "lead_score": 66.2,
    "volume": 150,
    "terms": [
     "disposal of sharps containers"
@@ -4579,7 +4793,7 @@
       "transactional",
       "local"
      ],
-     "intent_weight": 1.0,
+     "intent_weight": 0.975,
      "rival": null,
      "rival_lane": null,
      "our_position": null,
@@ -4594,164 +4808,8 @@
      "action_kind": "expand_unseen",
      "action_weight": 0.1,
      "why": "/directory/sharps-disposal-melbourne/whittlesea is already about this, and Google has not shown it for anything yet, so this is a crawl problem and writing will not fix it",
-     "score": 67.9,
+     "score": 66.2,
      "serves_a_buyer": 0.34
-    }
-   ]
-  },
-  {
-   "key": "page:/learn/bandage-types",
-   "kind": "page",
-   "action": "expand",
-   "action_kind": "expand_unseen",
-   "target": "triangular bandage",
-   "page": "/learn/bandage-types",
-   "score": 64.9,
-   "lead_score": 50.8,
-   "volume": 650,
-   "terms": [
-    "triangular bandage",
-    "types of bandages"
-   ],
-   "rivals": [],
-   "constraint": "",
-   "held": [],
-   "unjudged": 0,
-   "why": "/learn/bandage-types is already about this, and Google has not shown it for anything yet, so this is a crawl problem and writing will not fix it",
-   "in_our_catalogue": false,
-   "members": [
-    {
-     "keyword": "triangular bandage",
-     "volume": 500,
-     "difficulty": 0,
-     "traffic_potential": 10,
-     "intents": [
-      "commercial",
-      "informational",
-      "transactional"
-     ],
-     "intent_weight": 1.017,
-     "rival": null,
-     "rival_lane": null,
-     "our_position": null,
-     "our_page": null,
-     "best_home": "/learn/bandage-types",
-     "home_fit": 0.833,
-     "safe_to_target": 0.99,
-     "brand_term_is_theirs": 0.02,
-     "names_a_rival_shop": false,
-     "constraint": "",
-     "action": "expand",
-     "action_kind": "expand_unseen",
-     "action_weight": 0.1,
-     "why": "/learn/bandage-types is already about this, and Google has not shown it for anything yet, so this is a crawl problem and writing will not fix it",
-     "score": 50.8,
-     "serves_a_buyer": 0.63
-    },
-    {
-     "keyword": "types of bandages",
-     "volume": 150,
-     "difficulty": 1,
-     "traffic_potential": 60,
-     "intents": [
-      "informational"
-     ],
-     "intent_weight": 0.95,
-     "rival": null,
-     "rival_lane": null,
-     "our_position": null,
-     "our_page": null,
-     "best_home": "/learn/bandage-types",
-     "home_fit": 0.833,
-     "safe_to_target": 0.99,
-     "brand_term_is_theirs": 0.01,
-     "names_a_rival_shop": false,
-     "constraint": "",
-     "action": "expand",
-     "action_kind": "expand_unseen",
-     "action_weight": 0.1,
-     "why": "/learn/bandage-types is already about this, and Google has not shown it for anything yet, so this is a crawl problem and writing will not fix it",
-     "score": 14.1,
-     "serves_a_buyer": 0.2
-    }
-   ]
-  },
-  {
-   "key": "page:/directory/sharps-disposal-sydney",
-   "kind": "page",
-   "action": "expand",
-   "action_kind": "expand_unseen",
-   "target": "safe sharps disposal",
-   "page": "/directory/sharps-disposal-sydney",
-   "score": 63.5,
-   "lead_score": 53.6,
-   "volume": 150,
-   "terms": [
-    "safe sharps disposal",
-    "sharps disposal sydney"
-   ],
-   "rivals": [],
-   "constraint": "Describe how to find a drop-off point and who to ask. Never publish specific addresses, opening hours or council contact details. They go stale and a stale address sends somebody with used needles to a locked door.",
-   "held": [],
-   "unjudged": 0,
-   "why": "/directory/sharps-disposal-sydney is already about this, and Google has not shown it for anything yet, so this is a crawl problem and writing will not fix it",
-   "in_our_catalogue": true,
-   "members": [
-    {
-     "keyword": "safe sharps disposal",
-     "volume": 50,
-     "difficulty": 6,
-     "traffic_potential": 1200,
-     "intents": [
-      "informational",
-      "local"
-     ],
-     "intent_weight": 0.95,
-     "rival": null,
-     "rival_lane": null,
-     "our_position": null,
-     "our_page": null,
-     "best_home": "/directory/sharps-disposal-sydney",
-     "home_fit": 0.778,
-     "safe_to_target": 0.96,
-     "brand_term_is_theirs": 0.03,
-     "names_a_rival_shop": false,
-     "constraint": "Describe how to find a drop-off point and who to ask. Never publish specific addresses, opening hours or council contact details. They go stale and a stale address sends somebody with used needles to a locked door.",
-     "action": "expand",
-     "action_kind": "expand_unseen",
-     "action_weight": 0.1,
-     "why": "/directory/sharps-disposal-sydney is already about this, and Google has not shown it for anything yet, so this is a crawl problem and writing will not fix it",
-     "score": 53.6,
-     "serves_a_buyer": 0.36
-    },
-    {
-     "keyword": "sharps disposal sydney",
-     "volume": 100,
-     "difficulty": 1,
-     "traffic_potential": 30,
-     "intents": [
-      "informational",
-      "commercial",
-      "transactional",
-      "local"
-     ],
-     "intent_weight": 1.0,
-     "rival": null,
-     "rival_lane": null,
-     "our_position": null,
-     "our_page": null,
-     "best_home": "/directory/sharps-disposal-sydney",
-     "home_fit": 1.0,
-     "safe_to_target": 0.96,
-     "brand_term_is_theirs": 0.05,
-     "names_a_rival_shop": false,
-     "constraint": "Describe how to find a drop-off point and who to ask. Never publish specific addresses, opening hours or council contact details. They go stale and a stale address sends somebody with used needles to a locked door.",
-     "action": "expand",
-     "action_kind": "expand_unseen",
-     "action_weight": 0.1,
-     "why": "/directory/sharps-disposal-sydney is already about this, and Google has not shown it for anything yet, so this is a crawl problem and writing will not fix it",
-     "score": 9.9,
-     "serves_a_buyer": 0.47
     }
    ]
   },
@@ -4762,8 +4820,8 @@
    "action_kind": "expand_unseen",
    "target": "tongue depressor",
    "page": "/shop/diagnostics/tongue-depressors",
-   "score": 61.0,
-   "lead_score": 61.0,
+   "score": 60.0,
+   "lead_score": 60.0,
    "volume": 600,
    "terms": [
     "tongue depressor"
@@ -4785,7 +4843,7 @@
       "informational",
       "transactional"
      ],
-     "intent_weight": 1.017,
+     "intent_weight": 1.0,
      "rival": null,
      "rival_lane": null,
      "our_position": null,
@@ -4800,158 +4858,8 @@
      "action_kind": "expand_unseen",
      "action_weight": 0.1,
      "why": "/shop/diagnostics/tongue-depressors is already about this, and Google has not shown it for anything yet, so this is a crawl problem and writing will not fix it",
-     "score": 61.0,
+     "score": 60.0,
      "serves_a_buyer": 0.72
-    }
-   ]
-  },
-  {
-   "key": "page:/directory/sharps-disposal-perth/swan",
-   "kind": "page",
-   "action": "expand",
-   "action_kind": "expand_unseen",
-   "target": "sharps waste disposal",
-   "page": "/directory/sharps-disposal-perth/swan",
-   "score": 59.4,
-   "lead_score": 59.4,
-   "volume": 40,
-   "terms": [
-    "sharps waste disposal"
-   ],
-   "rivals": [],
-   "constraint": "Describe how to find a drop-off point and who to ask. Never publish specific addresses, opening hours or council contact details. They go stale and a stale address sends somebody with used needles to a locked door.",
-   "held": [],
-   "unjudged": 0,
-   "why": "/directory/sharps-disposal-perth/swan is already about this, and Google has not shown it for anything yet, so this is a crawl problem and writing will not fix it",
-   "in_our_catalogue": true,
-   "members": [
-    {
-     "keyword": "sharps waste disposal",
-     "volume": 40,
-     "difficulty": 1,
-     "traffic_potential": 1200,
-     "intents": [
-      "informational",
-      "commercial",
-      "transactional",
-      "local"
-     ],
-     "intent_weight": 1.0,
-     "rival": null,
-     "rival_lane": null,
-     "our_position": null,
-     "our_page": null,
-     "best_home": "/directory/sharps-disposal-perth/swan",
-     "home_fit": 0.889,
-     "safe_to_target": 0.96,
-     "brand_term_is_theirs": 0.03,
-     "names_a_rival_shop": false,
-     "constraint": "Describe how to find a drop-off point and who to ask. Never publish specific addresses, opening hours or council contact details. They go stale and a stale address sends somebody with used needles to a locked door.",
-     "action": "expand",
-     "action_kind": "expand_unseen",
-     "action_weight": 0.1,
-     "why": "/directory/sharps-disposal-perth/swan is already about this, and Google has not shown it for anything yet, so this is a crawl problem and writing will not fix it",
-     "score": 59.4,
-     "serves_a_buyer": 0.49
-    }
-   ]
-  },
-  {
-   "key": "page:/shop/wound-care/conforming-bandages",
-   "kind": "page",
-   "action": "expand",
-   "action_kind": "expand_unseen",
-   "target": "conforming bandage",
-   "page": "/shop/wound-care/conforming-bandages",
-   "score": 50.8,
-   "lead_score": 50.8,
-   "volume": 500,
-   "terms": [
-    "conforming bandage"
-   ],
-   "rivals": [],
-   "constraint": "",
-   "held": [],
-   "unjudged": 0,
-   "why": "/shop/wound-care/conforming-bandages is already about this, and Google has not shown it for anything yet, so this is a crawl problem and writing will not fix it",
-   "in_our_catalogue": true,
-   "members": [
-    {
-     "keyword": "conforming bandage",
-     "volume": 500,
-     "difficulty": 0,
-     "traffic_potential": 70,
-     "intents": [
-      "commercial",
-      "informational",
-      "transactional"
-     ],
-     "intent_weight": 1.017,
-     "rival": null,
-     "rival_lane": null,
-     "our_position": null,
-     "our_page": null,
-     "best_home": "/shop/wound-care/conforming-bandages",
-     "home_fit": 1.0,
-     "safe_to_target": 0.98,
-     "brand_term_is_theirs": 0.03,
-     "names_a_rival_shop": false,
-     "constraint": "",
-     "action": "expand",
-     "action_kind": "expand_unseen",
-     "action_weight": 0.1,
-     "why": "/shop/wound-care/conforming-bandages is already about this, and Google has not shown it for anything yet, so this is a crawl problem and writing will not fix it",
-     "score": 50.8,
-     "serves_a_buyer": 0.77
-    }
-   ]
-  },
-  {
-   "key": "page:/directory/sharps-disposal-perth/cockburn",
-   "kind": "page",
-   "action": "expand",
-   "action_kind": "expand_unseen",
-   "target": "sharps disposal pharmacy near me",
-   "page": "/directory/sharps-disposal-perth/cockburn",
-   "score": 46.6,
-   "lead_score": 46.6,
-   "volume": 500,
-   "terms": [
-    "sharps disposal pharmacy near me"
-   ],
-   "rivals": [],
-   "constraint": "Describe how to find a drop-off point and who to ask. Never publish specific addresses, opening hours or council contact details. They go stale and a stale address sends somebody with used needles to a locked door.",
-   "held": [],
-   "unjudged": 0,
-   "why": "/directory/sharps-disposal-perth/cockburn is already about this, and Google has not shown it for anything yet, so this is a crawl problem and writing will not fix it",
-   "in_our_catalogue": false,
-   "members": [
-    {
-     "keyword": "sharps disposal pharmacy near me",
-     "volume": 500,
-     "difficulty": 2,
-     "traffic_potential": 500,
-     "intents": [
-      "informational",
-      "local"
-     ],
-     "intent_weight": 0.95,
-     "rival": null,
-     "rival_lane": null,
-     "our_position": null,
-     "our_page": null,
-     "best_home": "/directory/sharps-disposal-perth/cockburn",
-     "home_fit": 0.889,
-     "safe_to_target": 0.94,
-     "brand_term_is_theirs": 0.05,
-     "names_a_rival_shop": false,
-     "constraint": "Describe how to find a drop-off point and who to ask. Never publish specific addresses, opening hours or council contact details. They go stale and a stale address sends somebody with used needles to a locked door.",
-     "action": "expand",
-     "action_kind": "expand_unseen",
-     "action_weight": 0.1,
-     "why": "/directory/sharps-disposal-perth/cockburn is already about this, and Google has not shown it for anything yet, so this is a crawl problem and writing will not fix it",
-     "score": 46.6,
-     "serves_a_buyer": 0.25
     }
    ]
   },
@@ -4962,8 +4870,8 @@
    "action_kind": "new",
    "target": "bunnings syringe",
    "page": null,
-   "score": 39.4,
-   "lead_score": 39.4,
+   "score": 37.5,
+   "lead_score": 37.5,
    "volume": 150,
    "terms": [
     "bunnings syringe"
@@ -4985,7 +4893,7 @@
       "transactional",
       "branded"
      ],
-     "intent_weight": 1.05,
+     "intent_weight": 1.0,
      "rival": null,
      "rival_lane": null,
      "our_position": null,
@@ -5000,7 +4908,7 @@
      "action_kind": "new",
      "action_weight": 1.0,
      "why": "nothing on the site covers this",
-     "score": 39.4,
+     "score": 37.5,
      "serves_a_buyer": 0.88
     }
    ]
@@ -5012,8 +4920,8 @@
    "action_kind": "expand_unseen",
    "target": "plastic syringe",
    "page": "/directory/sharps-disposal-perth/armadale",
-   "score": 36.8,
-   "lead_score": 36.8,
+   "score": 35.0,
+   "lead_score": 35.0,
    "volume": 350,
    "terms": [
     "plastic syringe"
@@ -5034,7 +4942,7 @@
       "commercial",
       "transactional"
      ],
-     "intent_weight": 1.05,
+     "intent_weight": 1.0,
      "rival": null,
      "rival_lane": null,
      "our_position": null,
@@ -5049,161 +4957,8 @@
      "action_kind": "expand_unseen",
      "action_weight": 0.1,
      "why": "/directory/sharps-disposal-perth/armadale is already about this, and Google has not shown it for anything yet, so this is a crawl problem and writing will not fix it",
-     "score": 36.8,
+     "score": 35.0,
      "serves_a_buyer": 0.94
-    }
-   ]
-  },
-  {
-   "key": "page:/learn/wound-dressing-types",
-   "kind": "page",
-   "action": "expand",
-   "action_kind": "expand_unseen",
-   "target": "wound dressing types",
-   "page": "/learn/wound-dressing-types",
-   "score": 34.4,
-   "lead_score": 18.1,
-   "volume": 300,
-   "terms": [
-    "wound dressing types",
-    "types of dressings"
-   ],
-   "rivals": [],
-   "constraint": "",
-   "held": [],
-   "unjudged": 0,
-   "why": "/learn/wound-dressing-types is already about this, and Google has not shown it for anything yet, so this is a crawl problem and writing will not fix it",
-   "in_our_catalogue": false,
-   "members": [
-    {
-     "keyword": "wound dressing types",
-     "volume": 200,
-     "difficulty": 5,
-     "traffic_potential": 350,
-     "intents": [
-      "informational"
-     ],
-     "intent_weight": 0.95,
-     "rival": null,
-     "rival_lane": null,
-     "our_position": null,
-     "our_page": null,
-     "best_home": "/learn/wound-dressing-types",
-     "home_fit": 1.0,
-     "safe_to_target": 0.99,
-     "brand_term_is_theirs": 0.02,
-     "names_a_rival_shop": false,
-     "constraint": "",
-     "action": "expand",
-     "action_kind": "expand_unseen",
-     "action_weight": 0.1,
-     "why": "/learn/wound-dressing-types is already about this, and Google has not shown it for anything yet, so this is a crawl problem and writing will not fix it",
-     "score": 18.1,
-     "serves_a_buyer": 0.23
-    },
-    {
-     "keyword": "types of dressings",
-     "volume": 100,
-     "difficulty": 2,
-     "traffic_potential": 350,
-     "intents": [
-      "informational"
-     ],
-     "intent_weight": 0.95,
-     "rival": null,
-     "rival_lane": null,
-     "our_position": null,
-     "our_page": null,
-     "best_home": "/learn/wound-dressing-types",
-     "home_fit": 0.833,
-     "safe_to_target": 0.94,
-     "brand_term_is_theirs": 0.02,
-     "names_a_rival_shop": false,
-     "constraint": "",
-     "action": "expand",
-     "action_kind": "expand_unseen",
-     "action_weight": 0.1,
-     "why": "/learn/wound-dressing-types is already about this, and Google has not shown it for anything yet, so this is a crawl problem and writing will not fix it",
-     "score": 16.3,
-     "serves_a_buyer": 0.16
-    }
-   ]
-  },
-  {
-   "key": "page:/directory/sharps-disposal-adelaide/campbelltown",
-   "kind": "page",
-   "action": "expand",
-   "action_kind": "expand_unseen",
-   "target": "needle disposal near me",
-   "page": "/directory/sharps-disposal-adelaide/campbelltown",
-   "score": 31.0,
-   "lead_score": 17.0,
-   "volume": 300,
-   "terms": [
-    "needle disposal near me",
-    "needle disposal"
-   ],
-   "rivals": [],
-   "constraint": "Same as sharps: the method and the authority to ask, never a list of locations.",
-   "held": [],
-   "unjudged": 0,
-   "why": "/directory/sharps-disposal-adelaide/campbelltown is already about this, and Google has not shown it for anything yet, so this is a crawl problem and writing will not fix it",
-   "in_our_catalogue": true,
-   "members": [
-    {
-     "keyword": "needle disposal near me",
-     "volume": 150,
-     "difficulty": 1,
-     "traffic_potential": 350,
-     "intents": [
-      "informational",
-      "transactional",
-      "local"
-     ],
-     "intent_weight": 0.983,
-     "rival": null,
-     "rival_lane": null,
-     "our_position": null,
-     "our_page": null,
-     "best_home": "/directory/sharps-disposal-adelaide/campbelltown",
-     "home_fit": 0.833,
-     "safe_to_target": 0.95,
-     "brand_term_is_theirs": 0.03,
-     "names_a_rival_shop": false,
-     "constraint": "Same as sharps: the method and the authority to ask, never a list of locations.",
-     "action": "expand",
-     "action_kind": "expand_unseen",
-     "action_weight": 0.1,
-     "why": "/directory/sharps-disposal-adelaide/campbelltown is already about this, and Google has not shown it for anything yet, so this is a crawl problem and writing will not fix it",
-     "score": 17.0,
-     "serves_a_buyer": 0.2
-    },
-    {
-     "keyword": "needle disposal",
-     "volume": 150,
-     "difficulty": 2,
-     "traffic_potential": 150,
-     "intents": [
-      "informational",
-      "local"
-     ],
-     "intent_weight": 0.95,
-     "rival": null,
-     "rival_lane": null,
-     "our_position": null,
-     "our_page": null,
-     "best_home": "/directory/sharps-disposal-adelaide/campbelltown",
-     "home_fit": 0.833,
-     "safe_to_target": 0.96,
-     "brand_term_is_theirs": 0.03,
-     "names_a_rival_shop": false,
-     "constraint": "Same as sharps: the method and the authority to ask, never a list of locations.",
-     "action": "expand",
-     "action_kind": "expand_unseen",
-     "action_weight": 0.1,
-     "why": "/directory/sharps-disposal-adelaide/campbelltown is already about this, and Google has not shown it for anything yet, so this is a crawl problem and writing will not fix it",
-     "score": 14.0,
-     "serves_a_buyer": 0.3
     }
    ]
   },
@@ -5214,8 +4969,8 @@
    "action_kind": "expand_unseen",
    "target": "dental syringe",
    "page": "/directory/needle-and-syringe-programs",
-   "score": 30.5,
-   "lead_score": 30.5,
+   "score": 30.0,
+   "lead_score": 30.0,
    "volume": 300,
    "terms": [
     "dental syringe"
@@ -5237,7 +4992,7 @@
       "commercial",
       "transactional"
      ],
-     "intent_weight": 1.017,
+     "intent_weight": 1.0,
      "rival": null,
      "rival_lane": null,
      "our_position": null,
@@ -5252,7 +5007,7 @@
      "action_kind": "expand_unseen",
      "action_weight": 0.1,
      "why": "/directory/needle-and-syringe-programs is already about this, and Google has not shown it for anything yet, so this is a crawl problem and writing will not fix it",
-     "score": 30.5,
+     "score": 30.0,
      "serves_a_buyer": 0.65
     }
    ]
@@ -5264,8 +5019,8 @@
    "action_kind": "expand_unseen",
    "target": "luer lock",
    "page": "/shop/syringes-needles/luer-lock-syringes",
-   "score": 30.5,
-   "lead_score": 30.5,
+   "score": 30.0,
+   "lead_score": 30.0,
    "volume": 300,
    "terms": [
     "luer lock"
@@ -5287,7 +5042,7 @@
       "informational",
       "transactional"
      ],
-     "intent_weight": 1.017,
+     "intent_weight": 1.0,
      "rival": null,
      "rival_lane": null,
      "our_position": null,
@@ -5302,7 +5057,7 @@
      "action_kind": "expand_unseen",
      "action_weight": 0.1,
      "why": "/shop/syringes-needles/luer-lock-syringes is already about this, and Google has not shown it for anything yet, so this is a crawl problem and writing will not fix it",
-     "score": 30.5,
+     "score": 30.0,
      "serves_a_buyer": 0.65
     }
    ]
@@ -5314,8 +5069,8 @@
    "action_kind": "expand_unseen",
    "target": "elastic adhesive bandage",
    "page": "/shop/taping-supports/elastic-adhesive-bandage",
-   "score": 25.4,
-   "lead_score": 25.4,
+   "score": 25.0,
+   "lead_score": 25.0,
    "volume": 250,
    "terms": [
     "elastic adhesive bandage"
@@ -5337,7 +5092,7 @@
       "informational",
       "transactional"
      ],
-     "intent_weight": 1.017,
+     "intent_weight": 1.0,
      "rival": null,
      "rival_lane": null,
      "our_position": null,
@@ -5352,7 +5107,7 @@
      "action_kind": "expand_unseen",
      "action_weight": 0.1,
      "why": "/shop/taping-supports/elastic-adhesive-bandage is already about this, and Google has not shown it for anything yet, so this is a crawl problem and writing will not fix it",
-     "score": 25.4,
+     "score": 25.0,
      "serves_a_buyer": 0.83
     }
    ]
@@ -5441,8 +5196,8 @@
    "action_kind": "new",
    "target": "wegovy pen needles chemist warehouse",
    "page": null,
-   "score": 19.1,
-   "lead_score": 19.1,
+   "score": 18.1,
+   "lead_score": 18.1,
    "volume": 150,
    "terms": [
     "wegovy pen needles chemist warehouse"
@@ -5465,7 +5220,7 @@
       "branded",
       "local"
      ],
-     "intent_weight": 1.017,
+     "intent_weight": 0.967,
      "rival": null,
      "rival_lane": null,
      "our_position": null,
@@ -5480,8 +5235,58 @@
      "action_kind": "new",
      "action_weight": 1.0,
      "why": "nothing on the site covers this",
-     "score": 19.1,
+     "score": 18.1,
      "serves_a_buyer": 0.94
+    }
+   ]
+  },
+  {
+   "key": "page:/directory/sharps-disposal-adelaide/campbelltown",
+   "kind": "page",
+   "action": "expand",
+   "action_kind": "expand_unseen",
+   "target": "needle disposal near me",
+   "page": "/directory/sharps-disposal-adelaide/campbelltown",
+   "score": 16.7,
+   "lead_score": 16.7,
+   "volume": 150,
+   "terms": [
+    "needle disposal near me"
+   ],
+   "rivals": [],
+   "constraint": "Same as sharps: the method and the authority to ask, never a list of locations.",
+   "held": [],
+   "unjudged": 0,
+   "why": "/directory/sharps-disposal-adelaide/campbelltown is already about this, and Google has not shown it for anything yet, so this is a crawl problem and writing will not fix it",
+   "in_our_catalogue": true,
+   "members": [
+    {
+     "keyword": "needle disposal near me",
+     "volume": 150,
+     "difficulty": 1,
+     "traffic_potential": 350,
+     "intents": [
+      "informational",
+      "transactional",
+      "local"
+     ],
+     "intent_weight": 0.967,
+     "rival": null,
+     "rival_lane": null,
+     "our_position": null,
+     "our_page": null,
+     "best_home": "/directory/sharps-disposal-adelaide/campbelltown",
+     "home_fit": 0.833,
+     "safe_to_target": 0.95,
+     "brand_term_is_theirs": 0.03,
+     "names_a_rival_shop": false,
+     "constraint": "Same as sharps: the method and the authority to ask, never a list of locations.",
+     "action": "expand",
+     "action_kind": "expand_unseen",
+     "action_weight": 0.1,
+     "why": "/directory/sharps-disposal-adelaide/campbelltown is already about this, and Google has not shown it for anything yet, so this is a crawl problem and writing will not fix it",
+     "score": 16.7,
+     "serves_a_buyer": 0.2
     }
    ]
   },
@@ -5590,8 +5395,8 @@
    "action_kind": "expand_unseen",
    "target": "pen needles",
    "page": "/shop/syringes-needles/pen-needles",
-   "score": 7.1,
-   "lead_score": 7.1,
+   "score": 7.0,
+   "lead_score": 7.0,
    "volume": 70,
    "terms": [
     "pen needles"
@@ -5613,7 +5418,7 @@
       "informational",
       "transactional"
      ],
-     "intent_weight": 1.017,
+     "intent_weight": 1.0,
      "rival": null,
      "rival_lane": null,
      "our_position": null,
@@ -5628,7 +5433,7 @@
      "action_kind": "expand_unseen",
      "action_weight": 0.1,
      "why": "/shop/syringes-needles/pen-needles is already about this, and Google has not shown it for anything yet, so this is a crawl problem and writing will not fix it",
-     "score": 7.1,
+     "score": 7.0,
      "serves_a_buyer": 0.78
     }
    ]
@@ -5640,8 +5445,8 @@
    "action_kind": "expand_unseen",
    "target": "isolation gown",
    "page": "/shop/gloves-ppe/isolation-gowns",
-   "score": 5.1,
-   "lead_score": 5.1,
+   "score": 5.0,
+   "lead_score": 5.0,
    "volume": 50,
    "terms": [
     "isolation gown"
@@ -5663,7 +5468,7 @@
       "informational",
       "transactional"
      ],
-     "intent_weight": 1.017,
+     "intent_weight": 1.0,
      "rival": null,
      "rival_lane": null,
      "our_position": null,
@@ -5678,59 +5483,8 @@
      "action_kind": "expand_unseen",
      "action_weight": 0.1,
      "why": "/shop/gloves-ppe/isolation-gowns is already about this, and Google has not shown it for anything yet, so this is a crawl problem and writing will not fix it",
-     "score": 5.1,
-     "serves_a_buyer": 0.74
-    }
-   ]
-  },
-  {
-   "key": "page:/directory/sharps-disposal-melbourne/yarra",
-   "kind": "page",
-   "action": "expand",
-   "action_kind": "expand_unseen",
-   "target": "medical sharps disposal service",
-   "page": "/directory/sharps-disposal-melbourne/yarra",
-   "score": 5.0,
-   "lead_score": 5.0,
-   "volume": 100,
-   "terms": [
-    "medical sharps disposal service"
-   ],
-   "rivals": [],
-   "constraint": "Describe how to find a drop-off point and who to ask. Never publish specific addresses, opening hours or council contact details. They go stale and a stale address sends somebody with used needles to a locked door.",
-   "held": [],
-   "unjudged": 0,
-   "why": "/directory/sharps-disposal-melbourne/yarra is already about this, and Google has not shown it for anything yet, so this is a crawl problem and writing will not fix it",
-   "in_our_catalogue": false,
-   "members": [
-    {
-     "keyword": "medical sharps disposal service",
-     "volume": 100,
-     "difficulty": 50,
-     "traffic_potential": 0,
-     "intents": [
-      "informational",
-      "commercial",
-      "transactional",
-      "local"
-     ],
-     "intent_weight": 1.0,
-     "rival": null,
-     "rival_lane": null,
-     "our_position": null,
-     "our_page": null,
-     "best_home": "/directory/sharps-disposal-melbourne/yarra",
-     "home_fit": 0.75,
-     "safe_to_target": 0.96,
-     "brand_term_is_theirs": 0.04,
-     "names_a_rival_shop": false,
-     "constraint": "Describe how to find a drop-off point and who to ask. Never publish specific addresses, opening hours or council contact details. They go stale and a stale address sends somebody with used needles to a locked door.",
-     "action": "expand",
-     "action_kind": "expand_unseen",
-     "action_weight": 0.1,
-     "why": "/directory/sharps-disposal-melbourne/yarra is already about this, and Google has not shown it for anything yet, so this is a crawl problem and writing will not fix it",
      "score": 5.0,
-     "serves_a_buyer": 0.21
+     "serves_a_buyer": 0.74
     }
    ]
   },
@@ -5741,8 +5495,8 @@
    "action_kind": "expand_unseen",
    "target": "sharps disposal adelaide",
    "page": "/directory/sharps-disposal-adelaide",
-   "score": 3.0,
-   "lead_score": 3.0,
+   "score": 2.9,
+   "lead_score": 2.9,
    "volume": 60,
    "terms": [
     "sharps disposal adelaide"
@@ -5764,7 +5518,7 @@
       "transactional",
       "local"
      ],
-     "intent_weight": 0.983,
+     "intent_weight": 0.967,
      "rival": null,
      "rival_lane": null,
      "our_position": null,
@@ -5779,11 +5533,17 @@
      "action_kind": "expand_unseen",
      "action_weight": 0.1,
      "why": "/directory/sharps-disposal-adelaide is already about this, and Google has not shown it for anything yet, so this is a crawl problem and writing will not fix it",
-     "score": 3.0,
+     "score": 2.9,
      "serves_a_buyer": 0.42
     }
    ]
   }
  ],
- "actionable": []
+ "actionable": [
+  "page:/shop/syringes-needles",
+  "page:/shop/diluents-swabs/bacteriostatic-water",
+  "page:/learn/alcohol-swabs-and-wipes",
+  "page:/learn/bandage-types",
+  "page:/learn/wound-dressing-types"
+ ]
 }

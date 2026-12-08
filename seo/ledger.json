@@ -2,6 +2,17 @@
  "entries": [
   {
    "date": "2026-12-08",
+   "cluster": "page:/shop/syringes-needles",
+   "target": "insulin needles",
+   "action": "expand",
+   "page": "/shop/syringes-needles",
+   "brief": "seo/briefs/2026-12-08-insulin-needles.md",
+   "page_hash": "6b1a38ad8b4c28c7",
+   "prose_hash": "316337016ac5c323",
+   "score_when_chosen": 15474.0
+  },
+  {
+   "date": "2026-12-08",
    "cluster": "topic:nitrile",
    "target": "nitrile disposable gloves",
    "action": "new",
