@@ -41,11 +41,11 @@ again, queues whatever is still not indexed, and says how many are left.
 - https://goodpracticesupply.com.au/directory/needle-and-syringe-programs-act
 - https://goodpracticesupply.com.au/directory/needle-and-syringe-programs-nt
 - https://goodpracticesupply.com.au/directory/wound-care-services
-- https://goodpracticesupply.com.au/directory/clinical-waste-collectors
-- https://goodpracticesupply.com.au/directory/sharps-rules-by-state
 
 ## Batch 3
 
+- https://goodpracticesupply.com.au/directory/clinical-waste-collectors
+- https://goodpracticesupply.com.au/directory/sharps-rules-by-state
 - https://goodpracticesupply.com.au/for/glp-1-injections
 - https://goodpracticesupply.com.au/for/clinic-fit-out
 - https://goodpracticesupply.com.au/always-stocked
@@ -56,11 +56,11 @@ again, queues whatever is still not indexed, and says how many are left.
 - https://goodpracticesupply.com.au/shop/wound-care
 - https://goodpracticesupply.com.au/shop/diagnostics
 - https://goodpracticesupply.com.au/shop/hygiene-cleaning
-- https://goodpracticesupply.com.au/shop/taping-supports
-- https://goodpracticesupply.com.au/shop/gloves-ppe
 
 ## Batch 4
 
+- https://goodpracticesupply.com.au/shop/taping-supports
+- https://goodpracticesupply.com.au/shop/gloves-ppe
 - https://goodpracticesupply.com.au/shop/diluents-swabs
 - https://goodpracticesupply.com.au/shop/clinic-disposal
 - https://goodpracticesupply.com.au/shop/syringes-needles/drawing-up-needles
@@ -71,11 +71,11 @@ again, queues whatever is still not indexed, and says how many are left.
 - https://goodpracticesupply.com.au/shop/diagnostics/blood-glucose-test-strips
 - https://goodpracticesupply.com.au/shop/diagnostics/ultrasound-gel
 - https://goodpracticesupply.com.au/shop/diagnostics/urinalysis-strips
-- https://goodpracticesupply.com.au/shop/taping-supports/kinesiology-tape
-- https://goodpracticesupply.com.au/shop/syringes-needles/u-100-insulin-syringes
 
 ## Batch 5
 
+- https://goodpracticesupply.com.au/shop/taping-supports/kinesiology-tape
+- https://goodpracticesupply.com.au/shop/syringes-needles/u-100-insulin-syringes
 - https://goodpracticesupply.com.au/shop/syringes-needles/luer-lock-syringes
 - https://goodpracticesupply.com.au/shop/syringes-needles/hypodermic-needles
 - https://goodpracticesupply.com.au/shop/syringes-needles/vial-access-devices
@@ -86,11 +86,11 @@ again, queues whatever is still not indexed, and says how many are left.
 - https://goodpracticesupply.com.au/shop/gloves-ppe/isolation-gowns
 - https://goodpracticesupply.com.au/shop/gloves-ppe/aprons-on-a-roll
 - https://goodpracticesupply.com.au/shop/gloves-ppe/alcohol-hand-rub
-- https://goodpracticesupply.com.au/shop/diluents-swabs/sterile-water-for-injection
-- https://goodpracticesupply.com.au/shop/diluents-swabs/chlorhexidine-skin-prep
 
 ## Batch 6
 
+- https://goodpracticesupply.com.au/shop/diluents-swabs/sterile-water-for-injection
+- https://goodpracticesupply.com.au/shop/diluents-swabs/chlorhexidine-skin-prep
 - https://goodpracticesupply.com.au/shop/diluents-swabs/sodium-chloride-sachets
 - https://goodpracticesupply.com.au/shop/diluents-swabs/cotton-wool-balls
 - https://goodpracticesupply.com.au/shop/wound-care/non-adherent-dressings
@@ -101,11 +101,11 @@ again, queues whatever is still not indexed, and says how many are left.
 - https://goodpracticesupply.com.au/shop/wound-care/adhesive-plasters
 - https://goodpracticesupply.com.au/shop/wound-care/hydrocolloid-foam-dressings
 - https://goodpracticesupply.com.au/shop/wound-care/silicone-scar-gel
-- https://goodpracticesupply.com.au/shop/diagnostics/safety-lancets
-- https://goodpracticesupply.com.au/shop/diagnostics/thermometer-probe-covers
 
 ## Batch 7
 
+- https://goodpracticesupply.com.au/shop/diagnostics/safety-lancets
+- https://goodpracticesupply.com.au/shop/diagnostics/thermometer-probe-covers
 - https://goodpracticesupply.com.au/shop/diagnostics/vaginal-speculum-disposable
 - https://goodpracticesupply.com.au/shop/diagnostics/ecg-electrodes
 - https://goodpracticesupply.com.au/shop/diagnostics/otoscope-ear-specula
@@ -116,11 +116,11 @@ again, queues whatever is still not indexed, and says how many are left.
 - https://goodpracticesupply.com.au/shop/clinic-disposal/blueys-underpads
 - https://goodpracticesupply.com.au/shop/clinic-disposal/clinical-waste-bags
 - https://goodpracticesupply.com.au/shop/clinic-disposal/surface-wipes-clinical
-- https://goodpracticesupply.com.au/shop/clinic-disposal/incontinence-pads
-- https://goodpracticesupply.com.au/shop/hygiene-cleaning/hand-soap
 
 ## Batch 8
 
+- https://goodpracticesupply.com.au/shop/clinic-disposal/incontinence-pads
+- https://goodpracticesupply.com.au/shop/hygiene-cleaning/hand-soap
 - https://goodpracticesupply.com.au/shop/hygiene-cleaning/hand-towels
 - https://goodpracticesupply.com.au/shop/hygiene-cleaning/facial-tissues
 - https://goodpracticesupply.com.au/shop/hygiene-cleaning/cotton-wool-rolls
