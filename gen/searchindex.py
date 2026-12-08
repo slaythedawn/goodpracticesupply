@@ -12,6 +12,7 @@ sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from catalogue import CATEGORIES
 from guidecontent import GUIDES
 import directory as DIRECTORY
+import seo as SEO
 
 DOCS = str(pathlib.Path(__file__).resolve().parent.parent / 'docs')
 
@@ -98,6 +99,9 @@ PAGES = [
 
 # The same idea for the guides: the words somebody types that the title does
 # not use.
+# Reworded from the one table in seo.py while no price is shown.
+PAGES = SEO.unprice(PAGES)
+
 GUIDE_SYNONYMS = {
     'needle-numbers-explained': 'gauge length units needle size meaning',
     'gauge-comparison':         '29g 30g 31g which gauge pen needle',

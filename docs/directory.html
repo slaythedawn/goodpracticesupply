@@ -137,9 +137,9 @@
   <div data-gp-header style="position:fixed;top:0;left:0;right:0;z-index:71">
   <div style="background:#143026;color:#B7CFC3;font-size:12.5px">
     <div style="max-width:1440px;margin:0 auto;padding:7px clamp(18px,4vw,32px);display:flex;justify-content:center;gap:6px clamp(14px,3vw,30px);flex-wrap:wrap;text-align:center">
-      <span data-gp-launch-cta="Free delivery over $99" data-gp-launch-wait="Prices on the page">Prices on the page</span>
+      <span data-gp-launch-cta="Free delivery over $99" data-gp-launch-wait="Ordering not open yet">Ordering not open yet</span>
       <span style="color:#2A5245" data-gp-desktoponly>&middot;</span>
-      <span data-gp-launch-cta="Dispatched from Sydney" data-gp-launch-wait="Pre-order open">Pre-order open</span>
+      <span data-gp-launch-cta="Dispatched from Sydney" data-gp-launch-wait="Register interest on any product">Register interest on any product</span>
       <span style="color:#2A5245" data-gp-desktoponly>&middot;</span>
       <a href="/contact" style="color:#FAFAFA">Help</a>
     </div>
@@ -289,7 +289,7 @@
 <section data-d="prose" id="for-clinics-and-studios" style="scroll-margin-top:136px">
 <h2 data-d="sec-h">For clinics and studios <span data-d="sec-n">2</span></h2>
 <div data-d="tiles" data-wide>
-<a data-d="tile" href="/directory/clinical-waste-collectors"><svg data-d="ico" viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.500" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 7h11v9H3zM14 10h4l3 3v3h-7z"/><circle cx="7.500" cy="17.500" r="1.800"/><circle cx="17.500" cy="17.500" r="1.800"/></svg><em>36 companies · checked 2 December 2026</em><b>Clinical waste and sharps collectors for clinics</b><span>Companies that collect sharps and clinical waste from small clinics, by state.</span></a>
+<a data-d="tile" href="/directory/clinical-waste-collectors"><svg data-d="ico" viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.500" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 7h11v9H3zM14 10h4l3 3v3h-7z"/><circle cx="7.500" cy="17.500" r="1.800"/><circle cx="17.500" cy="17.500" r="1.800"/></svg><em>35 companies · checked 2 December 2026</em><b>Clinical waste and sharps collectors for clinics</b><span>Companies that collect sharps and clinical waste from small clinics, by state.</span></a>
 <a data-d="tile" href="/directory/sharps-rules-by-state"><svg data-d="ico" viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.500" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 3h7l4 4v14H7z"/><path d="M14 3v4h4M10 12h5M10 16h5"/></svg><em>22 official pages · checked 2 December 2026</em><b>Rules for premises that use sharps, state by state</b><span>The official pages on skin penetration, clinical waste and sharps for businesses in each state and territory.</span></a>
 </div>
 </section>
@@ -361,6 +361,8 @@
             email: email,
             source: form.getAttribute('data-gp-source') || location.pathname,
             interest: form.getAttribute('data-gp-interest') || 'general',
+            option: form.getAttribute('data-gp-option') || '',
+            pack: form.getAttribute('data-gp-pack') || '',
             website: form.querySelector('[name=website]').value
           })
         }).then(function (r) {
@@ -368,7 +370,15 @@
         }).then(function (d) {
           if (d && d.ok) {
             form.querySelector('[name=email]').value = '';
-            say('You are on the list. Thanks.', true);
+            say(form.getAttribute('data-gp-done') || 'You are on the list. Thanks.', true);
+            // Counted, when analytics is on. The page and the product go with
+            // it and the address never does.
+            if (window.gpTrack) {
+              window.gpTrack(form.hasAttribute('data-gp-product') ? 'product_interest' : 'sign_up', {
+                source: form.getAttribute('data-gp-source') || location.pathname,
+                interest: form.getAttribute('data-gp-interest') || 'general'
+              });
+            }
           } else {
             say((d && d.message) || 'Something went wrong. Try again in a minute.', false);
           }

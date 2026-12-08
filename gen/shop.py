@@ -1,12 +1,24 @@
 import io, json, os, re, sys, html
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
-from catalogue import CATEGORIES, SHOTS, I, REGULATORY
+from catalogue import CATEGORIES, SHOTS, I, REGULATORY, SOURCING
 import seo as SEO
 
 # Said once above a product grid, because a page of prices with no way to act
 # on them reads as a shop you can order from. The honest fix is to say what the
 # prices are, which also answers the question a reader was about to ask.
+# Every product is in one of two states and the shop says which, on the card
+# and on the page. SOURCING in catalogue.py is the list.
+STATE_IN, STATE_OUT = 'Being sourced', 'Not in our first range'
+def state_of(p):
+    return STATE_IN if p['slug'] in SOURCING else STATE_OUT
+
 GRID_STATE = (
+    'Nothing here can be ordered yet, and no prices are shown because none is '
+    'final. Products marked Being sourced are the ones we have gone to '
+    'manufacturers for first. Open any product to leave an email address. We '
+    'tell you when it can be ordered or, for a product outside that first '
+    'range, if we decide to stock it.'
+    if not SEO.SHOW_PRICES else
     'Prices are indicative while the range is being finalised, and you cannot '
     'check out yet. Open any product to pre-order it, which takes an email '
     'address and no payment, and the price and the pack size are confirmed '
@@ -148,7 +160,7 @@ USE_WITH = {
 }
 
 def use_with(cat_slug, heading='Use it with'):
-    links=USE_WITH.get(cat_slug) or []
+    links=SEO.unprice(USE_WITH.get(cat_slug) or [])
     if not links: return ''
     o=[]; a=o.append
     a('    <section style="border-bottom:1px solid #E3E3E1">\n      <div style="%s">\n'%WRAP)
@@ -174,7 +186,18 @@ def product_card(cat, p):
             '                <span style="font-size:16.5px;font-weight:600">%s</span>\n'
             '                <span style="%s;font-size:12px;color:#59595A">%s</span>\n'
             '              </span>\n            </span>\n          </a>\n'
-            %(url,p['tag'],I[key],E(alt),MONO,E(p['spec']),E(p['name']),money(p['packs'][0][1]),MONO,E(p['packs'][0][0])))
+            %(url,p['tag'],I[key],E(alt),MONO,E(p['spec']),E(p['name']),money(p['packs'][0][1]),MONO,E(p['packs'][0][0]))
+            if SEO.SHOW_PRICES else
+            '          <a href="%s" data-card data-tag="%s" style="border:1px solid #E3E3E1;border-radius:22px;overflow:hidden;display:block;background:#FAFAFA" style-hover="border-color:#0E0E0E">\n'
+            '            <span style="display:block;background:#EDEDEB;aspect-ratio:4/3;overflow:hidden">\n'
+            '              <img src="%s" alt="%s" loading="lazy" decoding="async" style="width:100%%;height:100%%;object-fit:cover">\n            </span>\n'
+            '            <span style="padding:18px 20px 20px;display:flex;flex-direction:column;gap:7px">\n'
+            '              <span style="%s;font-size:11.5px;letter-spacing:.1em;text-transform:uppercase;color:#59595A">%s</span>\n'
+            '              <span style="font-family:\'Archivo\',sans-serif;font-weight:600;font-size:17px;letter-spacing:-.02em">%s</span>\n'
+            '              <span style="%s;font-size:12px;color:%s;margin-top:4px">%s</span>\n'
+            '            </span>\n          </a>\n'
+            %(url,p['tag'],I[key],E(alt),MONO,E(p['spec']),E(p['name']),MONO,
+              '#1C4034' if p['slug'] in SOURCING else '#59595A',state_of(p)))
 
 # ---------------------------------------------------------------- category page
 def build_category(cat):
@@ -186,7 +209,7 @@ def build_category(cat):
     a('        <div data-gp-pagehead-grid style="display:grid;grid-template-columns:repeat(auto-fit,minmax(min(340px,100%),1fr));gap:clamp(28px,4vw,64px);align-items:center">\n')
     a('          <div>\n            <span style="display:inline-block;%s;font-size:12px;letter-spacing:.16em;text-transform:uppercase;color:#1C4034;border:1px solid rgba(28,64,52,.3);border-radius:1000px;padding:7px 13px;margin-bottom:20px">%d products</span>\n'%(MONO,cat['count']))
     a('            <h1 style="%s">%s</h1>\n'%(H1,E(cat['name'])))
-    a('            <p style="%s">%s</p>\n          </div>\n'%(LEAD,EL(cat['intro'])))
+    a('            <p style="%s">%s</p>\n          </div>\n'%(LEAD,EL(SEO.unprice(cat['intro']))))
     a('          <div style="border-radius:28px;overflow:hidden;background:#EDEDEB;aspect-ratio:4/3">\n')
     a('            <img src="%s" alt="%s" fetchpriority="high" decoding="async" style="width:100%%;height:100%%;object-fit:cover">\n          </div>\n        </div>\n      </div>\n    </section>\n\n'%(cat['img'],E(cat['alt'])))
     # grid
@@ -316,10 +339,18 @@ def build_product(cat, p, idx):
     # buy panel
     a('          <div id="buy">\n')
     a('            <div style="display:flex;align-items:center;gap:12px;flex-wrap:wrap;margin-bottom:18px">\n')
+    sourcing = p['slug'] in SOURCING
     pill = ('In stock' if SEO.PURCHASABLE
+            else state_of(p) if not SEO.SHOW_PRICES
             else 'Pre-order' if SEO.PREORDER else 'Coming soon')
-    a('              <span style="display:inline-block;%s;font-size:11.5px;letter-spacing:.14em;text-transform:uppercase;color:#143026;background:#8FBFA6;border-radius:1000px;padding:7px 12px">%s</span>\n'%(MONO,pill))
-    a('              <span style="%s;font-size:11.5px;color:#59595A">{{ batchLine }}</span>\n            </div>\n'%MONO)
+    pill_style = ('color:#143026;background:#8FBFA6' if SEO.SHOW_PRICES or sourcing
+                  else 'color:#3A3A38;background:#E3E3E1')
+    a('              <span style="display:inline-block;%s;font-size:11.5px;letter-spacing:.14em;text-transform:uppercase;%s;border-radius:1000px;padding:7px 12px">%s</span>\n'%(MONO,pill_style,pill))
+    # A batch and an expiry belong to stock that exists. They were printed here
+    # as placeholders, on every product, until 8 December 2026.
+    if SEO.PURCHASABLE:
+        a('              <span style="%s;font-size:11.5px;color:#59595A">{{ batchLine }}</span>\n'%MONO)
+    a('            </div>\n')
     a('            <h1 style="font-family:\'Archivo\',sans-serif;font-weight:600;font-size:clamp(30px,3.4vw,46px);letter-spacing:-.035em;line-height:1.04;margin:0 0 14px">%s</h1>\n'%E(p['name']))
     a('            <p style="margin:0 0 26px;font-size:17px;line-height:1.55;color:#3A3A38;max-width:46ch">%s</p>\n'%E(p['blurb']))
     # variants
@@ -339,15 +370,18 @@ def build_product(cat, p, idx):
     a('            <div style="display:flex;flex-direction:column;gap:8px;margin-bottom:24px">\n')
     a('              <sc-for list="{{ packs }}" as="k" hint-placeholder-count="%d">\n'%len(p['packs']))
     a('                <button type="button" onClick="{{ k.pick }}" aria-pressed="{{ k.on }}" style="cursor:pointer;text-align:left;width:100%;display:flex;justify-content:space-between;align-items:center;gap:16px;font-family:\'Archivo\',sans-serif;font-size:15.5px;font-weight:500;border:1px solid {{ k.border }};background:{{ k.bg }};color:{{ k.fg }};border-radius:14px;padding:14px 18px">\n')
-    a('                  <span>{{ k.label }}</span>\n                  <span style="%s;font-size:14px">{{ k.price }}</span>\n'%MONO)
+    a('                  <span>{{ k.label }}</span>\n')
+    if SEO.SHOW_PRICES:
+        a('                  <span style="%s;font-size:14px">{{ k.price }}</span>\n'%MONO)
     a('                </button>\n              </sc-for>\n            </div>\n')
     # qty + cart
-    a('            <div style="display:flex;align-items:center;gap:16px;flex-wrap:wrap;margin-bottom:20px">\n')
-    a('              <div style="display:flex;align-items:center;gap:6px;border:1px solid #E3E3E1;border-radius:1000px;padding:6px 10px;background:#FAFAFA">\n')
-    a('                <button type="button" onClick="{{ dec }}" aria-label="Decrease quantity" style="border:0;background:none;cursor:pointer;font-size:19px;width:34px;height:34px;color:#0E0E0E">&minus;</button>\n')
-    a('                <span style="%s;font-size:15px;min-width:26px;text-align:center">{{ qty }}</span>\n'%MONO)
-    a('                <button type="button" onClick="{{ inc }}" aria-label="Increase quantity" style="border:0;background:none;cursor:pointer;font-size:19px;width:34px;height:34px;color:#0E0E0E">+</button>\n')
-    a('              </div>\n              <span style="%s;font-size:22px">{{ totalLabel }}</span>\n            </div>\n'%MONO)
+    if SEO.SHOW_PRICES:
+      a('            <div style="display:flex;align-items:center;gap:16px;flex-wrap:wrap;margin-bottom:20px">\n')
+      a('              <div style="display:flex;align-items:center;gap:6px;border:1px solid #E3E3E1;border-radius:1000px;padding:6px 10px;background:#FAFAFA">\n')
+      a('                <button type="button" onClick="{{ dec }}" aria-label="Decrease quantity" style="border:0;background:none;cursor:pointer;font-size:19px;width:34px;height:34px;color:#0E0E0E">&minus;</button>\n')
+      a('                <span style="%s;font-size:15px;min-width:26px;text-align:center">{{ qty }}</span>\n'%MONO)
+      a('                <button type="button" onClick="{{ inc }}" aria-label="Increase quantity" style="border:0;background:none;cursor:pointer;font-size:19px;width:34px;height:34px;color:#0E0E0E">+</button>\n')
+      a('              </div>\n              <span style="%s;font-size:22px">{{ totalLabel }}</span>\n            </div>\n'%MONO)
     # A button that cannot do anything should not look like it can. There are
     # three states and each gets the control that tells the truth about it:
     # add to cart when there is a cart, a pre-order that collects an address when
@@ -356,6 +390,8 @@ def build_product(cat, p, idx):
         a('            <button type="button" onClick="{{ addToCart }}" data-cta style="width:100%;cursor:pointer;border:0;background:#0E0E0E;color:#FAFAFA;border-radius:1000px;padding:17px 30px;font-family:\'Archivo\',sans-serif;font-size:16px;font-weight:600">{{ ctaLabel }}</button>\n')
         ship = 'Free delivery over $99. Dispatched from Sydney. Plain unmarked box.'
         a('            <div style="%s;font-size:11.5px;color:#59595A;margin-top:14px;line-height:1.7">%s</div>\n'%(MONO,ship))
+    elif not SEO.SHOW_PRICES:
+        a(capture.interest(p['name'], '/shop/%s/%s' % (cat['slug'], p['slug']), sourcing))
     elif SEO.PREORDER:
         a(capture.preorder(p['name'], '/shop/%s/%s' % (cat['slug'], p['slug'])))
     else:
@@ -369,8 +405,12 @@ def build_product(cat, p, idx):
     # specs
     a('    <section style="background:#F2F2F1;border-bottom:1px solid #E3E3E1">\n      <div style="%s">\n'%WRAP)
     a('        <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(min(320px,100%),1fr));gap:clamp(28px,4vw,64px);align-items:start">\n')
-    a('          <div>\n            <h2 style="%s">Everything on the box, before you buy.</h2>\n'%H2)
-    a('            <p style="%s">The incumbents make you register to see a price. The batch and the expiry you are shipped are the ones printed here.</p>\n          </div>\n'%LEAD)
+    if SEO.PURCHASABLE:
+        a('          <div>\n            <h2 style="%s">Everything on the box, before you buy.</h2>\n'%H2)
+        a('            <p style="%s">The incumbents make you register to see a price. The batch and the expiry you are shipped are the ones printed here.</p>\n          </div>\n'%LEAD)
+    else:
+        a('          <div>\n            <h2 style="%s">The specification.</h2>\n'%H2)
+        a('            <p style="%s">This is the specification we have in mind for this product. It is not final until supply is confirmed, and this page will change when it is.</p>\n          </div>\n'%LEAD)
     a('          <div style="border-top:1px solid #E3E3E1">\n')
     a('            <sc-for list="{{ specRows }}" as="r" hint-placeholder-count="9">\n')
     a('              <div style="display:flex;justify-content:space-between;gap:20px;padding:16px 0;border-bottom:1px solid #E3E3E1;align-items:baseline">\n')
@@ -394,8 +434,9 @@ def build_product(cat, p, idx):
     # box of tissues is a claim we cannot stand behind, so nothing is printed
     # rather than something convenient.
     specs=[('Brand','Good Practice Supply')]+[(k,v) for k,v in p['extra']]+[
-           ('Pack','{{ packLabel }}'),('Product code','{{ code }}'),('Batch','{{ batch }}'),
-           ('Expiry','04/2028')]+[(k,v) for k,v in REGULATORY.get(p['slug'],[])]
+           ('Pack','{{ packLabel }}'),('Product code','{{ code }}')]+(
+           [('Batch','{{ batch }}'),('Expiry','04/2028')] if SEO.PURCHASABLE else [])+[
+           (k,v) for k,v in REGULATORY.get(p['slug'],[])]
     code='GPS-%s-%03d'%(cat['slug'][:3].upper(), idx+1)
     script="""%s
 class Component extends DCLogic {
@@ -443,7 +484,7 @@ class Component extends DCLogic {
       code,
       batch: '26F-114',
       packLabel: pack.label,
-      artg: 'Listed, see carton',
+      optLabel: VARIANTS[s.variant].label,
       specRows: %s,
 
 %s
@@ -460,19 +501,24 @@ class Component extends DCLogic {
 }
 </script>"""%(SCRIPT_OPEN, REVEAL,
               json.dumps([{'label':l,'hint':h} for l,h in p['variants']]),
-              json.dumps([{'label':l,'price':pr} for l,pr in p['packs']]),
+              json.dumps([{'label':l,'price':pr if SEO.SHOW_PRICES else 0} for l,pr in p['packs']]),
               json.dumps(code),
               HEADER_VALS,
               # ctaLabel and addToCart sit above specRows in the template, so
               # they go here. Getting this order wrong puts the spec table in
               # the button, which is exactly as visible as it sounds.
               ("s.added ? 'Added to cart' : 'Add to cart'" if SEO.PURCHASABLE
-               else "'Pre-order'" if SEO.PREORDER else "'Coming soon'"),
+               else "'Pre-order'" if SEO.PREORDER and SEO.SHOW_PRICES else "'Coming soon'"),
               ("this.setState(p => ({ added: true, cart: p.cart + p.qty }))"
                if SEO.PURCHASABLE else "undefined"),
-              json.dumps([{'k':k,'v':v} for k,v in specs]).replace('"{{ packLabel }}"','pack.label').replace('"{{ code }}"','code').replace('"{{ batch }}"',"'26F-114'").replace('"{{ artg }}"',"'Listed, see carton'"),
+              json.dumps([{'k':k,'v':v} for k,v in specs]).replace('"{{ packLabel }}"','pack.label').replace('"{{ code }}"','code').replace('"{{ batch }}"',"'26F-114'"),
               LEARNCOLS, MENUCOLS,
               len(shots))
+    if not SEO.PURCHASABLE:
+        for old,new in [("code + ' \u00b7 Batch 26F-114 \u00b7 Exp 04/28'","''"),
+                        ("batch: '26F-114',","batch: '',")]:
+            assert script.count(old)==1, old
+            script=script.replace(old,new)
     path='/shop/%s/%s'%(cat['slug'],p['slug'])
     # The offer carries the cheapest pack, because that is the price a result
     # should show. Prices are still placeholders: nothing is sourced yet, which
@@ -499,8 +545,12 @@ def build_shop():
     a(crumbs([('Home','/'),('Shop',None)]))
     a('        <div data-gp-pagehead-grid style="display:grid;grid-template-columns:repeat(auto-fit,minmax(min(340px,100%),1fr));gap:clamp(28px,4vw,64px);align-items:center">\n')
     a('          <div>\n            <span style="display:inline-block;%s;font-size:12px;letter-spacing:.16em;text-transform:uppercase;color:#1C4034;border:1px solid rgba(28,64,52,.3);border-radius:1000px;padding:7px 13px;margin-bottom:20px">%d products</span>\n'%(MONO,total))
-    a('            <h1 style="%s">Every product, priced, without an account.</h1>\n'%H1)
-    a('            <p style="%s">Eight categories covering what a treatment room and a bathroom cupboard both need. Every price on this site is visible to anyone, including search engines, which is not true of a single one of our competitors.</p>\n          </div>\n'%LEAD)
+    if SEO.SHOW_PRICES:
+        a('            <h1 style="%s">Every product, priced, without an account.</h1>\n'%H1)
+        a('            <p style="%s">Eight categories covering what a treatment room and a bathroom cupboard both need. Every price on this site is visible to anyone, including search engines, which is not true of a single one of our competitors.</p>\n          </div>\n'%LEAD)
+    else:
+        a('            <h1 style="%s">The whole range, on the page, without an account.</h1>\n'%H1)
+        a('            <p style="%s">Eight categories covering what a treatment room and a bathroom cupboard both need. Nothing can be ordered yet and no prices are shown. When ordering opens, every price will be visible to anyone, with no account.</p>\n          </div>\n'%LEAD)
     a('          <div style="border-radius:28px;overflow:hidden;background:#EDEDEB;aspect-ratio:4/3">\n')
     a('            <img src="%s" alt="A box of insulin syringes with three laid in front" fetchpriority="high" decoding="async" style="width:100%%;height:100%%;object-fit:cover">\n          </div>\n        </div>\n      </div>\n    </section>\n\n'%I['syringe_box'])
     # category grid
@@ -519,7 +569,7 @@ def build_shop():
     a('        <div style="max-width:48ch;margin-bottom:clamp(28px,4vw,40px)">\n')
     a('          <span style="display:inline-block;%s;font-size:12px;letter-spacing:.16em;text-transform:uppercase;color:#1C4034;border:1px solid rgba(28,64,52,.3);border-radius:1000px;padding:7px 13px;margin-bottom:20px">By protocol</span>\n'%MONO)
     a('          <h2 style="%s">Or start from what you are doing.</h2>\n'%H2)
-    a('          <p style="%s">If you know the protocol but not the part numbers, these pages list what you need and why, with the whole kit priced.</p>\n        </div>\n'%LEAD)
+    a('          <p style="%s">If you know the protocol but not the part numbers, these pages list what you need and why%s.</p>\n        </div>\n'%(LEAD, ', with the whole kit priced' if SEO.SHOW_PRICES else ', item by item'))
     a('        <div data-reveal style="display:grid;grid-template-columns:repeat(auto-fit,minmax(min(260px,100%),1fr));gap:14px">\n')
     for slug,name,blurb in [
         ('glp-1-injections','GLP-1 and weight loss','What you need to inject a GLP-1 at home.'),
@@ -527,7 +577,7 @@ def build_shop():
         ('peptide-reconstitution','Peptide reconstitution','Bacteriostatic water and the part that goes wrong.'),
         ('diabetes-at-home','Diabetes at home','Syringes, lancets and what the NDSS covers.'),
         ('wound-care-at-home','Wound care at home','What a treatment room does differently.'),
-        ('clinic-fit-out','Clinic fit-out','The consumables list, per room, priced.')]:
+        ('clinic-fit-out','Clinic fit-out',SEO.unprice('The consumables list, per room, priced.'))]:
         a('          <a href="/for/%s" data-card style="%s;display:block" style-hover="border-color:#0E0E0E">\n'%(slug,CARD))
         a('            <span style="display:block;font-family:\'Archivo\',sans-serif;font-weight:600;font-size:17px;letter-spacing:-.02em;margin-bottom:8px">%s</span>\n'%E(name))
         a('            <span style="display:block;font-size:15px;line-height:1.5;color:#3A3A38">%s</span>\n          </a>\n'%E(blurb))
@@ -541,12 +591,27 @@ def build_shop():
        'Most lines come in three sizes: a box for a household, a larger box for regular use, and a carton for a treatment room. The carton is always cheaper per unit and the difference is on the page, so you can see whether it is worth the shelf space.',
        'There is no minimum order. One box of gloves is a normal thing to want, and the price on the page is the price for one box.',
       ]),
+    ] if SEO.SHOW_PRICES else [
+      ('How the shop is organised', [
+       'Eight categories, and a product only ever sits in one of them, so there is no hunting through three places for the same box. If you know what you want, the category is the fastest route. If you know the job but not the part number, the protocol pages below list a whole kit, item by item.',
+       'Every product carries one of two labels. Being sourced marks the products we have gone to manufacturers for first. Samples are checked before anything is ordered, so a product can still drop out. Not in our first range marks the rest, which we may add later. A product page takes an email address either way, and the requests are one of the things we look at when deciding what to add.',
+       'No prices are shown yet, because none is final. When ordering opens, every price will be on the page without an account, including to search engines. Having to apply to see a price is the main thing we are trying to change about buying consumables in Australia.',
+      ]),
+      ('Pack sizes and what they are for', [
+       'Most lines are planned in three sizes: a box for a household, a larger box for regular use, and a carton for a treatment room. Pack sizes are confirmed with each manufacturer, so some will change before ordering opens.',
+       'There will be no minimum order. One box is a normal thing to want.',
+      ]),
     ], bg='background:#F2F2F1;'))
     SHOP_FAQ=[
       ('Do I need an account to see a price?',
        'No. Every price is on the page without one, including to search engines, which is '
        'not true of a single one of our competitors. A Clinic Portal account is for trade '
-       'pricing and standing orders once ordering opens, and it will never be a gate on prices.'),
+       'pricing and standing orders once ordering opens, and it will never be a gate on prices.')
+      if SEO.SHOW_PRICES else
+      ('Will I need an account to see a price?',
+       'No. No prices are shown yet, because none is final. When ordering opens, every '
+       'price will be on the page without an account. A Clinic Portal account is for trade '
+       'pricing and standing orders, and it will never be a gate on prices.'),
       ('Will there be a minimum order?',
        'No. One box is fine.'),
       ('Do I need a prescription for any of this?',
@@ -573,8 +638,10 @@ class Component extends DCLogic {
   }
 }
 </script>"""%(SCRIPT_OPEN, REVEAL, HEADER_VALS, LEARNCOLS, MENUCOLS)
-    desc=('Every product priced on the page, no account needed. %d medical consumables across %d categories, '
-          'from insulin syringes to sharps containers. Sydney based.'%(total,len(CATEGORIES)))
+    desc=(('Every product priced on the page, no account needed. %d medical consumables across %d categories, '
+           'from insulin syringes to sharps containers. Sydney based.' if SEO.SHOW_PRICES else
+           'The range we are building: %d medical consumables across %d categories, from insulin '
+           'syringes to sharps containers. Not open for orders yet. Sydney based.')%(total,len(CATEGORIES)))
     head_extra='\n'.join([
         SEO.head_tags(path='/shop', title='Shop all products', description=desc, image=I['syringe_box']),
         SEO.jsonld({'@context':'https://schema.org','@type':'CollectionPage',

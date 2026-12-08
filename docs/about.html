@@ -44,20 +44,20 @@
 })();
 </script>
 <!-- gen:headmeta -->
-<meta name="description" content="Why we put every price on the page when nobody else in Australian medical consumables does, and what we will and will not supply.">
+<meta name="description" content="Why we will put every price on the page when nobody else in Australian medical consumables does, and what we will and will not supply.">
 <link rel="canonical" href="https://goodpracticesupply.com.au/about">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Good Practice Supply">
 <meta property="og:locale" content="en_AU">
 <meta property="og:title" content="About Good Practice Supply">
-<meta property="og:description" content="Why we put every price on the page when nobody else in Australian medical consumables does, and what we will and will not supply.">
+<meta property="og:description" content="Why we will put every price on the page when nobody else in Australian medical consumables does, and what we will and will not supply.">
 <meta property="og:url" content="https://goodpracticesupply.com.au/about">
 <meta property="og:image" content="https://d8j0ntlcm91z4.cloudfront.net/user_302vtY04kC9nbtUjJJAhLoDVMFw/hf_20260912_014655_c87ec5d7-96f6-4729-b6ef-fc062184ab3f.png">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:image" content="https://d8j0ntlcm91z4.cloudfront.net/user_302vtY04kC9nbtUjJJAhLoDVMFw/hf_20260912_014655_c87ec5d7-96f6-4729-b6ef-fc062184ab3f.png">
 <meta name="twitter:title" content="About Good Practice Supply">
-<meta name="twitter:description" content="Why we put every price on the page when nobody else in Australian medical consumables does, and what we will and will not supply.">
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"AboutPage","url":"https://goodpracticesupply.com.au/about","name":"About Good Practice Supply","description":"Why we put every price on the page when nobody else in Australian medical consumables does, and what we will and will not supply.","isPartOf":{"@id":"https://goodpracticesupply.com.au/#website"},"inLanguage":"en-AU"}</script>
+<meta name="twitter:description" content="Why we will put every price on the page when nobody else in Australian medical consumables does, and what we will and will not supply.">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"AboutPage","url":"https://goodpracticesupply.com.au/about","name":"About Good Practice Supply","description":"Why we will put every price on the page when nobody else in Australian medical consumables does, and what we will and will not supply.","isPartOf":{"@id":"https://goodpracticesupply.com.au/#website"},"inLanguage":"en-AU"}</script>
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://goodpracticesupply.com.au/"},{"@type":"ListItem","position":2,"name":"About","item":"https://goodpracticesupply.com.au/about"}]}</script>
 <!-- /gen:headmeta -->
 </head>
@@ -137,9 +137,9 @@
   <div data-gp-header style="position:fixed;top:0;left:0;right:0;z-index:71">
   <div style="background:#143026;color:#B7CFC3;font-size:12.5px">
     <div style="max-width:1440px;margin:0 auto;padding:7px clamp(18px,4vw,32px);display:flex;justify-content:center;gap:6px clamp(14px,3vw,30px);flex-wrap:wrap;text-align:center">
-      <span data-gp-launch-cta="Free delivery over $99" data-gp-launch-wait="Prices on the page">Prices on the page</span>
+      <span data-gp-launch-cta="Free delivery over $99" data-gp-launch-wait="Ordering not open yet">Ordering not open yet</span>
       <span style="color:#2A5245" data-gp-desktoponly>&middot;</span>
-      <span data-gp-launch-cta="Dispatched from Sydney" data-gp-launch-wait="Pre-order open">Pre-order open</span>
+      <span data-gp-launch-cta="Dispatched from Sydney" data-gp-launch-wait="Register interest on any product">Register interest on any product</span>
       <span style="color:#2A5245" data-gp-desktoponly>&middot;</span>
       <a href="/contact" style="color:#FAFAFA">Help</a>
     </div>
@@ -264,7 +264,7 @@
           <div>
             <span style="display:inline-block;font-family:'IBM Plex Mono',monospace;font-weight:500;font-size:12px;letter-spacing:.16em;text-transform:uppercase;color:#143026;background:#8FBFA6;border-radius:1000px;padding:8px 14px;margin-bottom:22px">The business</span>
             <h2 style="font-family:'Archivo',sans-serif;font-weight:600;font-size:clamp(26px,3vw,40px);letter-spacing:-.03em;line-height:1.05;margin:0 0 18px;color:#FAFAFA;max-width:18ch">Australian owned, Sydney held.</h2>
-            <p style="margin:0;font-size:17px;line-height:1.55;color:#B7CFC3;max-width:44ch">Australian owned and run from Sydney. The model is one warehouse, no rep network and no minimum order, buying direct from the manufacturers behind hospital tenders and the major pharmacy groups rather than through a distributor. Prices are on the page, for everyone, including search engines. A price you have to apply for is the thing we are trying to get rid of, so publishing the catalogue openly is the whole point rather than a stage we pass through. No account, no rep, no quote request to see what something costs.</p>
+            <p style="margin:0;font-size:17px;line-height:1.55;color:#B7CFC3;max-width:44ch">Australian owned and run from Sydney. The model is one warehouse, no rep network and no minimum order, buying direct from the manufacturers behind hospital tenders and the major pharmacy groups rather than through a distributor. Prices will be on the page, for everyone, including search engines, when ordering opens. A price you have to apply for is the thing we are trying to get rid of, so publishing the catalogue openly is the whole point rather than a stage we pass through. No account, no rep, no quote request to see what something costs.</p>
           </div>
           <div style="border-top:1px solid #2A5245">
             <sc-for list="{{ facts }}" as="f" hint-placeholder-count="5">
@@ -346,6 +346,8 @@
             email: email,
             source: form.getAttribute('data-gp-source') || location.pathname,
             interest: form.getAttribute('data-gp-interest') || 'general',
+            option: form.getAttribute('data-gp-option') || '',
+            pack: form.getAttribute('data-gp-pack') || '',
             website: form.querySelector('[name=website]').value
           })
         }).then(function (r) {
@@ -353,7 +355,15 @@
         }).then(function (d) {
           if (d && d.ok) {
             form.querySelector('[name=email]').value = '';
-            say('You are on the list. Thanks.', true);
+            say(form.getAttribute('data-gp-done') || 'You are on the list. Thanks.', true);
+            // Counted, when analytics is on. The page and the product go with
+            // it and the address never does.
+            if (window.gpTrack) {
+              window.gpTrack(form.hasAttribute('data-gp-product') ? 'product_interest' : 'sign_up', {
+                source: form.getAttribute('data-gp-source') || location.pathname,
+                interest: form.getAttribute('data-gp-interest') || 'general'
+              });
+            }
           } else {
             say((d && d.message) || 'Something went wrong. Try again in a minute.', false);
           }
@@ -499,7 +509,7 @@ class Component extends DCLogic {
         ] }
       ],
       principles: [
-        { n: '01', title: 'Prices on the page', body: 'No login wall, no quote request. If we sell it, you can see what it costs.' },
+        { n: '01', title: 'Prices on the page', body: 'No login wall, no quote request. When we sell it, you will see what it costs.' },
         { n: '02', title: 'Sell to anyone', body: 'A practice ordering by the carton and a person ordering one box buy the same stock.' },
         { n: '03', title: 'Say what it is', body: 'Plain word first, technical word second. Gauge, length and expiry stated exactly.' },
         { n: '04', title: 'Equipment only', body: 'We will never sell a medicine. What goes in the syringe is between you and your prescriber.' }

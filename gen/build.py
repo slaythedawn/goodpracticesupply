@@ -15,7 +15,7 @@ import feature
 if SEO.PURCHASABLE:
     KIT_HEADING, KIT_TOTAL, KIT_CTA = 'What to order', 'Order total', 'Shop the whole kit'
     FINDER_LINE = 'Three questions and we will tell you what to buy.'
-elif SEO.PREORDER:
+elif SEO.PREORDER and SEO.SHOW_PRICES:
     KIT_HEADING, KIT_TOTAL, KIT_CTA = 'What is in the kit', 'Kit total', 'See the whole kit'
     FINDER_LINE = 'Three questions and we will tell you which size to pre-order.'
 else:
@@ -26,6 +26,9 @@ else:
 # above the product grid: a total with no checkout beside it reads as a basket,
 # and the rule reported exactly that on all six of these pages.
 KIT_STATE = (
+    'No prices are shown yet and there is no checkout. Each product page takes '
+    'an email address, and we tell you when that product can be ordered.'
+    if not SEO.SHOW_PRICES else
     'These are indicative prices while the range is being finalised, and there is '
     'no checkout yet. Each product page takes a pre-order, which is an email '
     'address and no payment.'
@@ -126,12 +129,14 @@ def build_main(p):
     a('                    <span style="display:block;%s;font-size:12px;color:#8FBFA6;margin-top:6px">{{ r.qty }}</span>\n'%MONO)
     a('                    <span style="display:block;font-size:13.5px;color:#B7CFC3;margin-top:4px">{{ r.lasts }}</span>\n')
     a('                  </span>\n')
-    a('                  <span style="%s;font-size:15px;color:#FAFAFA;text-align:right;white-space:nowrap">{{ r.price }}</span>\n'%MONO)
+    if SEO.SHOW_PRICES:
+        a('                  <span style="%s;font-size:15px;color:#FAFAFA;text-align:right;white-space:nowrap">{{ r.price }}</span>\n'%MONO)
     a('                </a>\n              </sc-for>\n            </div>\n')
     a('            <div style="padding:20px 24px 26px">\n')
-    a('              <div style="display:flex;justify-content:space-between;align-items:baseline;gap:20px;margin-bottom:20px">\n')
-    a('                <span style="font-size:16px;color:#DCE5E1">%s</span>\n'%KIT_TOTAL)
-    a('                <span style="%s;font-size:22px;color:#FAFAFA">{{ total }}</span>\n              </div>\n'%MONO)
+    if SEO.SHOW_PRICES:
+        a('              <div style="display:flex;justify-content:space-between;align-items:baseline;gap:20px;margin-bottom:20px">\n')
+        a('                <span style="font-size:16px;color:#DCE5E1">%s</span>\n'%KIT_TOTAL)
+        a('                <span style="%s;font-size:22px;color:#FAFAFA">{{ total }}</span>\n              </div>\n'%MONO)
     a('              <div style="display:flex;gap:12px;flex-wrap:wrap;align-items:center">\n')
     a('                <a href="/shop/%s" data-cta style="background:#8FBFA6;color:#143026;border-radius:1000px;padding:14px 26px;font-size:15.5px;font-weight:600">%s</a>\n'%(KIT_CAT[p['slug']],KIT_CTA))
     if not SEO.PURCHASABLE:
@@ -221,7 +226,7 @@ def grab(marker, src):
     return src[i:j]
 
 def build_script(p, learn_cols, menu_cols):
-    items = [{'name':n, 'spec':sp, 'pack':pk, 'price':pr, 'size':sz, 'use':us, 'href':PROD[n]}
+    items = [{'name':n, 'spec':sp, 'pack':pk, 'price':pr if SEO.SHOW_PRICES else 0, 'size':sz, 'use':us, 'href':PROD[n]}
              for n, sp, pk, pr, sz, us in p['kit']]
     labels = [l for _, l in p['sel']]
     notes = {

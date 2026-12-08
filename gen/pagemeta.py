@@ -73,6 +73,9 @@ FIXED = {
    kind='WebApplication'),
 }
 
+# Reworded from the one table in seo.py while no price is shown.
+FIXED = SEO.unprice(FIXED)
+
 CRUMBS = {
  '/about': [('Home', '/'), ('About', '/about')],
  '/contact': [('Home', '/'), ('Contact', '/contact')],

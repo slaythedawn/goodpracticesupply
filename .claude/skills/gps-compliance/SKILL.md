@@ -62,14 +62,16 @@ email address on a domain that is not theirs, and no form that says a message wa
 sent when it was not. All five of those were live at some point. The forms now
 return a 503 and display a message that is true when no key is configured.
 
-**Prices can be shown, orders cannot be taken.** `PURCHASABLE` in `gen/seo.py` is
-off. While it is off, buy buttons read "Coming soon" and are genuinely disabled,
-and product pages carry no Product structured data at all: they describe
-themselves as an `ItemPage`. A price in structured data is a machine-readable
-offer to sell at that price, and a Product with no offer is reported by Google as
-a broken product snippet. Do not reintroduce either while every price in the
-catalogue is invented. The Product block returns by itself when `PURCHASABLE` is
-switched on.
+**No price is shown, and no order can be taken.** `SHOW_PRICES` and `PURCHASABLE`
+in `gen/seo.py` are both off. Every price in the catalogue was invented before a
+factory quoted, so from 8 December 2026 none is printed anywhere, and the copy
+that says a price is on the page is reworded through `UNPRICED` in the same
+file. Product pages say whether a product is being sourced or is not in the
+first range, from `SOURCING` in `gen/catalogue.py`, and take an email address
+either way. Do not print a price, a batch number or an expiry date that is not
+a real one for real goods, and do not mark a product as being sourced unless a
+manufacturer has actually been approached for it. Product structured data
+carries no `offers` block while orders are off.
 
 **A privacy promise on a page is a commitment.** The Gauge Finder used to tell
 people their answers stay in the browser, are never stored, and never feed

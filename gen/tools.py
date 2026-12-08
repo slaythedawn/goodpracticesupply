@@ -1,6 +1,7 @@
 import io, json, os, sys, html
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import pagemeta as META
+import seo as SEO
 import capture
 from shop import HEAD, FOOTER, LEARNCOLS, MENUCOLS, HEADER_VALS, REVEAL, SCRIPT_OPEN, MONO, WRAP, H1, H2, LEAD, CARD, crumbs, page, E, prose, faq_block
 import pathlib
@@ -175,7 +176,7 @@ def reconstitution():
     # what we supply
     a('    <section style="background:#F2F2F1;border-bottom:1px solid #E3E3E1">\n      <div style="%s">\n'%WRAP)
     a('        <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(min(300px,100%),1fr));gap:14px">\n')
-    for t,b in [('What we supply','Bacteriostatic water, insulin syringes, vial adapters, drawing-up needles and swabs. All of it consumables, all priced on the page without an account.'),
+    for t,b in [('What we supply',SEO.unprice('Bacteriostatic water, insulin syringes, vial adapters, drawing-up needles and swabs. All of it consumables, all priced on the page without an account.')),
                 ('What we do not','Whatever goes in the vial. Good Practice Supply does not stock peptides, hormones or any prescription medicine, and this calculator does not care what is in there. It only does the arithmetic.')]:
         a('          <div style="%s">\n            <div style="%s;font-size:11px;letter-spacing:.16em;text-transform:uppercase;color:#1C4034;margin-bottom:16px">%s</div>\n'%(CARD,MONO,E(t)))
         a('            <div style="font-size:15.5px;line-height:1.55;color:#3A3A38">%s</div>\n          </div>\n'%E(b))
@@ -428,7 +429,7 @@ def gauge_chart():
     a('    <section style="background:#F2F2F1;border-bottom:1px solid #E3E3E1">\n      <div style="%s">\n'%WRAP)
     a('        <div style="max-width:48ch;margin-bottom:clamp(28px,4vw,40px)">\n          %s\n'%(EYE_L%'Shop the gauges'))
     a('          <h2 style="%s">Once you know the number.</h2>\n'%H2)
-    a('          <p style="%s">The gauges in our range, with the price on the page and no account needed to see it.</p>\n        </div>\n'%LEAD)
+    a('          <p style="%s">%s</p>\n        </div>\n'%(LEAD,SEO.unprice('The gauges in our range, with the price on the page and no account needed to see it.')))
     a('        <div data-reveal style="display:grid;grid-template-columns:repeat(auto-fit,minmax(min(260px,100%),1fr));gap:14px">\n')
     for name,blurb,href in [
       ('Insulin syringes','29G, 30G and 31G with the needle fixed and a unit scale.','/shop/syringes-needles/u-100-insulin-syringes'),

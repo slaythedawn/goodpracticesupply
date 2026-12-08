@@ -301,3 +301,11 @@ PAGES = [
  ],
 },
 ]
+
+# The sentences in here that say a price is on the page are reworded while none
+# is, from the one table in seo.py. Done here, at the source, because build.py,
+# pagemeta.py and llms.py all read PAGES and must not disagree.
+import os as _os, sys as _sys
+_sys.path.insert(0, _os.path.dirname(_os.path.abspath(__file__)))
+import seo as _SEO
+PAGES = _SEO.unprice(PAGES)

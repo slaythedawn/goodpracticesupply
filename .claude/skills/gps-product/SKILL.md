@@ -42,6 +42,9 @@ one you did.
 | `packs` | list of `(label, cents)`. **Cents, not dollars** |
 | `extra` | list of `(key, value)` spec rows |
 
+No price is printed on the site while `SHOW_PRICES` in `gen/seo.py` is off, which
+it has been since 8 December 2026. The figures below still feed the exports.
+
 Prices are integers in cents. `4776` is $47.76. Getting this wrong by a factor of
 a hundred is the easiest mistake available here and it does not fail any check,
 because both values are plausible integers.
@@ -94,11 +97,14 @@ exists.
    has. It is displayed, so it is wrong the moment it disagrees.
 3. **`I` and `SHOTS`** if there is a new photograph.
 4. **`REGULATORY`** only if there is a real value.
-5. **`gen/searchindex.py`**. Add a `SYNONYMS` entry whenever a product has a
+5. **`SOURCING`** in `gen/catalogue.py`, if a manufacturer has been approached
+   for the product or one has been dropped. The shop prints "Being sourced" or
+   "Not in our first range" from it, so it has to be true on the day.
+6. **`gen/searchindex.py`**. Add a `SYNONYMS` entry whenever a product has a
    name customers do not use. People type "band aid", not "adhesive plasters",
    and "kt tape", not "kinesiology tape". A search that misses on the first try
    does not get a second one.
-6. **`python3 gen/shopify_export.py`** if the catalogue needs re-exporting.
+7. **`python3 gen/shopify_export.py`** if the catalogue needs re-exporting.
    Everything exports as draft and unpublished on purpose, because a draft
    product cannot be sold by accident while the prices are invented. Weights
    export as 0 grams and shipping is wrong until real weights exist.

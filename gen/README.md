@@ -35,6 +35,7 @@ the fifty-eight pages come out of these scripts, so a change made by hand in
 | `signup.py` | the sign-up on the 5 hand-written pages | fenced and idempotent, for the pages no generator owns. The generated pages carry it from their own generator, and `contact.html` and `clinic-portal.html` are left out on purpose: both already ask for an email, for something else |
 | `pagemeta.py` | nothing | title, description and structured data for every page that is not a shop page |
 | `headmeta.py` | rewrites the 7 hand-written pages | injects the head block, fenced so it is safe to re-run |
+| `analytics.py` | the Google Analytics tag in every page's head, or nothing | called from `footer.py`, so it is not a separate build step. Writes nothing while `SEO.GA_ID` is empty, and removes what an earlier run wrote |
 | `photoreview.py` | `docs/internal/photo-review.html` | on demand only, not part of a build |
 
 `shop.py` runs its `main()` on import, so `python3 gen/build.py` rebuilds 72
@@ -63,6 +64,23 @@ Two switches in `gen/seo.py`, deliberately independent:
   `INDEX_SHOP_PRODUCTS` is **off**: every price is invented and every product is
   a placeholder that will be replaced, so indexing those slugs teaches Google to
   crawl URLs that are going to die.
+
+Two more switches sit beside those, both added on 8 December 2026:
+
+- `SHOW_PRICES` is off. Every price in the catalogue was invented before a
+  factory had quoted, so none is printed: not on a card, a product page, a kit
+  list or in the page source. The sentences that say a price is on the page are
+  reworded from one table, `UNPRICED` in `gen/seo.py`, applied through
+  `SEO.unprice()`. The original copy stays in the source, so turning the switch
+  on restores the numbers and the wording together. Do that only when each
+  price shown is a real one.
+- `SOURCING` in `gen/catalogue.py` is the set of products we have gone to a
+  manufacturer for. `shop.py` prints "Being sourced" or "Not in our first range"
+  from it and words the sign-up under each product to match. Keep it current:
+  it is a statement about the business, and the shop repeats it on every card.
+
+The batch number and expiry that product pages used to print were placeholders
+too. They are tied to `PURCHASABLE` and come back only with real stock.
 
 Turning the products on later is two changes made together:
 

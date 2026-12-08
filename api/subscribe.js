@@ -5,6 +5,13 @@
 // and what that page was about, because a list you cannot segment is a list you
 // end up mailing all at once.
 //
+// A sign-up from a product page carries a third, "products": which product it
+// was, and the option and pack that were selected. That one accumulates. Somebody
+// who asks about pen needles on Monday and a sharps container on Thursday is one
+// contact with both recorded, where the first two properties only ever hold the
+// first page they came from. It is the reason the product forms exist: the range
+// is chosen on margin, and this is the demand side of that decision.
+//
 // Configuration, on the Vercel project:
 //   RESEND_API_KEY      required. Server side, never shipped to the browser.
 //   RESEND_SEGMENT_ID   optional. Defaults to this business's own segment.
@@ -43,6 +50,34 @@ function cleanInterest(v) {
   return /^[a-z0-9 \-]+$/.test(s) && s ? s : 'general';
 }
 
+// The option and pack labels come from the catalogue ("29G × 13mm", "Box of
+// 100"), so anything outside that small alphabet is not one of ours. That also
+// drops the unfilled template text a page would send if its component had not
+// started.
+function cleanChoice(v) {
+  const s = clean(v, 40);
+  return /^[A-Za-z0-9 .,×x/+&()'"%-]+$/.test(s) ? s : '';
+}
+
+// "pen-needles (32G × 4mm, Box of 100)", or '' when the source is not a product.
+function productEntry(source, option, pack) {
+  const m = /^\/shop\/[a-z0-9-]+\/([a-z0-9-]+)$/.exec(source);
+  if (!m) return '';
+  const bits = [option, pack].filter(Boolean).join(', ');
+  return bits ? `${m[1]} (${bits})` : m[1];
+}
+
+// One entry per product, newest last, and the newest choice of size wins. Kept
+// under 480 characters by dropping the oldest, which nobody will reach by hand.
+function mergeProducts(existing, entry) {
+  const slug = entry.split(' (')[0];
+  const kept = String(existing || '').split('; ')
+    .filter((e) => e && e !== 'none' && e.split(' (')[0] !== slug);
+  kept.push(entry);
+  while (kept.join('; ').length > 480 && kept.length > 1) kept.shift();
+  return kept.join('; ');
+}
+
 module.exports = async function handler(req, res) {
   const body = guard(req, res);
   if (!body) return;
@@ -60,7 +95,30 @@ module.exports = async function handler(req, res) {
 
   const source = cleanPath(body.source);
   const interest = cleanInterest(body.interest);
+  const product = productEntry(source, cleanChoice(body.option), cleanChoice(body.pack));
   const segment = process.env.RESEND_SEGMENT_ID || SEGMENT_DEFAULT;
+  const auth = { Authorization: `Bearer ${key}` };
+
+  // For a contact that already exists: read what they have asked about before
+  // and add this one. Two calls, and neither is allowed to fail the sign-up,
+  // because the person is already on the list either way.
+  const remember = async () => {
+    if (!product) return;
+    try {
+      const at = `https://api.resend.com/contacts/${encodeURIComponent(email)}`;
+      const g = await fetch(at, { headers: auth });
+      const had = g.ok ? ((await g.json()).properties || {}).products : '';
+      const before = had && typeof had === 'object' ? had.value : had;
+      const u = await fetch(at, {
+        method: 'PATCH',
+        headers: { ...auth, 'Content-Type': 'application/json' },
+        body: JSON.stringify({ properties: { products: mergeProducts(before, product) } }),
+      });
+      if (!u.ok) console.error('resend did not record the product', u.status);
+    } catch (err) {
+      console.error('resend product request failed', err);
+    }
+  };
 
   // An address this account already holds, from an earlier sign-up or from the
   // other brand, is not created again, so it is put in the segment directly.
@@ -80,7 +138,9 @@ module.exports = async function handler(req, res) {
       body: JSON.stringify({
         email,
         unsubscribed: false,
-        properties: { source_page: source, interest },
+        properties: product
+          ? { source_page: source, interest, products: product }
+          : { source_page: source, interest },
         // The field is "segments", a list of { id }. Until 8 December 2026 this
         // sent "segmentIds", which Resend ignores without an error, so every
         // sign-up was saved as a contact but left out of this business's
@@ -97,7 +157,7 @@ module.exports = async function handler(req, res) {
   if (r.ok) {
     // The address is never logged. The page is, because knowing which guides
     // convert is the entire reason the source property exists.
-    console.log('subscribe ok', JSON.stringify({ source, interest }));
+    console.log('subscribe ok', JSON.stringify({ source, interest, product }));
     return res.status(200).json({ ok: true });
   }
 
@@ -108,6 +168,8 @@ module.exports = async function handler(req, res) {
   // version, so match on the shape of the message rather than one status code.
   if (/already|exists|duplicate/i.test(text)) {
     await join();
+    await remember();
+    console.log('subscribe again', JSON.stringify({ source, interest, product }));
     return res.status(200).json({ ok: true });
   }
 

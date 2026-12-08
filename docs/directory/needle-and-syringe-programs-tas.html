@@ -137,9 +137,9 @@
   <div data-gp-header style="position:fixed;top:0;left:0;right:0;z-index:71">
   <div style="background:#143026;color:#B7CFC3;font-size:12.5px">
     <div style="max-width:1440px;margin:0 auto;padding:7px clamp(18px,4vw,32px);display:flex;justify-content:center;gap:6px clamp(14px,3vw,30px);flex-wrap:wrap;text-align:center">
-      <span data-gp-launch-cta="Free delivery over $99" data-gp-launch-wait="Prices on the page">Prices on the page</span>
+      <span data-gp-launch-cta="Free delivery over $99" data-gp-launch-wait="Ordering not open yet">Ordering not open yet</span>
       <span style="color:#2A5245" data-gp-desktoponly>&middot;</span>
-      <span data-gp-launch-cta="Dispatched from Sydney" data-gp-launch-wait="Pre-order open">Pre-order open</span>
+      <span data-gp-launch-cta="Dispatched from Sydney" data-gp-launch-wait="Register interest on any product">Register interest on any product</span>
       <span style="color:#2A5245" data-gp-desktoponly>&middot;</span>
       <a href="/contact" style="color:#FAFAFA">Help</a>
     </div>
@@ -466,6 +466,8 @@
             email: email,
             source: form.getAttribute('data-gp-source') || location.pathname,
             interest: form.getAttribute('data-gp-interest') || 'general',
+            option: form.getAttribute('data-gp-option') || '',
+            pack: form.getAttribute('data-gp-pack') || '',
             website: form.querySelector('[name=website]').value
           })
         }).then(function (r) {
@@ -473,7 +475,15 @@
         }).then(function (d) {
           if (d && d.ok) {
             form.querySelector('[name=email]').value = '';
-            say('You are on the list. Thanks.', true);
+            say(form.getAttribute('data-gp-done') || 'You are on the list. Thanks.', true);
+            // Counted, when analytics is on. The page and the product go with
+            // it and the address never does.
+            if (window.gpTrack) {
+              window.gpTrack(form.hasAttribute('data-gp-product') ? 'product_interest' : 'sign_up', {
+                source: form.getAttribute('data-gp-source') || location.pathname,
+                interest: form.getAttribute('data-gp-interest') || 'general'
+              });
+            }
           } else {
             say((d && d.message) || 'Something went wrong. Try again in a minute.', false);
           }

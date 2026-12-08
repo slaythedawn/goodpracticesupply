@@ -68,3 +68,9 @@ for pat in ['*.html','for/*.html','shop/*.html','shop/*/*.html','tools/*.html','
         s2=s[:i]+FOOTER+s[j:]
         if s2!=s: io.open(p,'w',encoding='utf-8').write(s2); n+=1
 print('sitewide footer applied to',n,'pages |',FOOTER.count('<a href'),'links per footer')
+
+# The analytics tag goes on, or comes off, in the same late pass, so it reaches
+# every page with no extra step in the build order. See analytics.py.
+import analytics
+analytics.main()
+

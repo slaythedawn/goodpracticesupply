@@ -19,7 +19,7 @@ the footer. It is idempotent either way.
 Where it does not fit, say what it should read instead:
 
     <span data-gp-launch-cta="Dispatched from Sydney"
-          data-gp-launch-wait="Pre-order open">Pre-order open</span>
+          data-gp-launch-wait="Register interest on any product">Register interest on any product</span>
 
 That exists because of the strip across the top of every page, which promised
 free delivery over $99 and dispatch from Sydney on a site with no checkout. It is

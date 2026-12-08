@@ -187,6 +187,7 @@
             '<a data-d="hit" href="' + esc(c[2]) + '"><b>' + esc(title) + '</b><span>' + esc(share) +
             esc(c[0]) + (/^(City|Town|Shire) of /.test(c[0]) ? ', ' : ' council, ') + esc(c[1]) + '</span></a>'];
   }
+  var lookupCounted = false;
   function findCouncil(box) {
     var wrap = box.closest('[data-finder]');
     if (!wrap) return;
@@ -230,6 +231,12 @@
     }
     hits.sort(function (a, b) { return a[0] - b[0] || ((a[2] || '') < (b[2] || '') ? -1 : 1); });
     out.innerHTML = hits.slice(0, 30).map(function (h) { return h[1]; }).join('');
+    // Counted once a page, when analytics is on, and only that a lookup found a
+    // council. What was typed is never sent.
+    if (hits.length && !lookupCounted && window.gpTrack) {
+      lookupCounted = true;
+      window.gpTrack('council_lookup', { by: /^\d+$/.test(text) ? 'postcode' : 'suburb' });
+    }
   }
   doc.addEventListener('input', function (e) {
     var el = e.target;

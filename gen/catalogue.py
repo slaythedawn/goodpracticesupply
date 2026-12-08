@@ -78,6 +78,39 @@ SHOTS = {  # four views per product family, reused across the catalogue
 #                   [('ARTG', 'ARTG 123456'), ('Country of origin', 'Malaysia')]}
 REGULATORY = {}
 
+# The products we have gone to manufacturers for first, as at 8 December 2026:
+# each has a quote in hand and samples asked for, or, for sterile gauze, a
+# manufacturer being looked for. Everything else in the catalogue is a line we
+# have not chosen to stock first.
+#
+# shop.py prints "Being sourced" or "Not in our first range" from this, on the
+# card and on the page, and words the sign-up under each product to match. So a
+# visitor is never told a product is on its way when nothing has been done to
+# get it. Being on this list is not a promise either: samples are checked before
+# anything is ordered and a line can drop out, which the shop page says.
+#
+# Keep it current. A product that fails on samples or on margin comes off, and
+# one that gets a quote goes on. Gloves came off on 8 December for margin.
+SOURCING = {
+    # syringes and needles
+    'u-100-insulin-syringes', 'luer-lock-syringes', 'luer-slip-syringes',
+    'hypodermic-needles', 'drawing-up-needles', 'pen-needles',
+    # protective wear
+    'surgical-masks-level-2', 'isolation-gowns',
+    # swabs and cotton
+    'alcohol-swabs', 'cotton-wool-balls', 'cotton-wool-rolls',
+    # wound care
+    'non-adherent-dressings', 'sterile-gauze-swabs', 'fixation-tape',
+    'conforming-bandages', 'island-dressings', 'adhesive-plasters',
+    'crepe-bandages', 'cohesive-bandage', 'hydrocolloid-foam-dressings',
+    # practice items
+    'vaginal-speculum-disposable', 'tongue-depressors',
+    # clinic and disposal
+    'sharps-container-bench', 'sharps-container-wall-mount', 'blueys-underpads',
+    # taping
+    'rigid-strapping-tape', 'elastic-adhesive-bandage', 'kinesiology-tape',
+}
+
 
 def sku(cat, p, vi, pi):
     """Stable code for one product in one variant and one pack size.
@@ -304,3 +337,8 @@ for _c in EXTRA_CATEGORIES:
 for _c in CATEGORIES:
     _c['count'] = len(_c['products'])
 TOTAL = sum(len(_c['products']) for _c in CATEGORIES)
+
+# A slug in SOURCING that is not a product is a typing mistake, and it would
+# quietly leave that product marked as not being sourced.
+_slugs = {p['slug'] for c in CATEGORIES for p in c['products']}
+assert SOURCING <= _slugs, sorted(SOURCING - _slugs)

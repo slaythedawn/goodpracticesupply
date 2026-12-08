@@ -66,6 +66,26 @@ INDEX_SHOP_PRODUCTS = True
 # checkout is honest. An add-to-cart button on the same page is not.
 PREORDER = True
 
+# Whether a price is printed anywhere on the site.
+#
+# Off since 8 December 2026. Every price in catalogue.py was invented before a
+# factory had quoted, and by this date the quotes had shown how far out some of
+# them were: one line was listed at about what it would cost us to land. A
+# figure like that printed under "what we expect it to be" is not an indicative
+# price, it is a wrong one, so no price is shown until each product has a real
+# one. The same switch takes out the sentences that say a price is on the page,
+# through UNPRICED below, so turning it back on restores the copy as well as the
+# numbers. The invented batch and expiry on product pages went on the same day
+# and are tied to PURCHASABLE, because those are only ever true of real stock.
+SHOW_PRICES = False
+
+# Google Analytics 4. Empty means no tag is written to any page, which is the
+# state until the owner supplies the Measurement ID (it starts with G-). The
+# privacy policy at /privacy already covers analytics and cookies. The tag and
+# the events are written by gen/analytics.py, called from footer.py so it
+# reaches every page without a new step in the build.
+GA_ID = ''
+
 
 # The six legal documents, and whether they are live.
 #
@@ -418,6 +438,117 @@ def item_list(products, cat_slug):
 # slug -> title, desc, body sections, questions.
 # body: list of (heading, [paragraph, ...])
 # faq:  list of (question, answer)
+# What the copy says while no price is shown.
+#
+# The site was written around one promise, that every price is on the page with
+# no account. With SHOW_PRICES off that sentence is false wherever it stands in
+# the present tense, and it stands in about seventy places. They are reworded
+# here, in one table, rather than edited in place: the originals stay in the
+# source as the copy for the day prices are real, and this is the whole list of
+# what changed, so it can be read and judged in one sitting.
+#
+# Order matters. A longer phrase goes before a shorter one it contains.
+NOT_YET = '. Not available to order. Register interest.'
+UNPRICED = [
+    # meta descriptions, product and category
+    ('. Packs and cartons priced on the page, no account needed.', NOT_YET),
+    (', priced on the page, no account needed.', NOT_YET),
+    ('. Priced on the page, no account needed.', NOT_YET),
+    (', priced on the page.', NOT_YET),
+    ('. Priced on the page.', NOT_YET),
+    # product and category questions
+    ('No. Carton pricing is on the page like everything else. A Clinic Portal '
+     'account adds trade rates on top of it, but it is not a gate.',
+     'No. Carton pricing will be on the page like everything else once ordering '
+     'opens. A Clinic Portal account will add trade rates on top of it, but it '
+     'is not a gate.'),
+    ('Yes, and the carton price is on the page. No account needed to see it.',
+     'Yes, and the carton price will be on the page once ordering opens. No '
+     'account will be needed to see it.'),
+    # the six /for/ pages
+    ('Three things, about the price of a coffee a week, listed at a price you '
+     'can see without an account.',
+     'Three things, all of them ordinary consumables.'),
+    ('are consumables and listed here at a price you can see without an account '
+     'or a script.',
+     'are consumables, and none of them needs a script.'),
+    ('Order what you need in whatever quantity you need, see the price before '
+     'you buy, and set it to arrive before you run out.',
+     'When ordering opens you will be able to order in whatever quantity you '
+     'need, see the price before you buy, and set it to arrive before you run '
+     'out.'),
+    ('No. No account, no minimum order, and the price is on the page before you '
+     'commit to anything.',
+     'No. There will be no account to open and no minimum order, and the price '
+     'will be on the page before you commit to anything.'),
+    ('Yes. No minimum order and no account. Buy a single box or a pallet, the '
+     'price per unit is on the page either way.',
+     'Yes. There will be no minimum order and no account to open. A single box '
+     'or a pallet, the price per unit will be on the page either way.'),
+    ('This is the list per room, priced, with no account needed to see it.',
+     'This is the list per room, with no account needed to see it.'),
+    ('Yes. Prices are visible to everyone and there is no minimum order.',
+     'Yes. Prices will be visible to everyone and there will be no minimum '
+     'order.'),
+    # category intros
+    ('Buy a single box or a carton, and the price per unit is on the page '
+     'either way, which is not true of most of the people we are competing '
+     'with.',
+     'A single box or a carton, the price per unit will be on the page either '
+     'way once ordering opens.'),
+    # tools
+    ('All of it consumables, all priced on the page without an account.',
+     'All of it consumables. Prices go on the page, with no account needed, '
+     'once ordering opens.'),
+    ('The gauges in our range, with the price on the page and no account '
+     'needed to see it.',
+     'The gauges in our range. Prices go on the page, with no account needed, '
+     'once ordering opens.'),
+    # page descriptions and the header search
+    ('Syringes, needles, gloves, dressings and diagnostics, with every price '
+     'on the page and no account needed. Sydney based, Australia wide.',
+     'Syringes, needles, dressings and diagnostics for clinics and for home. '
+     'Not open for orders yet. Every price will be on the page, no account '
+     'needed.'),
+    ('Why we put every price on the page when nobody else in Australian '
+     'medical consumables does,',
+     'Why we will put every price on the page when nobody else in Australian '
+     'medical consumables does,'),
+    ('Who we are and why the prices are on the page',
+     'Who we are and why prices will be on the page'),
+    ('Every category and every price, no account needed',
+     'Every category and product, no account needed'),
+    # cards that point at the clinic fit-out list
+    ('The consumables list, room by room, priced.',
+     'The consumables list, room by room.'),
+    ('The consumables list, per room, priced.',
+     'The consumables list, per room.'),
+]
+
+
+def unprice(obj):
+    """Apply UNPRICED to every string inside obj, when no price is shown.
+
+    Takes a string, or any nesting of lists, tuples and dicts of them, and
+    returns the same shape. With SHOW_PRICES on it returns obj untouched, so
+    callers do not have to test the switch themselves.
+    """
+    if SHOW_PRICES:
+        return obj
+    if isinstance(obj, str):
+        for old, new in UNPRICED:
+            if old in obj:
+                obj = obj.replace(old, new)
+        return obj
+    if isinstance(obj, tuple):
+        return tuple(unprice(x) for x in obj)
+    if isinstance(obj, list):
+        return [unprice(x) for x in obj]
+    if isinstance(obj, dict):
+        return {k: unprice(v) for k, v in obj.items()}
+    return obj
+
+
 PRODUCT_SEO = {
 
 'u-100-insulin-syringes': dict(
@@ -1133,6 +1264,10 @@ CATEGORY_SEO = {
 
 
 # ----------------------------------------------- composed copy for the rest
+PRODUCT_SEO = unprice(PRODUCT_SEO)
+CATEGORY_SEO = unprice(CATEGORY_SEO)
+
+
 def lower_name(name):
     """Lowercase a product name for mid-sentence use, without wrecking it.
 
@@ -1165,8 +1300,8 @@ def compose(cat, p):
     if seo.get('body') and seo.get('faq'):
         seo.setdefault('title', p['name'])
         seo.setdefault('desc', clamp(
-            '%s. %s. Priced on the page, no account needed.'
-            % (p['name'], p['spec']) + FULFILMENT))
+            unprice('%s. %s. Priced on the page, no account needed.'
+                    % (p['name'], p['spec'])) + FULFILMENT))
         return seo
 
     extra = dict(p['extra'])
@@ -1175,7 +1310,9 @@ def compose(cat, p):
 
     title = seo.get('title') or '%s, %s' % (p['name'], p['spec'].split(',')[0].strip().lower())
     desc = seo.get('desc') or clamp(
-        '%s: %s. Available as %s. Priced on the page, no account needed.'
+        ('%s: %s. Available as %s. Priced on the page, no account needed.'
+         if SHOW_PRICES else
+         '%s: %s. Planned as %s. Not available to order. Register interest.')
         % (p['name'], p['spec'].rstrip('.'), _sentence_list(packs).lower()) + FULFILMENT)
 
     about = [p['blurb']]
@@ -1195,7 +1332,9 @@ def compose(cat, p):
         lines += ['%s: %s.' % (label, hint.lower().rstrip('.')) for label, hint in p['variants']]
         body.append(('Choosing between the options', lines))
     body.append(('Pack sizes', [
-        'Available as %s. The larger packs work out cheaper per unit, and the price for every one of them is on this page rather than behind a login.'
+        ('Available as %s. The larger packs work out cheaper per unit, and the price for every one of them is on this page rather than behind a login.'
+         if SHOW_PRICES else
+         'Planned as %s. Pack sizes are confirmed with the manufacturer, so they can change before ordering opens. When it does, the price for every pack will be on this page rather than behind a login.')
         % _sentence_list(packs).lower(),
     ]))
 
@@ -1206,7 +1345,11 @@ def compose(cat, p):
     if ster:
         faq.append(('Are %s sterile?' % lower_name(p['name']),
                     'Supplied %s. It is on the spec table on this page and on the carton.' % ster.lower().rstrip('.')))
-    faq.append(('What pack sizes are available?',
-                '%s. Every price is on the page, with no account required to see it.' % _sentence_list(packs)))
+    if SHOW_PRICES:
+        faq.append(('What pack sizes are available?',
+                    '%s. Every price is on the page, with no account required to see it.' % _sentence_list(packs)))
+    else:
+        faq.append(('What pack sizes are planned?',
+                    '%s. These can change before ordering opens. Prices will be on the page then, with no account required to see them.' % _sentence_list(packs)))
 
     return dict(title=title, desc=desc, body=seo.get('body') or body, faq=faq)

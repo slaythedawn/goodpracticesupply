@@ -24,15 +24,14 @@ import re
 DOCS = str(pathlib.Path(__file__).resolve().parent.parent / 'docs')
 
 INTRO = """> Australian supplier of medical consumables to clinics and to people managing
-> treatment at home. Every price is on the page and visible without an account,
-> which is not true of the incumbents.
+> treatment at home. %s
 
 Good Practice Supply sells consumables only: syringes, needles, gloves, swabs,
 dressings, diagnostics and clinical waste. We do not supply peptides, hormones
 or any prescription medicine, in any form. Nothing on this site is medical
 advice, and the directions of a prescriber or treating practitioner come first.
 
-Ordering is not open yet and prices shown are indicative. Clinic account
+%s Clinic account
 applications are open.
 
 The full text of every guide, in one plain file, is at
@@ -98,7 +97,16 @@ def main():
     meta = META.all_pages()
     answers = {'/for/' + p['slug']: p['answer'] for p in PAGES}
     answers.update({'/learn/' + g['slug']: g['answer'] for g in GUIDES})
-    o = ['# %s' % SEO.BRAND, '', INTRO]
+    intro = INTRO % (
+        ('Every price is on the page and visible without an account,\n'
+         '> which is not true of the incumbents.',
+         'Ordering is not open yet and prices shown are indicative.')
+        if SEO.SHOW_PRICES else
+        ('Ordering is not open yet and no prices are shown. When it opens,\n'
+         '> every price will be on the page and visible without an account.',
+         'Ordering is not open yet. Each product page says whether we are sourcing\n'
+         'that product now or may add it later, and takes an email address either way.'))
+    o = ['# %s' % SEO.BRAND, '', intro]
     for title, paths in SECTIONS:
         o.append('## %s' % title)
         o.append('')

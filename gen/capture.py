@@ -73,6 +73,8 @@ SCRIPT = """
             email: email,
             source: form.getAttribute('data-gp-source') || location.pathname,
             interest: form.getAttribute('data-gp-interest') || 'general',
+            option: form.getAttribute('data-gp-option') || '',
+            pack: form.getAttribute('data-gp-pack') || '',
             website: form.querySelector('[name=website]').value
           })
         }).then(function (r) {
@@ -80,7 +82,15 @@ SCRIPT = """
         }).then(function (d) {
           if (d && d.ok) {
             form.querySelector('[name=email]').value = '';
-            say('You are on the list. Thanks.', true);
+            say(form.getAttribute('data-gp-done') || 'You are on the list. Thanks.', true);
+            // Counted, when analytics is on. The page and the product go with
+            // it and the address never does.
+            if (window.gpTrack) {
+              window.gpTrack(form.hasAttribute('data-gp-product') ? 'product_interest' : 'sign_up', {
+                source: form.getAttribute('data-gp-source') || location.pathname,
+                interest: form.getAttribute('data-gp-interest') || 'general'
+              });
+            }
           } else {
             say((d && d.message) || 'Something went wrong. Try again in a minute.', false);
           }
@@ -150,6 +160,55 @@ PRE_FIELD = ('width:100%;padding:13px 15px;border:1px solid #C4C4C2;border-radiu
 PRE_BUTTON = ('border:0;border-radius:1000px;background:#0E0E0E;color:#FAFAFA;'
               "font-family:'Archivo',sans-serif;font-size:16px;font-weight:600;"
               'padding:17px 30px;cursor:pointer;white-space:nowrap')
+
+
+def interest(product, path, sourcing):
+    """The sign-up on a product page while no price is shown.
+
+    Two wordings, because the products are in two states and one sentence cannot
+    be true of both. A product we have gone to a manufacturer for takes an
+    address to be told when it can be ordered. A product we have not takes one
+    to be told if we decide to stock it. Neither takes money or names a date.
+
+    The option and the pack the visitor has selected travel with the address, as
+    attributes the page component keeps current, so the list reads as demand per
+    size and not only per product.
+    """
+    if sourcing:
+        label, done = 'Tell me when it is in', 'Done. We will email you when it can be ordered.'
+        note = ('No payment and no date promised. This is in the range we are '
+                'sourcing first. Leave an address and we email you when it can be '
+                'ordered, with the price and the pack sizes.')
+    else:
+        label, done = 'Tell me if you stock this', 'Done. We will email you if we decide to stock it.'
+        note = ('This is not in the range we are sourcing first. Leave an address '
+                'and we email you if we decide to stock it. Requests are one of '
+                'the things we look at when deciding what to add.')
+    o = []
+    a = o.append
+    a('            <form data-gp-subscribe data-gp-product data-gp-source="%s" '
+      'data-gp-interest="%s" data-gp-option="{{ optLabel }}" '
+      'data-gp-pack="{{ packLabel }}" data-gp-done="%s" '
+      'novalidate style="display:flex;flex-wrap:wrap;gap:10px">\n'
+      % (E(path), E(product.lower()), E(done)))
+    a('              <label for="gp-pre-email" style="position:absolute;width:1px;height:1px;'
+      'overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap">'
+      'Email address</label>\n')
+    a('              <input id="gp-pre-email" name="email" type="email" inputmode="email" '
+      'autocomplete="email" placeholder="you@example.com.au" '
+      'style="%s;flex:1 1 220px">\n' % PRE_FIELD)
+    a('              <input name="website" type="text" tabindex="-1" autocomplete="off" '
+      'aria-hidden="true" style="position:absolute;left:-9999px;width:1px;height:1px">\n')
+    a('              <button type="submit" style="%s">%s</button>\n' % (PRE_BUTTON, label))
+    a('              <p data-gp-status role="status" aria-live="polite" '
+      'style="flex:1 1 100%%;margin:2px 0 0;font-size:14.5px;line-height:1.5;'
+      'min-height:1.4em;color:#1C4034"></p>\n')
+    a('            </form>\n')
+    a('            <div style="%s;font-size:11.5px;color:#59595A;margin-top:14px;'
+      'line-height:1.7">%s</div>\n' % (MONO, E(note)))
+    a(SCRIPT)
+    a('\n')
+    return ''.join(o)
 
 
 def preorder(product, path):

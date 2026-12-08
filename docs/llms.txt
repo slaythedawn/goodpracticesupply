@@ -1,15 +1,16 @@
 # Good Practice Supply
 
 > Australian supplier of medical consumables to clinics and to people managing
-> treatment at home. Every price is on the page and visible without an account,
-> which is not true of the incumbents.
+> treatment at home. Ordering is not open yet and no prices are shown. When it opens,
+> every price will be on the page and visible without an account.
 
 Good Practice Supply sells consumables only: syringes, needles, gloves, swabs,
 dressings, diagnostics and clinical waste. We do not supply peptides, hormones
 or any prescription medicine, in any form. Nothing on this site is medical
 advice, and the directions of a prescriber or treating practitioner come first.
 
-Ordering is not open yet and prices shown are indicative. Clinic account
+Ordering is not open yet. Each product page says whether we are sourcing
+that product now or may add it later, and takes an email address either way. Clinic account
 applications are open.
 
 The full text of every guide, in one plain file, is at
@@ -17,7 +18,7 @@ https://goodpracticesupply.com.au/llms-full.txt
 
 ## Start here
 
-- [Medical supplies for GP clinics and home](https://goodpracticesupply.com.au/): Syringes, needles, gloves, dressings and diagnostics, with every price on the page and no account needed. Sydney based, Australia wide.
+- [Medical supplies for GP clinics and home](https://goodpracticesupply.com.au/): Syringes, needles, dressings and diagnostics for clinics and for home. Not open for orders yet. Every price will be on the page, no account needed.
 
 ## Tools
 
@@ -51,7 +52,7 @@ https://goodpracticesupply.com.au/llms-full.txt
 
 ## About
 
-- [About Good Practice Supply](https://goodpracticesupply.com.au/about): Why we put every price on the page when nobody else in Australian medical consumables does, and what we will and will not supply.
+- [About Good Practice Supply](https://goodpracticesupply.com.au/about): Why we will put every price on the page when nobody else in Australian medical consumables does, and what we will and will not supply.
 - [Always Stocked](https://goodpracticesupply.com.au/always-stocked): A standing order that arrives before you run out. Set the cadence, change or skip any delivery, and stop paying attention to the boring things.
 - [Clinic Portal](https://goodpracticesupply.com.au/clinic-portal): Tiered pricing, one login for the whole practice and order support seven days. Apply with an ABN and we set your pricing from there.
 - [Contact us](https://goodpracticesupply.com.au/contact): How to reach a person about an order, delivery or a clinic account. Consumables questions answered seven days, from Sydney.

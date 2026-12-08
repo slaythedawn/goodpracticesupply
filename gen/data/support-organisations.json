@@ -81,8 +81,8 @@
    "phone": "(02) 5124 4888"
   },
   {
-   "name": "Ostomy NSW Limited",
-   "url": "http://ostomynsw.org.au/",
+   "name": "Stoma Support Services",
+   "url": "https://stomasupportservices.org.au/",
    "scope": "NSW (Caringbah, Sydney south)",
    "national": false,
    "group": "Stoma",
@@ -102,7 +102,7 @@
   },
   {
    "name": "Ostomy Association of South Australia Inc",
-   "url": "http://colostomysa.org.au/",
+   "url": "https://ostomysa.org.au/",
    "scope": "SA (Kidman Park)",
    "national": false,
    "group": "Stoma",
@@ -172,12 +172,13 @@
   },
   {
    "name": "Cancer Council NT (ostomy service)",
-   "url": "https://www.cancer.org.au/ostomy-service-nt",
+   "url": "https://www.cancer.org.au/support-and-services/practical-support-services/ostomy-service-nt",
    "scope": "NT",
    "national": false,
    "group": "Stoma",
    "who": "People with a stoma living in the Northern Territory.",
-   "offers": "Cancer charity that acts as the Territory's stoma association, supplying scheme products and support to NT ostomates."
+   "offers": "Cancer charity that acts as the Territory's stoma association, supplying scheme products and support to NT ostomates.",
+   "phone": "(08) 8944 1800"
   },
   {
    "name": "Haemophilia Foundation Australia (HFA)",
@@ -220,7 +221,7 @@
   },
   {
    "name": "Haemophilia Foundation Tasmania",
-   "url": "http://www.hft.org.au/",
+   "url": "https://www.haemophilia.org.au/haemophilia-foundation-tasmania/",
    "scope": "TAS",
    "national": false,
    "group": "Haemophilia and bleeding disorders",
@@ -240,7 +241,7 @@
   },
   {
    "name": "Haemophilia Foundation WA",
-   "url": "http://www.hfwa.org/",
+   "url": "https://www.hfwa.org.au/",
    "scope": "WA",
    "national": false,
    "group": "Haemophilia and bleeding disorders",
@@ -309,7 +310,7 @@
   },
   {
    "name": "Carers Queensland",
-   "url": "http://carersqld.asn.au/",
+   "url": "https://carersqld.com.au/",
    "scope": "QLD",
    "national": false,
    "group": "Carers",
@@ -517,7 +518,7 @@
   },
   {
    "name": "MS Society SA & NT",
-   "url": "https://www.ms.asn.au/",
+   "url": "https://www.mssant.org.au/",
    "scope": "SA and NT",
    "national": false,
    "group": "Multiple sclerosis",
@@ -698,13 +699,13 @@
    "phone": "1300 023 222"
   },
   {
-   "name": "Breakthrough T1D Australia (formerly JDRF Australia)",
-   "url": "https://jdrf.org.au/",
+   "name": "Breakthrough T1D",
+   "url": "https://breakthrought1d.org.au/",
    "scope": "national",
    "national": true,
    "group": "Diabetes",
    "who": "Children and adults living with type 1 diabetes, and their parents and carers.",
-   "offers": "Research charity that also runs a volunteer peer support program, parent and carer support and newsletters for the type 1 community.",
+   "offers": "Research charity, formerly JDRF Australia, that also runs a volunteer peer support program, parent and carer support and newsletters for the type 1 community.",
    "phone": "1300 363 126"
   },
   {
