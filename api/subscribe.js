@@ -60,6 +60,17 @@ module.exports = async function handler(req, res) {
 
   const source = cleanPath(body.source);
   const interest = cleanInterest(body.interest);
+  const segment = process.env.RESEND_SEGMENT_ID || SEGMENT_DEFAULT;
+
+  // An address this account already holds, from an earlier sign-up or from the
+  // other brand, is not created again, so it is put in the segment directly.
+  // The call does nothing if the contact is already there.
+  const join = () => fetch(
+    `https://api.resend.com/contacts/${encodeURIComponent(email)}/segments/${segment}`,
+    { method: 'POST', headers: { Authorization: `Bearer ${key}` } },
+  ).then((j) => {
+    if (!j.ok) console.error('resend did not add the contact to the segment', j.status);
+  }).catch((err) => console.error('resend segment request failed', err));
 
   let r;
   try {
@@ -70,7 +81,11 @@ module.exports = async function handler(req, res) {
         email,
         unsubscribed: false,
         properties: { source_page: source, interest },
-        segmentIds: [process.env.RESEND_SEGMENT_ID || SEGMENT_DEFAULT],
+        // The field is "segments", a list of { id }. Until 8 December 2026 this
+        // sent "segmentIds", which Resend ignores without an error, so every
+        // sign-up was saved as a contact but left out of this business's
+        // segment and sat in the pool shared with the other brand.
+        segments: [{ id: segment }],
       }),
     });
   } catch (err) {
@@ -92,6 +107,7 @@ module.exports = async function handler(req, res) {
   // error. Resend reports the clash differently depending on the endpoint
   // version, so match on the shape of the message rather than one status code.
   if (/already|exists|duplicate/i.test(text)) {
+    await join();
     return res.status(200).json({ ok: true });
   }
 
