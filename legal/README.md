@@ -16,7 +16,15 @@ are prompts to settle how the business actually operates before the wording is
 fixed. The second is explicit: "These documents need to be finalised and settled
 by us before they go live on the Website."
 
-So the source text lives in this directory and this directory is never served.
+One exception, from 8 December 2026. The owner asked for the privacy policy to
+go live ahead of the rest, and settled its open passages himself that day: the
+company name without an ACN, the postal address, the contact email, and the
+Google Analytics and cookies clauses kept as drafted because both are planned.
+`privacy.txt` is therefore committed and `gen/legal.py` publishes it at
+`/privacy` whatever the switch says. The lawyer has been asked to check the
+fill-ins. The other five documents are unchanged by this.
+
+For those five, the source text lives in this directory and this directory is never served.
 `docs/` is the published site; nothing in `legal/` is copied into it until
 `LEGAL_LIVE` in `gen/seo.py` is switched on. That switch is off.
 
