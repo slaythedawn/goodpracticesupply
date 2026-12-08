@@ -45,7 +45,7 @@ FIXED = {
  '/gauge-finder': dict(
    title='Gauge Finder',
    desc=('Three plain questions and you have the needle gauge and length that suit '
-         'you. Nothing is stored, nothing is sent, and we never ask what you inject.'),
+         'you. We never ask what you inject, and your prescriber has the final say.'),
    kind='WebApplication'),
 
  '/always-stocked': dict(
@@ -69,7 +69,7 @@ FIXED = {
  '/tools/reconstitution-calculator': dict(
    title='Peptide reconstitution calculator',
    desc=('Enter the vial strength and the water you added, and read the dose off the '
-         'barrel in units. Works for any U-100 syringe. Nothing is stored.'),
+         'barrel in units. Works for any U-100 syringe, with the working shown.'),
    kind='WebApplication'),
 }
 

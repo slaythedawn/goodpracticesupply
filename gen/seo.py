@@ -835,8 +835,7 @@ CATEGORY_SEO = {
    'Pen needles run 4mm, 5mm, 6mm and 8mm, at 31G or 32G. The length is the '
    'decision and it belongs to whoever prescribed the medicine, not to a '
    'preference for the shortest one.',
-   'The [Gauge Finder](/gauge-finder) asks three questions and narrows it, and '
-   'nothing you answer leaves your browser.',
+   'The [Gauge Finder](/gauge-finder) asks three questions and narrows it.',
   ]),
  ('Draw with one, inject with another', [
    'Pushing a needle through a rubber stopper blunts it. Draw up with an 18G, swap to the injecting needle, and the injection is noticeably more comfortable. If you are entering the same vial repeatedly, a vial access device does the job better than either.',

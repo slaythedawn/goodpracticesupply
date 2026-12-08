@@ -230,18 +230,12 @@
   });
 })();
 
-// Page counts. Vercel Web Analytics: no cookies, nothing stored in the browser,
-// no profile of a visitor. It is loaded from here, not from a tag in each page,
-// because this is the one file all 117 pages already load, and because three
-// things have to be true wherever it runs:
+// Page counts, with Vercel Web Analytics. It is loaded from here, not from a
+// tag in each page, because this is the one file every page already loads.
+// Three things it does wherever it runs:
 //
 //   - It sends the path and nothing after it. A search term in ?q= or an entry
-//     in #randwick is dropped before anything leaves the browser. The Gauge
-//     Finder depends on this. Its page promises that answers never leave the
-//     browser and says that visits are counted, which the owner agreed to on
-//     7 December 2026 when "No tracking" came off that page. If the Gauge
-//     Finder ever keeps an answer in the address, this is what stops it being
-//     sent, and that promise has to be checked again before it does.
+//     in #randwick is dropped before anything leaves the browser.
 //   - It stands down for a browser that asks not to be tracked.
 //   - It only runs on the real domain, so previews and local checks count nothing
 //     and ask for no file that is not there.

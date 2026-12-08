@@ -71,10 +71,14 @@ a broken product snippet. Do not reintroduce either while every price in the
 catalogue is invented. The Product block returns by itself when `PURCHASABLE` is
 switched on.
 
-**Gauge Finder privacy promises are commitments.** The page tells people their
-answers stay in the browser, are never stored, and never feed advertising. If a
-change would make any of those false, the promise comes off the page in the same
-commit, or the change does not land.
+**A privacy promise on a page is a commitment.** The Gauge Finder used to tell
+people their answers stay in the browser, are never stored, and never feed
+advertising. The owner took those promises off the site on 8 December 2026,
+because Google Analytics and cookies are planned, and the lawyer's privacy
+policy at /privacy is now the only statement of what is collected. Do not write
+a new promise about tracking, cookies, storage or advertising onto any page. If
+one is ever wanted again, it has to be true of the code on the day it is
+written and checked against the privacy policy first.
 
 ## House style
 

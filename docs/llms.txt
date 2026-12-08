@@ -21,8 +21,8 @@ https://goodpracticesupply.com.au/llms-full.txt
 
 ## Tools
 
-- [Gauge Finder](https://goodpracticesupply.com.au/gauge-finder): Three plain questions and you have the needle gauge and length that suit you. Nothing is stored, nothing is sent, and we never ask what you inject.
-- [Peptide reconstitution calculator](https://goodpracticesupply.com.au/tools/reconstitution-calculator): Enter the vial strength and the water you added, and read the dose off the barrel in units. Works for any U-100 syringe. Nothing is stored.
+- [Gauge Finder](https://goodpracticesupply.com.au/gauge-finder): Three plain questions and you have the needle gauge and length that suit you. We never ask what you inject, and your prescriber has the final say.
+- [Peptide reconstitution calculator](https://goodpracticesupply.com.au/tools/reconstitution-calculator): Enter the vial strength and the water you added, and read the dose off the barrel in units. Works for any U-100 syringe, with the working shown.
 
 ## Guides
 

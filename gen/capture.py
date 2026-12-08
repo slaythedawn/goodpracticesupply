@@ -9,9 +9,7 @@ Two design decisions worth defending.
 It is one field. Asking what somebody does, or which practice they are at, costs
 conversions and buys data we would not use. The address is the whole ask.
 
-The promise beside it is a promise. The site already says, on the Gauge Finder,
-that answers stay in the browser and never feed advertising, and that is a
-commitment rather than copy. This is the same: what arrives, roughly how often,
+The promise beside it is a promise, a commitment rather than copy: what arrives, roughly how often,
 one click to stop, and the address is not sold or handed on. Nothing here says
 the emails will contain health advice, because they will not.
 

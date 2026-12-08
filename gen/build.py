@@ -187,7 +187,7 @@ def build_main(p):
     a('        <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(min(320px,100%),1fr));gap:clamp(28px,4vw,64px);align-items:center">\n')
     a('          <div>\n            %s\n'%eyebrow('Not sure yet', dark=True))
     a('            <h2 style="%s;color:#FAFAFA">%s</h2>\n'%(H2,FINDER_LINE))
-    a('            <p style="margin:0;font-size:17px;line-height:1.55;color:#DCE5E1;max-width:44ch">The Gauge Finder asks what you are injecting, where, and how often. Nothing you answer is stored, and we never ask what it is for.</p>\n          </div>\n')
+    a('            <p style="margin:0;font-size:17px;line-height:1.55;color:#DCE5E1;max-width:44ch">The Gauge Finder asks what you are injecting, where, and how often. We never ask what it is for.</p>\n          </div>\n')
     a('          <div style="display:flex;gap:12px;flex-wrap:wrap">\n')
     a('            <a href="/gauge-finder" data-cta style="background:#8FBFA6;color:#143026;border-radius:1000px;padding:16px 30px;font-size:16px;font-weight:600">Open the Gauge Finder</a>\n')
     a('            <a href="/shop" data-cta style="border:1px solid rgba(143,191,166,.55);color:#FAFAFA;border-radius:1000px;padding:16px 30px;font-size:16px;font-weight:600">Browse the range</a>\n')

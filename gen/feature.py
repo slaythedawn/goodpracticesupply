@@ -96,8 +96,7 @@ PRODUCTS = {
 
 TOOLS = {
  'gauge-finder': ('Gauge Finder', '/gauge-finder',
-                  'Three questions and it picks a thickness and a length. Nothing you '
-                  'answer leaves the browser.'),
+                  'Three questions and it picks a thickness and a length.'),
  'reconstitution-calculator': ('Reconstitution calculator', '/tools/reconstitution-calculator',
                                'Volume in, concentration out, and the mark on the barrel '
                                'that corresponds to it.'),

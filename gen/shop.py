@@ -211,7 +211,7 @@ def build_category(cat):
     # gauge finder band
     a('    <section style="background:#1C4034;color:#FAFAFA">\n      <div style="%s;display:flex;justify-content:space-between;gap:32px;flex-wrap:wrap;align-items:center">\n'%WRAP)
     a('        <div>\n          <h2 style="%s;color:#FAFAFA">Not sure which one you need?</h2>\n'%H2)
-    a('          <p style="margin:0;font-size:16.5px;line-height:1.5;color:#B7CFC3;max-width:46ch">Three plain questions and the Gauge Finder tells you the thickness, the length and how many. Nothing you answer is stored.</p>\n        </div>\n')
+    a('          <p style="margin:0;font-size:16.5px;line-height:1.5;color:#B7CFC3;max-width:46ch">Three plain questions and the Gauge Finder tells you the thickness, the length and how many.</p>\n        </div>\n')
     a('        <a href="/gauge-finder" data-cta style="background:#8FBFA6;color:#143026;border-radius:1000px;padding:16px 30px;font-size:16px;font-weight:600;white-space:nowrap">Open the Gauge Finder</a>\n')
     a('      </div>\n    </section>\n\n')
     cs=SEO.CATEGORY_SEO[cat['slug']]

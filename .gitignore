@@ -38,3 +38,5 @@ __pycache__/
 # are unfinished. See legal/convert.py for when a settled one may be committed.
 legal/*.docx
 legal/*.txt
+# Settled and published on 8 December 2026, so it is public already.
+!legal/privacy.txt
