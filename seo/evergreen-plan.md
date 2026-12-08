@@ -116,14 +116,18 @@ Volumes are Australian monthly searches from Ahrefs, pulled 1 December 2026.
 | done | Sharps disposal near you, state by state. Expand the existing guide, do not write a second one | `sharps-disposal-australia` | sharps disposal near me 450 (potential 1,400), sharps container disposal 450, sharps bin disposal 200 |
 | done | How to look a product up on the ARTG. Expand the existing guide with the steps for the public search | `artg-explained` | artg search 300 (potential 1,800, difficulty 25) |
 | | Surgical mask levels 1, 2 and 3 under the Australian standard | `surgical-mask-levels` | surgical mask 900 |
-| | Nitrile, latex and vinyl gloves compared | `glove-types` | nitrile disposable gloves 250, plus the glove terms in `seo/keywords-au.json` |
 | | Gauze swabs: sterile and non-sterile, woven and non-woven, ply and size | `gauze-swabs-explained` | gauze swabs 800, sterile gauze 450 |
 | | Luer lock and luer slip: the difference | `luer-lock-and-luer-slip` | luer lock 300 |
+| | Nitrile, latex and vinyl gloves compared | `glove-types` | nitrile disposable gloves 250, plus the glove terms in `seo/keywords-au.json` |
 | | What a hydrocolloid dressing is. Only if `wound-dressing-types` is indexed and is not already earning this term | `hydrocolloid-dressings` | hydrocolloid dressing 3,000 |
 | | What kinesiology tape is. Same condition against `medical-tape-types`. The tape, never what it is claimed to do | `kinesiology-tape-explained` | kinesiology tape 3,400 |
 | | What goes in a workplace first aid kit, from the model code of practice | `first-aid-kit-contents` | first aid kit checklist 200 |
 | | Cotton wool: balls, rolls and what each is for | `cotton-wool-explained` | cotton balls 1,800 |
 | | Tongue depressors: sizes, sterile and non-sterile | `tongue-depressors-explained` | tongue depressor 600 |
+
+Order follows the range being sourced. On 8 December 2026 the glove comparison
+moved below gauze swabs and luer fittings, because gloves were dropped from the
+first order on margin and the other two are lines with samples on the way.
 
 When the backlog is empty, an optimise run adds to it from step 4. Do not invent
 topics the data does not support.
