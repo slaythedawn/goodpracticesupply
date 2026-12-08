@@ -107,7 +107,7 @@ GUIDE_SYNONYMS = {
     'intramuscular-technique':  'im into muscle needle length',
     'reconstitution-basics':    'mixing powder diluent bac water sterile water',
     'sharps-disposal-australia': 'sharps bin needle disposal council pharmacy full container',
-    'artg-explained':           'tga artg number listed registered aust l aust r',
+    'artg-explained':           'tga artg number search lookup look up check register listed registered included aust l aust r sponsor',
     'storing-supplies':         'storage expiry batch lot temperature',
     'wound-dressing-types':     'hydrocolloid foam island non adherent gauze dressing kinds',
     'alcohol-swabs-and-wipes':  'alcohol wipes prep pads isopropyl 70 swab',

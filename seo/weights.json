@@ -1,40 +1,40 @@
 {
- "updated": "2026-12-04",
- "runs": 3,
- "learned_from": "2026-11-04..2026-12-01/101 rows/233 impressions",
+ "updated": "2026-12-08",
+ "runs": 4,
+ "learned_from": "2026-11-08..2026-12-05/296 rows/541 impressions",
  "intent": {
-  "informational": 0.95,
-  "commercial": 1.05,
-  "transactional": 1.05,
-  "local": 0.95
+  "informational": 1.0,
+  "commercial": 1.0,
+  "transactional": 1.0,
+  "local": 0.9
  },
  "pages": {
   "/": {
-   "impressions": 39,
+   "impressions": 42,
    "clicks": 0,
-   "queries": 15,
+   "queries": 17,
    "best_position": 5,
    "action": "optimise"
   },
   "/about": {
-   "impressions": 19,
+   "impressions": 21,
    "clicks": 0,
-   "queries": 4,
-   "best_position": 29,
-   "action": "expand"
+   "queries": 6,
+   "best_position": 8,
+   "action": "optimise"
   },
   "/for/diabetes-at-home": {
    "impressions": 21,
    "clicks": 0,
-   "queries": 17,
+   "queries": 18,
    "best_position": 13,
    "action": "optimise"
   },
   "/for/trt-injections": {
-   "impressions": 60,
-   "clicks": 2,
-   "queries": 21,
-   "best_position": 6,
+   "impressions": 70,
+   "clicks": 3,
+   "queries": 23,
+   "best_position": 5.5,
    "action": "optimise"
   },
   "/for/wound-care-at-home": {
@@ -73,11 +73,11 @@
    "action": "expand"
   },
   "/learn/sharps-disposal-australia": {
-   "impressions": 7,
+   "impressions": 14,
    "clicks": 0,
-   "queries": 2,
-   "best_position": 66,
-   "action": "watch"
+   "queries": 4,
+   "best_position": 40,
+   "action": "expand"
   },
   "/learn/subcutaneous-technique": {
    "impressions": 6,
@@ -94,42 +94,94 @@
    "action": "optimise"
   },
   "/contact": {
-   "impressions": 4,
+   "impressions": 5,
    "clicks": 0,
-   "queries": 3,
+   "queries": 4,
    "best_position": 36.5,
-   "action": "watch"
+   "action": "expand"
   },
   "/for/peptide-reconstitution": {
-   "impressions": 11,
+   "impressions": 17,
    "clicks": 0,
-   "queries": 7,
+   "queries": 8,
    "best_position": 7,
    "action": "optimise"
   },
   "/shop": {
-   "impressions": 11,
+   "impressions": 13,
    "clicks": 0,
-   "queries": 3,
-   "best_position": 49,
-   "action": "watch"
+   "queries": 5,
+   "best_position": 7,
+   "action": "optimise"
   },
   "/shop/gloves-ppe/latex-examination-gloves": {
-   "impressions": 17,
+   "impressions": 10,
    "clicks": 0,
-   "queries": 3,
-   "best_position": 13,
+   "queries": 2,
+   "best_position": 13.3,
    "action": "optimise"
   },
   "/learn/needle-gauge-chart": {
-   "impressions": 1,
+   "impressions": 167,
    "clicks": 0,
-   "queries": 1,
-   "best_position": 8,
+   "queries": 100,
+   "best_position": 1,
+   "action": "optimise"
+  },
+  "/directory/sharps-disposal-sydney": {
+   "impressions": 52,
+   "clicks": 0,
+   "queries": 35,
+   "best_position": 1,
+   "action": "optimise"
+  },
+  "/learn/alcohol-swabs-and-wipes": {
+   "impressions": 10,
+   "clicks": 0,
+   "queries": 7,
+   "best_position": 9,
+   "action": "optimise"
+  },
+  "/learn/bandage-types": {
+   "impressions": 21,
+   "clicks": 0,
+   "queries": 17,
+   "best_position": 3,
+   "action": "optimise"
+  },
+  "/learn/wound-dressing-types": {
+   "impressions": 11,
+   "clicks": 0,
+   "queries": 9,
+   "best_position": 25,
+   "action": "expand"
+  },
+  "/shop/diluents-swabs/bacteriostatic-water": {
+   "impressions": 15,
+   "clicks": 0,
+   "queries": 10,
+   "best_position": 38,
+   "action": "expand"
+  },
+  "/shop/syringes-needles": {
+   "impressions": 9,
+   "clicks": 0,
+   "queries": 6,
+   "best_position": 7,
    "action": "optimise"
   }
  },
  "log": [
+  {
+   "date": "2026-12-08",
+   "notes": [
+    "informational up 0.95 to 1.00 (20 of 56 signals)",
+    "commercial down 1.05 to 1.00 (13 of 56 signals)",
+    "transactional down 1.05 to 1.00 (13 of 56 signals)",
+    "local down 0.95 to 0.90 (10 of 56 signals)",
+    "strongest intent this run: informational"
+   ]
+  },
   {
    "date": "2026-12-04",
    "notes": [

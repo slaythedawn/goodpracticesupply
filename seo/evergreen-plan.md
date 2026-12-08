@@ -114,7 +114,7 @@ Volumes are Australian monthly searches from Ahrefs, pulled 1 December 2026.
 | done | Medical tape types | `medical-tape-types` | kinesiology tape 3,400, micropore tape 2,700, zinc oxide tape 450 |
 | done | Bandage types | `bandage-types` | crepe bandage 2,200, cohesive bandage 800, gauze bandage 800, conforming bandage 500, triangular bandage 500 |
 | done | Sharps disposal near you, state by state. Expand the existing guide, do not write a second one | `sharps-disposal-australia` | sharps disposal near me 450 (potential 1,400), sharps container disposal 450, sharps bin disposal 200 |
-| | How to look a product up on the ARTG. Expand the existing guide with the steps for the public search | `artg-explained` | artg search 300 (potential 1,800, difficulty 25) |
+| done | How to look a product up on the ARTG. Expand the existing guide with the steps for the public search | `artg-explained` | artg search 300 (potential 1,800, difficulty 25) |
 | | Surgical mask levels 1, 2 and 3 under the Australian standard | `surgical-mask-levels` | surgical mask 900 |
 | | Nitrile, latex and vinyl gloves compared | `glove-types` | nitrile disposable gloves 250, plus the glove terms in `seo/keywords-au.json` |
 | | Gauze swabs: sterile and non-sterile, woven and non-woven, ply and size | `gauze-swabs-explained` | gauze swabs 800, sterile gauze 450 |
@@ -199,3 +199,5 @@ An optimise run may spend its three-page allowance on the directory instead:
   email. The daily reply check flags these.
 - Do not add a new region or a new list in a scheduled run. Those need a
   person to look at the data first.
+- 2026-12-08 working session, not the schedule: the lawyer's privacy policy published at /privacy in place of the short notice, and the privacy promises taken off the Gauge Finder and the lines that repeated them. A suburb and postcode lookup added to the sharps lists, from Bureau of Statistics data. The email sign-up was found to save contacts outside this business's own list and was fixed.
+- 2026-12-08 publish: artg-explained expanded, not a new page. Retitled "ARTG search: look a product up and read the entry", with three new sections (how to search, how to read an entry, what an entry does and does not tell you) and two new questions. The entry fields were taken from a TGA entry page read that morning. The TGA site refused this session's own requests during the run, so the search page itself was not re-read and the steps say only what the entry page and its address show. Linked from wound-dressing-types, and the existing link in alcohol-swabs-and-wipes reworded. Ahrefs was not called: the keyword file was seven days old and refresh.py --age passed it, and the owner has asked for Ahrefs credits to be spared. Search Console refreshed to 5 December: 296 rows, 3 clicks, 541 impressions. Watch item, untouched: /clinic-portal is shown near the top for searches naming a medicine it never mentions.

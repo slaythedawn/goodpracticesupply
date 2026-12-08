@@ -858,15 +858,18 @@ GUIDES = [
 },
 {
  'slug': 'artg-explained',
- 'title': 'What ARTG listing actually means',
- 'meta': 'Guide · 4 min',
- 'blurb': 'The difference between listed, registered and neither.',
- 'desc': ('What the ARTG is, the difference between a listed and a registered '
-          'product, and why plenty of legitimate consumables are on neither.'),
- 'answer': ('The ARTG is the Therapeutic Goods Administration’s register of '
-            'products approved for supply in Australia. Listed means assessed '
-            'against a lower risk pathway, registered means individually evaluated, '
-            'and some low risk goods need neither.'),
+ 'title': 'ARTG search: look a product up and read the entry',
+ 'meta': 'Guide · 6 min',
+ 'blurb': 'How to search the register, what each line of an entry means, and '
+          'the difference between listed, registered and neither.',
+ 'desc': ('How to search the ARTG for a product, what each line of an entry '
+          'means, the difference between listed, registered and included, and '
+          'why some goods are on neither.'),
+ 'answer': ('The ARTG is the Therapeutic Goods Administration’s public register '
+            'of therapeutic goods that can be supplied in Australia. Anyone can '
+            'search it on the TGA website by ARTG number, sponsor or product '
+            'name. An entry names the sponsor, the manufacturer and the kind of '
+            'product, and a medical device entry also gives its class.'),
  'body': [
   ('What the register is', [
    'The Australian Register of Therapeutic Goods is maintained by the '
@@ -877,6 +880,47 @@ GUIDES = [
    'up and see what was actually approved, which is more useful than the claim '
    'itself.',
   ]),
+  ('How to search the register', [
+   'The search is on the TGA website, at tga.gov.au/resources/artg. It is free '
+   'to use.',
+   'If you have an ARTG number, search for the number. One number is one entry, '
+   'so it is the quickest route and the hardest to get wrong. Each entry also '
+   'has its own page, at tga.gov.au/resources/artg/ followed by the number.',
+   'A medicine has to show its number on the label, as AUST R or AUST L '
+   'followed by digits. A medical device does not have to show one, so for a '
+   'syringe, a needle or a dressing there is often no number on the box. Ask '
+   'the supplier for it, or search by name.',
+   'When you search by name, the sponsor’s name usually works better than the '
+   'brand on the pack. An entry is titled with the sponsor’s name and a plain '
+   'description of the product, such as an antiseptic swab or a hypodermic '
+   'needle, and the brand name may not appear in it at all.',
+  ]),
+  ('How to read an entry', [
+   'ARTG ID is the number. ARTG date is the day the entry started.',
+   'Sponsor is the Australian company that is legally responsible for the '
+   'product. It should match the Australian company named on the pack.',
+   'Manufacturer is who makes it. This is often a different company, and often '
+   'overseas.',
+   'Therapeutic good type says whether the entry is for a medicine, a medical '
+   'device or something else. For a device, the licence class is its risk '
+   'class, from Class I upwards. Class Is is a Class I device that is supplied '
+   'sterile.',
+   'Licence status says whether the entry is current. The TGA also publishes '
+   'entries that have been cancelled, with the reason.',
+   'Each entry has a summary you can download. It sets out what the entry '
+   'covers in more detail than the page does.',
+  ]),
+  ('What an entry tells you, and what it does not', [
+   'An entry tells you that a named Australian sponsor has put that kind of '
+   'product on the register and is answerable for it. It does not tell you that '
+   'the TGA has tested the box in your hand, and it is not a mark of quality.',
+   'A device entry covers a kind of device from one manufacturer. One entry can '
+   'sit behind several sizes and pack counts, so the entry will not always name '
+   'the exact item you are holding.',
+   'If you cannot find a product, that is not proof of anything. Ask the '
+   'supplier for the ARTG number. A supplier of a therapeutic good should be '
+   'able to give it to you.',
+  ]),
   ('Listed, registered, and included', [
    'Registered goods have been individually evaluated by the TGA for quality, '
    'safety and, where it applies, effectiveness. This is the higher scrutiny '
@@ -885,7 +929,8 @@ GUIDES = [
    'product meets the applicable requirements and uses only permitted '
    'ingredients and permitted claims. The TGA audits rather than evaluating '
    'every one before supply.',
-   'Medical devices are classified by risk, from Class I up, and the '
+   'Medical devices are neither listed nor registered. They are included on the '
+   'register, and they are classified by risk, from Class I up. The '
    'requirements scale with the class. A syringe and an implant are not treated '
    'the same way and should not be.',
   ]),
@@ -907,9 +952,20 @@ GUIDES = [
    'Registered products are individually evaluated; listed ones go through a '
    'lower risk route with auditing.'),
   ('Can I look up an ARTG number myself?',
-   'Yes. The register is public and searchable on the TGA website, and it will '
-   'tell you what was actually approved and who sponsors it.'),
-  ('Does everything you sell have an ARTG entry?',
+   'Yes. The register is public and free to search on the TGA website, at '
+   'tga.gov.au/resources/artg. Search for the number, the sponsor or the '
+   'product name, and the entry will tell you what was included and who '
+   'sponsors it.'),
+  ('Is the ARTG number printed on the pack?',
+   'On a medicine, yes: the label carries AUST R or AUST L and a number. A '
+   'medical device such as a syringe or a dressing does not have to show its '
+   'number, so you may need to ask the supplier or search by the sponsor’s '
+   'name.'),
+  ('Why can I not find a brand name in the ARTG search?',
+   'Because an entry is titled with the sponsor’s name and a plain description '
+   'of the product, and a device entry covers a kind of device, not a brand. '
+   'Search for the Australian company named on the pack instead.'),
+  ('Does everything in your range have an ARTG entry?',
    'No, and it should not. Paper towel and tissues are not therapeutic goods. '
    'We show the status per product where it applies and show nothing where it '
    'does not.'),
@@ -1059,6 +1115,9 @@ GUIDES = [
    'date. [Storing supplies correctly](/learn/storing-supplies) covers that, and '
    'it matters more for dressings than for almost anything else in the '
    'cupboard.',
+   'A sterile dressing is a medical device, and the Australian company behind '
+   'it is on a public register. [ARTG search](/learn/artg-explained) shows how '
+   'to look one up and what the entry says.',
   ]),
  ],
  'table': ('The common types side by side',
@@ -1139,8 +1198,8 @@ GUIDES = [
    'The claim on the label matters as well. In Australia a product sold to '
    'clean skin, one sold as a skin antiseptic and one sold to disinfect surfaces '
    'sit under different rules, and the label is where the manufacturer says '
-   'which it is. [What ARTG listing actually means](/learn/artg-explained) '
-   'explains how to check a claim.',
+   'which it is. [How to look a product up on the ARTG](/learn/artg-explained) '
+   'shows how to check a claim.',
   ]),
   ('Storage and expiry', [
    'Swabs carry an expiry date because a foil seal is good, not perfect, and '

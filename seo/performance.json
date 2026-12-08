@@ -1,6 +1,553 @@
 {
  "snapshots": [
   {
+   "date": "2026-12-08",
+   "start": "2026-11-08",
+   "end": "2026-12-05",
+   "queries": 296,
+   "impressions": 541,
+   "clicks": 3,
+   "pages": {
+    "/": {
+     "impressions": 42,
+     "clicks": 0,
+     "queries": 17,
+     "best_position": 5,
+     "striking": [
+      "gp products",
+      "gp medical supplies",
+      "cheap medical consumables",
+      "hospital pharmacy supplies australia",
+      "good practice"
+     ],
+     "cluster": {
+      "words": [
+       "supplies",
+       "medical",
+       "online",
+       "australia",
+       "gp",
+       "surgical"
+      ],
+      "queries": [
+       "gp supplies",
+       "goodpractice",
+       "venipuncture supplies",
+       "hospital supplies australia",
+       "surgical supplies sydney",
+       "precision medical supply",
+       "precision medical supplies",
+       "gp surgical",
+       "australian medical supplies online",
+       "medical supplies online australia"
+      ],
+      "count": 12,
+      "median_position": 70
+     },
+     "action": "optimise",
+     "because": "5 queries already between 4 and 20, best at 5"
+    },
+    "/about": {
+     "impressions": 21,
+     "clicks": 0,
+     "queries": 6,
+     "best_position": 8,
+     "striking": [
+      "where can i compare initial's sharps disposal offerings with those of other major providers in australia"
+     ],
+     "cluster": {
+      "words": [
+       "supplies",
+       "clinical"
+      ],
+      "queries": [
+       "clinical supplies wholesale",
+       "clinical supplies australia",
+       "gp supplies",
+       "precision medical supplies",
+       "clinic medicine supply"
+      ],
+      "count": 5,
+      "median_position": 63.9
+     },
+     "action": "optimise",
+     "because": "1 query already between 4 and 20, best at 8"
+    },
+    "/clinic-portal": {
+     "impressions": 14,
+     "clicks": 0,
+     "queries": 7,
+     "best_position": 2.8,
+     "striking": [
+      "fit pack needles",
+      "retatrutide pen australia buy",
+      "retatrutide pre filled pen australia"
+     ],
+     "cluster": null,
+     "action": "optimise",
+     "because": "3 queries already between 4 and 20, best at 6"
+    },
+    "/contact": {
+     "impressions": 5,
+     "clicks": 0,
+     "queries": 4,
+     "best_position": 36.5,
+     "striking": [],
+     "cluster": {
+      "words": [
+       "supplies",
+       "clinic",
+       "gp"
+      ],
+      "queries": [
+       "gp supplies",
+       "gp clinic supplies australia",
+       "clinic medicine supply",
+       "precision medical supplies"
+      ],
+      "count": 4,
+      "median_position": 77
+     },
+     "action": "expand",
+     "because": "4 deep queries circling supplies, clinic, gp, median position 77"
+    },
+    "/directory/sharps-disposal-sydney": {
+     "impressions": 52,
+     "clicks": 0,
+     "queries": 35,
+     "best_position": 1,
+     "striking": [
+      "sharps kit near me",
+      "sharps container free",
+      "used needles disposal near me",
+      "i am looking for comprehensive sharps disposal solutions tailored for a busy dental practice; what are my options",
+      "needle disposal",
+      "recycle sharps containers",
+      "sharps disposal sydney",
+      "community sharps disposal",
+      "sharps disposal pharmacy near me",
+      "where can i drop off sharps container"
+     ],
+     "cluster": {
+      "words": [
+       "sharps",
+       "disposal",
+       "dispose",
+       "needles",
+       "used",
+       "containers"
+      ],
+      "queries": [
+       "medical needle disposal",
+       "clinical waste collection",
+       "community sharps disposal bins",
+       "where to drop off sharps containers",
+       "sharps container disposal",
+       "where to get sharps containers for free",
+       "where can i dispose of used needles",
+       "how to dispose of insulin needles",
+       "sharps sweeping",
+       "where to dispose of used needles"
+      ],
+      "count": 10,
+      "median_position": 37
+     },
+     "action": "optimise",
+     "because": "23 queries already between 4 and 20, best at 5"
+    },
+    "/for/diabetes-at-home": {
+     "impressions": 21,
+     "clicks": 0,
+     "queries": 18,
+     "best_position": 13,
+     "striking": [
+      "buy insulin syringe",
+      "insulin needles australia",
+      "insulin syringes"
+     ],
+     "cluster": {
+      "words": [
+       "needles",
+       "insulin",
+       "pen",
+       "diabetic",
+       "syringes",
+       "diabetes"
+      ],
+      "queries": [
+       "needles for diabetics",
+       "pen needles for diabetes",
+       "diabetic syringes",
+       "diabetic needles",
+       "buy insulin pen",
+       "diabetic pen needles",
+       "insulin needle tip",
+       "insulin needles for subcutaneous injections",
+       "diabetes needles",
+       "needles for insulin pen"
+      ],
+      "count": 15,
+      "median_position": 55
+     },
+     "action": "optimise",
+     "because": "3 queries already between 4 and 20, best at 13"
+    },
+    "/for/peptide-reconstitution": {
+     "impressions": 17,
+     "clicks": 0,
+     "queries": 8,
+     "best_position": 7,
+     "striking": [
+      "reconstitution needles"
+     ],
+     "cluster": {
+      "words": [
+       "reconstitution",
+       "syringe",
+       "water",
+       "reconstituting"
+      ],
+      "queries": [
+       "reconstitution syringes",
+       "3ml syringe for reconstitution",
+       "needles for reconstitution",
+       "reconstitute needle",
+       "reconstituting water",
+       "reconstitution syringe",
+       "bacteriostatic water for reconstituting peptides"
+      ],
+      "count": 7,
+      "median_position": 38
+     },
+     "action": "optimise",
+     "because": "1 query already between 4 and 20, best at 7"
+    },
+    "/for/trt-injections": {
+     "impressions": 70,
+     "clicks": 3,
+     "queries": 23,
+     "best_position": 5.5,
+     "striking": [
+      "trt supplies",
+      "answer",
+      "trt kits",
+      "trt kit needles",
+      "trt injection kit",
+      "testosterone needle kit",
+      "testosterone injection kit",
+      "trt kit",
+      "trt injection kit australia",
+      "trt needle kit"
+     ],
+     "cluster": {
+      "words": [
+       "testosterone",
+       "needles",
+       "needle",
+       "kit",
+       "trt",
+       "injection"
+      ],
+      "queries": [
+       "trt syringe kit",
+       "drawing needles for testosterone",
+       "syringes for testosterone",
+       "trt needle kit chemist warehouse",
+       "where to buy steroid injection needles",
+       "what size needle for testosterone injection",
+       "needles for injecting testosterone",
+       "trt needles",
+       "injecting test",
+       "testosterone needles"
+      ],
+      "count": 13,
+      "median_position": 49
+     },
+     "action": "optimise",
+     "because": "10 queries already between 4 and 20, best at 6"
+    },
+    "/for/wound-care-at-home": {
+     "impressions": 29,
+     "clicks": 0,
+     "queries": 18,
+     "best_position": 2,
+     "striking": [
+      "materials",
+      "what to buy from chemist",
+      "dressing over stitches"
+     ],
+     "cluster": {
+      "words": [
+       "dressing",
+       "wound",
+       "dressings",
+       "sterile",
+       "care",
+       "dry"
+      ],
+      "queries": [
+       "dressing supplies for wound care",
+       "wound dressings guide",
+       "packed dressing",
+       "wound dressing sterile",
+       "dry dressings for wounds",
+       "wound dressing items",
+       "packing dressing",
+       "wound packing dressing",
+       "medium wound dressing",
+       "dry dressings"
+      ],
+      "count": 14,
+      "median_position": 70
+     },
+     "action": "optimise",
+     "because": "3 queries already between 4 and 20, best at 5"
+    },
+    "/learn/alcohol-swabs-and-wipes": {
+     "impressions": 10,
+     "clicks": 0,
+     "queries": 7,
+     "best_position": 9,
+     "striking": [
+      "do alcohol swabs expire",
+      "alcohol swab meaning",
+      "alcohol swabs",
+      "alcohol prep wipe",
+      "are alcohol prep pads the same as antiseptic wipes",
+      "alcohol swab"
+     ],
+     "cluster": null,
+     "action": "optimise",
+     "because": "6 queries already between 4 and 20, best at 9"
+    },
+    "/learn/bandage-types": {
+     "impressions": 21,
+     "clicks": 0,
+     "queries": 17,
+     "best_position": 3,
+     "striking": [
+      "is conforming bandage the same as gauze",
+      "bandage wrap name",
+      "conforming bandage vs gauze",
+      "roller bandage vs crepe bandage",
+      "conforming bandage vs compression bandage"
+     ],
+     "cluster": {
+      "words": [
+       "bandage",
+       "types",
+       "bandages",
+       "conforming"
+      ],
+      "queries": [
+       "is a conforming bandage the same as a crepe bandage",
+       "bandage types",
+       "types of cravat",
+       "bandage and bandaging",
+       "kinds of bandages",
+       "types of bandaids",
+       "different types of bandages",
+       "type of bandages",
+       "types of bandages",
+       "what is a conforming bandage"
+      ],
+      "count": 11,
+      "median_position": 67.5
+     },
+     "action": "optimise",
+     "because": "5 queries already between 4 and 20, best at 5"
+    },
+    "/learn/needle-gauge-chart": {
+     "impressions": 167,
+     "clicks": 0,
+     "queries": 100,
+     "best_position": 1,
+     "striking": [
+      "white needle gauge",
+      "19 gauge needle colour",
+      "25g in mm",
+      "is 29g or 31g needle bigger",
+      "orange needle gauge size",
+      "18 g needle colour",
+      "blue needle gauge size",
+      "gauge colours",
+      "21g in mm",
+      "18g needle colour"
+     ],
+     "cluster": {
+      "words": [
+       "needle",
+       "gauge",
+       "size",
+       "sizes",
+       "chart",
+       "colour"
+      ],
+      "queries": [
+       "blue needle gauge",
+       "needle gauge colors",
+       "syringe gauge chart",
+       "big gauge needle",
+       "gauge needle color",
+       "needle gauge sizes",
+       "24 gauge needle colour",
+       "bigger gauge needle",
+       "largest needle gauge",
+       "needle gauge size and colour"
+      ],
+      "count": 40,
+      "median_position": 53.7
+     },
+     "action": "optimise",
+     "because": "56 queries already between 4 and 20, best at 4"
+    },
+    "/learn/sharps-disposal-australia": {
+     "impressions": 14,
+     "clicks": 0,
+     "queries": 4,
+     "best_position": 40,
+     "striking": [],
+     "cluster": {
+      "words": [
+       "sharps"
+      ],
+      "queries": [
+       "sharps bin service cost",
+       "where can i find information about initial medical's sharps bins",
+       "council sharps disposal housing",
+       "sharps sweeping"
+      ],
+      "count": 4,
+      "median_position": 70.1
+     },
+     "action": "expand",
+     "because": "4 deep queries circling sharps, median position 70"
+    },
+    "/learn/wound-dressing-types": {
+     "impressions": 11,
+     "clicks": 0,
+     "queries": 9,
+     "best_position": 25,
+     "striking": [],
+     "cluster": {
+      "words": [
+       "dressing",
+       "wound",
+       "types"
+      ],
+      "queries": [
+       "medical dressing names",
+       "wound dressing items",
+       "hydrocolloid dressing examples",
+       "dressing types",
+       "best dressing for open wound",
+       "wound dressing selection chart",
+       "wound dressing guide",
+       "wound dressing types",
+       "wound care dressing types"
+      ],
+      "count": 9,
+      "median_position": 76
+     },
+     "action": "expand",
+     "because": "9 deep queries circling dressing, wound, types, median position 76"
+    },
+    "/shop": {
+     "impressions": 13,
+     "clicks": 0,
+     "queries": 5,
+     "best_position": 7,
+     "striking": [
+      "injection shop"
+     ],
+     "cluster": {
+      "words": [
+       "supplies"
+      ],
+      "queries": [
+       "buy steroid needles",
+       "venipuncture supplies",
+       "gp supplies",
+       "needle guides"
+      ],
+      "count": 4,
+      "median_position": 68.1
+     },
+     "action": "optimise",
+     "because": "1 query already between 4 and 20, best at 7"
+    },
+    "/shop/diluents-swabs/bacteriostatic-water": {
+     "impressions": 15,
+     "clicks": 0,
+     "queries": 10,
+     "best_position": 38,
+     "striking": [],
+     "cluster": {
+      "words": [
+       "bacteriostatic",
+       "water",
+       "30ml",
+       "injection"
+      ],
+      "queries": [
+       "bacteriostatic sodium chloride",
+       "30ml bacteriostatic water for injection",
+       "bacteriostatic saline",
+       "bacteriostatic water 30ml",
+       "bacteriostatic water for injection",
+       "bac water perth",
+       "bacteriostatic",
+       "bacteriostatic water purchase",
+       "bacterialistic water",
+       "backwater for injections"
+      ],
+      "count": 10,
+      "median_position": 62
+     },
+     "action": "expand",
+     "because": "10 deep queries circling bacteriostatic, water, 30ml, median position 62"
+    },
+    "/shop/gloves-ppe/latex-examination-gloves": {
+     "impressions": 10,
+     "clicks": 0,
+     "queries": 2,
+     "best_position": 13.3,
+     "striking": [
+      "gloves exam"
+     ],
+     "cluster": null,
+     "action": "optimise",
+     "because": "1 query already between 4 and 20, best at 13"
+    },
+    "/shop/syringes-needles": {
+     "impressions": 9,
+     "clicks": 0,
+     "queries": 6,
+     "best_position": 7,
+     "striking": [
+      "wide bore syringe"
+     ],
+     "cluster": {
+      "words": [
+       "needle",
+       "reconstitution"
+      ],
+      "queries": [
+       "reconstitution needle",
+       "needles for reconstitution",
+       "drawing needle",
+       "injectable needle",
+       "syringe needle sizes"
+      ],
+      "count": 5,
+      "median_position": 47
+     },
+     "action": "optimise",
+     "because": "1 query already between 4 and 20, best at 7"
+    }
+   }
+  },
+  {
    "date": "2026-12-04",
    "start": "2026-11-04",
    "end": "2026-12-01",

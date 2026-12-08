@@ -1,8 +1,8 @@
 {
  "property": "sc-domain:goodpracticesupply.com.au",
- "start": "2026-11-04",
- "end": "2026-12-01",
- "pulled": "2026-12-04",
+ "start": "2026-11-08",
+ "end": "2026-12-05",
+ "pulled": "2026-12-08",
  "note": "Pulled through the Search Console connector in a session, dimensions query and page, dataState all. Search Console leaves anonymised and long-tail queries out of page-scoped rows, so these rows sum to less than the property total for the window. Replaced on every live run.",
  "rows": [
   {
@@ -17,13 +17,313 @@
   },
   {
    "keys": [
+    "trt supplies",
+    "https://goodpracticesupply.com.au/for/trt-injections"
+   ],
+   "clicks": 1,
+   "impressions": 2,
+   "ctr": 0.5,
+   "position": 5.5
+  },
+  {
+   "keys": [
+    "1 gauge needle",
+    "https://goodpracticesupply.com.au/learn/needle-gauge-chart"
+   ],
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 44
+  },
+  {
+   "keys": [
+    "12 gauge needle size",
+    "https://goodpracticesupply.com.au/learn/needle-gauge-chart"
+   ],
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 98
+  },
+  {
+   "keys": [
+    "14 gauge needle size",
+    "https://goodpracticesupply.com.au/learn/needle-gauge-chart"
+   ],
+   "clicks": 0,
+   "impressions": 2,
+   "ctr": 0,
+   "position": 49.5
+  },
+  {
+   "keys": [
+    "16g needle size",
+    "https://goodpracticesupply.com.au/learn/needle-gauge-chart"
+   ],
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 17
+  },
+  {
+   "keys": [
+    "18 g needle colour",
+    "https://goodpracticesupply.com.au/learn/needle-gauge-chart"
+   ],
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 6
+  },
+  {
+   "keys": [
+    "18 gauge needle diameter",
+    "https://goodpracticesupply.com.au/learn/needle-gauge-chart"
+   ],
+   "clicks": 0,
+   "impressions": 3,
+   "ctr": 0,
+   "position": 53.666666666666664
+  },
+  {
+   "keys": [
+    "18 gauge needle in mm",
+    "https://goodpracticesupply.com.au/learn/needle-gauge-chart"
+   ],
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 10
+  },
+  {
+   "keys": [
+    "18g needle colour",
+    "https://goodpracticesupply.com.au/learn/needle-gauge-chart"
+   ],
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 7
+  },
+  {
+   "keys": [
+    "18g needle in mm",
+    "https://goodpracticesupply.com.au/learn/needle-gauge-chart"
+   ],
+   "clicks": 0,
+   "impressions": 4,
+   "ctr": 0,
+   "position": 11
+  },
+  {
+   "keys": [
+    "19 gauge needle colour",
+    "https://goodpracticesupply.com.au/learn/needle-gauge-chart"
+   ],
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 5
+  },
+  {
+   "keys": [
+    "20 gauge needle diameter",
+    "https://goodpracticesupply.com.au/learn/needle-gauge-chart"
+   ],
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 9
+  },
+  {
+   "keys": [
+    "21 gauge needle mm",
+    "https://goodpracticesupply.com.au/learn/needle-gauge-chart"
+   ],
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 16
+  },
+  {
+   "keys": [
+    "21g in mm",
+    "https://goodpracticesupply.com.au/learn/needle-gauge-chart"
+   ],
+   "clicks": 0,
+   "impressions": 8,
+   "ctr": 0,
+   "position": 6.25
+  },
+  {
+   "keys": [
+    "21g needle in mm",
+    "https://goodpracticesupply.com.au/learn/needle-gauge-chart"
+   ],
+   "clicks": 0,
+   "impressions": 2,
+   "ctr": 0,
+   "position": 9
+  },
+  {
+   "keys": [
     "22 gauge needle colour",
+    "https://goodpracticesupply.com.au/learn/needle-gauge-chart"
+   ],
+   "clicks": 0,
+   "impressions": 3,
+   "ctr": 0,
+   "position": 9.666666666666666
+  },
+  {
+   "keys": [
+    "23g to mm",
+    "https://goodpracticesupply.com.au/learn/needle-gauge-chart"
+   ],
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 7
+  },
+  {
+   "keys": [
+    "24 gauge needle colour",
+    "https://goodpracticesupply.com.au/learn/needle-gauge-chart"
+   ],
+   "clicks": 0,
+   "impressions": 2,
+   "ctr": 0,
+   "position": 38
+  },
+  {
+   "keys": [
+    "25g in mm",
+    "https://goodpracticesupply.com.au/learn/needle-gauge-chart"
+   ],
+   "clicks": 0,
+   "impressions": 2,
+   "ctr": 0,
+   "position": 5
+  },
+  {
+   "keys": [
+    "25g vs 29g needle",
+    "https://goodpracticesupply.com.au/learn/needle-gauge-chart"
+   ],
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 10
+  },
+  {
+   "keys": [
+    "26 g needle size",
     "https://goodpracticesupply.com.au/learn/needle-gauge-chart"
    ],
    "clicks": 0,
    "impressions": 1,
    "ctr": 0,
    "position": 8
+  },
+  {
+   "keys": [
+    "29g vs 27g needle",
+    "https://goodpracticesupply.com.au/learn/needle-gauge-chart"
+   ],
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 11
+  },
+  {
+   "keys": [
+    "29g vs 31g needle",
+    "https://goodpracticesupply.com.au/learn/needle-gauge-chart"
+   ],
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 10
+  },
+  {
+   "keys": [
+    "2mm",
+    "https://goodpracticesupply.com.au/learn/needle-gauge-chart"
+   ],
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 2
+  },
+  {
+   "keys": [
+    "30ml bacteriostatic water for injection",
+    "https://goodpracticesupply.com.au/shop/diluents-swabs/bacteriostatic-water"
+   ],
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 49
+  },
+  {
+   "keys": [
+    "3ml syringe for reconstitution",
+    "https://goodpracticesupply.com.au/for/peptide-reconstitution"
+   ],
+   "clicks": 0,
+   "impressions": 5,
+   "ctr": 0,
+   "position": 21
+  },
+  {
+   "keys": [
+    "aged care sharps disposal service",
+    "https://goodpracticesupply.com.au/directory/sharps-disposal-sydney"
+   ],
+   "clicks": 0,
+   "impressions": 3,
+   "ctr": 0,
+   "position": 9.666666666666666
+  },
+  {
+   "keys": [
+    "alcohol prep wipe",
+    "https://goodpracticesupply.com.au/learn/alcohol-swabs-and-wipes"
+   ],
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 12
+  },
+  {
+   "keys": [
+    "alcohol swab",
+    "https://goodpracticesupply.com.au/learn/alcohol-swabs-and-wipes"
+   ],
+   "clicks": 0,
+   "impressions": 2,
+   "ctr": 0,
+   "position": 16.5
+  },
+  {
+   "keys": [
+    "alcohol swab meaning",
+    "https://goodpracticesupply.com.au/learn/alcohol-swabs-and-wipes"
+   ],
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 11
+  },
+  {
+   "keys": [
+    "alcohol swabs",
+    "https://goodpracticesupply.com.au/learn/alcohol-swabs-and-wipes"
+   ],
+   "clicks": 0,
+   "impressions": 3,
+   "ctr": 0,
+   "position": 11.666666666666666
   },
   {
    "keys": [
@@ -37,6 +337,26 @@
   },
   {
    "keys": [
+    "are alcohol prep pads the same as antiseptic wipes",
+    "https://goodpracticesupply.com.au/learn/alcohol-swabs-and-wipes"
+   ],
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 16
+  },
+  {
+   "keys": [
+    "are antiseptic wipes the same as alcohol wipes",
+    "https://goodpracticesupply.com.au/learn/alcohol-swabs-and-wipes"
+   ],
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 81
+  },
+  {
+   "keys": [
     "australian medical supplies online",
     "https://goodpracticesupply.com.au/"
    ],
@@ -47,13 +367,273 @@
   },
   {
    "keys": [
-    "bulk medical supplies australia",
-    "https://goodpracticesupply.com.au/"
+    "bac water perth",
+    "https://goodpracticesupply.com.au/shop/diluents-swabs/bacteriostatic-water"
+   ],
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 62
+  },
+  {
+   "keys": [
+    "backwater for injections",
+    "https://goodpracticesupply.com.au/shop/diluents-swabs/bacteriostatic-water"
+   ],
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 84
+  },
+  {
+   "keys": [
+    "bacterialistic water",
+    "https://goodpracticesupply.com.au/shop/diluents-swabs/bacteriostatic-water"
+   ],
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 82
+  },
+  {
+   "keys": [
+    "bacteriostatic",
+    "https://goodpracticesupply.com.au/shop/diluents-swabs/bacteriostatic-water"
+   ],
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 72
+  },
+  {
+   "keys": [
+    "bacteriostatic saline",
+    "https://goodpracticesupply.com.au/shop/diluents-swabs/bacteriostatic-water"
    ],
    "clicks": 0,
    "impressions": 2,
    "ctr": 0,
-   "position": 93
+   "position": 49.5
+  },
+  {
+   "keys": [
+    "bacteriostatic sodium chloride",
+    "https://goodpracticesupply.com.au/shop/diluents-swabs/bacteriostatic-water"
+   ],
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 38
+  },
+  {
+   "keys": [
+    "bacteriostatic water 30ml",
+    "https://goodpracticesupply.com.au/shop/diluents-swabs/bacteriostatic-water"
+   ],
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 60
+  },
+  {
+   "keys": [
+    "bacteriostatic water for injection",
+    "https://goodpracticesupply.com.au/shop/diluents-swabs/bacteriostatic-water"
+   ],
+   "clicks": 0,
+   "impressions": 5,
+   "ctr": 0,
+   "position": 61.2
+  },
+  {
+   "keys": [
+    "bacteriostatic water for reconstituting peptides",
+    "https://goodpracticesupply.com.au/for/peptide-reconstitution"
+   ],
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 49
+  },
+  {
+   "keys": [
+    "bacteriostatic water purchase",
+    "https://goodpracticesupply.com.au/shop/diluents-swabs/bacteriostatic-water"
+   ],
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 78
+  },
+  {
+   "keys": [
+    "bandage and bandaging",
+    "https://goodpracticesupply.com.au/learn/bandage-types"
+   ],
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 57
+  },
+  {
+   "keys": [
+    "bandage types",
+    "https://goodpracticesupply.com.au/learn/bandage-types"
+   ],
+   "clicks": 0,
+   "impressions": 2,
+   "ctr": 0,
+   "position": 50.5
+  },
+  {
+   "keys": [
+    "bandage wrap name",
+    "https://goodpracticesupply.com.au/learn/bandage-types"
+   ],
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 8
+  },
+  {
+   "keys": [
+    "best dressing for open wound",
+    "https://goodpracticesupply.com.au/learn/wound-dressing-types"
+   ],
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 76
+  },
+  {
+   "keys": [
+    "big gauge needle",
+    "https://goodpracticesupply.com.au/learn/needle-gauge-chart"
+   ],
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 36
+  },
+  {
+   "keys": [
+    "bigger gauge needle",
+    "https://goodpracticesupply.com.au/learn/needle-gauge-chart"
+   ],
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 39
+  },
+  {
+   "keys": [
+    "biggest gauge needle",
+    "https://goodpracticesupply.com.au/learn/needle-gauge-chart"
+   ],
+   "clicks": 0,
+   "impressions": 2,
+   "ctr": 0,
+   "position": 45
+  },
+  {
+   "keys": [
+    "biggest needle gauge",
+    "https://goodpracticesupply.com.au/learn/needle-gauge-chart"
+   ],
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 50
+  },
+  {
+   "keys": [
+    "black colour needle size",
+    "https://goodpracticesupply.com.au/learn/needle-gauge-chart"
+   ],
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 11
+  },
+  {
+   "keys": [
+    "black needle gauge size",
+    "https://goodpracticesupply.com.au/learn/needle-gauge-chart"
+   ],
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 10
+  },
+  {
+   "keys": [
+    "black needle size",
+    "https://goodpracticesupply.com.au/learn/needle-gauge-chart"
+   ],
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 7
+  },
+  {
+   "keys": [
+    "blue needle gauge",
+    "https://goodpracticesupply.com.au/learn/needle-gauge-chart"
+   ],
+   "clicks": 0,
+   "impressions": 5,
+   "ctr": 0,
+   "position": 21.8
+  },
+  {
+   "keys": [
+    "blue needle gauge size",
+    "https://goodpracticesupply.com.au/learn/needle-gauge-chart"
+   ],
+   "clicks": 0,
+   "impressions": 3,
+   "ctr": 0,
+   "position": 6
+  },
+  {
+   "keys": [
+    "brown needle gauge",
+    "https://goodpracticesupply.com.au/learn/needle-gauge-chart"
+   ],
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 1
+  },
+  {
+   "keys": [
+    "brown needle size",
+    "https://goodpracticesupply.com.au/learn/needle-gauge-chart"
+   ],
+   "clicks": 0,
+   "impressions": 2,
+   "ctr": 0,
+   "position": 10.5
+  },
+  {
+   "keys": [
+    "bulk medical supplies australia",
+    "https://goodpracticesupply.com.au/"
+   ],
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 94
+  },
+  {
+   "keys": [
+    "buy insulin pen",
+    "https://goodpracticesupply.com.au/for/diabetes-at-home"
+   ],
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 49
   },
   {
    "keys": [
@@ -107,6 +687,26 @@
   },
   {
    "keys": [
+    "clinic medicine supply",
+    "https://goodpracticesupply.com.au/about"
+   ],
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 84
+  },
+  {
+   "keys": [
+    "clinic medicine supply",
+    "https://goodpracticesupply.com.au/contact"
+   ],
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 77
+  },
+  {
+   "keys": [
     "clinical supplies australia",
     "https://goodpracticesupply.com.au/about"
    ],
@@ -127,13 +727,83 @@
   },
   {
    "keys": [
+    "clinical waste collection",
+    "https://goodpracticesupply.com.au/directory/sharps-disposal-sydney"
+   ],
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 24
+  },
+  {
+   "keys": [
+    "commercial sharps disposal",
+    "https://goodpracticesupply.com.au/directory/sharps-disposal-sydney"
+   ],
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 17
+  },
+  {
+   "keys": [
+    "community sharps disposal",
+    "https://goodpracticesupply.com.au/directory/sharps-disposal-sydney"
+   ],
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 8
+  },
+  {
+   "keys": [
+    "community sharps disposal bins",
+    "https://goodpracticesupply.com.au/directory/sharps-disposal-sydney"
+   ],
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 24
+  },
+  {
+   "keys": [
+    "conforming bandage vs compression bandage",
+    "https://goodpracticesupply.com.au/learn/bandage-types"
+   ],
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 16
+  },
+  {
+   "keys": [
+    "conforming bandage vs gauze",
+    "https://goodpracticesupply.com.au/learn/bandage-types"
+   ],
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 10
+  },
+  {
+   "keys": [
+    "conforming bandages",
+    "https://goodpracticesupply.com.au/learn/bandage-types"
+   ],
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 94
+  },
+  {
+   "keys": [
     "council sharps disposal housing",
     "https://goodpracticesupply.com.au/learn/sharps-disposal-australia"
    ],
    "clicks": 0,
-   "impressions": 6,
+   "impressions": 11,
    "ctr": 0,
-   "position": 71.33333333333333
+   "position": 70.0909090909091
   },
   {
    "keys": [
@@ -143,7 +813,7 @@
    "clicks": 0,
    "impressions": 2,
    "ctr": 0,
-   "position": 87
+   "position": 59.5
   },
   {
    "keys": [
@@ -187,23 +857,83 @@
   },
   {
    "keys": [
-    "drawing needles for testosterone",
-    "https://goodpracticesupply.com.au/for/trt-injections"
+    "different types of bandages",
+    "https://goodpracticesupply.com.au/learn/bandage-types"
    ],
    "clicks": 0,
    "impressions": 2,
    "ctr": 0,
-   "position": 52.5
+   "position": 71.5
   },
   {
    "keys": [
-    "dressing supplies online",
+    "do alcohol swabs expire",
+    "https://goodpracticesupply.com.au/learn/alcohol-swabs-and-wipes"
+   ],
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 9
+  },
+  {
+   "keys": [
+    "does it stick",
+    "https://goodpracticesupply.com.au/learn/bandage-types"
+   ],
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 3
+  },
+  {
+   "keys": [
+    "drawing needle",
+    "https://goodpracticesupply.com.au/shop/syringes-needles"
+   ],
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 47
+  },
+  {
+   "keys": [
+    "drawing needles for testosterone",
+    "https://goodpracticesupply.com.au/for/trt-injections"
+   ],
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 41
+  },
+  {
+   "keys": [
+    "dressing over stitches",
     "https://goodpracticesupply.com.au/for/wound-care-at-home"
    ],
    "clicks": 0,
-   "impressions": 3,
+   "impressions": 1,
    "ctr": 0,
-   "position": 75.33333333333333
+   "position": 6
+  },
+  {
+   "keys": [
+    "dressing supplies for wound care",
+    "https://goodpracticesupply.com.au/for/wound-care-at-home"
+   ],
+   "clicks": 0,
+   "impressions": 4,
+   "ctr": 0,
+   "position": 45.5
+  },
+  {
+   "keys": [
+    "dressing types",
+    "https://goodpracticesupply.com.au/learn/wound-dressing-types"
+   ],
+   "clicks": 0,
+   "impressions": 2,
+   "ctr": 0,
+   "position": 72.5
   },
   {
    "keys": [
@@ -227,13 +957,23 @@
   },
   {
    "keys": [
+    "even number vs odd number",
+    "https://goodpracticesupply.com.au/learn/needle-gauge-chart"
+   ],
+   "clicks": 0,
+   "impressions": 2,
+   "ctr": 0,
+   "position": 1.5
+  },
+  {
+   "keys": [
     "examination gloves",
     "https://goodpracticesupply.com.au/shop/gloves-ppe/latex-examination-gloves"
    ],
    "clicks": 0,
-   "impressions": 12,
+   "impressions": 7,
    "ctr": 0,
-   "position": 16.083333333333336
+   "position": 22.428571428571427
   },
   {
    "keys": [
@@ -247,13 +987,113 @@
   },
   {
    "keys": [
+    "free sharps containers australia",
+    "https://goodpracticesupply.com.au/directory/sharps-disposal-sydney"
+   ],
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 1
+  },
+  {
+   "keys": [
+    "gauge colours",
+    "https://goodpracticesupply.com.au/learn/needle-gauge-chart"
+   ],
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 6
+  },
+  {
+   "keys": [
+    "gauge needle",
+    "https://goodpracticesupply.com.au/learn/needle-gauge-chart"
+   ],
+   "clicks": 0,
+   "impressions": 5,
+   "ctr": 0,
+   "position": 53.2
+  },
+  {
+   "keys": [
+    "gauge needle color",
+    "https://goodpracticesupply.com.au/learn/needle-gauge-chart"
+   ],
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 36
+  },
+  {
+   "keys": [
+    "gauge needle size",
+    "https://goodpracticesupply.com.au/learn/needle-gauge-chart"
+   ],
+   "clicks": 0,
+   "impressions": 2,
+   "ctr": 0,
+   "position": 58
+  },
+  {
+   "keys": [
+    "gauge needle sizes",
+    "https://goodpracticesupply.com.au/learn/needle-gauge-chart"
+   ],
+   "clicks": 0,
+   "impressions": 3,
+   "ctr": 0,
+   "position": 72
+  },
+  {
+   "keys": [
+    "gauge of needle",
+    "https://goodpracticesupply.com.au/learn/needle-gauge-chart"
+   ],
+   "clicks": 0,
+   "impressions": 2,
+   "ctr": 0,
+   "position": 60
+  },
+  {
+   "keys": [
+    "gauge sizes needle",
+    "https://goodpracticesupply.com.au/learn/needle-gauge-chart"
+   ],
+   "clicks": 0,
+   "impressions": 2,
+   "ctr": 0,
+   "position": 58
+  },
+  {
+   "keys": [
+    "gauge syringes size",
+    "https://goodpracticesupply.com.au/learn/needle-gauge-chart"
+   ],
+   "clicks": 0,
+   "impressions": 2,
+   "ctr": 0,
+   "position": 71
+  },
+  {
+   "keys": [
+    "gauges of needle",
+    "https://goodpracticesupply.com.au/learn/needle-gauge-chart"
+   ],
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 11
+  },
+  {
+   "keys": [
     "gloves exam",
     "https://goodpracticesupply.com.au/shop/gloves-ppe/latex-examination-gloves"
    ],
    "clicks": 0,
-   "impressions": 4,
+   "impressions": 3,
    "ctr": 0,
-   "position": 13
+   "position": 13.333333333333334
   },
   {
    "keys": [
@@ -261,9 +1101,9 @@
     "https://goodpracticesupply.com.au/"
    ],
    "clicks": 0,
-   "impressions": 2,
+   "impressions": 3,
    "ctr": 0,
-   "position": 24
+   "position": 19.333333333333332
   },
   {
    "keys": [
@@ -321,9 +1161,9 @@
     "https://goodpracticesupply.com.au/about"
    ],
    "clicks": 0,
-   "impressions": 15,
+   "impressions": 14,
    "ctr": 0,
-   "position": 65
+   "position": 63.92857142857143
   },
   {
    "keys": [
@@ -341,9 +1181,9 @@
     "https://goodpracticesupply.com.au/shop"
    ],
    "clicks": 0,
-   "impressions": 9,
+   "impressions": 8,
    "ctr": 0,
-   "position": 68.77777777777777
+   "position": 68.125
   },
   {
    "keys": [
@@ -354,6 +1194,26 @@
    "impressions": 1,
    "ctr": 0,
    "position": 78
+  },
+  {
+   "keys": [
+    "green needle gauge",
+    "https://goodpracticesupply.com.au/learn/needle-gauge-chart"
+   ],
+   "clicks": 0,
+   "impressions": 4,
+   "ctr": 0,
+   "position": 19
+  },
+  {
+   "keys": [
+    "grey needle gauge",
+    "https://goodpracticesupply.com.au/learn/needle-gauge-chart"
+   ],
+   "clicks": 0,
+   "impressions": 2,
+   "ctr": 0,
+   "position": 8
   },
   {
    "keys": [
@@ -387,6 +1247,16 @@
   },
   {
    "keys": [
+    "how big is a 16g needle",
+    "https://goodpracticesupply.com.au/learn/needle-gauge-chart"
+   ],
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 8
+  },
+  {
+   "keys": [
     "how can i get syringes",
     "https://goodpracticesupply.com.au/for/diabetes-at-home"
    ],
@@ -394,6 +1264,66 @@
    "impressions": 1,
    "ctr": 0,
    "position": 69
+  },
+  {
+   "keys": [
+    "how to dispose of insulin needles",
+    "https://goodpracticesupply.com.au/directory/sharps-disposal-sydney"
+   ],
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 59
+  },
+  {
+   "keys": [
+    "how to dispose of sharps container",
+    "https://goodpracticesupply.com.au/directory/sharps-disposal-sydney"
+   ],
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 9
+  },
+  {
+   "keys": [
+    "hydrocolloid dressing examples",
+    "https://goodpracticesupply.com.au/learn/wound-dressing-types"
+   ],
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 55
+  },
+  {
+   "keys": [
+    "hypodermic needle gauge",
+    "https://goodpracticesupply.com.au/learn/needle-gauge-chart"
+   ],
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 93
+  },
+  {
+   "keys": [
+    "i am looking for comprehensive sharps disposal solutions tailored for a busy dental practice; what are my options",
+    "https://goodpracticesupply.com.au/directory/sharps-disposal-sydney"
+   ],
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 7
+  },
+  {
+   "keys": [
+    "im needle colour",
+    "https://goodpracticesupply.com.au/learn/needle-gauge-chart"
+   ],
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 53
   },
   {
    "keys": [
@@ -407,6 +1337,16 @@
   },
   {
    "keys": [
+    "injectable needle",
+    "https://goodpracticesupply.com.au/shop/syringes-needles"
+   ],
+   "clicks": 0,
+   "impressions": 4,
+   "ctr": 0,
+   "position": 55.5
+  },
+  {
+   "keys": [
     "injecting test",
     "https://goodpracticesupply.com.au/for/trt-injections"
    ],
@@ -414,6 +1354,26 @@
    "impressions": 2,
    "ctr": 0,
    "position": 51
+  },
+  {
+   "keys": [
+    "injection shop",
+    "https://goodpracticesupply.com.au/shop"
+   ],
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 7
+  },
+  {
+   "keys": [
+    "insulin and syringes",
+    "https://goodpracticesupply.com.au/for/diabetes-at-home"
+   ],
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 71
   },
   {
    "keys": [
@@ -451,9 +1411,9 @@
     "https://goodpracticesupply.com.au/for/diabetes-at-home"
    ],
    "clicks": 0,
-   "impressions": 2,
+   "impressions": 1,
    "ctr": 0,
-   "position": 45
+   "position": 55
   },
   {
    "keys": [
@@ -477,13 +1437,133 @@
   },
   {
    "keys": [
-    "latex gloves & ppe",
-    "https://goodpracticesupply.com.au/shop/gloves-ppe/latex-examination-gloves"
+    "is 21 gauge needle bigger than 23",
+    "https://goodpracticesupply.com.au/learn/needle-gauge-chart"
    ],
    "clicks": 0,
    "impressions": 1,
    "ctr": 0,
-   "position": 90
+   "position": 10
+  },
+  {
+   "keys": [
+    "is 25 gauge needle bigger than 23",
+    "https://goodpracticesupply.com.au/learn/needle-gauge-chart"
+   ],
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 7
+  },
+  {
+   "keys": [
+    "is 25g needle smaller than 23g",
+    "https://goodpracticesupply.com.au/learn/needle-gauge-chart"
+   ],
+   "clicks": 0,
+   "impressions": 2,
+   "ctr": 0,
+   "position": 10
+  },
+  {
+   "keys": [
+    "is 27 gauge needle bigger than 25",
+    "https://goodpracticesupply.com.au/learn/needle-gauge-chart"
+   ],
+   "clicks": 0,
+   "impressions": 2,
+   "ctr": 0,
+   "position": 11.5
+  },
+  {
+   "keys": [
+    "is 27 gauge needle bigger than 30",
+    "https://goodpracticesupply.com.au/learn/needle-gauge-chart"
+   ],
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 19
+  },
+  {
+   "keys": [
+    "is 27 gauge smaller than 25",
+    "https://goodpracticesupply.com.au/learn/needle-gauge-chart"
+   ],
+   "clicks": 0,
+   "impressions": 3,
+   "ctr": 0,
+   "position": 9.666666666666666
+  },
+  {
+   "keys": [
+    "is 27 or 29 gauge needle bigger",
+    "https://goodpracticesupply.com.au/learn/needle-gauge-chart"
+   ],
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 11
+  },
+  {
+   "keys": [
+    "is 29g or 31g needle bigger",
+    "https://goodpracticesupply.com.au/learn/needle-gauge-chart"
+   ],
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 5
+  },
+  {
+   "keys": [
+    "is 31g needle smaller than 29g",
+    "https://goodpracticesupply.com.au/learn/needle-gauge-chart"
+   ],
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 8
+  },
+  {
+   "keys": [
+    "is a conforming bandage the same as a crepe bandage",
+    "https://goodpracticesupply.com.au/learn/bandage-types"
+   ],
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 39
+  },
+  {
+   "keys": [
+    "is conforming bandage the same as gauze",
+    "https://goodpracticesupply.com.au/learn/bandage-types"
+   ],
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 5
+  },
+  {
+   "keys": [
+    "kinds of bandages",
+    "https://goodpracticesupply.com.au/learn/bandage-types"
+   ],
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 59
+  },
+  {
+   "keys": [
+    "largest needle gauge",
+    "https://goodpracticesupply.com.au/learn/needle-gauge-chart"
+   ],
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 42
   },
   {
    "keys": [
@@ -497,6 +1577,56 @@
   },
   {
    "keys": [
+    "medical dressing names",
+    "https://goodpracticesupply.com.au/learn/wound-dressing-types"
+   ],
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 25
+  },
+  {
+   "keys": [
+    "medical needle disposal",
+    "https://goodpracticesupply.com.au/directory/sharps-disposal-sydney"
+   ],
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 22
+  },
+  {
+   "keys": [
+    "medical needle gauge",
+    "https://goodpracticesupply.com.au/learn/needle-gauge-chart"
+   ],
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 74
+  },
+  {
+   "keys": [
+    "medical needle gauges",
+    "https://goodpracticesupply.com.au/learn/needle-gauge-chart"
+   ],
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 92
+  },
+  {
+   "keys": [
+    "medical sharps disposal service",
+    "https://goodpracticesupply.com.au/directory/sharps-disposal-sydney"
+   ],
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 20
+  },
+  {
+   "keys": [
     "medical supplies online australia",
     "https://goodpracticesupply.com.au/"
    ],
@@ -504,6 +1634,16 @@
    "impressions": 5,
    "ctr": 0,
    "position": 88
+  },
+  {
+   "keys": [
+    "medical waste collection sydney",
+    "https://goodpracticesupply.com.au/directory/sharps-disposal-sydney"
+   ],
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 18
   },
   {
    "keys": [
@@ -517,6 +1657,166 @@
   },
   {
    "keys": [
+    "needle color gauge",
+    "https://goodpracticesupply.com.au/learn/needle-gauge-chart"
+   ],
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 10
+  },
+  {
+   "keys": [
+    "needle disposal",
+    "https://goodpracticesupply.com.au/directory/sharps-disposal-sydney"
+   ],
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 7
+  },
+  {
+   "keys": [
+    "needle g",
+    "https://goodpracticesupply.com.au/learn/needle-gauge-chart"
+   ],
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 76
+  },
+  {
+   "keys": [
+    "needle gauge",
+    "https://goodpracticesupply.com.au/learn/needle-gauge-chart"
+   ],
+   "clicks": 0,
+   "impressions": 4,
+   "ctr": 0,
+   "position": 44.25
+  },
+  {
+   "keys": [
+    "needle gauge chart",
+    "https://goodpracticesupply.com.au/learn/needle-gauge-chart"
+   ],
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 46
+  },
+  {
+   "keys": [
+    "needle gauge chart size",
+    "https://goodpracticesupply.com.au/learn/needle-gauge-chart"
+   ],
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 50
+  },
+  {
+   "keys": [
+    "needle gauge colors",
+    "https://goodpracticesupply.com.au/learn/needle-gauge-chart"
+   ],
+   "clicks": 0,
+   "impressions": 3,
+   "ctr": 0,
+   "position": 33.333333333333336
+  },
+  {
+   "keys": [
+    "needle gauge explained",
+    "https://goodpracticesupply.com.au/learn/needle-gauge-chart"
+   ],
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 90
+  },
+  {
+   "keys": [
+    "needle gauge meaning",
+    "https://goodpracticesupply.com.au/learn/needle-gauge-chart"
+   ],
+   "clicks": 0,
+   "impressions": 2,
+   "ctr": 0,
+   "position": 88.5
+  },
+  {
+   "keys": [
+    "needle gauge size",
+    "https://goodpracticesupply.com.au/learn/needle-gauge-chart"
+   ],
+   "clicks": 0,
+   "impressions": 3,
+   "ctr": 0,
+   "position": 62.666666666666664
+  },
+  {
+   "keys": [
+    "needle gauge size and colour",
+    "https://goodpracticesupply.com.au/learn/needle-gauge-chart"
+   ],
+   "clicks": 0,
+   "impressions": 2,
+   "ctr": 0,
+   "position": 43
+  },
+  {
+   "keys": [
+    "needle gauge sizes",
+    "https://goodpracticesupply.com.au/learn/needle-gauge-chart"
+   ],
+   "clicks": 0,
+   "impressions": 3,
+   "ctr": 0,
+   "position": 37.333333333333336
+  },
+  {
+   "keys": [
+    "needle gauge sizes for injections",
+    "https://goodpracticesupply.com.au/learn/needle-gauge-chart"
+   ],
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 9
+  },
+  {
+   "keys": [
+    "needle gauges",
+    "https://goodpracticesupply.com.au/learn/needle-gauge-chart"
+   ],
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 9
+  },
+  {
+   "keys": [
+    "needle gauges and sizes",
+    "https://goodpracticesupply.com.au/learn/needle-gauge-chart"
+   ],
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 66
+  },
+  {
+   "keys": [
+    "needle guage",
+    "https://goodpracticesupply.com.au/learn/needle-gauge-chart"
+   ],
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 65
+  },
+  {
+   "keys": [
     "needle guides",
     "https://goodpracticesupply.com.au/shop"
    ],
@@ -524,6 +1824,26 @@
    "impressions": 1,
    "ctr": 0,
    "position": 76
+  },
+  {
+   "keys": [
+    "needle measurement scale",
+    "https://goodpracticesupply.com.au/learn/needle-gauge-chart"
+   ],
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 2
+  },
+  {
+   "keys": [
+    "needle sizes for injections",
+    "https://goodpracticesupply.com.au/learn/needle-gauge-chart"
+   ],
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 71
   },
   {
    "keys": [
@@ -541,9 +1861,9 @@
     "https://goodpracticesupply.com.au/for/trt-injections"
    ],
    "clicks": 0,
-   "impressions": 1,
+   "impressions": 2,
    "ctr": 0,
-   "position": 45
+   "position": 49
   },
   {
    "keys": [
@@ -567,6 +1887,16 @@
   },
   {
    "keys": [
+    "needles for reconstitution",
+    "https://goodpracticesupply.com.au/shop/syringes-needles"
+   ],
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 28
+  },
+  {
+   "keys": [
     "needles for testosterone",
     "https://goodpracticesupply.com.au/for/trt-injections"
    ],
@@ -577,13 +1907,43 @@
   },
   {
    "keys": [
-    "ozempic needles",
-    "https://goodpracticesupply.com.au/for/diabetes-at-home"
+    "needles gauge",
+    "https://goodpracticesupply.com.au/learn/needle-gauge-chart"
+   ],
+   "clicks": 0,
+   "impressions": 2,
+   "ctr": 0,
+   "position": 7
+  },
+  {
+   "keys": [
+    "orange needle gauge",
+    "https://goodpracticesupply.com.au/learn/needle-gauge-chart"
+   ],
+   "clicks": 0,
+   "impressions": 9,
+   "ctr": 0,
+   "position": 14.11111111111111
+  },
+  {
+   "keys": [
+    "orange needle gauge size",
+    "https://goodpracticesupply.com.au/learn/needle-gauge-chart"
    ],
    "clicks": 0,
    "impressions": 1,
    "ctr": 0,
-   "position": 80
+   "position": 5
+  },
+  {
+   "keys": [
+    "orange needle size",
+    "https://goodpracticesupply.com.au/learn/needle-gauge-chart"
+   ],
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 10
   },
   {
    "keys": [
@@ -614,6 +1974,36 @@
    "impressions": 1,
    "ctr": 0,
    "position": 44
+  },
+  {
+   "keys": [
+    "phlebotomy needle gauge chart",
+    "https://goodpracticesupply.com.au/learn/needle-gauge-chart"
+   ],
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 47
+  },
+  {
+   "keys": [
+    "pink needle gauge",
+    "https://goodpracticesupply.com.au/learn/needle-gauge-chart"
+   ],
+   "clicks": 0,
+   "impressions": 2,
+   "ctr": 0,
+   "position": 8.5
+  },
+  {
+   "keys": [
+    "pink needle gauge size",
+    "https://goodpracticesupply.com.au/learn/needle-gauge-chart"
+   ],
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 10
   },
   {
    "keys": [
@@ -657,6 +2047,26 @@
   },
   {
    "keys": [
+    "public sharps bin",
+    "https://goodpracticesupply.com.au/directory/sharps-disposal-sydney"
+   ],
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 9
+  },
+  {
+   "keys": [
+    "purple needle gauge",
+    "https://goodpracticesupply.com.au/learn/needle-gauge-chart"
+   ],
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 12
+  },
+  {
+   "keys": [
     "reconstitute needle",
     "https://goodpracticesupply.com.au/for/peptide-reconstitution"
    ],
@@ -677,6 +2087,16 @@
   },
   {
    "keys": [
+    "reconstitution needle",
+    "https://goodpracticesupply.com.au/shop/syringes-needles"
+   ],
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 27
+  },
+  {
+   "keys": [
     "reconstitution needles",
     "https://goodpracticesupply.com.au/for/peptide-reconstitution"
    ],
@@ -687,23 +2107,13 @@
   },
   {
    "keys": [
-    "reconstitution solution",
-    "https://goodpracticesupply.com.au/for/peptide-reconstitution"
-   ],
-   "clicks": 0,
-   "impressions": 1,
-   "ctr": 0,
-   "position": 37
-  },
-  {
-   "keys": [
     "reconstitution syringe",
     "https://goodpracticesupply.com.au/for/peptide-reconstitution"
    ],
    "clicks": 0,
-   "impressions": 1,
+   "impressions": 2,
    "ctr": 0,
-   "position": 47
+   "position": 44
   },
   {
    "keys": [
@@ -714,6 +2124,26 @@
    "impressions": 2,
    "ctr": 0,
    "position": 20.5
+  },
+  {
+   "keys": [
+    "recycle sharps containers",
+    "https://goodpracticesupply.com.au/directory/sharps-disposal-sydney"
+   ],
+   "clicks": 0,
+   "impressions": 5,
+   "ctr": 0,
+   "position": 7.4
+  },
+  {
+   "keys": [
+    "red needle gauge",
+    "https://goodpracticesupply.com.au/learn/needle-gauge-chart"
+   ],
+   "clicks": 0,
+   "impressions": 2,
+   "ctr": 0,
+   "position": 12
   },
   {
    "keys": [
@@ -767,6 +2197,156 @@
   },
   {
    "keys": [
+    "roller bandage vs crepe bandage",
+    "https://goodpracticesupply.com.au/learn/bandage-types"
+   ],
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 11
+  },
+  {
+   "keys": [
+    "safe sharps",
+    "https://goodpracticesupply.com.au/directory/sharps-disposal-sydney"
+   ],
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 13
+  },
+  {
+   "keys": [
+    "sharp containers disposal",
+    "https://goodpracticesupply.com.au/directory/sharps-disposal-sydney"
+   ],
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 12
+  },
+  {
+   "keys": [
+    "sharps bin service cost",
+    "https://goodpracticesupply.com.au/learn/sharps-disposal-australia"
+   ],
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 40
+  },
+  {
+   "keys": [
+    "sharps container disposal",
+    "https://goodpracticesupply.com.au/directory/sharps-disposal-sydney"
+   ],
+   "clicks": 0,
+   "impressions": 5,
+   "ctr": 0,
+   "position": 34.6
+  },
+  {
+   "keys": [
+    "sharps container free",
+    "https://goodpracticesupply.com.au/directory/sharps-disposal-sydney"
+   ],
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 6
+  },
+  {
+   "keys": [
+    "sharps disposal",
+    "https://goodpracticesupply.com.au/directory/sharps-disposal-sydney"
+   ],
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 10
+  },
+  {
+   "keys": [
+    "sharps disposal near me",
+    "https://goodpracticesupply.com.au/directory/sharps-disposal-sydney"
+   ],
+   "clicks": 0,
+   "impressions": 3,
+   "ctr": 0,
+   "position": 9.666666666666666
+  },
+  {
+   "keys": [
+    "sharps disposal pharmacy near me",
+    "https://goodpracticesupply.com.au/directory/sharps-disposal-sydney"
+   ],
+   "clicks": 0,
+   "impressions": 3,
+   "ctr": 0,
+   "position": 8
+  },
+  {
+   "keys": [
+    "sharps disposal sydney",
+    "https://goodpracticesupply.com.au/directory/sharps-disposal-sydney"
+   ],
+   "clicks": 0,
+   "impressions": 2,
+   "ctr": 0,
+   "position": 7.5
+  },
+  {
+   "keys": [
+    "sharps kit near me",
+    "https://goodpracticesupply.com.au/directory/sharps-disposal-sydney"
+   ],
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 5
+  },
+  {
+   "keys": [
+    "sharps sweeping",
+    "https://goodpracticesupply.com.au/directory/sharps-disposal-sydney"
+   ],
+   "clicks": 0,
+   "impressions": 2,
+   "ctr": 0,
+   "position": 64
+  },
+  {
+   "keys": [
+    "sharps sweeping",
+    "https://goodpracticesupply.com.au/learn/sharps-disposal-australia"
+   ],
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 76
+  },
+  {
+   "keys": [
+    "sharps waste disposal",
+    "https://goodpracticesupply.com.au/directory/sharps-disposal-sydney"
+   ],
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 18
+  },
+  {
+   "keys": [
+    "standard needle",
+    "https://goodpracticesupply.com.au/learn/needle-gauge-chart"
+   ],
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 11
+  },
+  {
+   "keys": [
     "sterile wound care",
     "https://goodpracticesupply.com.au/for/wound-care-at-home"
    ],
@@ -797,11 +2377,51 @@
   },
   {
    "keys": [
-    "testosterone injection kit",
+    "surgical supplies sydney",
+    "https://goodpracticesupply.com.au/"
+   ],
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 59
+  },
+  {
+   "keys": [
+    "syringe gauge chart",
+    "https://goodpracticesupply.com.au/learn/needle-gauge-chart"
+   ],
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 34
+  },
+  {
+   "keys": [
+    "syringe needle sizes",
+    "https://goodpracticesupply.com.au/shop/syringes-needles"
+   ],
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 89
+  },
+  {
+   "keys": [
+    "syringes for testosterone",
     "https://goodpracticesupply.com.au/for/trt-injections"
    ],
    "clicks": 0,
    "impressions": 1,
+   "ctr": 0,
+   "position": 44
+  },
+  {
+   "keys": [
+    "testosterone injection kit",
+    "https://goodpracticesupply.com.au/for/trt-injections"
+   ],
+   "clicks": 0,
+   "impressions": 2,
    "ctr": 0,
    "position": 11
   },
@@ -827,13 +2447,23 @@
   },
   {
    "keys": [
+    "thickest needle gauge",
+    "https://goodpracticesupply.com.au/learn/needle-gauge-chart"
+   ],
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 7
+  },
+  {
+   "keys": [
     "trt injection kit",
     "https://goodpracticesupply.com.au/for/trt-injections"
    ],
    "clicks": 0,
-   "impressions": 13,
+   "impressions": 14,
    "ctr": 0,
-   "position": 10.076923076923077
+   "position": 10.071428571428571
   },
   {
    "keys": [
@@ -851,9 +2481,9 @@
     "https://goodpracticesupply.com.au/for/trt-injections"
    ],
    "clicks": 0,
-   "impressions": 2,
+   "impressions": 3,
    "ctr": 0,
-   "position": 9
+   "position": 10
   },
   {
    "keys": [
@@ -891,19 +2521,9 @@
     "https://goodpracticesupply.com.au/for/trt-injections"
    ],
    "clicks": 0,
-   "impressions": 1,
+   "impressions": 4,
    "ctr": 0,
-   "position": 40
-  },
-  {
-   "keys": [
-    "trt supplies",
-    "https://goodpracticesupply.com.au/for/trt-injections"
-   ],
-   "clicks": 0,
-   "impressions": 1,
-   "ctr": 0,
-   "position": 6
+   "position": 50.25
   },
   {
    "keys": [
@@ -917,6 +2537,76 @@
   },
   {
    "keys": [
+    "type of bandages",
+    "https://goodpracticesupply.com.au/learn/bandage-types"
+   ],
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 73
+  },
+  {
+   "keys": [
+    "types of bandages",
+    "https://goodpracticesupply.com.au/learn/bandage-types"
+   ],
+   "clicks": 0,
+   "impressions": 2,
+   "ctr": 0,
+   "position": 74
+  },
+  {
+   "keys": [
+    "types of bandaids",
+    "https://goodpracticesupply.com.au/learn/bandage-types"
+   ],
+   "clicks": 0,
+   "impressions": 2,
+   "ctr": 0,
+   "position": 67.5
+  },
+  {
+   "keys": [
+    "types of cravat",
+    "https://goodpracticesupply.com.au/learn/bandage-types"
+   ],
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 51
+  },
+  {
+   "keys": [
+    "used needles disposal near me",
+    "https://goodpracticesupply.com.au/directory/sharps-disposal-sydney"
+   ],
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 6
+  },
+  {
+   "keys": [
+    "venipuncture supplies",
+    "https://goodpracticesupply.com.au/"
+   ],
+   "clicks": 0,
+   "impressions": 2,
+   "ctr": 0,
+   "position": 39
+  },
+  {
+   "keys": [
+    "venipuncture supplies",
+    "https://goodpracticesupply.com.au/shop"
+   ],
+   "clicks": 0,
+   "impressions": 2,
+   "ctr": 0,
+   "position": 66
+  },
+  {
+   "keys": [
     "wet to dry dressing",
     "https://goodpracticesupply.com.au/for/wound-care-at-home"
    ],
@@ -927,13 +2617,83 @@
   },
   {
    "keys": [
-    "what size needle for testosterone injection",
+    "what gauge is the green needle",
+    "https://goodpracticesupply.com.au/learn/needle-gauge-chart"
+   ],
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 7
+  },
+  {
+   "keys": [
+    "what gauge needle is orange",
+    "https://goodpracticesupply.com.au/learn/needle-gauge-chart"
+   ],
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 10
+  },
+  {
+   "keys": [
+    "what is a conforming bandage",
+    "https://goodpracticesupply.com.au/learn/bandage-types"
+   ],
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 90
+  },
+  {
+   "keys": [
+    "what is needle gauge",
+    "https://goodpracticesupply.com.au/learn/needle-gauge-chart"
+   ],
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 60
+  },
+  {
+   "keys": [
+    "what is the difference between 29g and 30g needle",
+    "https://goodpracticesupply.com.au/learn/needle-gauge-chart"
+   ],
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 11
+  },
+  {
+   "keys": [
+    "what is the gauge of a needle",
+    "https://goodpracticesupply.com.au/learn/needle-gauge-chart"
+   ],
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 54
+  },
+  {
+   "keys": [
+    "what needle size for testosterone injection",
     "https://goodpracticesupply.com.au/for/trt-injections"
    ],
    "clicks": 0,
    "impressions": 1,
    "ctr": 0,
-   "position": 13
+   "position": 75
+  },
+  {
+   "keys": [
+    "what size needle for testosterone injection",
+    "https://goodpracticesupply.com.au/for/trt-injections"
+   ],
+   "clicks": 0,
+   "impressions": 2,
+   "ctr": 0,
+   "position": 45.5
   },
   {
    "keys": [
@@ -947,6 +2707,46 @@
   },
   {
    "keys": [
+    "whats the biggest needle gauge",
+    "https://goodpracticesupply.com.au/learn/needle-gauge-chart"
+   ],
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 10
+  },
+  {
+   "keys": [
+    "where can i compare initial's sharps disposal offerings with those of other major providers in australia",
+    "https://goodpracticesupply.com.au/about"
+   ],
+   "clicks": 0,
+   "impressions": 2,
+   "ctr": 0,
+   "position": 8
+  },
+  {
+   "keys": [
+    "where can i dispose of used needles",
+    "https://goodpracticesupply.com.au/directory/sharps-disposal-sydney"
+   ],
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 44
+  },
+  {
+   "keys": [
+    "where can i drop off sharps container",
+    "https://goodpracticesupply.com.au/directory/sharps-disposal-sydney"
+   ],
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 8
+  },
+  {
+   "keys": [
     "where can i find information about initial medical's sharps bins",
     "https://goodpracticesupply.com.au/learn/sharps-disposal-australia"
    ],
@@ -954,6 +2754,16 @@
    "impressions": 1,
    "ctr": 0,
    "position": 66
+  },
+  {
+   "keys": [
+    "where can i find public sharps disposal bins in urban areas of new south wales",
+    "https://goodpracticesupply.com.au/directory/sharps-disposal-sydney"
+   ],
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 11
   },
   {
    "keys": [
@@ -967,13 +2777,113 @@
   },
   {
    "keys": [
-    "wound care supplies",
-    "https://goodpracticesupply.com.au/for/wound-care-at-home"
+    "where to dispose of needles for free",
+    "https://goodpracticesupply.com.au/directory/sharps-disposal-sydney"
+   ],
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 10
+  },
+  {
+   "keys": [
+    "where to dispose of sharps container",
+    "https://goodpracticesupply.com.au/directory/sharps-disposal-sydney"
    ],
    "clicks": 0,
    "impressions": 2,
    "ctr": 0,
-   "position": 61.5
+   "position": 3.5
+  },
+  {
+   "keys": [
+    "where to dispose of used needles",
+    "https://goodpracticesupply.com.au/directory/sharps-disposal-sydney"
+   ],
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 80
+  },
+  {
+   "keys": [
+    "where to drop off sharps containers",
+    "https://goodpracticesupply.com.au/directory/sharps-disposal-sydney"
+   ],
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 30
+  },
+  {
+   "keys": [
+    "where to get sharps containers for free",
+    "https://goodpracticesupply.com.au/directory/sharps-disposal-sydney"
+   ],
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 37
+  },
+  {
+   "keys": [
+    "which is bigger 30g or 31g needle",
+    "https://goodpracticesupply.com.au/learn/needle-gauge-chart"
+   ],
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 78
+  },
+  {
+   "keys": [
+    "white needle gauge",
+    "https://goodpracticesupply.com.au/learn/needle-gauge-chart"
+   ],
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 4
+  },
+  {
+   "keys": [
+    "white needle size",
+    "https://goodpracticesupply.com.au/learn/needle-gauge-chart"
+   ],
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 9
+  },
+  {
+   "keys": [
+    "wide bore syringe",
+    "https://goodpracticesupply.com.au/shop/syringes-needles"
+   ],
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 7
+  },
+  {
+   "keys": [
+    "wound care dressing types",
+    "https://goodpracticesupply.com.au/learn/wound-dressing-types"
+   ],
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 100
+  },
+  {
+   "keys": [
+    "wound dressing guide",
+    "https://goodpracticesupply.com.au/learn/wound-dressing-types"
+   ],
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 90
   },
   {
    "keys": [
@@ -987,6 +2897,26 @@
   },
   {
    "keys": [
+    "wound dressing items",
+    "https://goodpracticesupply.com.au/learn/wound-dressing-types"
+   ],
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 37
+  },
+  {
+   "keys": [
+    "wound dressing selection chart",
+    "https://goodpracticesupply.com.au/learn/wound-dressing-types"
+   ],
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 83
+  },
+  {
+   "keys": [
     "wound dressing sterile",
     "https://goodpracticesupply.com.au/for/wound-care-at-home"
    ],
@@ -994,6 +2924,16 @@
    "impressions": 1,
    "ctr": 0,
    "position": 66
+  },
+  {
+   "keys": [
+    "wound dressing types",
+    "https://goodpracticesupply.com.au/learn/wound-dressing-types"
+   ],
+   "clicks": 0,
+   "impressions": 2,
+   "ctr": 0,
+   "position": 93
   },
   {
    "keys": [
@@ -1014,6 +2954,16 @@
    "impressions": 1,
    "ctr": 0,
    "position": 70
+  },
+  {
+   "keys": [
+    "yellow needle gauge",
+    "https://goodpracticesupply.com.au/learn/needle-gauge-chart"
+   ],
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 8
   }
  ]
 }
