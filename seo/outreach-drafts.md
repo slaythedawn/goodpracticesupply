@@ -169,6 +169,8 @@ not before three weeks.
 | 2026-12-07 | Pelvic Health Melbourne | Community Initiatives, Incontinence Products section | donate unused supplies |
 | 2026-12-07 | GK Home Care Services | NDIS continence funding article, What About CAPS section | consumables schemes |
 | 2026-12-07 | Carevo | used disability equipment guide, Donating mobility equipment section | donate unused supplies |
+| 2026-12-08 | Therapy Focus (WA) | Useful Links, Government and Funding section | consumables schemes, sent by the owner through their contact form |
+| 2026-12-08 | Bionic Wookiee | Managing sharps safely post, closing section | sharps disposal, sent by the owner through the contact form |
 
 ### Listing notices
 
@@ -266,12 +268,17 @@ search.
 
 Not written to, and why:
 
-- Web form only. Wording was drafted for the owner on 7 December to submit
-  himself: The Practical
-  Diabetic (packing for travel post, flying page), Bionic Wookiee (managing
-  sharps safely post, sharps guide; do not offer the gauge chart, he has his
-  own), Therapy Focus in WA (Useful Links, Government and Funding, which
-  invites requests to be added; consumables schemes page).
+- Web form only. Wording was drafted for the owner on 7 December. He submitted
+  two himself on 8 December, and both are in the Sent table: Bionic Wookiee
+  (managing sharps safely post, sharps guide; do not offer the gauge chart, he
+  has his own) and Therapy Focus in WA (Useful Links, Government and Funding,
+  which invites requests to be added; consumables schemes page). Replies to
+  both come to the owner's inbox. Neither form can be submitted by a script:
+  Therapy Focus has a reCAPTCHA and the Bionic Wookiee form service challenges
+  automated requests. Do not try again.
+- The Practical Diabetic (packing for travel post, flying page): not sent. The
+  only route is a public comment under the post, and the owner chose on
+  8 December to skip it.
 - Pelvic Health Melbourne, GK Home Care Services and Carevo show their address
   on the page but serve it through the site's email protection, which our rule
   treats as hidden from copying. The owner was asked and said to send, so all
