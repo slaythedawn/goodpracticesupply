@@ -609,31 +609,31 @@
    "threshold": 0.75
   },
   "/for/clinic-fit-out.html": {
-   "hash": "43a773642bb933a3",
+   "hash": "ce4eeb33510ec784",
    "threshold": 0.75
   },
   "/for/diabetes-at-home.html": {
-   "hash": "bbf1e69579a7b4f2",
+   "hash": "3dd5ffa27f6a02c3",
    "threshold": 0.75
   },
   "/for/glp-1-injections.html": {
-   "hash": "21d4c1882f9915b2",
+   "hash": "af341e783d3bcfb3",
    "threshold": 0.75
   },
   "/for/peptide-reconstitution.html": {
-   "hash": "cd0bb835e5a268ec",
+   "hash": "d44e0132d9782913",
    "threshold": 0.75
   },
   "/for/trt-injections.html": {
-   "hash": "0b6987320c07fca6",
+   "hash": "53eb389c4e40d509",
    "threshold": 0.75
   },
   "/for/wound-care-at-home.html": {
-   "hash": "768a4298c148acc1",
+   "hash": "04533fed48d72e56",
    "threshold": 0.75
   },
   "/gauge-finder.html": {
-   "hash": "9e3979fa7b8c29d6",
+   "hash": "420f75c0e01e7c65",
    "threshold": 0.75
   },
   "/index.html": {
@@ -641,7 +641,7 @@
    "threshold": 0.75
   },
   "/learn.html": {
-   "hash": "ffe7f1543ce56990",
+   "hash": "ff2f602c47dfdb40",
    "threshold": 0.75
   },
   "/learn/alcohol-swabs-and-wipes.html": {
@@ -661,7 +661,7 @@
    "threshold": 0.75
   },
   "/learn/gauge-comparison.html": {
-   "hash": "443597ed74c21cfa",
+   "hash": "89a4a40710ced258",
    "threshold": 0.75
   },
   "/learn/intramuscular-technique.html": {
@@ -705,7 +705,7 @@
    "threshold": 0.75
   },
   "/privacy.html": {
-   "hash": "58244c35f4343a0d",
+   "hash": "3cc80da8f622004b",
    "threshold": 0.75
   },
   "/shop.html": {
@@ -713,7 +713,7 @@
    "threshold": 0.75
   },
   "/shop/clinic-disposal.html": {
-   "hash": "8812cdd196192085",
+   "hash": "87cc5228b90b1214",
    "threshold": 0.75
   },
   "/shop/clinic-disposal/blueys-underpads.html": {
@@ -745,7 +745,7 @@
    "threshold": 0.75
   },
   "/shop/diagnostics.html": {
-   "hash": "e150a54a9dbea6f2",
+   "hash": "ede1d68a0fca4a5b",
    "threshold": 0.75
   },
   "/shop/diagnostics/blood-glucose-meter.html": {
@@ -789,7 +789,7 @@
    "threshold": 0.75
   },
   "/shop/diluents-swabs.html": {
-   "hash": "b5f951915babfeca",
+   "hash": "370609c676266f54",
    "threshold": 0.75
   },
   "/shop/diluents-swabs/alcohol-swabs.html": {
@@ -821,7 +821,7 @@
    "threshold": 0.75
   },
   "/shop/gloves-ppe.html": {
-   "hash": "f36b3a14ed7de216",
+   "hash": "e0cccd9c233e24a6",
    "threshold": 0.75
   },
   "/shop/gloves-ppe/alcohol-hand-rub.html": {
@@ -849,7 +849,7 @@
    "threshold": 0.75
   },
   "/shop/hygiene-cleaning.html": {
-   "hash": "997973aeb1f95366",
+   "hash": "df995b110600b3d0",
    "threshold": 0.75
   },
   "/shop/hygiene-cleaning/cotton-wool-rolls.html": {
@@ -869,7 +869,7 @@
    "threshold": 0.75
   },
   "/shop/syringes-needles.html": {
-   "hash": "1259fec2623f871d",
+   "hash": "bfa55edce8d46e7f",
    "threshold": 0.75
   },
   "/shop/syringes-needles/drawing-up-needles.html": {
@@ -901,7 +901,7 @@
    "threshold": 0.75
   },
   "/shop/taping-supports.html": {
-   "hash": "be24bf4ddedc00fb",
+   "hash": "5adb430925f3b712",
    "threshold": 0.75
   },
   "/shop/taping-supports/compression-stockings.html": {
@@ -921,7 +921,7 @@
    "threshold": 0.75
   },
   "/shop/wound-care.html": {
-   "hash": "8bdf15d788cce9e4",
+   "hash": "9ef11e65e2e363d5",
    "threshold": 0.75
   },
   "/shop/wound-care/adhesive-plasters.html": {
@@ -1637,7 +1637,7 @@
    "threshold": 0.75
   },
   "description of /gauge-finder.html": {
-   "hash": "94c8676fd84142b5",
+   "hash": "0a8930bbfc10cd38",
    "threshold": 0.75
   },
   "description of /index.html": {
@@ -1709,7 +1709,7 @@
    "threshold": 0.75
   },
   "description of /privacy.html": {
-   "hash": "a3e52226c629fd6f",
+   "hash": "c7eb7ecf9b6082d3",
    "threshold": 0.75
   },
   "description of /shop.html": {
@@ -1977,7 +1977,7 @@
    "threshold": 0.75
   },
   "description of /tools/reconstitution-calculator.html": {
-   "hash": "27adf866660bbafb",
+   "hash": "76f2953d94a5c398",
    "threshold": 0.75
   },
   "title of /about.html": {
@@ -2685,7 +2685,7 @@
    "threshold": 0.75
   },
   "title of /privacy.html": {
-   "hash": "e61ace249be44b29",
+   "hash": "13f96ab3e659686f",
    "threshold": 0.75
   },
   "title of /shop.html": {
