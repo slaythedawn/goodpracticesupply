@@ -47,7 +47,9 @@ function cleanPath(v) {
 
 function cleanInterest(v) {
   const s = clean(v, 60).toLowerCase();
-  return /^[a-z0-9 \-]+$/.test(s) && s ? s : 'general';
+  // The comma is for product names such as "sharps container, bench", which
+  // were being filed as "general" without it.
+  return /^[a-z0-9 ,\-]+$/.test(s) && s ? s : 'general';
 }
 
 // The option and pack labels come from the catalogue ("29G × 13mm", "Box of
@@ -99,36 +101,58 @@ module.exports = async function handler(req, res) {
   const segment = process.env.RESEND_SEGMENT_ID || SEGMENT_DEFAULT;
   const auth = { Authorization: `Bearer ${key}` };
 
-  // For a contact that already exists: read what they have asked about before
-  // and add this one. Two calls, and neither is allowed to fail the sign-up,
-  // because the person is already on the list either way.
-  const remember = async () => {
-    if (!product) return;
-    try {
-      const at = `https://api.resend.com/contacts/${encodeURIComponent(email)}`;
-      const g = await fetch(at, { headers: auth });
-      const had = g.ok ? ((await g.json()).properties || {}).products : '';
-      const before = had && typeof had === 'object' ? had.value : had;
-      const u = await fetch(at, {
-        method: 'PATCH',
-        headers: { ...auth, 'Content-Type': 'application/json' },
-        body: JSON.stringify({ properties: { products: mergeProducts(before, product) } }),
-      });
-      if (!u.ok) console.error('resend did not record the product', u.status);
-    } catch (err) {
-      console.error('resend product request failed', err);
-    }
-  };
-
   // An address this account already holds, from an earlier sign-up or from the
-  // other brand, is not created again, so it is put in the segment directly.
-  // The call does nothing if the contact is already there.
+  // other brand, is put in the segment directly. The call does nothing if the
+  // contact is already there.
   const join = () => fetch(
     `https://api.resend.com/contacts/${encodeURIComponent(email)}/segments/${segment}`,
     { method: 'POST', headers: { Authorization: `Bearer ${key}` } },
   ).then((j) => {
     if (!j.ok) console.error('resend did not add the contact to the segment', j.status);
   }).catch((err) => console.error('resend segment request failed', err));
+
+  // Look the address up before anything is written.
+  //
+  // Creating a contact that already exists does not fail. Resend updates it,
+  // and every property sent replaces the one that was there. Found on
+  // 8 December 2026 by signing the same address up for two products on the
+  // live site: the second request wiped the first product, and with it the
+  // page the person originally came from. So an address that is already held
+  // is never sent through the create call. It is put in this segment, and the
+  // one property that is meant to grow, products, is read, added to and
+  // written back. Where they first signed up, and for what, stays as it was.
+  //
+  // Asking again is a fresh request to hear from us, so it also clears an
+  // earlier unsubscribe.
+  const at = `https://api.resend.com/contacts/${encodeURIComponent(email)}`;
+  let held = null;
+  try {
+    const g = await fetch(at, { headers: auth });
+    if (g.ok) held = await g.json();
+    else if (g.status !== 404) console.error('resend contact lookup failed', g.status);
+  } catch (err) {
+    console.error('resend contact lookup request failed', err);
+  }
+
+  if (held && held.id) {
+    await join();
+    const had = (held.properties || {}).products;
+    const before = had && typeof had === 'object' ? had.value : had;
+    const change = { unsubscribed: false };
+    if (product) change.properties = { products: mergeProducts(before, product) };
+    try {
+      const u = await fetch(at, {
+        method: 'PATCH',
+        headers: { ...auth, 'Content-Type': 'application/json' },
+        body: JSON.stringify(change),
+      });
+      if (!u.ok) console.error('resend did not update the contact', u.status);
+    } catch (err) {
+      console.error('resend contact update failed', err);
+    }
+    console.log('subscribe again', JSON.stringify({ source, interest, product }));
+    return res.status(200).json({ ok: true });
+  }
 
   let r;
   try {
@@ -168,7 +192,6 @@ module.exports = async function handler(req, res) {
   // version, so match on the shape of the message rather than one status code.
   if (/already|exists|duplicate/i.test(text)) {
     await join();
-    await remember();
     console.log('subscribe again', JSON.stringify({ source, interest, product }));
     return res.status(200).json({ ok: true });
   }
