@@ -48,7 +48,7 @@
    "cost": null,
    "who": null,
    "quote": null,
-   "phone": null,
+   "phone": "(08) 9377 8000",
    "updated": null,
    "note": "We found no web page about sharps on the council’s website. Its current waste and recycling guide does not mention sharps, needles or syringes."
   },
@@ -104,7 +104,7 @@
    "cost": "Not stated on the page",
    "who": null,
    "quote": "Medical Waste / needles / sharps (place in hard container first)",
-   "phone": null,
+   "phone": "(08) 9347 6000",
    "updated": null,
    "note": "A one-page A to Z chart, and the only council document we found that mentions sharps. It codes this entry, and a second entry for “Syringes & needles”, to the red-lid general waste bin. The file name dates the chart to 2018 and no date is printed on it. We did not read the council’s current waste pages.",
    "bin": true
@@ -140,7 +140,7 @@
    "cost": null,
    "who": null,
    "quote": null,
-   "phone": null,
+   "phone": "(08) 9285 4300",
    "updated": null,
    "note": "The council’s West Metro Recycling Centre page does not mention sharps, needles or syringes. It sends readers to the regional council’s list of accepted items, which does not mention them either."
   },
@@ -177,7 +177,7 @@
    "cost": "Not stated on the page",
    "who": null,
    "quote": "In approved sharps containers collected by commercial business.",
-   "phone": null,
+   "phone": "(08) 9285 5000",
    "updated": null,
    "note": "The instruction is the entry for “Needles or syringes” in the council’s waste disposal table. It does not say who the commercial business is, how a household arranges a collection or what it costs. The page does not mention the household bin for sharps.",
    "bin": false
@@ -194,7 +194,7 @@
    "cost": null,
    "who": null,
    "quote": null,
-   "phone": null,
+   "phone": "(08) 9339 9339",
    "updated": null,
    "note": "The council’s public health page covers only discarded needles that someone finds. It says to seal the needle in a rigid plastic container and contact the Town’s Environmental Health Officer or Ranger to collect it, and not to put it in the green or yellow bin. It says nothing about a resident’s own sharps or the general waste bin."
   },
@@ -210,7 +210,7 @@
    "cost": null,
    "who": null,
    "quote": null,
-   "phone": null,
+   "phone": "1300 693 736",
    "updated": null,
    "note": "The council’s recycling centre page lists “Sharps and needles” among materials the centre does not accept. For where they do go it sends readers to the Recycle Right website, which we could not read. It gives no instruction of its own."
   },
@@ -226,7 +226,7 @@
    "cost": null,
    "who": null,
    "quote": null,
-   "phone": null,
+   "phone": "08 9397 3000",
    "updated": null,
    "note": "The council’s Special Waste Guide lists “Sharps” among the things its household hazardous waste drop-offs cannot accept. Neither it nor the council’s 2026/27 waste guide says where sharps do go."
   },
@@ -242,7 +242,7 @@
    "cost": null,
    "who": null,
    "quote": null,
-   "phone": null,
+   "phone": "(08) 9400 4000",
    "updated": null,
    "note": "The council’s household hazardous waste page lists “pharmaceuticals and sharps” under items not accepted and gives no alternative. Its A to Z waste guide is a search tool that showed us no entries."
   },
@@ -258,7 +258,7 @@
    "cost": null,
    "who": null,
    "quote": null,
-   "phone": null,
+   "phone": "(08) 9257 9999",
    "updated": null,
    "note": "The council’s Walliston Transfer Station page lists “Hazardous needles and sharps” among items not accepted there. Neither it nor the council’s household hazardous waste page says where they do go."
   },
@@ -297,7 +297,7 @@
    "cost": "Not stated on the page",
    "who": null,
    "quote": "The City of Mandurah Administration Building (3 Peel Street) provides sharps containers and accepts safe disposal of sharps when placed in an approved container.",
-   "phone": null,
+   "phone": "08 9550 3777",
    "updated": null,
    "note": "The page does not say whether the containers the council provides are free, or what counts as an approved container. Its steps for a syringe found in a public place say to seal it in a rigid plastic container and “place the container in your general waste bin” or take it to the council’s sharps disposal. It does not say the same about a resident’s own sharps.",
    "bin": false
@@ -316,7 +316,7 @@
    "cost": "Not stated on the page",
    "who": null,
    "quote": "Contact your local pharmacy or health service to find out if they do accept used needles and syringes.",
-   "phone": null,
+   "phone": "(08) 9364 0666",
    "updated": null,
    "note": "The page tells residents to ask. It does not say that any pharmacy or health service takes sharps, and it says the council does not run a recovery centre. It links to the state’s needle and syringe program page, which says most pharmacies and health services do not take back used needles and syringes. The page says nothing about a container or the household bin.",
    "bin": false
@@ -333,7 +333,7 @@
    "cost": null,
    "who": null,
    "quote": null,
-   "phone": null,
+   "phone": "08 9383 6600",
    "updated": null,
    "note": "The council’s drop off services page does not mention sharps, needles or syringes. A search of its website found no page that does."
   },
@@ -349,7 +349,7 @@
    "cost": null,
    "who": null,
    "quote": null,
-   "phone": null,
+   "phone": "08 9290 6666",
    "updated": null,
    "note": "The council’s household hazardous waste page lists “Sharps and needles” as not accepted through the Household Hazardous Waste Program and gives no alternative. Its bin guide does not mention them."
   },
@@ -365,7 +365,7 @@
    "cost": null,
    "who": null,
    "quote": null,
-   "phone": null,
+   "phone": "08 9273 3500",
    "updated": null,
    "note": "The council’s hazardous waste page does not mention sharps, needles or syringes. It is the only page of the council’s that we read, and a search of its website found no page about household sharps."
   },
@@ -381,7 +381,7 @@
    "cost": null,
    "who": null,
    "quote": null,
-   "phone": null,
+   "phone": "(08) 9286 8600",
    "updated": null,
    "note": "The council’s waste management page does not mention sharps, needles or syringes. For items it does not cover it gives a regional council hotline."
   },
@@ -397,7 +397,7 @@
    "cost": null,
    "who": null,
    "quote": null,
-   "phone": null,
+   "phone": "(08) 9461 3333",
    "updated": null,
    "note": "The council’s waste and recycling page for residents does not mention sharps, needles, syringes or medical waste. A search of its website found no page about household sharps."
   },
@@ -413,7 +413,7 @@
    "cost": null,
    "who": null,
    "quote": null,
-   "phone": null,
+   "phone": "(08) 9528 0333",
    "updated": null,
    "note": "We found no page about household sharps on the council’s website. Its landfill page, including the section on hazardous household substances, does not mention sharps, needles or syringes."
   },
@@ -429,7 +429,7 @@
    "cost": null,
    "who": null,
    "quote": null,
-   "phone": null,
+   "phone": "(08) 9526 1111",
    "updated": null,
    "note": "The council’s only words on the subject are about needles found in parks and other public places. They send the reader to the state’s HealthyWA website and give no instruction of the council’s own. Its bin guide does not mention sharps, needles or syringes."
   },
@@ -445,7 +445,7 @@
    "cost": null,
    "who": null,
    "quote": null,
-   "phone": null,
+   "phone": "08 9474 0777",
    "updated": null,
    "note": "The council’s 2025 waste services brochure does not use the words sharps, needles or syringes. It says medical waste must never go in a kerbside bin and sends residents to the Recycle Right website, which we could not read."
   },
@@ -480,7 +480,7 @@
    "cost": null,
    "who": null,
    "quote": null,
-   "phone": null,
+   "phone": "(08) 9237 9222",
    "updated": null,
    "note": "The council’s asbestos and hazardous waste page does not mention sharps, needles or syringes. A search of its website found no page about household sharps."
   },
@@ -498,7 +498,7 @@
    "cost": "Not stated for needles and sharps",
    "who": null,
    "quote": "Needles and sharps (place in rigid, sealed container)",
-   "phone": null,
+   "phone": "(08) 9267 9267",
    "updated": null,
    "note": "The line is from the page’s list of what Red Hill Waste Management Facility takes. Needles and sharps are not in the lists for the council’s libraries or its Bullsbrook and Malaga recycling centres. The page says hazardous waste never goes in kerbside bins. It says up to 20kg or 20L of household hazardous waste is free to drop off at Red Hill, and does not say whether that covers needles and sharps.",
    "bin": false
@@ -518,7 +518,7 @@
    "cost": "Not stated on the page",
    "who": "Household and medical sharps, such as insulin needles and lancets.",
    "quote": "Participating Pharmacies: Many local community pharmacies accept sealed Australian Standard sharps containers.",
-   "phone": null,
+   "phone": "(08) 9311 8111",
    "updated": null,
    "note": "The page forbids the kerbside bin in words. It names no pharmacy, and points to the NDSS service finder and to the state’s directory of needle and syringe programs. It says approved containers are available from most pharmacies.",
    "bin": false
@@ -535,7 +535,7 @@
    "cost": null,
    "who": null,
    "quote": null,
-   "phone": null,
+   "phone": "(08) 9273 6000",
    "updated": null,
    "note": "The council’s sorting page says “Medical sharps and clinical waste” must not go in kerbside bins. The two pages it points to for where to take such items do not mention sharps. The council’s A to Z waste guide did not load."
   },
@@ -551,7 +551,7 @@
    "cost": null,
    "who": null,
    "quote": null,
-   "phone": null,
+   "phone": "(08) 9405 5000",
    "updated": null,
    "note": "The council’s drop off page lists “Sharps and needles” as not accepted under the Household Hazardous Waste Program and gives no alternative for them."
   }

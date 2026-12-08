@@ -19,7 +19,7 @@
    "cost": "Not stated on the page",
    "who": "Home users. Businesses are told to use a medical waste contractor.",
    "quote": "If you need to dispose of sharps you can pick up a sharps container from our Greensborough service centre. Full containers can only be brought into our Greensborough service centre and swapped for a replacement container.",
-   "phone": "9490 4222",
+   "phone": "(03) 9490 4222",
    "updated": null,
    "note": "Only the Greensborough service centre takes full containers. The page does not say whether the container is free.",
    "declines": false
@@ -38,7 +38,7 @@
    "cost": "Free",
    "who": "Bayside residents. Businesses must use a private collection company.",
    "quote": "Council provides free sharps containers and disposal services to Bayside residents. You can collect and dispose of your sharps containers at the Customer Service counter at Bayside City Council Corporate Centre, 76 Royal Avenue Sandringham.",
-   "phone": "9599 4417",
+   "phone": "(03) 9599 4417",
    "updated": null,
    "note": "The page sets a limit of one container per person.",
    "declines": false
@@ -116,7 +116,7 @@
    "cost": "Free",
    "who": "City of Casey residents. Businesses and healthcare organisations are not eligible.",
    "quote": "Sharps containers can be swapped and disposed of at Cranbourne Customer Service Centre and Bunjil Place Customer Service during customer service operating hours. This service is free of charge for eligible City of Casey residents.",
-   "phone": "9705 5200",
+   "phone": "(03) 9705 5200",
    "updated": null,
    "note": null,
    "declines": false
@@ -155,7 +155,7 @@
    "cost": "Free",
    "who": null,
    "quote": "For disposal of full sharps containers, with new, empty sharps containers available for pick up free of charge.",
-   "phone": null,
+   "phone": "1300 322 322",
    "updated": null,
    "note": "A short entry in the council’s A to Z guide. It names no addresses and gives no rules about who can use the service.",
    "declines": false
@@ -198,7 +198,7 @@
    "cost": "Not stated on the page",
    "who": "Residents.",
    "quote": null,
-   "phone": "8571 1000",
+   "phone": "(03) 8571 1000",
    "updated": null,
    "note": "The page lists three places where residents can leave full containers and collect new ones. It gives no rules about the container.",
    "declines": false
@@ -215,7 +215,7 @@
    "cost": null,
    "who": null,
    "quote": null,
-   "phone": null,
+   "phone": "1300 179 944",
    "updated": null,
    "note": "We found no household sharps information on the council’s website. Its A to Z bin guide is a separate tool that we could not read."
   },
@@ -233,7 +233,7 @@
    "cost": "Free",
    "who": "Home users. Businesses are told to use a medical waste contractor.",
    "quote": "If you need to dispose of sharps you can pick up a free sharps container from our customer service centres. Full containers can also be brought to our customer service centres and swapped for a replacement container.",
-   "phone": null,
+   "phone": "(03) 9205 2200",
    "updated": null,
    "note": null,
    "declines": false
@@ -275,7 +275,7 @@
    "cost": "Not stated on the page",
    "who": "All residents. Businesses must use a private contractor.",
    "quote": "We also offer a syringe container collection and disposal service to all residents within the municipality. You can pick up sharps containers from our customer service counter.",
-   "phone": "9298 8000",
+   "phone": "(03) 9298 8000",
    "updated": null,
    "note": "The only council page we read that lists individual pharmacies. One of them does not take drop-offs, and another charges for a replacement container.",
    "declines": false
@@ -292,7 +292,7 @@
    "cost": null,
    "who": null,
    "quote": null,
-   "phone": null,
+   "phone": "(03) 9840 9333",
    "updated": null,
    "note": "The council’s disposal guide has entries for needles and syringes. Each says only “Contact us for advice”."
   },
@@ -310,7 +310,7 @@
    "cost": "Not stated on the page",
    "who": "People with a medical condition that requires the use of needles.",
    "quote": "If you have a medical condition that requires the use of needles, you can exchange syringe containers at Health Works, 4-12 Buckley Street, Footscray",
-   "phone": "9688 0200",
+   "phone": "(03) 9688 0200",
    "updated": null,
    "note": "The page is mainly about reporting needles found in public places. It does not say the council takes containers itself.",
    "declines": false
@@ -348,7 +348,7 @@
    "cost": "Free",
    "who": null,
    "quote": "There are approximately 470 syringe disposal bins, located across the municipality and in all public toilets that are serviced regularly.",
-   "phone": null,
+   "phone": "03 9658 9658",
    "updated": null,
    "note": "The page is about public syringe bins and discarded syringes. It does not say where a resident who uses sharps at home gets a container or returns a full one.",
    "declines": false
@@ -367,7 +367,7 @@
    "cost": "Not stated on the page",
    "who": null,
    "quote": "Never place needles or syringes in kerbside or public bins.",
-   "phone": null,
+   "phone": "03 9747 7200",
    "updated": null,
    "note": "Unlike most councils here, the page accepts a rigid household container with a screw top lid. It names no service centres.",
    "declines": false
@@ -387,7 +387,7 @@
    "cost": "Free",
    "who": "Anyone who needs a container. Free for Merri-bek residents. Registered commercial premises pay.",
    "quote": "Syringe disposal containers are free for Merri-bek residents. Containers are available at our Council Customer Service Centres.",
-   "phone": null,
+   "phone": "(03) 9240 1111",
    "updated": null,
    "note": null,
    "declines": false
@@ -407,7 +407,7 @@
    "cost": "Free",
    "who": null,
    "quote": "The containers are free. When full, the containers can be dropped off at: Monash Council Civic Centre, 293 Springvale Road, Glen Waverley. Oakleigh Service Centre - 3 Atherton Road, Oakleigh.",
-   "phone": "9518 3555",
+   "phone": "(03) 9518 3555",
    "updated": null,
    "note": "The page is written mostly for someone who has found a syringe. Its section on containers covers anyone throwing away syringes of their own.",
    "declines": false
@@ -427,7 +427,7 @@
    "cost": "Not stated on the page",
    "who": null,
    "quote": "Sharps do not belong in any of your household bins. The syringe disposal chute at the Civic Centre on Kellaway Avenue is open from Monday to Friday 9am to 4pm for container disposal.",
-   "phone": "9243 8888",
+   "phone": "(03) 9243 8888",
    "updated": null,
    "note": "Full containers go into a disposal chute at the Civic Centre. The page says some local pharmacies take containers when the Civic Centre is closed, and names none. It prints no price for residents, and sells containers to registered personal care and body art businesses.",
    "declines": false
@@ -446,7 +446,7 @@
    "cost": "Not stated on the page",
    "who": null,
    "quote": "The Victorian Government’s Needle and Syringe Program safely collect needles from a range of service providers. To find your nearest location, visit Needle and Syringe Program Locations.",
-   "phone": null,
+   "phone": "1300 850 600",
    "updated": null,
    "note": "A two-line entry in the Shire’s waste guide. It names no Shire drop-off point and sends residents to the state needle and syringe program.",
    "declines": false
@@ -467,7 +467,7 @@
    "cost": "Free",
    "who": "Residents. Businesses are told to use a medical waste contractor.",
    "quote": "Nillumbik Shire Council does not provide sharps containers or provide a disposal service. Residents are advised to return their full containers to one of the following locations:",
-   "phone": "9433 3111",
+   "phone": "(03) 9433 3111",
    "updated": null,
    "note": "The council does not take sharps. The page says a full container can be swapped at the pharmacies it names for a kit, free of cost.",
    "declines": true
@@ -507,7 +507,7 @@
    "cost": "Free",
    "who": "Residents, for personal use only.",
    "quote": "We offer free syringe disposal units to residents to safely dispose of used needles and syringes. You can pick up or return a container for disposal at the Stonnington City Centre at 311 Glenferrie Road, Malvern.",
-   "phone": null,
+   "phone": "03 8290 1333",
    "updated": null,
    "note": null,
    "declines": false
@@ -528,7 +528,7 @@
    "cost": "Free",
    "who": "Whitehorse residents only. Not for commercial operators.",
    "quote": "Council offers local residents a free disposal service for used hypodermic needles and syringes. Syringes are not accepted in any of Council's kerbside waste services or hard waste collections.",
-   "phone": "9262 6333",
+   "phone": "(03) 9262 6333",
    "updated": null,
    "note": "The page suggests ringing the non-council centres first to check availability and any fee.",
    "declines": false
@@ -547,7 +547,7 @@
    "cost": "Free",
    "who": "Residents who use syringes or needles for medical purposes, with proof of residency. Not for businesses.",
    "quote": "If you use syringes or needles for medical purposes, you can use our free sharps disposal service. We supply free sharps containers to residents for the safe disposal of needles and syringes.",
-   "phone": null,
+   "phone": "03 9217 2170",
    "updated": null,
    "note": "The page says where to collect a container, one at a time. It does not say in words where a full one is returned, so ask when you collect.",
    "declines": false
@@ -586,7 +586,7 @@
    "cost": "Not stated on the page",
    "who": null,
    "quote": "Yarra City Council does not collect or provide sharps containers. In Yarra, four collection points accept full syringe disposal containers.",
-   "phone": "9205 5555",
+   "phone": "(03) 9205 5555",
    "updated": null,
    "note": "The council does not take sharps. The page says the Department of Health recommends an approved syringe disposal container, or a hard plastic container such as an empty detergent bottle.",
    "declines": true
@@ -605,7 +605,7 @@
    "cost": "Not stated on the page",
    "who": null,
    "quote": "Dispose through one of Council's Community Links or specialist disposal",
-   "phone": null,
+   "phone": "1300 368 333",
    "updated": null,
    "note": "A two-line entry in the council’s waste guide. Community Links are the council’s service counters. We confirmed sharps disposal at the Healesville one only.",
    "declines": false

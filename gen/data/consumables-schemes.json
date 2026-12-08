@@ -10,7 +10,10 @@
   "ACT",
   "Northern Territory"
  ],
- "none_found": ["South Australia", "Tasmania"],
+ "none_found": [
+  "South Australia",
+  "Tasmania"
+ ],
  "schemes": [
   {
    "name": "National Diabetes Services Scheme (NDSS)",
@@ -59,7 +62,7 @@
    "how": "The administrator confirms the order each month, takes a contribution and delivers to the door.",
    "apply": "A form completed by the person and by an approved health professional, who also writes the monthly dressing requirement.",
    "amount": "Under the 2026 Pharmaceutical Benefits Scheme co-payment arrangements, the contribution is $25.00 per order or $7.70 for Concession Card holders",
-   "phone": null,
+   "phone": "1300 290 400",
    "note": "The page says the contribution changes on 1 January each year."
   },
   {
@@ -72,7 +75,7 @@
    "how": "Supplied by a contracted supplier on a health professional’s prescription. Some items need the department’s approval first.",
    "apply": "Start with a GP, who assesses the need or refers on. The health professional prescribes and sends the order to a supplier.",
    "amount": "If you decide to buy one without a clinical assessment and prescription, we may not reimburse you afterwards.",
-   "phone": null
+   "phone": "1800 838 372"
   },
   {
    "name": "National Disability Insurance Scheme, consumables funding",
@@ -84,7 +87,7 @@
    "how": "Funding inside an individual plan, used to buy supports the NDIS rules allow.",
    "apply": "The page covers how an existing plan’s funding can be used. It does not describe how to apply to the NDIS.",
    "amount": null,
-   "phone": null
+   "phone": "1800 800 110"
   },
   {
    "name": "EnableNSW Aids and Equipment Program",
@@ -135,7 +138,7 @@
    "how": "An annual subsidy. The page does not say whether it is a credit with the contractor or a payment.",
    "apply": "A GP referral to the Silverchain Continence Management and Advice Service, which books an assessment with a continence nurse.",
    "amount": "The WA Continence Products Subsidy Scheme (CPSS) provides eligible individuals with access to an annual subsidy of $490 for the purchase of continence management products.",
-   "phone": null,
+   "phone": "08 9222 4222",
    "note": "The page was last updated on 15 April 2025 and gives no year for the figure. It says a person can receive this subsidy and the Commonwealth CAPS payment at the same time."
   },
   {
@@ -164,10 +167,25 @@
   }
  ],
  "left_out": [
-  {"name": "Essential Medical Equipment Payment", "why": "a yearly payment from Services Australia towards the energy cost of running medical equipment at home, not towards consumables"},
-  {"name": "Assistive Technology and Home Modifications scheme", "why": "part of the Support at Home aged care program, and described on its page as equipment and home modifications"},
-  {"name": "South Australia’s DHS Equipment Program", "why": "an equipment program whose continence list has bedding protectors only"},
-  {"name": "Western Australia’s Community Aids and Equipment Program", "why": "equipment on long-term loan"},
-  {"name": "Tasmania’s TasEquip", "why": "equipment on loan for an annual fee"}
+  {
+   "name": "Essential Medical Equipment Payment",
+   "why": "a yearly payment from Services Australia towards the energy cost of running medical equipment at home, not towards consumables"
+  },
+  {
+   "name": "Assistive Technology and Home Modifications scheme",
+   "why": "part of the Support at Home aged care program, and described on its page as equipment and home modifications"
+  },
+  {
+   "name": "South Australia’s DHS Equipment Program",
+   "why": "an equipment program whose continence list has bedding protectors only"
+  },
+  {
+   "name": "Western Australia’s Community Aids and Equipment Program",
+   "why": "equipment on long-term loan"
+  },
+  {
+   "name": "Tasmania’s TasEquip",
+   "why": "equipment on loan for an annual fee"
+  }
  ]
 }

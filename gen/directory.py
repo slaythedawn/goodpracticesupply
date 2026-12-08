@@ -650,7 +650,7 @@ def org_entry(r):
     return U.item(r['name'], r['url'],
                   tags=[('National', 'strong')] if area == 'National' else [],
                   meta='' if area == 'National' else r['scope'],
-                  summary=U.para(r['offers']), facets={'area': [area]}, acts=U.actions(r['url']))
+                  summary=U.para(r['offers']), facets={'area': [area]}, acts=U.actions(r['url'], phone=r.get('phone')))
 
 
 anchor = U.anchor
@@ -892,7 +892,7 @@ def wound_entry(r, facets):
     place = None if r['group'].startswith('Australia wide') else '%s, %s' % (r['name'], r['where'])
     return U.item(r['name'], r['url'], tags=[r['kind']], meta=r['where'], summary=summary,
                   more=more, more_label='Funding and referral', facets=facets,
-                  acts=U.actions(r['url'], place=place))
+                  acts=U.actions(r['url'], phone=r.get('phone'), place=place))
 
 
 def wound_page(data, slug):
@@ -968,7 +968,7 @@ def waste_entry(r, facets):
     if r.get('containers'):
         more += U.kv('Containers', 'Its page says it supplies them')
     return U.item(r['name'], r['url'], tags=[r['kind']], summary=summary, more=more,
-                  more_label='How it collects', facets=facets, acts=U.actions(r['url']))
+                  more_label='How it collects', facets=facets, acts=U.actions(r['url'], phone=r.get('phone')))
 
 
 def waste_page(data, slug):
@@ -1039,7 +1039,7 @@ def donate_entry(r, facets):
     return U.item(r['name'], r['url'], tags=[r['kind']], meta=r['where'],
                   summary=U.kv('What its page says it takes', r['takes']),
                   more=more, more_label='What it refuses, expiry dates and how to offer', facets=facets,
-                  acts=U.actions(r['url']))
+                  acts=U.actions(r['url'], phone=r.get('phone')))
 
 
 def donate_page(data, slug):

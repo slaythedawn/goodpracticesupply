@@ -48,8 +48,12 @@ def norm(text):
     return re.sub(r'[^a-z0-9]+', ' ', text).strip()
 
 
+# A 1300 or 1800 number is printed with its six digits grouped every way there
+# is: 1300 052 334, 1300 22 33 22, 1300 36 2170. Until 8 December 2026 only the
+# first grouping was read, and the others fell through to the six digit pattern,
+# which took "1300 36" and made a Call button that dialled 130036.
 _PHONE = re.compile(r'(?<!\d)(?:\(0\d\)\s?\d{4}\s?\d{4}|0\d\s?\d{4}\s?\d{4}|04\d{2}\s?\d{3}\s?\d{3}'
-                    r'|1[38]00\s?\d{3}\s?\d{3}|13\s?\d{2}\s?\d{2})(?!\d)')
+                    r'|1[38]00(?:\s?\d){6}|13(?!00)\s?\d{2}\s?\d{2}|13\d\s\d{3})(?!\d)')
 
 
 def phone_of(text):

@@ -21,7 +21,8 @@
    "states": null,
    "waste": "Clinical waste, sharps, cytotoxic, pharmaceutical, anatomical, biohazardous",
    "model": "Scheduled collection, on call collection",
-   "containers": true
+   "containers": true,
+   "phone": "13 73 73"
   },
   {
    "name": "Simplex Waste Solutions",
@@ -31,7 +32,8 @@
    "states": null,
    "waste": "Sharps, clinical waste, cytotoxic, anatomical, pharmaceutical",
    "model": null,
-   "containers": true
+   "containers": true,
+   "phone": "1300 052 334"
   },
   {
    "name": "Cleanaway",
@@ -41,7 +43,8 @@
    "states": null,
    "waste": "Sharps, clinical and infectious waste, pharmaceutical, general waste, recycling, confidential documents",
    "model": "Scheduled collection",
-   "containers": true
+   "containers": true,
+   "phone": "13 13 39"
   },
   {
    "name": "Fresh & Clean (Alsco)",
@@ -51,7 +54,8 @@
    "states": null,
    "waste": "Sharps",
    "model": "Scheduled collection",
-   "containers": true
+   "containers": true,
+   "phone": "1300 733 177"
   },
   {
    "name": "IKON Services Australia",
@@ -61,7 +65,8 @@
    "states": null,
    "waste": "Clinical / medical waste, sanitary",
    "model": null,
-   "containers": false
+   "containers": false,
+   "phone": "1300 994 566"
   },
   {
    "name": "Initial Hygiene",
@@ -71,7 +76,8 @@
    "states": null,
    "waste": "Sharps, clinical waste, cytotoxic, pharmaceutical",
    "model": "Scheduled collection",
-   "containers": true
+   "containers": true,
+   "phone": "1300 139 395"
   },
   {
    "name": "JJ’s Health & Hygiene",
@@ -81,7 +87,8 @@
    "states": null,
    "waste": "Clinical and regulated waste, anatomical, pharmaceutical, cytotoxic, clinical sharps, pharmaceutical sharps",
    "model": "Scheduled collection",
-   "containers": true
+   "containers": true,
+   "phone": "1300 22 33 22"
   },
   {
    "name": "Med-X Healthcare Solutions",
@@ -121,7 +128,8 @@
    "states": "New South Wales, Queensland",
    "waste": "Medical waste, sharps",
    "model": null,
-   "containers": true
+   "containers": true,
+   "phone": "(02) 4032 6000"
   },
   {
    "name": "M&I Cleaning & Waste Management Services",
@@ -131,7 +139,8 @@
    "states": "New South Wales",
    "waste": "Clinical waste, sharps",
    "model": "Scheduled collection, on call collection",
-   "containers": true
+   "containers": true,
+   "phone": "0493 175 992"
   },
   {
    "name": "Samson HealthCare Services",
@@ -151,7 +160,8 @@
    "states": null,
    "waste": "Medical waste, sharps",
    "model": null,
-   "containers": true
+   "containers": true,
+   "phone": "1300 46 76 56"
   },
   {
    "name": "Wastefree",
@@ -161,7 +171,8 @@
    "states": "New South Wales",
    "waste": "Clinical waste, medical waste, sharps (where coordinated)",
    "model": "Scheduled collection",
-   "containers": true
+   "containers": true,
+   "phone": "(02) 9620 6060"
   },
   {
    "name": "Excel Hygiene Services",
@@ -171,7 +182,8 @@
    "states": "Queensland",
    "waste": "Sharps",
    "model": "Scheduled collection",
-   "containers": true
+   "containers": true,
+   "phone": "1300 345 895"
   },
   {
    "name": "REMONDIS VetraHealth",
@@ -181,7 +193,8 @@
    "states": "Queensland, New South Wales",
    "waste": "Clinical waste, sanitary, anatomical",
    "model": null,
-   "containers": false
+   "containers": false,
+   "phone": "1300 059 572"
   },
   {
    "name": "RST Waste Services",
@@ -191,7 +204,8 @@
    "states": "Queensland",
    "waste": "Clinical waste, sharps, pharmaceutical, cytotoxic, anatomical, x-ray waste",
    "model": "Scheduled collection",
-   "containers": true
+   "containers": true,
+   "phone": "07 4151 3379"
   },
   {
    "name": "Adelaide Washroom Services",
@@ -201,7 +215,8 @@
    "states": "South Australia",
    "waste": "Sharps",
    "model": "Scheduled collection",
-   "containers": true
+   "containers": true,
+   "phone": "(08) 8280 6533"
   },
   {
    "name": "Mountain Fresh Hygiene Services",
@@ -211,7 +226,8 @@
    "states": "South Australia",
    "waste": "Sharps, sanitary, nappies",
    "model": "Scheduled collection",
-   "containers": true
+   "containers": true,
+   "phone": "(08) 8354 3844"
   },
   {
    "name": "Southern Hygiene Services",
@@ -221,7 +237,8 @@
    "states": "Tasmania",
    "waste": "Sharps, sanitary, nappies",
    "model": "Scheduled collection",
-   "containers": true
+   "containers": true,
+   "phone": "0418 131 867"
   },
   {
    "name": "Aces Medical Waste",
@@ -231,7 +248,8 @@
    "states": "Victoria, New South Wales",
    "waste": "Clinical waste, medical waste, dental waste, sanitary, pharmaceutical, veterinary waste",
    "model": "Scheduled collection",
-   "containers": true
+   "containers": true,
+   "phone": "(03) 5272 3250"
   },
   {
    "name": "BioSafe Waste Management",
@@ -241,7 +259,8 @@
    "states": "Victoria",
    "waste": "Clinical waste, sharps, dental waste, sanitary, confidential paper",
    "model": "Scheduled collection, bin exchange",
-   "containers": true
+   "containers": true,
+   "phone": "1800 018 141"
   },
   {
    "name": "Budget Waste Services",
@@ -251,7 +270,8 @@
    "states": "Victoria",
    "waste": "Clinical waste, sharps, cytotoxic, pharmaceutical, anatomical",
    "model": null,
-   "containers": true
+   "containers": true,
+   "phone": "1800 292 783"
   },
   {
    "name": "Corio Waste Management",
@@ -271,7 +291,8 @@
    "states": "Victoria",
    "waste": "Clinical waste, medical waste",
    "model": "Scheduled collection",
-   "containers": true
+   "containers": true,
+   "phone": "1300 327 992"
   },
   {
    "name": "Inspired Waste Solutions",
@@ -281,7 +302,8 @@
    "states": "Queensland, Victoria, New South Wales, Tasmania",
    "waste": "Clinical waste, sharps, cytotoxic, pharmaceutical, laboratory waste",
    "model": null,
-   "containers": true
+   "containers": true,
+   "phone": "03 9945 8400"
   },
   {
    "name": "Premier Waste",
@@ -291,7 +313,8 @@
    "states": "Victoria, Queensland",
    "waste": "Clinical waste, sanitary, sharps (on request), cytotoxic (on request)",
    "model": "Scheduled collection, bin exchange",
-   "containers": true
+   "containers": true,
+   "phone": "1300 219 001"
   },
   {
    "name": "Cleanpro Hygiene",
@@ -301,7 +324,8 @@
    "states": "Western Australia",
    "waste": "Clinical waste, medical waste, sharps, cytotoxic",
    "model": "Scheduled collection, on call collection",
-   "containers": true
+   "containers": true,
+   "phone": "(08) 9336 6944"
   },
   {
    "name": "Envirocare Systems",
@@ -311,7 +335,8 @@
    "states": "Western Australia",
    "waste": "Sharps",
    "model": "Scheduled collection, on call collection",
-   "containers": true
+   "containers": true,
+   "phone": "1300 557 987"
   },
   {
    "name": "Hygiene Concepts",
@@ -321,7 +346,8 @@
    "states": "Western Australia",
    "waste": "Clinical waste, pharmaceuticals, sharps",
    "model": null,
-   "containers": true
+   "containers": true,
+   "phone": "08 6454 8585"
   },
   {
    "name": "Pure Environmental",
@@ -331,7 +357,8 @@
    "states": "Western Australia, Queensland",
    "waste": "Sharps, biohazardous materials, infectious waste, regulated medical waste, chemical and industrial hazardous waste",
    "model": null,
-   "containers": false
+   "containers": false,
+   "phone": "1300 313 314"
   },
   {
    "name": "Total Hygiene Services",
@@ -341,7 +368,8 @@
    "states": "Western Australia",
    "waste": "Sharps and medical disposal units, sanitary, nappies",
    "model": null,
-   "containers": true
+   "containers": true,
+   "phone": "Perth and South West (08) 9791 9777, Kalgoorlie (08) 9025 3030"
   },
   {
    "name": "Ace Waste",
@@ -351,7 +379,8 @@
    "states": "Queensland, Victoria",
    "waste": "Clinical waste, sharps, pharmaceutical, cytotoxic, sanitary, human tissue",
    "model": "Scheduled collection, bin exchange",
-   "containers": true
+   "containers": true,
+   "phone": "1300 850 901"
   },
   {
    "name": "Ozifresh Hygiene Services",
@@ -361,7 +390,8 @@
    "states": "Queensland, Victoria",
    "waste": "Sharps, sanitary, nappies",
    "model": "Scheduled collection, bin exchange",
-   "containers": true
+   "containers": true,
+   "phone": "1800 261 050"
   },
   {
    "name": "Wanless Waste Management",
@@ -371,7 +401,8 @@
    "states": "Queensland, New South Wales, Victoria",
    "waste": "Sharps, clinical waste, medical waste, pathology waste, pharmaceutical, cytotoxic",
    "model": null,
-   "containers": true
+   "containers": true,
+   "phone": "1300 926 537"
   }
  ]
 }
