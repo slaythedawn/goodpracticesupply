@@ -135,7 +135,8 @@
     return String(t).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');
   }
   function searchAll(box) {
-    var out = doc.querySelector('[data-d="results"]'), hint = doc.querySelector('[data-d="allhint"]');
+    var wrap = box.closest('[data-d="allbox"]') || doc;
+    var out = wrap.querySelector('[data-d="results"]'), hint = wrap.querySelector('[data-d="allhint"]');
     if (!out) return;
     var words = norm(box.value).split(' ').filter(Boolean);
     if (!words.length) { out.innerHTML = ''; if (hint) hint.textContent = hint.getAttribute('data-idle') || ''; return; }
@@ -167,6 +168,72 @@
   doc.addEventListener('input', function (e) {
     var el = e.target;
     if (el && el.getAttribute && el.getAttribute('data-d') === 'allq') searchAll(el);
+  });
+
+  // Which council is this suburb or postcode in. The answers are in
+  // docs/suburb-index.json, written by gen/directory.py from the Bureau of
+  // Statistics files: c is the councils [name, state, page], s the suburbs
+  // [name, state, postcodes, [[council, share], ...]] and p the postcodes. A
+  // council given as a name and not a number is one these lists do not cover.
+  var places = null, placesLoading = false;
+  function councilHit(where, title, detail, home) {
+    var share = where[1] < 97 ? 'About ' + where[1] + '% of ' + detail + ' · ' : '';
+    if (typeof where[0] !== 'number') {
+      return [3, '<span data-d="hit" data-off><b>' + esc(title) + '</b><span>' + esc(share) +
+              esc(where[0]) + ' council, which these lists do not cover yet</span></span>'];
+    }
+    var c = places.c[where[0]];
+    return [home && c[2].indexOf(home + '/') === 0 ? 0 : 1,
+            '<a data-d="hit" href="' + esc(c[2]) + '"><b>' + esc(title) + '</b><span>' + esc(share) +
+            esc(c[0]) + (/^(City|Town|Shire) of /.test(c[0]) ? ', ' : ' council, ') + esc(c[1]) + '</span></a>'];
+  }
+  function findCouncil(box) {
+    var wrap = box.closest('[data-finder]');
+    if (!wrap) return;
+    var out = wrap.querySelector('[data-d="results"]'), hint = wrap.querySelector('[data-d="allhint"]');
+    var raw = box.value.trim(), text = norm(raw);
+    if (text.length < 2) { out.innerHTML = ''; hint.textContent = hint.getAttribute('data-idle') || ''; return; }
+    if (!places) {
+      if (!placesLoading) {
+        placesLoading = true;
+        fetch('/suburb-index.json').then(function (r) { return r.json(); }).then(function (d) {
+          places = d; findCouncil(box);
+        }).catch(function () { placesLoading = false; });
+      }
+      return;
+    }
+    var home = box.getAttribute('data-region') || '', hits = [], seen = 0;
+    if (/^\d+$/.test(text)) {
+      if (text.length < 4) { out.innerHTML = ''; hint.textContent = 'A postcode has four digits.'; return; }
+      var parts = places.p[text.slice(0, 4)] || [];
+      parts.forEach(function (w) { hits.push(councilHit(w, 'Postcode ' + text.slice(0, 4), 'the postcode', home)); });
+      seen = parts.length;
+      hint.textContent = !seen ? 'That postcode is not in a council these lists cover.'
+        : seen > 1 ? 'This postcode is shared by ' + seen + ' councils. Type your suburb to be sure.'
+        : 'One council covers this postcode.';
+    } else {
+      places.s.forEach(function (s) {
+        var name = norm(s[0]), at = name.indexOf(text);
+        if (at < 0) return;
+        seen++;
+        var title = s[0] + ', ' + s[1] + (s[2] ? ' ' + s[2] : '');
+        s[3].forEach(function (w) {
+          var h = councilHit(w, title, 'the suburb', home);
+          h[0] += name === text ? 0 : at === 0 ? 10 : 20;
+          h.push(s[0]);
+          hits.push(h);
+        });
+      });
+      hint.textContent = !seen ? 'No suburb by that name is in a council these lists cover. Try the postcode.'
+        : seen > 24 ? seen + ' suburbs match. Keep typing to narrow it.'
+        : seen + (seen === 1 ? ' suburb matches.' : ' suburbs match.');
+    }
+    hits.sort(function (a, b) { return a[0] - b[0] || ((a[2] || '') < (b[2] || '') ? -1 : 1); });
+    out.innerHTML = hits.slice(0, 30).map(function (h) { return h[1]; }).join('');
+  }
+  doc.addEventListener('input', function (e) {
+    var el = e.target;
+    if (el && el.getAttribute && el.getAttribute('data-d') === 'subq') findCouncil(el);
   });
 
   // A link to one entry opens it.

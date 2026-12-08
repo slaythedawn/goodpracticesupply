@@ -467,6 +467,7 @@ def sharps_page(slug):
     lead = ('The same list exists for these regions: %s. ' % ', '.join(others)) if others else 'Other regions are being added. '
     a(U.shell(side, [
         U.stats(figures),
+        U.finder('/directory/' + slug),
         '<p data-d="tip">%s</p>\n' % EL(
             'Not sure what counts as a sharps container? '
             '[What one is, and what to look for](/learn/sharps-disposal-australia).'),
@@ -506,6 +507,24 @@ STATE_NAMES = {'NSW': 'New South Wales', 'VIC': 'Victoria', 'QLD': 'Queensland',
 
 def council_path(slug, r):
     return '/directory/%s/%s' % (slug, r['slug'])
+
+
+def write_suburb_index():
+    """docs/suburb-index.json, which the "which council am I in" box reads.
+
+    gen/data/suburbs.json holds which council each suburb and postcode is in,
+    built by gen/suburbdata.py from the Bureau of Statistics files. This adds
+    the address of each council's page and writes the short keys the script in
+    docs/directory.js expects: c for councils, s for suburbs, p for postcodes.
+    """
+    d = load('suburbs.json')
+    councils = [[name, state, '/directory/%s/%s' % (region, slug)]
+                for state, name, region, slug in d['councils']]
+    suburbs = [[name, state, ' '.join(codes), where] for name, state, codes, where in d['localities']]
+    io.open(DOCS + '/suburb-index.json', 'w', encoding='utf-8').write(
+        json.dumps({'c': councils, 's': suburbs, 'p': d['postcodes']},
+                   ensure_ascii=False, separators=(',', ':')))
+    print('%d suburbs and %d postcodes in the council finder' % (len(suburbs), len(d['postcodes'])))
 
 
 def council_title(r, state):
@@ -567,7 +586,9 @@ def council_page(slug, r):
         nearby.insert(1, '/directory/%s-%s' % (NSP_BASE, code))
     side = U.sidebar(
         'councils', len(rows), search=False,
-        links=[('All of %s' % copy['short'], [('Compare all %d councils' % len(rows), region)]),
+        links=[('All of %s' % copy['short'],
+                [('Compare all %d councils' % len(rows), region),
+                 ('Not your council? Find it by suburb or postcode', region + '#find-your-council')]),
                ('Other councils', [(x['council'], council_path(slug, x)) for x in rows
                                    if x['slug'] != r['slug']])]
         + related_links(nearby))
@@ -1653,7 +1674,8 @@ def hub_page():
               '<input data-d="allq" id="dir-all" type="search" autocomplete="off" '
               'placeholder="A council, a service, a suburb, an airline">\n'
               '<p data-d="allhint" data-idle="%s">%s</p>\n<div data-d="results"></div>\n</div>\n'
-              % ((E('%d lists. Type a name or a place to search all of them.' % len(rows)),) * 2)]
+              % ((E('%d lists. Type a name or a place to search all of them.' % len(rows)),) * 2),
+              U.finder()]
     placed = set()
     for name, belongs, lead in HUB_GROUPS:
         mine = [r for r in rows if belongs(r[0])]
@@ -1763,6 +1785,7 @@ def main():
     io.open(DOCS + '/directory-index.json', 'w', encoding='utf-8').write(
         json.dumps(index, ensure_ascii=False, separators=(',', ':')))
     print('%d entries in the search index' % len(index))
+    write_suburb_index()
     for path, title, desc, body, extra in built:
         assert 70 <= len(desc) <= 170, (path, len(desc))
         signup = CAPTURE.block(

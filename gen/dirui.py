@@ -277,6 +277,28 @@ def sidebar(noun, total, placeholder='', filters=(), nav=(), links=(), expandabl
     return ''.join(o)
 
 
+def finder(region=''):
+    """The box that turns a suburb or a postcode into a council.
+
+    People know their suburb and their postcode. Fewer know the name of their
+    council, and every sharps list is organised by council. The answers come
+    from docs/suburb-index.json, fetched the first time the box is used, and the
+    script that fills the results is docs/directory.js. `region` is the address
+    of the list the box sits on, so its own councils are shown first.
+    """
+    idle = 'Type a suburb or a postcode. It covers the 126 councils in these lists.'
+    return ('<div data-d="allbox" data-finder id="find-your-council" style="scroll-margin-top:136px">\n'
+            '<label for="dir-sub">Not sure which council you are in?</label>\n'
+            '<input data-d="subq" id="dir-sub" type="search" autocomplete="off" '
+            'data-region="%s" placeholder="Suburb or postcode">\n'
+            '<p data-d="allhint" data-sub data-idle="%s">%s</p>\n'
+            '<div data-d="results" data-sub></div>\n'
+            '<p data-d="subnote">Council areas are from the Australian Bureau of Statistics. '
+            'A suburb that sits across a boundary is shown under each council it touches. '
+            'Your rates notice names your council.</p>\n</div>\n'
+            % (E(region), E(idle), E(idle)))
+
+
 def page_head(trail, meta, title, answer, note):
     o = ['    <section>\n      <div data-gp-pagehead data-d="head">\n', crumbs(trail),
          '        <div data-d="head-grid">\n          <div>\n',
