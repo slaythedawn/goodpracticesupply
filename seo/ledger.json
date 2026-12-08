@@ -1,6 +1,17 @@
 {
  "entries": [
   {
+   "date": "2026-12-08",
+   "cluster": "topic:nitrile",
+   "target": "nitrile disposable gloves",
+   "action": "new",
+   "page": "/shop/gloves-ppe/isolation-gowns",
+   "brief": "seo/briefs/2026-12-08-nitrile-disposable-gloves.md",
+   "page_hash": "ac90ab5342b6ecb8",
+   "prose_hash": "a6f41620ed5ac6a4",
+   "score_when_chosen": 473.0
+  },
+  {
    "date": "2026-12-06",
    "cluster": "topic:disposable",
    "target": "disposable nitrile gloves",
