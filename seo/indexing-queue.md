@@ -57,7 +57,7 @@ again, queues whatever is still not indexed, and says how many are left.
 - https://goodpracticesupply.com.au/shop/diagnostics
 - https://goodpracticesupply.com.au/shop/hygiene-cleaning
 
-## Batch 4
+## Batch 4 (sent 2026-12-10)
 
 - https://goodpracticesupply.com.au/shop/taping-supports
 - https://goodpracticesupply.com.au/shop/gloves-ppe
