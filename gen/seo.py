@@ -79,12 +79,14 @@ PREORDER = True
 # and are tied to PURCHASABLE, because those are only ever true of real stock.
 SHOW_PRICES = False
 
-# Google Analytics 4. Empty means no tag is written to any page, which is the
-# state until the owner supplies the Measurement ID (it starts with G-). The
-# privacy policy at /privacy already covers analytics and cookies. The tag and
-# the events are written by gen/analytics.py, called from footer.py so it
-# reaches every page without a new step in the build.
-GA_ID = ''
+# Google Analytics 4. Empty means no tag is written to any page. Switched on
+# 9 December 2026 with the Measurement ID of the "Good Practice Supply" property
+# the owner created that day (property 568485613, web stream for this domain).
+# The privacy policy at /privacy already covers analytics and cookies. The tag
+# and the events are written by gen/analytics.py, called from footer.py so it
+# reaches every page without a new step in the build, and the tag only loads on
+# the real domain, so the checks do not count as visits.
+GA_ID = 'G-FLMMYRVDJK'
 
 
 # The six legal documents, and whether they are live.

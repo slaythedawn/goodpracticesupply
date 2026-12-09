@@ -42,13 +42,19 @@ def snippet(ga_id):
     # A wrong ID fails silently in the browser: the tag loads and nothing is
     # ever recorded. So the shape is checked here, where it fails loudly.
     assert re.fullmatch(r'G-[A-Z0-9]{6,14}', ga_id), 'GA_ID does not look like a GA4 Measurement ID: %r' % ga_id
+    # The tag loads on the real site only. The same pages are opened hundreds of
+    # times a day by the checks, on a local server here and again in CI, and a
+    # tag that fired there would fill the reports with visits nobody made.
+    host = SEO.ORIGIN.split('//', 1)[1].split('/', 1)[0]
     return (
         '%s\n'
-        '<script async src="https://www.googletagmanager.com/gtag/js?id=%s"></script>\n'
-        '<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}'
+        "<script>(function(){if(location.hostname!=='%s')return;"
+        "var s=document.createElement('script');s.async=true;"
+        "s.src='https://www.googletagmanager.com/gtag/js?id=%s';document.head.appendChild(s);"
+        'window.dataLayer=window.dataLayer||[];window.gtag=function(){dataLayer.push(arguments);};'
         "gtag('js',new Date());gtag('config','%s');"
-        "window.gpTrack=function(n,p){gtag('event',n,p||{});};</script>\n"
-        '%s\n' % (OPEN, ga_id, ga_id, CLOSE))
+        "window.gpTrack=function(n,p){gtag('event',n,p||{});};})();</script>\n"
+        '%s\n' % (OPEN, host, ga_id, ga_id, CLOSE))
 
 
 def apply(html, ga_id):
