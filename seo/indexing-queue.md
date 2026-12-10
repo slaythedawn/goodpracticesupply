@@ -72,7 +72,7 @@ again, queues whatever is still not indexed, and says how many are left.
 - https://goodpracticesupply.com.au/shop/diagnostics/ultrasound-gel
 - https://goodpracticesupply.com.au/shop/diagnostics/urinalysis-strips
 
-## Batch 5
+## Batch 5 (sent 2026-12-11)
 
 - https://goodpracticesupply.com.au/shop/taping-supports/kinesiology-tape
 - https://goodpracticesupply.com.au/shop/syringes-needles/u-100-insulin-syringes
