@@ -67,6 +67,17 @@ details[data-d="more"][open] > summary::before, details[data-d="about"][open] > 
 [data-d="more-body"] { margin-top: 10px; padding: 14px 16px; background: #F2F2F1; border-radius: 12px; font-size: 14.5px; line-height: 1.55; color: #3A3A38; }
 [data-d="quote"] { margin: 0 0 10px; padding-left: 12px; border-left: 3px solid #C4C4C2; }
 [data-d="fine"] { font-size: 13px; line-height: 1.5; color: #59595A; }
+[data-d="sites"] { margin: 10px 0 8px; }
+[data-d="sites"] > p { margin: 0 0 2px; font-size: 13px; }
+[data-d="sites"] ul { list-style: none; margin: 0; padding: 0; }
+[data-d="sites"] li { display: flex; align-items: center; gap: 8px; padding: 6px 0; border-top: 1px solid #E4E4E2; font-size: 15px; line-height: 1.45; color: #0E0E0E; }
+[data-d="sites"] li:first-child { border-top: 0; }
+[data-d="site-pin"] { flex: none; }
+[data-d="site-pin"] [data-d="ico"] { width: 18px; height: 18px; margin: 0; }
+[data-d="site-text"] { flex: 1; min-width: 0; }
+[data-d="site-kind"] { color: #59595A; font-size: 13px; white-space: nowrap; }
+[data-d="site-map"] { flex: none; font-size: 13px; font-weight: 500; line-height: 1.2; padding: 7px 12px; border: 1px solid #1C4034; border-radius: 1000px; color: #1C4034; text-decoration: none; background: #FAFAFA; }
+[data-d="site-map"]:hover { background: #143026; border-color: #143026; color: #FAFAFA; }
 
 /* The entries a reader should start with: the official program, the finder,
    the rule. A plate, a heavier name and a rule across the top. */

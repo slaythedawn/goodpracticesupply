@@ -1345,12 +1345,15 @@ def nsp_entry(r, facets, brief=False, feature=None):
     meta = ' · '.join(x for x in (r.get('run_by') if r.get('run_by') != r['name'] else None,
                                   r.get('where')) if x)
     summary = U.para(r['offers']) if r.get('offers') else ''
+    sites = r.get('sites') or []
+    if sites:
+        summary += U.sites(sites, 'Where to go' if len(sites) > 1 else 'Address')
     if r.get('pied'):
         summary += U.quote('On steroids and other performance and image enhancing drugs', r['pied'])
         if r.get('pied_note') and not brief:
             summary += U.fine(r['pied_note'])
     place = None
-    if r['kind'] in NSP_PLACES and r.get('where') and 'wide' not in r['where'].lower():
+    if not sites and r['kind'] in NSP_PLACES and r.get('where') and 'wide' not in r['where'].lower():
         place = '%s, %s' % (r['name'], r['where'])
     acts = U.actions(r['url'], phone=r.get('phone'), place=place)
     if brief:
@@ -1367,6 +1370,8 @@ def nsp_entry(r, facets, brief=False, feature=None):
         more += U.quote('A limit the page states', r['limits'])
     if r.get('note'):
         more += U.fine(r['note'])
+    if r.get('sites_note'):
+        more += U.fine(r['sites_note'])
     tail = []
     if r.get('phone'):
         tail.append('Phone as published: %s.' % r['phone'])
@@ -1411,7 +1416,11 @@ def nsp_state_page(data, group):
              'equipment back for disposal. The services below describe themselves on their own '
              'pages, and each entry quotes a sentence or two and links to the page. We read them '
              'on %s.' % data['checked'],
-             'We do not copy opening hours or lists of outlets, because they change. Where a '
+             ('Where a service prints the street address of a place you can walk into, the '
+              'entry gives it, copied from the service’s own site on %s, with a link to a map. '
+              % data.get('sites_checked', data['checked'])) +
+             'We do not copy opening hours, because they change: check the service’s page or call '
+             'before you travel. We do not copy whole lists of outlets either. Where a '
              'page gives a number of outlets we repeat the number and link to the list. Where a '
              'page says in words that the service sees people who inject steroids, peptides or '
              'other performance and image enhancing drugs, the entry quotes it. Where a page '
@@ -1430,7 +1439,7 @@ def nsp_state_page(data, group):
               for g in data['groups'] if g in NSP_STATES and g != group
               and any(r['group'] == g for r in data['services'])]
     desc = ('Needle and syringe programs %s: the government program, its outlet finder and %d '
-            'services with a page of their own, each in its own words.' % (inwhere, n))
+            'services, with street addresses copied from each service’s own page.' % (inwhere, n))
     return grouped_page(
         path=path, title=title, desc=desc, answer=answer, note=NSP_NOTE,
         meta='Directory · %d services · checked %s' % (n, data['checked']),
@@ -1506,8 +1515,10 @@ def nsp_national_page(data):
         'program, the outlet finder or list, any medically supervised injecting service, the '
         'peer organisation, and fixed-site services that have a page of their own. Every '
         'entry is taken from that page, read on %s, and links to it.' % data['checked'],
-        'We do not copy opening hours or outlet lists, because they change. Each state’s own '
-        'list or finder is where the current outlets are. These pages are a way to reach it.'])]
+        'Where a service prints the street address of a place you can walk into, the entry '
+        'gives it, copied from the service’s own site. We do not copy opening hours or whole '
+        'outlet lists, because they change: check the service’s page or call before you '
+        'travel. Each state’s own list or finder is where the current outlets are.'])]
 
     tiles = []
     for g in states:

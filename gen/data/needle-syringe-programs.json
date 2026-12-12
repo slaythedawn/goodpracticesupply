@@ -197,7 +197,19 @@
    "phone": "02 9360 2766",
    "quote": "The Kirketon Road Centre is a health care service that provides free and anonymous care to people who experience barriers to accessing health care",
    "dated": null,
-   "note": "The page does not print a street address. NUAA’s page places the centre in Kings Cross. The phone number is printed for non-urgent sexual health appointments and for further information."
+   "note": "The page does not print a street address. NUAA’s page places the centre in Kings Cross. The phone number is printed for non-urgent sexual health appointments and for further information.",
+   "sites": [
+    {
+     "label": "KRC Crown Street",
+     "address": "345 Crown St, Surry Hills NSW 2010",
+     "type": "machine",
+     "source": "https://www.seslhd.health.nsw.gov.au/needle-syringe-program",
+     "quote": "**Other 24-hour NSP dispensing machines are available at:** ... **KRC Crown Street (FREE)**\n345 Crown St, Surry Hills NSW 2010",
+     "hours": "24-hour",
+     "kind_note": "dispensing machine, 24 hours"
+    }
+   ],
+   "sites_note": "The health district’s pages print no street address for the main Kirketon Road Centre in Kings Cross. They list KRC Crown Street as one of its needle and syringe locations."
   },
   {
    "group": "New South Wales",
@@ -215,7 +227,35 @@
    "phone": "02 9522 1046 or 0411 404 907",
    "quote": "KRC South is a primary Needle and Syringe Program located on the grounds of The Sutherland Hospital at Caringbah.",
    "dated": null,
-   "note": "The site is on the grounds of The Sutherland Hospital. KRC South also oversees other outlets in the southern part of the district, and the page gives a facilities list for the St George outlet in Kogarah."
+   "note": "The site is on the grounds of The Sutherland Hospital. KRC South also oversees other outlets in the southern part of the district, and the page gives a facilities list for the St George outlet in Kogarah.",
+   "sites": [
+    {
+     "label": "The Sutherland Hospital",
+     "address": "430 Kingsway, Caringbah NSW 2229",
+     "type": "walk-in",
+     "source": "https://www.seslhd.health.nsw.gov.au/krc-south",
+     "quote": "**Street address**\nThe Sutherland Hospital\n430 Kingsway (Dark grey building next to Pathology) Caringbah NSW 2229",
+     "hours": "Monday: 8.30am - 5.00pm\nTuesday: 8.30am - 5.00pm\nWednesday 1.00pm - 5.00pm\nThursday 8.30am - 5.00pm\nFriday 8.30am - 5.00pm",
+     "kind_note": "dark grey building next to Pathology"
+    },
+    {
+     "label": "St George Drug & Alcohol Service",
+     "address": "2 South Street, Kogarah NSW 2217",
+     "type": "walk-in",
+     "source": "https://www.seslhd.health.nsw.gov.au/krc-south",
+     "quote": "**St George Drug & Alcohol Service**\n2 South Street, Kogarah, 2217\nHours: Monday to Friday 8:30am – 4:30pm\nFacilities: Staff advice/referral; internal dispensing chute inside the door; sharps disposal bin; steroid packs",
+     "hours": "Monday to Friday 8:30am – 4:30pm"
+    },
+    {
+     "label": "Rockdale Community Health",
+     "address": "16-18 King Street, Rockdale NSW 2216",
+     "type": "machine",
+     "source": "https://www.seslhd.health.nsw.gov.au/krc-south",
+     "quote": "**Rockdale Community Health**\n16-18 King Street, Rockdale 2216\nHours: Monday to Friday 8:30 – 5:00pm, closed 1:00 – 2:00pm\nFacilities: Internal dispensing chute inside the door; sharps disposal bin",
+     "hours": "Monday to Friday 8:30 – 5:00pm, closed 1:00 – 2:00pm",
+     "kind_note": "dispensing chute inside the door"
+    }
+   ]
   },
   {
    "group": "New South Wales",
@@ -251,7 +291,95 @@
    "phone": "Brookvale (02) 9388 5110 or 0412 266 226, St Leonards (02) 9462 9040 or 0459 290 541",
    "quote": "We supply sterile needles and other injecting equipment, dispose of used sharps, and provide information and referrals for counselling, medical care, legal and other social services.",
    "dated": null,
-   "note": "The page lists steroid packs but does not describe a steroid clinic or health checks. It gives two different answers on whether steroid packs are available at Ryde Hospital emergency department. The two staffed sites are at Brookvale Community Health Centre and Royal North Shore Community Health Centre in St Leonards."
+   "note": "The page lists steroid packs but does not describe a steroid clinic or health checks. It gives two different answers on whether steroid packs are available at Ryde Hospital emergency department. The two staffed sites are at Brookvale Community Health Centre and Royal North Shore Community Health Centre in St Leonards.",
+   "sites": [
+    {
+     "label": "Brookvale Community Health Centre",
+     "address": "612-624 Pittwater Road, Brookvale NSW",
+     "type": "walk-in",
+     "source": "https://rushnsp.org.au/",
+     "quote": "**RUSH NSP Brookvale (Northern Beaches)**\n\n612-624 Pittwater Road, Brookvale. Brookvale Community Health Centre (Opposite Warringah Mall near B1 Bus Stop).",
+     "hours": "Monday, Tuesday, Wednesday, Thursday & Friday 9am - 5pm. Closed on Public Holidays"
+    },
+    {
+     "label": "Royal North Shore Community Health Centre",
+     "address": "2C Herbert Street, St Leonards NSW",
+     "type": "walk-in",
+     "source": "https://rushnsp.org.au/",
+     "quote": "**RUSH NSP RNS (North Shore)**\n\n2C Herbert Street, St Leonards. Royal North Shore Community Health Centre.\n\n**Please call 9462 9040 or 0459 290 541 for more information**\n\nLocated next to the Opioid Treatment Program.",
+     "hours": "Monday, Tuesday, Wednesday, Thursday & Friday 9am - 5pm. Closed on Public Holidays"
+    },
+    {
+     "label": "Brooklyn Community Health Centre",
+     "address": "Cnr of Brooklyn Rd & Dangar Rd, Brooklyn NSW",
+     "type": "walk-in",
+     "source": "https://rushnsp.org.au/",
+     "quote": "#### Brooklyn Community Health Centre\n\nCnr of Brooklyn Rd & Dangar Rd, Brooklyn, 9985 7717\n\nMon- Fri 9am to 5pm\n\nFitpacks and steroid packs available.\nNo vending machine.",
+     "hours": "Mon- Fri 9am to 5pm"
+    },
+    {
+     "label": "Berowra Community Health Centre",
+     "address": "123 Berowra Waters Road, Berowra NSW",
+     "type": "walk-in",
+     "source": "https://rushnsp.org.au/",
+     "quote": "#### Berowra Community Health Centre\n\n123 Berowra Waters Road, Berowra, 9485 7544\n\nMon-Fri 8:00am - 4:30pm\n\nVending machine on site (24 /7) hour access – No charge per Fitpack. When the centre is open fitpacks, steroid packs and condoms are available from reception.",
+     "hours": "Mon-Fri 8:00am - 4:30pm"
+    },
+    {
+     "label": "Galston Community Health Centre",
+     "address": "17 Arcadia Street, Galston NSW",
+     "type": "walk-in",
+     "source": "https://rushnsp.org.au/",
+     "quote": "#### Galston Community Health Centre\n\n17 Arcadia Street, Galston, 9485 7599\n\nMon - Fri 7:30am -4:00pm\n\nVending machine on site – No charge per Fitpack. 6pks & 10Pks available.",
+     "hours": "Mon - Fri 7:30am -4:00pm"
+    },
+    {
+     "label": "Pennant Hills Community Health Centre",
+     "address": "5 Fisher Avenue, Pennant Hills NSW",
+     "type": "walk-in",
+     "source": "https://rushnsp.org.au/",
+     "quote": "#### Pennant Hills CHC\n\n5 Fisher Avenue, , Pennant Hills, 94857588,\n\nMon- Fri 8:00am-4:30pm\n\nFitpacks, steroid packs and condoms are available from reception. External Community Sharps Bin.",
+     "hours": "Mon- Fri 8:00am-4:30pm"
+    },
+    {
+     "label": "SDECC",
+     "address": "91 Pittwater Road, Manly NSW",
+     "type": "walk-in",
+     "source": "https://rushnsp.org.au/",
+     "quote": "#### SDECC\n\n91 Pittwater Road, Manly, 9977 0711\n\nMon - Fri 9am to 5pm\n\nFitpacks and steroid packs available.\nNo vending machine.",
+     "hours": "Mon - Fri 9am to 5pm"
+    },
+    {
+     "label": "Ryde Hospital Emergency Department",
+     "address": "Denistone Road, Eastwood NSW",
+     "type": "walk-in",
+     "source": "https://rushnsp.org.au/",
+     "quote": "#### Ryde Hospital Emergency Department\n\nDenistone Road, Eastwood, 9958 7888\n\n24 hours / 7 days a week\n\nFitpacks available only.\nNo vending machine.",
+     "hours": "24 hours / 7 days a week",
+     "kind_note": "Fitpacks only, 24 hours",
+     "map": "Ryde Hospital Emergency Department, Denistone Road, Eastwood NSW"
+    },
+    {
+     "label": "Mona Vale Hospital Emergency Department",
+     "address": "Coronation Street, Mona Vale NSW",
+     "type": "walk-in",
+     "source": "https://rushnsp.org.au/",
+     "quote": "#### Mona Vale Hospital Emergency Department\n\nCoronation Street, Mona Vale, 9998 0333\n\n24 hours / 7 days a week\n\nFitpacks available only. BD Ultrafines also available in ADM's.\nVending machine on site – No charge per Fitpack.",
+     "hours": "24 hours / 7 days a week",
+     "kind_note": "Fitpacks only, 24 hours",
+     "map": "Mona Vale Hospital Emergency Department, Coronation Street, Mona Vale NSW"
+    },
+    {
+     "label": "Hornsby Hospital",
+     "address": "Palmerstone Road, Hornsby NSW",
+     "type": "machine",
+     "source": "https://rushnsp.org.au/",
+     "quote": "#### Hornsby Hospital\n\nPalmerstone Road , Hornsby, 9477 9123\n\n24 hours / 7 days a week\n\nVending machine located outside Drug & Alcohol Service,\n**enter via Gate 3,** **Lowe Road.**",
+     "hours": "24 hours / 7 days a week",
+     "kind_note": "vending machine, 24 hours",
+     "map": "Hornsby Hospital, Palmerstone Road, Hornsby NSW"
+    }
+   ]
   },
   {
    "group": "New South Wales",
@@ -269,7 +397,27 @@
    "phone": "1800 793 466",
    "quote": "To reduce and minimise the spread of blood-borne viruses in the community, we provide free needles and syringes to injecting drug users",
    "dated": null,
-   "note": "This is one section of the district’s Drug Health services page. The phone number is the Drug Health Services intake line, not a needle and syringe program counter."
+   "note": "This is one section of the district’s Drug Health services page. The phone number is the Drug Health Services intake line, not a needle and syringe program counter.",
+   "sites": [
+    {
+     "label": "Redfern Health Centre",
+     "address": "103-105 Redfern Street, Redfern NSW",
+     "type": "walk-in",
+     "source": "https://slhd.health.nsw.gov.au/health-centres/redfern",
+     "quote": "Serving one of the most diverse communities in Sydney, we are based out of the old courthouse in the bustling heart of Redfern at 103-105 Redfern Street, Redfern. We are open 8.30am-5pm, Monday to Friday.",
+     "hours": "Walk in via Turner Street (no appointment needed) 9am-5pm, Monday to Friday. 9am-4pm, Saturday.",
+     "kind_note": "walk in via Turner Street"
+    },
+    {
+     "label": "Marrickville Health Centre",
+     "address": "155-157 Livingstone Road, Marrickville NSW",
+     "type": "walk-in",
+     "source": "https://slhd.health.nsw.gov.au/health-centres/marrickville",
+     "quote": "Marrickville Health Centre is located in the heart of the Inner West at 155-157 Livingstone Road, opposite Marrickville Library. We are open 8.30am-5pm, Monday to Friday.",
+     "hours": "Walk in via Livingstone Road (no appointment needed) 8.30am-5pm, Monday to Friday."
+    }
+   ],
+   "sites_note": "The page prints no street address for the program at Canterbury Hospital."
   },
   {
    "group": "New South Wales",
@@ -287,7 +435,26 @@
    "phone": "The Orana Centre, Wollongong 02 4254 2782",
    "quote": "First Step Program - Needle & Syringe Program provides a vital harm reduction service aimed at reducing the health risks associated with injecting drug use. The program offers sterile needles, syringes, and other injecting equipment free of charge, alongside safe disposal options to help prevent the spread of blood-borne viruses and infections.",
    "dated": null,
-   "note": "The page as we read it ended with a line saying it was the district’s test or development site. It prints the Port Kembla Hospital office in Warrawong two ways, with different phone numbers, so we have left that number out."
+   "note": "The page as we read it ended with a line saying it was the district’s test or development site. It prints the Port Kembla Hospital office in Warrawong two ways, with different phone numbers, so we have left that number out.",
+   "sites": [
+    {
+     "label": "The Orana Centre",
+     "address": "2 Rawson Street, Wollongong NSW",
+     "type": "walk-in",
+     "source": "https://www.islhd.health.nsw.gov.au/services-clinics/first-step-program-needle-syringe-program",
+     "quote": "Address The Orana Centre\n2 Rawson Street\nWollongong\nPhone: 02 4254 2782\nOpening Hours: Monday to Friday 8:45am to 4:45pm",
+     "hours": "Monday to Friday 8:45am to 4:45pm"
+    },
+    {
+     "label": "Port Kembla Hospital",
+     "address": "89-91 Cowper St, Warrawong NSW",
+     "type": "walk-in",
+     "source": "https://www.islhd.health.nsw.gov.au/services-clinics/first-step-program-needle-syringe-program",
+     "quote": "Primary Offices:\n\nPort Kembla Hospital\n89-91 Cowper St\nWarrawong\nPhone: 0411 408 726",
+     "hours": "Monday to Friday 8:30am to 5:00pm",
+     "map": "Port Kembla Hospital, Warrawong NSW"
+    }
+   ]
   },
   {
    "group": "New South Wales",
@@ -359,7 +526,17 @@
    "phone": "(03) 9418 9811",
    "quote": "Delivered in partnership with North Richmond Community Health and St Vincent’s Hospital Melbourne, the MSIR provides supervision for people who inject drugs in a clean and safe environment. It also provides wraparound care and support including access to mental health, medical, blood-borne virus testing and treatment, dental, housing, drug treatment and rehabilitation, and other health and social services onsite.",
    "dated": null,
-   "note": "The service is at North Richmond Community Health, 23 Lennox Street, Richmond, and the page says it is supported by the Victorian Government. The Victorian Department of Health has its own page about the same service, dated 25 April 2023. That page says only people aged over 18 can use the injecting room, and that the room can only operate at its current location in North Richmond."
+   "note": "The service is at North Richmond Community Health, 23 Lennox Street, Richmond, and the page says it is supported by the Victorian Government. The Victorian Department of Health has its own page about the same service, dated 25 April 2023. That page says only people aged over 18 can use the injecting room, and that the room can only operate at its current location in North Richmond.",
+   "sites": [
+    {
+     "label": "North Richmond Community Health",
+     "address": "23 Lennox St, Richmond VIC 3121",
+     "type": "walk-in",
+     "source": "https://nrch.com.au/services/medically-supervised-injecting-room-msir/",
+     "quote": "North Richmond Community Health 23 Lennox St Richmond, VIC 3121\nEntry via Lennox St.\n\nYou do not need an appointment.",
+     "hours": "Monday 9:00am – 8:45pm; Tuesday 7:30am – 8:45pm; Wednesday 7:30am – 8:45pm; Thursday 7:30am – 8:45pm; Friday 7:30am – 8:45pm; Saturday 9:00am – 6:45pm; Sunday 9:00am – 6:45pm"
+    }
+   ]
   },
   {
    "group": "Victoria",
@@ -395,7 +572,17 @@
    "phone": "0476 813 919",
    "quote": null,
    "dated": null,
-   "note": "The peer drop-in space is inside the needle and syringe program at 240 Malvern Road, Prahran. The phone number is printed for calls or SMS. The page does not say who funds the program and does not state a cost."
+   "note": "The peer drop-in space is inside the needle and syringe program at 240 Malvern Road, Prahran. The phone number is printed for calls or SMS. The page does not say who funds the program and does not state a cost.",
+   "sites": [
+    {
+     "label": "Needle and Syringe Exchange",
+     "address": "240 Malvern Road, Prahran VIC",
+     "type": "walk-in",
+     "source": "https://www.bhn.org.au/services/drugs-alcohol/pieds/",
+     "quote": "A confidential peer drop in space is available on Mondays, Tuesdays and Thursdays inside the Needle and Syringe Exchange at 240 Malvern Road, Prahran.",
+     "hours": "Mondays, Tuesdays and Thursdays"
+    }
+   ]
   },
   {
    "group": "Victoria",
@@ -413,7 +600,33 @@
    "phone": null,
    "quote": "BHN has three fixed site NSPs. Our Prahran site is a Primary Staffed NSP with available water, filters and other harm reduction information including naloxone.",
    "dated": null,
-   "note": "Two Better Health Network pages disagree on the sites. This page lists Prahran, South Melbourne and Bentleigh East. An older page on the same site lists South Melbourne, Prahran and St Kilda. On this page the Prahran site is staffed and the other two are self-service."
+   "note": "Two Better Health Network pages disagree on the sites. This page lists Prahran, South Melbourne and Bentleigh East. An older page on the same site lists South Melbourne, Prahran and St Kilda. On this page the Prahran site is staffed and the other two are self-service.",
+   "sites": [
+    {
+     "label": null,
+     "address": "240 Malvern Road, Prahran VIC 3181",
+     "type": "walk-in",
+     "source": "https://www.bhn.org.au/services/drugs-alcohol/centre-based-needle-syringe-services/",
+     "quote": "BHN Service\n240 Malvern Road\nPrahran 3181",
+     "kind_note": "staffed"
+    },
+    {
+     "label": null,
+     "address": "341 Coventry Street, South Melbourne VIC",
+     "type": "walk-in",
+     "source": "https://www.bhn.org.au/services/drugs-alcohol/centre-based-needle-syringe-services/",
+     "quote": "BHN Service\n341 Coventry Street\nSouth Melbourne",
+     "kind_note": "self-service, no staff"
+    },
+    {
+     "label": null,
+     "address": "2a Gardeners Road, Bentleigh East VIC",
+     "type": "walk-in",
+     "source": "https://www.bhn.org.au/services/drugs-alcohol/centre-based-needle-syringe-services/",
+     "quote": "BHN Service\n2a Gardeners Road\nBentleigh East",
+     "kind_note": "self-service, no staff"
+    }
+   ]
   },
   {
    "group": "Victoria",
@@ -431,7 +644,26 @@
    "phone": "Health Works, Footscray 9448 5511, Flinders Street Health 03 9448 5588",
    "quote": "We offer a complete medical, nursing and specialised health care service for people who have used, or currently use, alcohol or other drugs in a confidential and non-judgemental environment.",
    "dated": null,
-   "note": "The three sites are Innerspace in Collingwood, Health Works in Footscray and Flinders Street Health in Melbourne. The page shows one number for Innerspace but the link behind it dials another, so we have left it out."
+   "note": "The three sites are Innerspace in Collingwood, Health Works in Footscray and Flinders Street Health in Melbourne. The page shows one number for Innerspace but the link behind it dials another, so we have left it out.",
+   "sites": [
+    {
+     "label": "Innerspace",
+     "address": "4 Johnston St, Collingwood VIC",
+     "type": "walk-in",
+     "source": "https://www.cohealth.org.au/service/needle-and-syringe-program/",
+     "quote": "Innerspace 4 Johnston St, Collingwood",
+     "hours": "Mon 10:30am - 6:00pm; Tue 10:30am - 6:00pm; Wed 10:30am - 6:00pm; Thu 10:30am - 6:00pm; Fri 10:30am - 6:00pm. NSP Outreach 7:30pm to 11pm weeknights phone 0418 179 814."
+    },
+    {
+     "label": "Health Works",
+     "address": "4-12 Buckley St, Footscray VIC",
+     "type": "walk-in",
+     "source": "https://www.cohealth.org.au/service/needle-and-syringe-program/",
+     "quote": "Health Works (Footscray) 4-12 Buckley St, Footscray",
+     "hours": "Mon 10:15am - 12:30pm & 1:00pm - 5:00pm; Tue 10:15am - 12:30pm & 1:00pm - 5:00pm; Wed 10:15am - 12:30pm & 1:00pm - 5:00pm; Thu 1:00pm - 5:00pm; Fri 10:15am - 12:30pm & 1:00pm - 5:00pm. Syringe dispensing unit is available after hours."
+    }
+   ],
+   "sites_note": "Flinders Street Health, at 244 Flinders St, Melbourne, is on this page too. cohealth’s own needle and syringe page does not list it as an outlet, so call before going there for equipment."
   },
   {
    "group": "Victoria",
@@ -449,7 +681,17 @@
    "phone": "(03) 9418 9830",
    "quote": "At our Needle and Syringe Program (NSP), also known as a needle exchange, your privacy is protected. We don’t share information about you.",
    "dated": null,
-   "note": "This is the same site as the Medically Supervised Injecting Room, at 23 Lennox Street, Richmond. The phone number is printed in the page’s general contact block and is not labelled as the program’s own line."
+   "note": "This is the same site as the Medically Supervised Injecting Room, at 23 Lennox Street, Richmond. The phone number is printed in the page’s general contact block and is not labelled as the program’s own line.",
+   "sites": [
+    {
+     "label": "North Richmond Community Health",
+     "address": "23 Lennox St, Richmond VIC 3121",
+     "type": "walk-in",
+     "source": "https://nrch.com.au/services/alcohol-and-other-drugs/",
+     "quote": "North Richmond Community Health 23 Lennox St Richmond, VIC 3121\n\nEntry via Lennox Street (see map).\n\nYou do not need an appointment.",
+     "hours": "Monday 9am – 7pm; Tuesday 9am – 7pm; Wednesday 9am – 7pm; Thursday 9am – 7pm; Friday 9am – 7pm"
+    }
+   ]
   },
   {
    "group": "Victoria",
@@ -467,7 +709,33 @@
    "phone": "(03) 9784 7409",
    "quote": "The Southern Hepatitis/HIV/AIDS Referral & Prevention Service (SHARPS) is a Needle Syringe Program (NSP) located in Frankston with an evening outreach service.",
    "dated": null,
-   "note": "The page text does not name who runs the service, so we took it from the page title. The website is peninsulahealth.org.au. The page prints no date, and its page data shows it was last changed on 18 August 2023."
+   "note": "The page text does not name who runs the service, so we took it from the page title. The website is peninsulahealth.org.au. The page prints no date, and its page data shows it was last changed on 18 August 2023.",
+   "sites": [
+    {
+     "label": null,
+     "address": "20 Young Street, Frankston VIC 3199",
+     "type": "walk-in",
+     "source": "https://www.peninsulahealth.org.au/services/alcohol-and-other-drug-services/sharps/",
+     "quote": "20 Young Street,\nFrankston, VIC, 3199\n9.00am to 5.00pm\nTel: 9784 7409 – no appointment necessary",
+     "hours": "9.00am to 5.00pm"
+    },
+    {
+     "label": "Frankston Community Health",
+     "address": "12-32 Hastings Road, Frankston VIC",
+     "type": "walk-in",
+     "source": "https://www.peninsulahealth.org.au/services/alcohol-and-other-drug-services/sharps/",
+     "quote": "Frankston Community Health\n12-32 Hastings Road, Frankston\n8.30 am – 5.00 pm Monday to Friday",
+     "hours": "8.30 am – 5.00 pm Monday to Friday"
+    },
+    {
+     "label": "Hastings Community Health",
+     "address": "85 High Street, Hastings VIC",
+     "type": "walk-in",
+     "source": "https://www.peninsulahealth.org.au/services/alcohol-and-other-drug-services/sharps/",
+     "quote": "Hastings Community Health\n85 High Street, Hastings\n8.30am – 5.00pm Monday to Friday",
+     "hours": "8.30am – 5.00pm Monday to Friday"
+    }
+   ]
   },
   {
    "group": "Victoria",
@@ -485,7 +753,35 @@
    "phone": "1800 196 850",
    "quote": "Barwon Health Harm Reduction Services provides needle Syringe Program services, staffed by experienced harm reduction workers.",
    "dated": "17 June 2026",
-   "note": "The phone number is printed for the mobile service. The page says the emergency department at University Hospital Geelong no longer offers a needle and syringe service."
+   "note": "The phone number is printed for the mobile service. The page says the emergency department at University Hospital Geelong no longer offers a needle and syringe service.",
+   "sites": [
+    {
+     "label": null,
+     "address": "181 Moorabool Street, Geelong VIC 3220",
+     "type": "walk-in",
+     "source": "https://mhdas.barwonhealth.org.au/service/harm-reduction-services/",
+     "quote": "Barwon Health Harm Reduction Service\n\n181 Moorabool Street, Geelong, 3220.\n\nMonday – Friday 9am – 5pm",
+     "hours": "Monday – Friday 9am – 5pm"
+    },
+    {
+     "label": "Corio Community Health Centre",
+     "address": "2 Gellibrand Street, Corio VIC 3214",
+     "type": "walk-in",
+     "source": "https://mhdas.barwonhealth.org.au/service/harm-reduction-services/",
+     "quote": "The program operates from Corio Community Health Centre, 2 Gellibrand  Street, Corio, 9am to 5pm.",
+     "hours": "9am to 5pm"
+    },
+    {
+     "label": "Syringe vending machine",
+     "address": "alongside the Youang Surgery Centre, Ryrie Street, Geelong VIC",
+     "type": "machine",
+     "source": "https://mhdas.barwonhealth.org.au/service/harm-reduction-services/",
+     "quote": "Alongside the Barwon Health Youang Surgery Centre in Ryrie Street, Geelong between Bellerine Street and Argyle Street",
+     "kind_note": "outside business hours",
+     "map": "Barwon Health Youang Surgery Centre, Ryrie Street, Geelong VIC"
+    }
+   ],
+   "sites_note": "The page also says each Barwon Health community health centre runs a needle and syringe program, and lists Anglesea, Belmont, Newcomb and Torquay under a heading about syringe disposal. Check with the service before travelling to one of those for equipment."
   },
   {
    "group": "Queensland",
@@ -539,7 +835,49 @@
    "phone": "(07) 3620 8111 or free call 1800 172 076",
    "quote": "At QuIHN, our Needle and Syringe Program (NSP) provides a range of free, nonjudgmental, confidential services aimed at promoting safer injecting practices and reducing the risks associated with substance use.",
    "dated": null,
-   "note": "The page uses only the short name QuIHN. It lists five sites but states no total, and says most of its staff have living or lived experience of drug use."
+   "note": "The page uses only the short name QuIHN. It lists five sites but states no total, and says most of its staff have living or lived experience of drug use.",
+   "sites": [
+    {
+     "label": null,
+     "address": "Shop 12/89-99 West Burleigh Road, Burleigh Heads QLD 4220",
+     "type": "walk-in",
+     "source": "https://quihn.org/how-we-help/needle-syringe-program/collect-injecting-supplies/",
+     "quote": "Gold Coast Burleigh Heads\nAddress:\nShop 12/89-99 West Burleigh Road,\nBurleigh Heads QLD 4220\nHours:\nMonday – Friday, 9:00am – 7:00pm\n(Closed on Public Holidays)",
+     "hours": "Monday – Friday, 9:00am – 7:00pm (Closed on Public Holidays)"
+    },
+    {
+     "label": null,
+     "address": "Southport Health Precinct, 16-30 High Street, Southport QLD 4215",
+     "type": "walk-in",
+     "source": "https://quihn.org/how-we-help/needle-syringe-program/collect-injecting-supplies/",
+     "quote": "Gold Coast Southport\nAddress:\nSouthport Health Precinct\n16-30 High Street,\nSouthport QLD 4215\nHours:\nMonday – Friday, 10:00am – 4:00pm\n(Closed on Public Holidays)",
+     "hours": "Monday – Friday, 10:00am – 4:00pm (Closed on Public Holidays)"
+    },
+    {
+     "label": null,
+     "address": "1 Hamilton Place, Bowen Hills QLD 4006",
+     "type": "walk-in",
+     "source": "https://quihn.org/how-we-help/needle-syringe-program/collect-injecting-supplies/",
+     "quote": "Brisbane\nAddress:\n1 Hamilton Place, Bowen Hills, QLD, 4006\nHours:\nOpening hours: 9:00am – 7:00pm Monday – Friday\n(Closed on Public Holidays)",
+     "hours": "9:00am – 7:00pm Monday – Friday (Closed on Public Holidays)"
+    },
+    {
+     "label": null,
+     "address": "89 Aerodrome Rd, Maroochydore QLD 4558",
+     "type": "walk-in",
+     "source": "https://quihn.org/how-we-help/needle-syringe-program/collect-injecting-supplies/",
+     "quote": "Sunshine Coast\nAddress:\n89 Aerodrome Rd, Maroochydore, Qld 4558\nHours:\nOpening hours: 9:00am – 7:00pm Monday – Friday\n(Closed on Public Holidays)",
+     "hours": "9:00am – 7:00pm Monday – Friday (Closed on Public Holidays)"
+    },
+    {
+     "label": null,
+     "address": "47 Thuringowa Drive, Kirwan QLD 4817",
+     "type": "walk-in",
+     "source": "https://quihn.org/how-we-help/needle-syringe-program/collect-injecting-supplies/",
+     "quote": "Townsville\nAddress:\n47 Thuringowa Drive, Kirwan, Qld 4817\nHours:\nOpening hours: 9:00am – 7:00pm Monday – Friday\n(Closed on Public Holidays)",
+     "hours": "9:00am – 7:00pm Monday – Friday (Closed on Public Holidays)"
+    }
+   ]
   },
   {
    "group": "Queensland",
@@ -575,7 +913,37 @@
    "phone": "Needle and Syringe Helpline 1800 633 353",
    "quote": "Needle and syringe programs (NSP) are a public health measure, consistent with the National Drug Strategy’s harm minimisation framework, to reduce infections and transmission of blood borne virus such as HIV and hepatitis C among injecting drug users. Our NSP’s are located at Biala, Caboolture Community Health and Redcliffe Community Health Centre, and provide a range of services for people who inject drugs",
    "dated": "November 2025",
-   "note": "The page names three Metro North programs, then lists eight centres in the north Brisbane area, some of them run by other organisations. It states no total."
+   "note": "The page names three Metro North programs, then lists eight centres in the north Brisbane area, some of them run by other organisations. It states no total.",
+   "sites": [
+    {
+     "label": "Biala",
+     "address": "270 Roma Street, Brisbane QLD",
+     "type": "walk-in",
+     "source": "https://metronorth.health.qld.gov.au/hospitals-services/alcohol-and-drug-service/clean-needles-and-syringes",
+     "quote": "Centre | After hours vending | Location | Phone\nBrisbane City – Biala 7 days 7.00am-11.00pm | Yes | 270 Roma Street Brisbane | (07) 3837 5614",
+     "hours": "7 days 7.00am-11.00pm",
+     "kind_note": "after hours vending too"
+    },
+    {
+     "label": "Redcliffe Community Health Centre",
+     "address": "181 Anzac Avenue, Kippa-Ring QLD",
+     "type": "walk-in",
+     "source": "https://metronorth.health.qld.gov.au/hospitals-services/alcohol-and-drug-service/clean-needles-and-syringes",
+     "quote": "Centre | After hours vending | Location | Phone\nRedcliffe Community Health Centre Monday-Friday 8.30am-4.30pm | Yes | 181 Anzac Avenue Kippa-Ring | (07) 3897 6330",
+     "hours": "Monday-Friday 8.30am-4.30pm",
+     "kind_note": "after hours vending too"
+    },
+    {
+     "label": "Caboolture Community Health",
+     "address": "McKean Street, Caboolture QLD",
+     "type": "walk-in",
+     "source": "https://metronorth.health.qld.gov.au/hospitals-services/alcohol-and-drug-service/clean-needles-and-syringes",
+     "quote": "Centre | After hours vending | Location | Phone\nCaboolture Community Health Monday-Friday 8.30am-4.30pm | Yes | McKean Street Caboolture | (07) 5433 8300",
+     "hours": "Monday-Friday 8.30am-4.30pm",
+     "kind_note": "after hours vending too",
+     "map": "Caboolture Community Health, McKean Street, Caboolture QLD"
+    }
+   ]
   },
   {
    "group": "Queensland",
@@ -593,7 +961,8 @@
    "phone": "Intake and Referrals (07) 4433 9600",
    "quote": "The Queensland Needle-and-Syringe Program (QNSP) aims to reduce the incidence of blood-borne viruses and injection-related injuries and disease in Queensland",
    "dated": "22 March 2023",
-   "note": "The contact details printed on the page are for the North Ward campus."
+   "note": "The contact details printed on the page are for the North Ward campus.",
+   "sites_note": "When we went back for street addresses on 12 December 2026, this page had been replaced by a general alcohol and other drugs page that does not mention the program. The details above are from our earlier reading and may no longer hold. Call before you travel."
   },
   {
    "group": "Queensland",
@@ -611,7 +980,47 @@
    "phone": "Needle and Syringe Helpline 1800 633 353",
    "quote": "Cairns and Hinterland Hospital and Health Service (CHHHS) operates Queensland’s Needle and Syringe Program (NSP), a 40-year-old harm reduction initiative that is aimed at preventing the transmission of blood-borne viruses such as Hepatitis B, Hepatitis C, and HIV.",
    "dated": "1 May 2026",
-   "note": "This is a news article on the health service’s own site, not a service page. We could not read the service’s own page. The article says performance and image enhancing drugs are among the three most common drugs injected across Queensland, and does not say that this service sees people who inject them. It also names YouthLink in Cairns as a place to get equipment, and YouthLink’s home page does not mention needle and syringe services."
+   "note": "This is a news article on the health service’s own site, not a service page. The service’s own page gives the Aplin Street address and says it is a walk-in clinic with free needles and syringes. The article says performance and image enhancing drugs are among the three most common drugs injected across Queensland, and does not say that this service sees people who inject them. It also names YouthLink in Cairns as a place to get equipment, and YouthLink’s home page does not mention needle and syringe services.",
+   "sites": [
+    {
+     "label": null,
+     "address": "8 Aplin St, Cairns QLD 4870",
+     "type": "walk-in",
+     "source": "https://www.cairns-hinterland.health.qld.gov.au/services/alcohol-and-other-drugs/alcohol-and-other-drugs-cairns-alcohol-and-other-drugs",
+     "quote": "Opening hours\nMonday to Friday, 8 am - 4:30 pm\nLocation\n8 Aplin St\nCairns 4870 Qld",
+     "hours": "Monday to Friday, 8 am - 4:30 pm"
+    },
+    {
+     "label": "Cairns Hospital",
+     "address": "The Esplanade, Cairns QLD",
+     "type": "machine",
+     "source": "https://www.cairns-hinterland.health.qld.gov.au/about-us/news/what-to-do-if-you-find-a-used-needle",
+     "quote": "Sterile injecting equipment and the Needle and Syringe Program help are available 24/7 via the dispensing machines at Cairns Hospital on The Esplanade, Edmonton Community Health Centre on Robert Road Edmonton, and Smithfield Community Health Centre on Danbulan St Smithfield.",
+     "hours": "24/7",
+     "kind_note": "dispensing machine, 24 hours",
+     "map": "Cairns Hospital, The Esplanade, Cairns QLD"
+    },
+    {
+     "label": "Edmonton Community Health Centre",
+     "address": "Robert Road, Edmonton QLD",
+     "type": "machine",
+     "source": "https://www.cairns-hinterland.health.qld.gov.au/about-us/news/what-to-do-if-you-find-a-used-needle",
+     "quote": "Sterile injecting equipment and the Needle and Syringe Program help are available 24/7 via the dispensing machines at Cairns Hospital on The Esplanade, Edmonton Community Health Centre on Robert Road Edmonton, and Smithfield Community Health Centre on Danbulan St Smithfield.",
+     "hours": "24/7",
+     "kind_note": "dispensing machine, 24 hours",
+     "map": "Edmonton Community Health Centre, Robert Road, Edmonton QLD"
+    },
+    {
+     "label": "Smithfield Community Health Centre",
+     "address": "Danbulan St, Smithfield QLD",
+     "type": "machine",
+     "source": "https://www.cairns-hinterland.health.qld.gov.au/about-us/news/what-to-do-if-you-find-a-used-needle",
+     "quote": "Sterile injecting equipment and the Needle and Syringe Program help are available 24/7 via the dispensing machines at Cairns Hospital on The Esplanade, Edmonton Community Health Centre on Robert Road Edmonton, and Smithfield Community Health Centre on Danbulan St Smithfield.",
+     "hours": "24/7",
+     "kind_note": "dispensing machine, 24 hours",
+     "map": "Smithfield Community Health Centre, Danbulan St, Smithfield QLD"
+    }
+   ]
   },
   {
    "group": "Queensland",
@@ -683,7 +1092,25 @@
    "phone": "Perth (08) 9325 8387, Bunbury (08) 9791 6699",
    "quote": "For more than 25 years, Peer Based Harm Reduction WA's NSEP has been a place people can go to confidentially access a comprehensive range of equipment for intravenous, intramuscular, and subcutaneous injection, and safely dispose of their used equipment.",
    "dated": null,
-   "note": "The page says the service does not dispose of used equipment for people with diabetes, pharmacies, tattooists or social housing providers."
+   "note": "The page says the service does not dispose of used equipment for people with diabetes, pharmacies, tattooists or social housing providers.",
+   "sites": [
+    {
+     "label": null,
+     "address": "Suite 22, 7 Aberdeen Street, Perth WA 6000",
+     "type": "walk-in",
+     "source": "https://harmreductionwa.org/new-nsep/",
+     "quote": "Just walk-in to one of our fixed-sites in Perth or in Bunbury. [...] Perth Address: Suite 22, 7 Aberdeen Street Phone: 9325 8387 Opening Hours: Monday to Friday - 10am to 5pm Saturday and Sunday - 1pm to 4pm Closed on Public Holidays",
+     "hours": "Monday to Friday - 10am to 5pm; Saturday and Sunday - 1pm to 4pm; Closed on Public Holidays"
+    },
+    {
+     "label": null,
+     "address": "97 Spencer Street (Entry on Rose Street), Bunbury WA 6230",
+     "type": "walk-in",
+     "source": "https://harmreductionwa.org/new-nsep/",
+     "quote": "Bunbury Address: 97 Spencer Street (Entry on Rose Street) Phone: 9791 6699 Opening Hours: Monday to Friday - 10am to 3pm Closed on Public Holidays",
+     "hours": "Monday to Friday - 10am to 3pm; Closed on Public Holidays"
+    }
+   ]
   },
   {
    "group": "Western Australia",
@@ -701,7 +1128,23 @@
    "phone": "Perth (08) 9325 8387, Bunbury (08) 9791 6699",
    "quote": "PBHRWA’s health clinics are a friendly, non-judgmental and free service for people who inject drugs.",
    "dated": null,
-   "note": "The clinics share premises with the organisation’s needle and syringe exchange. The page suggests calling first on the day to check the nurse is in."
+   "note": "The clinics share premises with the organisation’s needle and syringe exchange. The page suggests calling first on the day to check the nurse is in.",
+   "sites": [
+    {
+     "label": "Perth Health Clinic",
+     "address": "Suite 22, 7 Aberdeen St, Perth WA 6000",
+     "type": "walk-in",
+     "source": "https://harmreductionwa.org/health-clinics/",
+     "quote": "Perth Health Clinic Suite 22, 7 Aberdeen St, Perth Call us on 9325 8387 to make sure the Nurse is in."
+    },
+    {
+     "label": "Bunbury Health Clinic",
+     "address": "97 Spencer St, Bunbury WA 6230",
+     "type": "walk-in",
+     "source": "https://harmreductionwa.org/health-clinics/",
+     "quote": "Bunbury Health Clinic 97 Spencer St, Bunbury Call us on 9791 6699 to make sure the Nurse is in."
+    }
+   ]
   },
   {
    "group": "Western Australia",
@@ -719,7 +1162,26 @@
    "phone": "(08) 9482 0000",
    "quote": "The WAAC Needle and Syringe Exchange Program (NSEP) provides services to people who inject drugs across Perth.",
    "dated": null,
-   "note": "Its questions and answers page says exchange is one for one with no limit on numbers, and that WAAC cannot dispose of syringes for people with diabetes. WA Health’s finder says WAAC was formerly the WA AIDS Council."
+   "note": "Its questions and answers page says exchange is one for one with no limit on numbers, and that WAAC cannot dispose of syringes for people with diabetes. WA Health’s finder says WAAC was formerly the WA AIDS Council.",
+   "sites": [
+    {
+     "label": "WAAC Office",
+     "address": "664 Murray Street, West Perth WA 6005",
+     "type": "walk-in",
+     "source": "https://www.waac.com.au/nsep/",
+     "quote": "West Perth: 9am – 4.30pm WAAC Office 664 Murray St [...] CONTACTS 664 Murray Street, West Perth 6005 (08) 9482 0000",
+     "hours": "Timetable lists West Perth on Monday, Tuesday, Wednesday, Thursday and Friday: 9am – 4.30pm. The NSEP service does not operate on weekends or public holidays."
+    },
+    {
+     "label": "Fremantle Hospital",
+     "address": "Block A, 65 South Tce, Fremantle WA",
+     "type": "walk-in",
+     "source": "https://www.waac.com.au/nsep/",
+     "quote": "Fremantle: 12 – 3pm Fremantle Hospital Block A, 65 South Tce",
+     "hours": "Timetable lists Fremantle on Monday, Wednesday and Friday: 12 – 3pm. The NSEP service does not operate on weekends or public holidays."
+    }
+   ],
+   "sites_note": "WAAC’s page also lists van stops at Rockingham, Mirrabooka, Joondalup, Belmont, Midland, Armadale and Gosnells at set times. We do not copy them, because van stops and times change."
   },
   {
    "group": "Western Australia",
@@ -737,7 +1199,17 @@
    "phone": "08 9227 9800",
    "quote": "HepatitisWA provides a community needle and syringe program (NSP) that operates weekdays to distribute clean injecting equipment to those in the community who choose to inject drugs.",
    "dated": null,
-   "note": "The suburb is not printed on HepatitisWA’s own services page. It comes from WA Health’s finder page. HepatitisWA’s page says what people inject could be medical treatment, such as insulin, or other drugs. It prints no phone number for the program."
+   "note": "The address is printed on HepatitisWA’s home page as the organisation’s address, and WA Health’s finder gives the same address for the program. The home page says HepatitisWA and WAAC have come together under a new name, and does not say the Northbridge site has moved. HepatitisWA’s page says what people inject could be medical treatment, such as insulin, or other drugs. It prints no phone number for the program.",
+   "sites": [
+    {
+     "label": null,
+     "address": "134 Aberdeen Street, Northbridge WA 6003",
+     "type": "walk-in",
+     "source": "https://www.hepatitiswa.com.au/",
+     "quote": "Contact Us 134 Aberdeen Street Northbridge, WA 6003 Phones HepatitisWA (08) 9227 9800 HepLink 1800 437 222 The Deen Clinic (08) 9227 9805",
+     "hours": "Monday to Friday, 9.00am – 4.30pm"
+    }
+   ]
   },
   {
    "group": "Western Australia",
@@ -755,7 +1227,34 @@
    "phone": "Mandurah (08) 9581 4010, Albany (08) 9892 2100",
    "quote": "Using new, sterile equipment reduces the risk of transmitting blood-borne viruses through injecting drug use. We provide new, sterile injecting equipment at our Mandurah and Albany branches.",
    "dated": null,
-   "note": "Two official pages differ. Palmerston’s page names its Mandurah and Albany branches and says most equipment is free. WA Health’s finder lists only Palmerston Mandurah, with equipment on a one-for-one exchange basis or for a minimal cost. The Palmerston page prints no phone number."
+   "note": "Two official pages differ. Palmerston’s page names its Mandurah and Albany branches and says most equipment is free. WA Health’s finder lists only Palmerston Mandurah, with equipment on a one-for-one exchange basis or for a minimal cost. The Palmerston page prints no phone number.",
+   "sites": [
+    {
+     "label": "Peel Health Hub",
+     "address": "91 Allnutt Street, Mandurah WA 6210",
+     "type": "walk-in",
+     "source": "https://www.palmerston.org.au/contact/",
+     "quote": "Needle and Syringe Exchange opening hours: Monday to Friday: 9.00am — 12noon and 1.00pm — 3.00pm Saturday and Sunday: Closed Peel Health Hub 91 Allnutt Street, Mandurah 6210 (opposite Mandurah train station)",
+     "hours": "Needle and Syringe Exchange opening hours: Monday to Friday: 9.00am — 12noon and 1.00pm — 3.00pm; Saturday and Sunday: Closed"
+    },
+    {
+     "label": null,
+     "address": "63 Serpentine Road, Albany WA 6330",
+     "type": "walk-in",
+     "source": "https://www.palmerston.org.au/contact/",
+     "quote": "Great Southern Community Alcohol and Drug Service - Albany [...] Office Hours We are open: Mon to Fri: 9.00am—4.30pm [...] 63 Serpentine Road, Albany 6330 PO Box 5498, Albany 6332 (08) 9892 2100 [...] Services Offered [...] Needle & Syringe Program",
+     "hours": "Office Hours (no separate needle and syringe hours are printed for Albany): We are open: Mon to Fri: 9.00am—4.30pm"
+    },
+    {
+     "label": null,
+     "address": "56 Clive Street, Katanning WA 6317",
+     "type": "walk-in",
+     "source": "https://www.palmerston.org.au/contact/",
+     "quote": "Great Southern Community Alcohol and Drug Service – Katanning [...] Office Hours We are open: Mon to Fri: 8.30am—4.30pm 56 Clive Street, Katanning 6317 (08) 9821 8306 (08) 9821 8309 [...] Services Offered [...] Needle & Syringe Exchange",
+     "hours": "Office Hours (no separate needle and syringe hours are printed for Katanning): We are open: Mon to Fri: 8.30am—4.30pm",
+     "kind_note": "Fitpacks only, no exchange"
+    }
+   ]
   },
   {
    "group": "South Australia",
@@ -809,7 +1308,43 @@
    "phone": "(08) 8362 8443",
    "quote": "Hepatitis SA runs five Needle and Syringe Program (NSP) sites at Hackney, Adelaide, Elizabeth, Noarlunga, and Port Adelaide, as well as a syringe vending machines at Hackney, Noarlunga and Elizabeth. Our Harm Reduction Peers also attend rostered sessions at other sites at various times during the week.",
    "dated": null,
-   "note": "This is a program of Hepatitis SA, not a separate organisation. Hepatitis SA’s pages differ on the details. This page says five sites, and its sites page names four peer-staffed sites. Its pages mention performance enhancing drugs as a worker training topic and in a general news article, not as a service at these sites."
+   "note": "This is a program of Hepatitis SA, not a separate organisation. Hepatitis SA’s pages differ on the details. This page says five sites, and its sites page names four peer-staffed sites. Its pages mention performance enhancing drugs as a worker training topic and in a general news article, not as a service at these sites.",
+   "sites": [
+    {
+     "label": "Hepatitis SA",
+     "address": "3 Hackney Road, Hackney SA 5069",
+     "type": "walk-in",
+     "source": "https://hepatitissa.asn.au/our-services/clean-needle-program/169-hepatitis-sa-cnp-sites",
+     "quote": "Hackney - Hepatitis SA 3 Hackney Road Hackney | Monday - Friday 9:00am - 5:00pm | 8362 8443 [...] Hepatitis SA Kaurna Country 3 Hackney Road Hackney, SA, 5069 (08) 8362 8443",
+     "hours": "Monday - Friday 9:00am - 5:00pm"
+    },
+    {
+     "label": "DASSA Northern Services",
+     "address": "22 Langford Drive, Elizabeth SA",
+     "type": "walk-in",
+     "source": "https://hepatitissa.asn.au/our-services/clean-needle-program/169-hepatitis-sa-cnp-sites",
+     "quote": "Elizabeth - DASSA Northern Services 22 Langford Drive Elizabeth | Monday - Friday 9:30am - 5:00pm Closed 12:30pm - 1:00pm | 7485 4625",
+     "hours": "Monday - Friday 9:30am - 5:00pm; Closed 12:30pm - 1:00pm"
+    },
+    {
+     "label": "Noarlunga Health Precinct",
+     "address": "Alexander Kelly Drive, Noarlunga SA",
+     "type": "walk-in",
+     "source": "https://hepatitissa.asn.au/our-services/clean-needle-program/169-hepatitis-sa-cnp-sites",
+     "quote": "Noarlunga - Noarlunga Health Precinct Alexander Kelly Drive Noarlunga | Monday - Friday 9:30am - 4:30pm Closed 12:30pm - 1:00pm | 8384 9661",
+     "hours": "Monday - Friday 9:30am - 4:30pm; Closed 12:30pm - 1:00pm",
+     "map": "Noarlunga Health Precinct, Alexander Kelly Drive, Noarlunga SA"
+    },
+    {
+     "label": "Wonggangga Turtpandi Port Adelaide Health Service",
+     "address": "Cnr Church and Dale St, Port Adelaide SA",
+     "type": "walk-in",
+     "source": "https://hepatitissa.asn.au/our-services/clean-needle-program/169-hepatitis-sa-cnp-sites",
+     "quote": "Port Adelaide - Wonggangga Turtpandi Port Adelaide Health Service Cnr Church and Dale St Port Adelaide | Monday - Friday 9:30am - 5:00pm Closed 12:30pm - 1:00pm | 8240 9613",
+     "hours": "Monday - Friday 9:30am - 5:00pm; Closed 12:30pm - 1:00pm",
+     "map": "Wonggangga Turtpandi Port Adelaide Health Service, Cnr Church and Dale St, Port Adelaide SA"
+    }
+   ]
   },
   {
    "group": "South Australia",
@@ -827,7 +1362,82 @@
    "phone": "Hackney (08) 8362 8443",
    "quote": "Hepatitis SA Peer staffed NSP sites are located at Hackney, Noarlunga, Port Adelaide, and Elizabeth.",
    "dated": null,
-   "note": "This is the page SA Health links to for sites with a Hepatitis SA peer educator. Its introduction says vending machines are at Noarlunga and Elizabeth, while its table lists Hackney, Elizabeth, Hendon, Noarlunga and Stepney."
+   "note": "This is the page SA Health links to for sites with a Hepatitis SA peer educator. Its introduction says vending machines are at Noarlunga and Elizabeth, while its table lists Hackney, Elizabeth, Hendon, Noarlunga and Stepney.",
+   "sites": [
+    {
+     "label": "Hepatitis SA",
+     "address": "3 Hackney Road, Hackney SA 5069",
+     "type": "walk-in",
+     "source": "https://hepatitissa.asn.au/our-services/clean-needle-program/169-hepatitis-sa-cnp-sites",
+     "quote": "Hackney - Hepatitis SA 3 Hackney Road Hackney | Monday - Friday 9:00am - 5:00pm | 8362 8443 [...] Hepatitis SA Kaurna Country 3 Hackney Road Hackney, SA, 5069 (08) 8362 8443",
+     "hours": "Monday - Friday 9:00am - 5:00pm",
+     "kind_note": "vending machine too"
+    },
+    {
+     "label": "DASSA Northern Services",
+     "address": "22 Langford Drive, Elizabeth SA",
+     "type": "walk-in",
+     "source": "https://hepatitissa.asn.au/our-services/clean-needle-program/169-hepatitis-sa-cnp-sites",
+     "quote": "Elizabeth - DASSA Northern Services 22 Langford Drive Elizabeth | Monday - Friday 9:30am - 5:00pm Closed 12:30pm - 1:00pm | 7485 4625",
+     "hours": "Monday - Friday 9:30am - 5:00pm; Closed 12:30pm - 1:00pm",
+     "kind_note": "vending machine too"
+    },
+    {
+     "label": "Noarlunga Health Precinct",
+     "address": "Alexander Kelly Drive, Noarlunga SA",
+     "type": "walk-in",
+     "source": "https://hepatitissa.asn.au/our-services/clean-needle-program/169-hepatitis-sa-cnp-sites",
+     "quote": "Noarlunga - Noarlunga Health Precinct Alexander Kelly Drive Noarlunga | Monday - Friday 9:30am - 4:30pm Closed 12:30pm - 1:00pm | 8384 9661",
+     "hours": "Monday - Friday 9:30am - 4:30pm; Closed 12:30pm - 1:00pm",
+     "kind_note": "vending machine too",
+     "map": "Noarlunga Health Precinct, Alexander Kelly Drive, Noarlunga SA"
+    },
+    {
+     "label": "Wonggangga Turtpandi Port Adelaide Health Service",
+     "address": "Cnr Church and Dale St, Port Adelaide SA",
+     "type": "walk-in",
+     "source": "https://hepatitissa.asn.au/our-services/clean-needle-program/169-hepatitis-sa-cnp-sites",
+     "quote": "Port Adelaide - Wonggangga Turtpandi Port Adelaide Health Service Cnr Church and Dale St Port Adelaide | Monday - Friday 9:30am - 5:00pm Closed 12:30pm - 1:00pm | 8240 9613",
+     "hours": "Monday - Friday 9:30am - 5:00pm; Closed 12:30pm - 1:00pm",
+     "map": "Wonggangga Turtpandi Port Adelaide Health Service, Cnr Church and Dale St, Port Adelaide SA"
+    },
+    {
+     "label": "Uniting Communities, U City",
+     "address": "8 Pitt Street, Adelaide SA",
+     "type": "walk-in",
+     "source": "https://hepatitissa.asn.au/our-services/clean-needle-program/169-hepatitis-sa-cnp-sites",
+     "quote": "Sessional Peer sites Rostered harm reduction peer sessions Adelaide - Uniting Communities - U City 8 Pitt Street Adelaide | Monday, Tuesday 10:00am - 4:00pm | 7085 2644",
+     "hours": "Rostered harm reduction peer sessions: Monday, Tuesday 10:00am - 4:00pm",
+     "kind_note": "peer sessions on set days"
+    },
+    {
+     "label": "Salvation Army Sobering Up Unit",
+     "address": "62 Whitmore Square, Adelaide SA",
+     "type": "walk-in",
+     "source": "https://hepatitissa.asn.au/our-services/clean-needle-program/169-hepatitis-sa-cnp-sites",
+     "quote": "Sessional Peer sites Rostered harm reduction peer sessions [...] Adelaide - Salvation Army Sobering Up Unit 62 Whitmore Square Adelaide | Monday, Wednesday, and Friday 10:00am - 2:30pm | 8212 2855",
+     "hours": "Rostered harm reduction peer sessions: Monday, Wednesday, and Friday 10:00am - 2:30pm",
+     "kind_note": "peer sessions on set days"
+    },
+    {
+     "label": "Aboriginal Community Connect, Kurlana Tampawardli",
+     "address": "45-47 Tapleys Hill Road, Hendon SA",
+     "type": "machine",
+     "source": "https://hepatitissa.asn.au/our-services/clean-needle-program/169-hepatitis-sa-cnp-sites",
+     "quote": "Syringe Vending Machines [...] Hendon - Aboriginal Community Connect / Kurlana Tampawardli 45-47 Tapleys Hill Road Hendon | Vending machine available 24/7",
+     "hours": "Vending machine available 24/7",
+     "kind_note": "vending machine, 24 hours"
+    },
+    {
+     "label": "DASSA Central Services",
+     "address": "91 Magill Road, Stepney SA",
+     "type": "machine",
+     "source": "https://hepatitissa.asn.au/our-services/clean-needle-program/169-hepatitis-sa-cnp-sites",
+     "quote": "Syringe Vending Machines [...] Stepney - DASSA Central Services 91 Magill Road Stepney | Vending machine available 24/7",
+     "hours": "Vending machine available 24/7",
+     "kind_note": "vending machine, 24 hours"
+    }
+   ]
   },
   {
    "group": "Tasmania",
@@ -881,7 +1491,34 @@
    "phone": "1800 243 232",
    "quote": "The Needle and Syringe Program (NSP) is a non-judgemental, confidential, friendly service which aims to minimise the spread of blood-borne viruses through the provision of injecting equipment and ways to appropriately dispose of used injecting equipment.",
    "dated": null,
-   "note": "The page gives two answers on the number of sites. It says Anglicare manages two primary outlets and then lists three. The Department of Health’s list also shows three Anglicare primary outlets."
+   "note": "The page gives two answers on the number of sites. It says Anglicare manages two primary outlets and then lists three. The Department of Health’s list also shows three Anglicare primary outlets.",
+   "sites": [
+    {
+     "label": "Anglicare Glenorchy",
+     "address": "436 Main Road, Glenorchy TAS",
+     "type": "walk-in",
+     "source": "https://www.anglicare-tas.org.au/needle-and-syringe-program-nsp/",
+     "quote": "South Anglicare Glenorchy – 03 6213 3547 Open Monday to Friday 10 am to 4.30 pm. Closed for lunch 12 to 12.30 pm. 436 Main Road, Glenorchy",
+     "hours": "Open Monday to Friday 10 am to 4.30 pm. Closed for lunch 12 to 12.30 pm."
+    },
+    {
+     "label": "Anglicare Burnie",
+     "address": "51 Wilmot Street, Burnie TAS",
+     "type": "walk-in",
+     "source": "https://www.anglicare-tas.org.au/needle-and-syringe-program-nsp/",
+     "quote": "North West Anglicare Burnie – 03 6430 3342 51 Wilmot Street, Burnie Open Monday to Friday 10 am -2.3opm. *Not open on public holidays",
+     "hours": "Open Monday to Friday 10 am -2.3opm. *Not open on public holidays"
+    },
+    {
+     "label": "Anglicare Launceston",
+     "address": "118 Elizabeth Street, Launceston TAS",
+     "type": "walk-in",
+     "source": "https://www.anglicare-tas.org.au/needle-and-syringe-program-nsp/",
+     "quote": "North Anglicare Launceston 118 Elizabeth Street (a separate entrance just past the main entrance) Open Monday to Friday, 9:00 am – 12:00 pm, 12:30 pm – 4.00 pm",
+     "hours": "Open Monday to Friday, 9:00 am – 12:00 pm, 12:30 pm – 4.00 pm",
+     "kind_note": "separate entrance just past the main entrance"
+    }
+   ]
   },
   {
    "group": "Tasmania",
@@ -899,7 +1536,17 @@
    "phone": "03 6234 1242",
    "quote": "Hobart NSP is a Needle and Syringe Program (NSP), located at 319 Liverpool Street, Hobart. It is a harm reduction initiative that reduces the risks from injecting drug use, such as blood borne viruses and STI transmission.",
    "dated": null,
-   "note": "The page does not say who runs the outlet. We took that from the website it is published on and from the Department of Health’s outlet list. The page prints no phone number, date or cost."
+   "note": "The page does not say who runs the outlet. We took that from the website it is published on and from the Department of Health’s outlet list. The page prints no phone number, date or cost.",
+   "sites": [
+    {
+     "label": null,
+     "address": "319 Liverpool Street, Hobart TAS 7000",
+     "type": "walk-in",
+     "source": "https://tascahrd.org.au/hobart-nsp/",
+     "quote": "Hobart NSP is a Needle and Syringe Program (NSP), located at 319 Liverpool Street, Hobart.",
+     "hours": "Operating Hours (printed for TasCAHRD on its home page, not specifically for the needle and syringe program): Monday - Friday 9:00am - 4:00pm"
+    }
+   ]
   },
   {
    "group": "Tasmania",
@@ -917,7 +1564,16 @@
    "phone": "(03) 6423 6635",
    "quote": "YFCC offers a safe and accessible environment for the distribution of sterile injecting equipment and safe disposal of used injecting equipment. The YFCC NSP outlet provides a point for contact and continuity for client’s needs specifically around education, counselling and referral.",
    "dated": null,
-   "note": "The page does not say which office houses the outlet. Devonport comes from the Department of Health’s outlet list, which gives the same phone number. The page prints that number only in its footer, and the two pages give different street numbers on Stewart Street."
+   "note": "YFCC’s contact page lists the needle and syringe program under its Devonport head office at 62 Stewart Street, the address and phone number the Department of Health’s outlet list also gives. The program page itself prints the number only in its footer.",
+   "sites": [
+    {
+     "label": null,
+     "address": "62 Stewart Street, Devonport TAS 7310",
+     "type": "walk-in",
+     "source": "https://yfcc.com.au/contact/",
+     "quote": "Devonport Head Office 62 Stewart Street, Devonport 7310 (03) 6423 6635 reception@yfcc.com.au SERVICES Needle and Syringe Program (NSP)"
+    }
+   ]
   },
   {
    "group": "Australian Capital Territory",
@@ -989,7 +1645,23 @@
    "phone": "NSP Civic 02 6143 5800, NSP Phillip 02 6132 4900",
    "quote": "The Needle and Syringe Program (NSP) is a public health measure that provides sterile injecting equipment to prevent the spread of blood borne viruses in the ACT.",
    "dated": null,
-   "note": "This is the page the ACT Government and Canberra Health Services send readers to for locations. Its list of locations did not load for us without JavaScript. The page prints no date, and its page data shows it was last changed on 7 September 2023."
+   "note": "This is the page the ACT Government and Canberra Health Services send readers to for locations. Its list of locations did not load for us without JavaScript. The page prints no date, and its page data shows it was last changed on 7 September 2023.",
+   "sites": [
+    {
+     "label": "Civic Community Health Centre",
+     "address": "1 Moore Street, Canberra City ACT 2601",
+     "type": "walk-in",
+     "source": "https://directionshealth.com/needle-syringe-program/",
+     "quote": "### NSP Civic\n\nLocated at Civic Community Health Centre 1 Moore Street Canberra City ACT 2601\n\n02 6143 5800"
+    },
+    {
+     "label": "Phillip Community Health Centre",
+     "address": "1 Keltie Street, Phillip ACT 2606",
+     "type": "walk-in",
+     "source": "https://directionshealth.com/needle-syringe-program/",
+     "quote": "### NSP Phillip\n\nLocated at Phillip Community Health Centre 1 Keltie Street Phillip ACT 2606\n\n02 6132 4900"
+    }
+   ]
   },
   {
    "group": "Northern Territory",
@@ -1043,7 +1715,33 @@
    "phone": "Darwin 08 8944 7777, Alice Springs 08 8953 3172, Palmerston 08 8931 3676",
    "quote": "NTAHC has 3 primary NSP’s offering a full range of injecting equipment to People Who Inject Drugs (PWID). NTAHC NSP’s are staffed by peers (current or ex-users) able to provide expert knowledge on various issues around drug use.",
    "dated": null,
-   "note": "The page says the Darwin site has moved to 1 Searcy Street. It prints the Palmerston address two ways. It has a short section about steroids under its safer use heading, and does not say the service sees people who inject steroids."
+   "note": "The page says the Darwin site has moved to 1 Searcy Street. It prints the Palmerston address two ways. It has a short section about steroids under its safer use heading, and does not say the service sees people who inject steroids.",
+   "sites": [
+    {
+     "label": null,
+     "address": "1 Searcy St, Darwin NT 0800",
+     "type": "walk-in",
+     "source": "https://www.ntahc.org.au/harm-reduction-nsp",
+     "quote": "Darwin NTAHC NSP\n1 Searcy St, Darwin NT 0800.\nOpen 8:30am to 5pm Monday to Friday\nPh (08) 8944 7777",
+     "hours": "Open 8:30am to 5pm Monday to Friday"
+    },
+    {
+     "label": null,
+     "address": "Suite 7, 3 Gurd St, Palmerston Health Precinct, Farrar NT 0830",
+     "type": "walk-in",
+     "source": "https://www.ntahc.org.au/harm-reduction-nsp",
+     "quote": "Palmerston NTAHC NSP\nSuite 7, 3 Gurd St, Palmerston Health Precinct, Farrar NT 0830\nOpen 9:30am to 5:30pm Monday to Friday. Closed for lunch 1:00pm to 1:30pm.\nPh 08) 8931 3676",
+     "hours": "Open 9:30am to 5:30pm Monday to Friday. Closed for lunch 1:00pm to 1:30pm."
+    },
+    {
+     "label": null,
+     "address": "Shop 3 Reg Harris Lane, Todd Mall, Alice Springs NT 0870",
+     "type": "walk-in",
+     "source": "https://www.ntahc.org.au/harm-reduction-nsp",
+     "quote": "Alice Springs NTAHC NSP\nShop 3 Reg Harris Lane, Todd Mall, Alice Springs NT 0870\nOpen 8:30 am to 5:00pm Monday to Friday. Closed for lunch 12:00 to 1:00pm.\nPh 08) 8953 3172",
+     "hours": "Open 8:30 am to 5:00pm Monday to Friday. Closed for lunch 12:00 to 1:00pm."
+    }
+   ]
   },
   {
    "group": "Northern Territory",
@@ -1061,7 +1759,57 @@
    "phone": "Darwin 08 8999 2678, Alice Springs 08 8951 7549, Tennant Creek 08 8962 4259, Katherine 08 8973 9049, Nhulunbuy 08 8987 0357",
    "quote": "Clinic 34 is a specialised sexual health service that provides testing and treatment for sexually transmitted infections (STIs) and blood borne viruses in the Northern Territory (NT).",
    "dated": null,
-   "note": "Clinic 34 is a secondary outlet of the NT program. Two official pages give different Alice Springs addresses. This page prints Eurilpa House, 25 Todd Street, and NTAHC’s page prints Building 2, Stuart Terrace. The page says the Darwin clinic is currently not taking walk-in appointments."
+   "note": "Clinic 34 is a secondary outlet of the NT program. Two official pages give different Alice Springs addresses. This page prints Eurilpa House, 25 Todd Street, and NTAHC’s page prints Building 2, Stuart Terrace. The page says the Darwin clinic is currently not taking walk-in appointments.",
+   "sites": [
+    {
+     "label": "Darwin",
+     "address": "Red Wing, John Hargrave Building (Building 4), Royal Darwin Hospital (RDH), 105 Rocklands Drive, Tiwi NT 0810",
+     "type": "walk-in",
+     "source": "https://nt.gov.au/wellbeing/hospitals-health-services/sexual-health-services/clinic-34",
+     "quote": "Location\nRed Wing, John Hargrave Building (Building 4)\nRoyal Darwin Hospital (RDH)\n105 Rocklands Drive\nTiwi NT 0810",
+     "hours": "Currently not taking walk-in appointments. Clinic hours: Monday 8:30am to 3:30pm; Tuesday 8:30am to 3:30pm; Wednesday 10:30am to 3:30pm; Thursday 8:30am to 3:30pm; Friday 8:30am to 3pm",
+     "kind_note": "call first"
+    },
+    {
+     "label": "Alice Springs",
+     "address": "Ground Floor, Eurilpa House, 25 Todd Street, Alice Springs NT 0870",
+     "type": "walk-in",
+     "source": "https://nt.gov.au/wellbeing/hospitals-health-services/sexual-health-services/clinic-34",
+     "quote": "Clinic hours are Monday to Friday 8am to 12pm and 1pm to 4pm.\nTo make an appointment, call 08 8951 7549.\nLocation\nGround Floor, Eurilpa House\n25 Todd Street\nAlice Springs NT 0870",
+     "hours": "Monday to Friday 8am to 12pm and 1pm to 4pm",
+     "kind_note": "call first"
+    },
+    {
+     "label": "Tennant Creek",
+     "address": "Tennant Creek Hospital, Corner Windly and Schmidt Streets, Tennant Creek NT 0860",
+     "type": "walk-in",
+     "source": "https://nt.gov.au/wellbeing/hospitals-health-services/sexual-health-services/clinic-34",
+     "quote": "Clinic hours are Monday to Friday 8:30am to 4pm, call 08 8962 4259.\nLocation\nTennant Creek Hospital\nCorner Windly and Schmidt Streets\nTennant Creek NT 0860",
+     "hours": "Monday to Friday 8:30am to 4pm",
+     "kind_note": "call first"
+    },
+    {
+     "label": "Katherine",
+     "address": "First floor, O'Keefe House, Katherine Hospital campus, Gorge Road, Katherine NT 0852",
+     "type": "walk-in",
+     "source": "https://nt.gov.au/wellbeing/hospitals-health-services/sexual-health-services/clinic-34",
+     "quote": "Clinic hours may vary. To book an appointment, call 08 8973 9049.\nLocation\nFirst floor, O'Keefe House\nKatherine Hospital campus\nGorge Road\nKatherine NT 0852",
+     "hours": "Clinic hours may vary.",
+     "kind_note": "call first",
+     "map": "Katherine Hospital, Gorge Road, Katherine NT 0852"
+    },
+    {
+     "label": "Nhulunbuy",
+     "address": "CDC Building, Corner of Matthew Flinders Way and Chesterfield Circuit, Endeavour Square, Nhulunbuy Community, Nhulunbuy NT 0880",
+     "type": "walk-in",
+     "source": "https://nt.gov.au/wellbeing/hospitals-health-services/sexual-health-services/clinic-34",
+     "quote": "Clinic hours are Monday to Friday 9am to 3:30pm, call 08 8987 0357\nClosed public holiday’s.\nLocation\nCDC Building\nCorner of Matthew Flinders Way and Chesterfield Circuit\nEndeavour Square, Nhulunbuy Community\nNhulunbuy NT 0880",
+     "hours": "Monday to Friday 9am to 3:30pm. Closed public holiday’s.",
+     "kind_note": "call first"
+    }
+   ],
+   "sites_note": "The page says appointments are encouraged at every clinic and that Darwin is not taking walk-in appointments, so call before you go."
   }
- ]
+ ],
+ "sites_checked": "12 December 2026"
 }

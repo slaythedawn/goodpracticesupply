@@ -138,6 +138,27 @@ def fine(text, raw=False):
     return '<p data-d="fine">%s</p>' % (text if raw else E(text))
 
 
+def sites(rows, label='Where to go'):
+    """Street addresses for the places an entry can be visited.
+
+    rows are dicts with label, address and, where it differs, phone. Each
+    address was printed on the service's own page, so the map link is to the
+    address and not a search for a name.
+    """
+    o = []
+    for r in rows:
+        name = r.get('label') or ''
+        addr = r['address']
+        text = addr if not name or name.lower() in addr.lower() else '%s, %s' % (name, addr)
+        o.append('<li><span data-d="site-pin">%s</span><span data-d="site-text">%s%s</span>'
+                 '<a data-d="site-map" href="https://www.google.com/maps/search/?api=1&amp;query=%s" '
+                 'target="_blank" rel="noopener" aria-label="Map of %s">Map</a></li>\n'
+                 % (icon('pin'), E(text),
+                    ' <span data-d="site-kind">%s</span>' % E(r['kind_note']) if r.get('kind_note') else '',
+                    E(urllib.parse.quote_plus(r.get('map') or addr)), E(text)))
+    return ('<div data-d="sites"><p data-d="k">%s</p>\n<ul>\n%s</ul></div>\n' % (E(label), ''.join(o)))
+
+
 def anchor(name):
     return re.sub(r'-+', '-', ''.join(ch if ch.isalnum() else '-' for ch in name.lower())).strip('-')
 
