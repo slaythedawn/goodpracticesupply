@@ -34,7 +34,124 @@
    "phone": "08 9394 5000",
    "updated": null,
    "note": "The page is written about discarded needles, and the container wording comes from its steps for picking one up. One of those steps says “Put the container in a domestic rubbish bin”. The council’s A to Z waste guide says “Syringes must not be disposed of in kerbside bins.” The two pages do not agree about the household bin. Neither says whether the public units take a full sharps container.",
-   "bin": false
+   "bin": false,
+   "places": [
+    {
+     "label": "Settlers Common, Environment Centre",
+     "address": "Triton Crescent, Bedfordale WA",
+     "source": "https://my.armadale.wa.gov.au/service/public-health/needles-and-syringes/",
+     "quote": "Settlers Common, Environment Centre | Triton Crescent | Bedfordale",
+     "map": "Settlers Common, Environment Centre, Triton Crescent, Bedfordale WA"
+    },
+    {
+     "label": "Armadale Arena Public Toilets",
+     "address": "4 Townley St, Armadale WA",
+     "source": "https://my.armadale.wa.gov.au/service/public-health/needles-and-syringes/",
+     "quote": "Armadale Arena Public Toilets | 4 Townley St | Armadale"
+    },
+    {
+     "label": "Lions Park Public Toilets",
+     "address": "3265 Albany Hwy, Armadale WA",
+     "source": "https://my.armadale.wa.gov.au/service/public-health/needles-and-syringes/",
+     "quote": "Lions Park Public Toilets | 3265 Albany Hwy | Armadale"
+    },
+    {
+     "label": "Memorial Park Public Toilets",
+     "address": "Cnr Orchard Ave and Jull St, Armadale WA",
+     "source": "https://my.armadale.wa.gov.au/service/public-health/needles-and-syringes/",
+     "quote": "Memorial Park Public Toilets | Cnr Orchard Ave and Jull St | Armadale",
+     "map": "Memorial Park Public Toilets, Cnr Orchard Ave and Jull St, Armadale WA"
+    },
+    {
+     "label": "Minnawarra Park Public Toilets",
+     "address": "Cnr Orchard Ave and Armadale Rd WA",
+     "source": "https://my.armadale.wa.gov.au/service/public-health/needles-and-syringes/",
+     "quote": "Minnawarra Park Public Toilets | Cnr Orchard Ave and Armadale Rd | Armadale",
+     "map": "Minnawarra Park Public Toilets, Cnr Orchard Ave and Armadale Rd WA"
+    },
+    {
+     "label": "Morgan Park Pavilion",
+     "address": "Ironcap Place, Armadale WA",
+     "source": "https://my.armadale.wa.gov.au/service/public-health/needles-and-syringes/",
+     "quote": "Morgan Park Pavilion | Ironcap Place | Armadale",
+     "map": "Morgan Park Pavilion, Ironcap Place, Armadale WA"
+    },
+    {
+     "label": "Perth Hills Armadale Visitor Centre Public Toilets",
+     "address": "40 Jull St, Armadale WA",
+     "source": "https://my.armadale.wa.gov.au/service/public-health/needles-and-syringes/",
+     "quote": "Perth Hills Armadale Visitor Centre Public Toilets | 40 Jull St | Armadale"
+    },
+    {
+     "label": "Forrestdale Hall",
+     "address": "3 Weld St, Forrestdale WA",
+     "source": "https://my.armadale.wa.gov.au/service/public-health/needles-and-syringes/",
+     "quote": "Forrestdale Hall | 3 Weld St | Forrestdale"
+    },
+    {
+     "label": "Champion Lakes Public Toilets",
+     "address": "Henley Dr, Champion Lakes WA",
+     "source": "https://my.armadale.wa.gov.au/service/public-health/needles-and-syringes/",
+     "quote": "Champion Lakes Public Toilets | Henley Dr | Champion Lakes",
+     "map": "Champion Lakes Public Toilets, Henley Dr, Champion Lakes WA"
+    },
+    {
+     "label": "Borrello Park Public Toilets",
+     "address": "Orchid Dr, Roleystone WA",
+     "source": "https://my.armadale.wa.gov.au/service/public-health/needles-and-syringes/",
+     "quote": "Borrello Park Public Toilets | Orchid Dr | Roleystone",
+     "map": "Borrello Park Public Toilets, Orchid Dr, Roleystone WA"
+    },
+    {
+     "label": "Cross Park Public Toilets",
+     "address": "Cnr Wygonda Rd and Jarrah Rd, Roleystone WA",
+     "source": "https://my.armadale.wa.gov.au/service/public-health/needles-and-syringes/",
+     "quote": "Cross Park Public Toilets | Cnr Wygonda Rd and Jarrah Rd | Roleystone",
+     "map": "Cross Park Public Toilets, Cnr Wygonda Rd and Jarrah Rd, Roleystone WA"
+    },
+    {
+     "label": "Fancote Park - The Castle",
+     "address": "Page Rd, Kelmscott WA",
+     "source": "https://my.armadale.wa.gov.au/service/public-health/needles-and-syringes/",
+     "quote": "Fancote Park - The Castle | Page Rd | Kelmscott",
+     "map": "Fancote Park - The Castle, Page Rd, Kelmscott WA"
+    },
+    {
+     "label": "John Dunn Memorial Park Public Toilets",
+     "address": "Third Ave, Kelmscott WA",
+     "source": "https://my.armadale.wa.gov.au/service/public-health/needles-and-syringes/",
+     "quote": "John Dunn Memorial Park Public Toilets | Third Ave | Kelmscott",
+     "map": "John Dunn Memorial Park Public Toilets, Third Ave, Kelmscott WA"
+    },
+    {
+     "label": "Frye Park Public Toilets",
+     "address": "Clifton St, Kelmscott WA",
+     "source": "https://my.armadale.wa.gov.au/service/public-health/needles-and-syringes/",
+     "quote": "Frye Park Public Toilets | Clifton St | Kelmscott",
+     "map": "Frye Park Public Toilets, Clifton St, Kelmscott WA"
+    },
+    {
+     "label": "Rushton Park Public Toilets",
+     "address": "River Rd, Kelmscott WA",
+     "source": "https://my.armadale.wa.gov.au/service/public-health/needles-and-syringes/",
+     "quote": "Rushton Park Public Toilets | River Rd | Kelmscott",
+     "map": "Rushton Park Public Toilets, River Rd, Kelmscott WA"
+    },
+    {
+     "label": "Creyk Park Pavilion Public Toilets",
+     "address": "Kembla St, Kelmscott WA",
+     "source": "https://my.armadale.wa.gov.au/service/public-health/needles-and-syringes/",
+     "quote": "Creyk Park Pavilion Public Toilets | Kembla St | Kelmscott",
+     "map": "Creyk Park Pavilion Public Toilets, Kembla St, Kelmscott WA"
+    },
+    {
+     "label": "Bob Blackburn Pavilion",
+     "address": "Challis Rd, Seville Grove WA",
+     "source": "https://my.armadale.wa.gov.au/service/public-health/needles-and-syringes/",
+     "quote": "Bob Blackburn Pavilion | Challis Rd | Seville Grove",
+     "map": "Bob Blackburn Pavilion, Challis Rd, Seville Grove WA"
+    }
+   ]
   },
   {
    "council": "Bassendean",
@@ -69,7 +186,15 @@
    "phone": null,
    "updated": null,
    "note": "The quoted sentence introduces a list that includes “Needles and sharps”. The page says the items on it never go in a kerbside bin. The council’s Baywaste transfer station page lists “Needles, sharps and medications” as not accepted there. The state’s page for the Household Hazardous Waste Program, which the council says funds the free drop-off, lists “Sharps and needles” as not covered. The council’s page and the state’s page do not agree.",
-   "bin": false
+   "bin": false,
+   "places": [
+    {
+     "label": "Red Hill Waste Management Facility",
+     "address": "1094 Toodyay Road, Red Hill WA",
+     "source": "https://www.bayswater.wa.gov.au/hhw",
+     "quote": "Yes. EMRC runs the Red Hill Waste Management Facility, a permanent HHW facility open 7 days a week. Location: 1094 Toodyay Road, Red Hill"
+    }
+   ]
   },
   {
    "council": "Belmont",
@@ -300,7 +425,15 @@
    "phone": "08 9550 3777",
    "updated": null,
    "note": "The page does not say whether the containers the council provides are free, or what counts as an approved container. Its steps for a syringe found in a public place say to seal it in a rigid plastic container and “place the container in your general waste bin” or take it to the council’s sharps disposal. It does not say the same about a resident’s own sharps.",
-   "bin": false
+   "bin": false,
+   "places": [
+    {
+     "label": "City of Mandurah Administration Building",
+     "address": "3 Peel Street WA",
+     "source": "https://www.mandurah.wa.gov.au/my-home-property-and-rates/rubbish-and-recycling/asbestos-hazardous-and-special-waste",
+     "quote": "The City of Mandurah Administration Building (3 Peel Street) provides sharps containers and accepts safe disposal of sharps when placed in an approved container."
+    }
+   ]
   },
   {
    "council": "Melville",
@@ -555,5 +688,6 @@
    "updated": null,
    "note": "The council’s drop off page lists “Sharps and needles” as not accepted under the Household Hazardous Waste Program and gives no alternative for them."
   }
- ]
+ ],
+ "places_checked": "13 December 2026"
 }

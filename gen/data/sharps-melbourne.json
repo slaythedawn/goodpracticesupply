@@ -41,7 +41,15 @@
    "phone": "(03) 9599 4417",
    "updated": null,
    "note": "The page sets a limit of one container per person.",
-   "declines": false
+   "declines": false,
+   "places": [
+    {
+     "label": "Bayside City Council Corporate Centre",
+     "address": "76 Royal Avenue, Sandringham VIC",
+     "source": "https://www.bayside.vic.gov.au/council/public-health/sharps-and-needles-disposal",
+     "quote": "You can collect and dispose of your sharps containers at the Customer Service counter at Bayside City Council Corporate Centre, 76 Royal Avenue Sandringham. We have a limit of one container per person."
+    }
+   ]
   },
   {
    "council": "Boroondara",
@@ -100,7 +108,15 @@
    "phone": "1300 787 624",
    "updated": null,
    "note": "The page names no pharmacies. It links to a directory of needle and syringe services.",
-   "declines": false
+   "declines": false,
+   "places": [
+    {
+     "label": "Civic Centre",
+     "address": "20 Siding Avenue, Officer VIC",
+     "source": "https://www.cardinia.vic.gov.au/services/waste-and-recycling/waste-drop",
+     "quote": "Collect free empty sharps containers from our customer service centre at: Civic Centre 20 Siding Avenue Officer [...] Return full containers to our customer service centre at 20 Siding Avenue, Officer."
+    }
+   ]
   },
   {
    "council": "Casey",
@@ -180,7 +196,29 @@
    "phone": "03 9524 3333",
    "updated": null,
    "note": null,
-   "declines": false
+   "declines": false,
+   "places": [
+    {
+     "label": "Glen Eira City Council, Service Centre",
+     "address": "Corner Glen Eira and Hawthorn Roads, Caulfield VIC",
+     "source": "https://www.gleneira.vic.gov.au/services/support-and-safety/public-health/syringes-and-needle-disposal",
+     "quote": "Glen Eira City Council — Service Centre Corner Glen Eira and Hawthorn Roads, Caulfield Open Monday to Friday, 8am to 5.30pm",
+     "map": "Glen Eira City Council, Service Centre, Corner Glen Eira and Hawthorn Roads, Caulfield VIC"
+    },
+    {
+     "label": "Caulfield Community Health Service",
+     "address": "260 Kooyong Road, Caulfield VIC",
+     "source": "https://www.gleneira.vic.gov.au/services/support-and-safety/public-health/syringes-and-needle-disposal",
+     "quote": "These organisations coordinate our local program: Caulfield Community Health Service 260 Kooyong Road, Caulfield 03 9076 6666 Monday to Friday, 9am to 4.30pm"
+    },
+    {
+     "label": "Connect Health and Community",
+     "address": "Gardners Road, Bentleigh East VIC",
+     "source": "https://www.gleneira.vic.gov.au/services/support-and-safety/public-health/syringes-and-needle-disposal",
+     "quote": "Connect Health and Community Gardners Road, Bentleigh East 03 9575 5333 Monday to Friday, 12.45pm to 4.45pm",
+     "map": "Connect Health and Community, Gardners Road, Bentleigh East VIC"
+    }
+   ]
   },
   {
    "council": "Greater Dandenong",
@@ -201,7 +239,15 @@
    "phone": "(03) 8571 1000",
    "updated": null,
    "note": "The page lists three places where residents can leave full containers and collect new ones. It gives no rules about the container.",
-   "declines": false
+   "declines": false,
+   "places": [
+    {
+     "label": "Monash Health Needle Syringe Program",
+     "address": "Level 1, 9-11 Pultney Street, Dandenong VIC",
+     "source": "https://www.greaterdandenong.vic.gov.au/health-and-wellbeing/syringes",
+     "quote": "Monash Health Needle Syringe Program, Level 1, 9-11 Pultney Street, Dandenong (Monash Health Community Building) Telephone: 9792 7631 Open hours: Monday to Friday 9am–5pm"
+    }
+   ]
   },
   {
    "council": "Hobsons Bay",
@@ -236,7 +282,27 @@
    "phone": "(03) 9205 2200",
    "updated": null,
    "note": null,
-   "declines": false
+   "declines": false,
+   "places": [
+    {
+     "label": "Customer service centre",
+     "address": "1079 Pascoe Vale Road, Broadmeadows VIC",
+     "source": "https://www.hume.vic.gov.au/Community-Services/Health/Disposing-of-syringes",
+     "quote": "Our customer service centres are located at: 1079 Pascoe Vale Road, Broadmeadows"
+    },
+    {
+     "label": "Customer service centre",
+     "address": "75-95 Central Park Avenue, Craigieburn VIC",
+     "source": "https://www.hume.vic.gov.au/Community-Services/Health/Disposing-of-syringes",
+     "quote": "Our customer service centres are located at: [...] 75-95 Central Park Avenue, Craigieburn"
+    },
+    {
+     "label": "Customer service centre",
+     "address": "44 Macedon Street, Sunbury VIC",
+     "source": "https://www.hume.vic.gov.au/Community-Services/Health/Disposing-of-syringes",
+     "quote": "Our customer service centres are located at: [...] 44 Macedon Street, Sunbury"
+    }
+   ]
   },
   {
    "council": "Kingston",
@@ -256,7 +322,15 @@
    "phone": "1300 653 356",
    "updated": null,
    "note": "Containers are collected and returned at the Cheltenham offices on weekdays. The page names no pharmacies and points to the state needle and syringe program.",
-   "declines": false
+   "declines": false,
+   "places": [
+    {
+     "label": "Cheltenham offices",
+     "address": "1230 Nepean Highway, Cheltenham VIC",
+     "source": "https://www.kingston.vic.gov.au/services/health-and-support/sharps-disposal",
+     "quote": "Containers can be collected and dropped off at our Cheltenham offices at 1230 Nepean Highway, Cheltenham, Monday to Friday, 9 am to 5 pm. A free replacement container can be supplied when needed."
+    }
+   ]
   },
   {
    "council": "Knox",
@@ -278,7 +352,21 @@
    "phone": "(03) 9298 8000",
    "updated": null,
    "note": "The only council page we read that lists individual pharmacies. One of them does not take drop-offs, and another charges for a replacement container.",
-   "declines": false
+   "declines": false,
+   "places": [
+    {
+     "label": "EACH - Knox",
+     "address": "1063 Burwood Highway, Ferntree Gully VIC",
+     "source": "https://www.knox.vic.gov.au/our-services/safety-and-emergencies/dispose-syringes-and-needles",
+     "quote": "Ferntree Gully | EACH - Knox 1063 Burwood Highway, Ferntree Gully Phone: 1300 003 224 | Monday to Friday 9 am to 5 pm"
+    },
+    {
+     "label": "Knox City Council",
+     "address": "511 Burwood Highway, Wantirna South VIC",
+     "source": "https://www.knox.vic.gov.au/our-services/safety-and-emergencies/dispose-syringes-and-needles",
+     "quote": "Wantirna South | Knox City Council Customer Service Counter 511 Burwood Highway, Wantirna South Phone: 9298 8000 | Monday to Friday 8:30 am to 5 pm"
+    }
+   ]
   },
   {
    "council": "Manningham",
@@ -313,7 +401,15 @@
    "phone": "(03) 9688 0200",
    "updated": null,
    "note": "The page is mainly about reporting needles found in public places. It does not say the council takes containers itself.",
-   "declines": false
+   "declines": false,
+   "places": [
+    {
+     "label": "Health Works",
+     "address": "4-12 Buckley Street, Footscray VIC",
+     "source": "https://www.maribyrnong.vic.gov.au/Residents/Staying-safe-and-healthy/Clean-communities/Report-a-needle-or-syringe",
+     "quote": "If you have a medical condition that requires the use of needles, you can exchange syringe containers at Health Works, 4-12 Buckley Street, Footscray"
+    }
+   ]
   },
   {
    "council": "Maroondah",
@@ -410,7 +506,21 @@
    "phone": "(03) 9518 3555",
    "updated": null,
    "note": "The page is written mostly for someone who has found a syringe. Its section on containers covers anyone throwing away syringes of their own.",
-   "declines": false
+   "declines": false,
+   "places": [
+    {
+     "label": "Monash Council Civic Centre",
+     "address": "293 Springvale Road, Glen Waverley VIC 3150",
+     "source": "https://www.monash.vic.gov.au/Community/Health-Wellbeing/Public-Health/Syringe-Disposal",
+     "quote": "When full, the containers can be dropped off at: Monash Council Civic Centre, 293 Springvale Road, Glen Waverley."
+    },
+    {
+     "label": "Oakleigh Service Centre",
+     "address": "3 Atherton Road, Oakleigh VIC",
+     "source": "https://www.monash.vic.gov.au/Community/Health-Wellbeing/Public-Health/Syringe-Disposal",
+     "quote": "When full, the containers can be dropped off at: [...] Oakleigh Service Centre - 3 Atherton Road, Oakleigh."
+    }
+   ]
   },
   {
    "council": "Moonee Valley",
@@ -430,7 +540,16 @@
    "phone": "(03) 9243 8888",
    "updated": null,
    "note": "Full containers go into a disposal chute at the Civic Centre. The page says some local pharmacies take containers when the Civic Centre is closed, and names none. It prints no price for residents, and sells containers to registered personal care and body art businesses.",
-   "declines": false
+   "declines": false,
+   "places": [
+    {
+     "label": "Civic Centre",
+     "address": "Kellaway Avenue VIC",
+     "source": "https://mvcc.vic.gov.au/live/my-house/waste-and-recycling/keeping-our-streets-clean-and-safe/",
+     "quote": "The syringe disposal chute at the Civic Centre on Kellaway Avenue is open from Monday to Friday 9am to 4pm for container disposal.",
+     "map": "Civic Centre, Kellaway Avenue VIC"
+    }
+   ]
   },
   {
    "council": "Mornington Peninsula",
@@ -470,7 +589,15 @@
    "phone": "(03) 9433 3111",
    "updated": null,
    "note": "The council does not take sharps. The page says a full container can be swapped at the pharmacies it names for a kit, free of cost.",
-   "declines": true
+   "declines": true,
+   "places": [
+    {
+     "label": "HealthAbility Eltham",
+     "address": "917 Main Road, Eltham VIC",
+     "source": "https://www.nillumbik.vic.gov.au/Community/Public-health-and-safety/Syringes",
+     "quote": "Residents are advised to return their full containers to one of the following locations: healthAbility Eltham 917 Main Road Eltham 9430 9100"
+    }
+   ]
   },
   {
    "council": "Port Phillip",
@@ -510,7 +637,15 @@
    "phone": "03 8290 1333",
    "updated": null,
    "note": null,
-   "declines": false
+   "declines": false,
+   "places": [
+    {
+     "label": "Stonnington City Centre",
+     "address": "311 Glenferrie Road, Malvern VIC",
+     "source": "https://www.stonnington.vic.gov.au/Community/Community-health-and-wellbeing/Dispose-of-syringes-safely",
+     "quote": "You can pick up or return a container for disposal at the Stonnington City Centre at 311 Glenferrie Road, Malvern."
+    }
+   ]
   },
   {
    "council": "Whitehorse",
@@ -531,7 +666,15 @@
    "phone": "(03) 9262 6333",
    "updated": null,
    "note": "The page suggests ringing the non-council centres first to check availability and any fee.",
-   "declines": false
+   "declines": false,
+   "places": [
+    {
+     "label": "HealthAbility",
+     "address": "Level 2 2/43 Carrington Rd, Box Hill VIC",
+     "source": "https://www.whitehorse.vic.gov.au/waste-environment/sharps-containers-collection-disposal",
+     "quote": "healthAbility | Level 2 2/43 Carrington Rd Box Hill | 8843 2222"
+    }
+   ]
   },
   {
    "council": "Whittlesea",
@@ -569,7 +712,15 @@
    "phone": "1300 023 411",
    "updated": null,
    "note": "The wording covers only people with diabetes. Registered businesses can buy containers from the council.",
-   "declines": false
+   "declines": false,
+   "places": [
+    {
+     "label": "Sharps disposal bin",
+     "address": "45 Princes Hwy, Werribee VIC",
+     "source": "https://www.wyndham.vic.gov.au/services/waste-recycling/other-waste-and-recycling-services-initiatives/other-waste-recycling-services",
+     "quote": "Once used, these sharps containers may be dropped off at the sharps disposal bin located at the front of the property at 45 Princes Hwy Werribee. All containers must be sealed."
+    }
+   ]
   },
   {
    "council": "Yarra",
@@ -589,7 +740,33 @@
    "phone": "(03) 9205 5555",
    "updated": null,
    "note": "The council does not take sharps. The page says the Department of Health recommends an approved syringe disposal container, or a hard plastic container such as an empty detergent bottle.",
-   "declines": true
+   "declines": true,
+   "places": [
+    {
+     "label": "Innerspace",
+     "address": "4 Johnston Street, Collingwood VIC",
+     "source": "https://www.yarracity.vic.gov.au/residents/bins-waste-recycling-and-cleansing/cleaning-and-maintenance/disposing-syringes",
+     "quote": "In Yarra, four collection points accept full syringe disposal containers. Innerspace 4 Johnston Street, Collingwood Phone: 9448 5530"
+    },
+    {
+     "label": "Cohealth - Collingwood",
+     "address": "365 Hoddle St, Collingwood VIC",
+     "source": "https://www.yarracity.vic.gov.au/residents/bins-waste-recycling-and-cleansing/cleaning-and-maintenance/disposing-syringes",
+     "quote": "cohealth - Collingwood 365 Hoddle St, Collingwood Phone: 9448 5528"
+    },
+    {
+     "label": "Cohealth - Fitzroy",
+     "address": "75 Brunswick St, Fitzroy VIC",
+     "source": "https://www.yarracity.vic.gov.au/residents/bins-waste-recycling-and-cleansing/cleaning-and-maintenance/disposing-syringes",
+     "quote": "cohealth - Fitzroy 75 Brunswick St, Fitzroy Phone: 9448 5531"
+    },
+    {
+     "label": "North Richmond Community Health",
+     "address": "23 Lennox St, Richmond VIC",
+     "source": "https://www.yarracity.vic.gov.au/residents/bins-waste-recycling-and-cleansing/cleaning-and-maintenance/disposing-syringes",
+     "quote": "North Richmond Community Health 23 Lennox St, Richmond Phone: 9418 9800"
+    }
+   ]
   },
   {
    "council": "Yarra Ranges",
@@ -610,5 +787,6 @@
    "note": "A two-line entry in the council’s waste guide. Community Links are the council’s service counters. We confirmed sharps disposal at the Healesville one only.",
    "declines": false
   }
- ]
+ ],
+ "places_checked": "13 December 2026"
 }

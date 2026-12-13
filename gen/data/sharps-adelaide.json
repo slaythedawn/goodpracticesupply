@@ -54,7 +54,7 @@
   {
    "council": "Burnside",
    "slug": "burnside",
-   "url": "https://www.burnside.sa.gov.au/About-Council/New-Residents/Community/Health/Sharps-Disposal",
+   "url": "https://www.burnside.sa.gov.au/Environment-Sustainability/Waste-Recycling-Composting/Hazardous-Waste/Sharps-Disposal",
    "page_title": "Sharps Disposal - City of Burnside",
    "status": "found",
    "routes": [
@@ -73,7 +73,27 @@
    "updated": null,
    "note": "Full containers are handed in at the council’s Customer Service Desk, 401 Greenhill Road, Tusmore. The page gives its hours as Monday to Friday, 8.30 am to 5 pm. It prints container prices of $10.25 for 1.4 litres and $15.25 for 4.75 litres, and says those charges can change. It does not say whether handing in a full container costs anything. It recommends making contact with the outside services before attending.",
    "bin": false,
-   "declines": false
+   "declines": false,
+   "places": [
+    {
+     "label": "Customer Service Desk",
+     "address": "401 Greenhill Road, Tusmore SA",
+     "source": "https://www.burnside.sa.gov.au/Environment-Sustainability/Waste-Recycling-Composting/Hazardous-Waste/Sharps-Disposal",
+     "quote": "Sharps disposal is available at the Customer Service Desk located at 401 Greenhill Road Tusmore, during business hours (Monday – Friday 8.30 am – 5 pm)."
+    },
+    {
+     "label": "Eastern Health Authority",
+     "address": "101 Payneham Road, ST PETERS SA",
+     "source": "https://www.burnside.sa.gov.au/Environment-Sustainability/Waste-Recycling-Composting/Hazardous-Waste/Sharps-Disposal",
+     "quote": "Eastern Health Authority Sharps disposal service is available for residents only (not businesses). Monday - Friday, 9 am - 5 pm 101 Payneham Road, ST PETERS Ph: 8132 3600"
+    },
+    {
+     "label": "Diabetes SA",
+     "address": "159 Sir Donald Bradman Drive, HILTON SA",
+     "source": "https://www.burnside.sa.gov.au/Environment-Sustainability/Waste-Recycling-Composting/Hazardous-Waste/Sharps-Disposal",
+     "quote": "Diabetes SA Free service to its members. Monday – Friday, 9 am – 5 pm 159 Sir Donald Bradman Drive, HILTON Ph: 1300 198 204"
+    }
+   ]
   },
   {
    "council": "Campbelltown",
@@ -95,7 +115,15 @@
    "updated": null,
    "note": "One entry in the council’s tricky waste list. The list is introduced as items that cannot be placed in kerbside bins. The entry names no council drop-off point and gives no container rules.",
    "bin": false,
-   "declines": false
+   "declines": false,
+   "places": [
+    {
+     "label": "Drug and Alcohol Services SA - Central",
+     "address": "91 Magill Road, Stepney SA",
+     "source": "https://www.campbelltown.sa.gov.au/residents/waste-and-recycling/tricky-waste",
+     "quote": "There is a free drop-off at Drug and Alcohol Services SA - Central, 91 Magill Road, Stepney (phone 1300 131 340)."
+    }
+   ]
   },
   {
    "council": "Charles Sturt",
@@ -156,7 +184,7 @@
   {
    "council": "Marion",
    "slug": "marion",
-   "url": "https://www.marion.sa.gov.au/services-we-offer/public-health-and-safety/syringes-needles",
+   "url": "https://www.marion.sa.gov.au/resident-information/community-safety/syringes-and-needles",
    "page_title": "Syringes and needles | City of Marion",
    "status": "found",
    "routes": [
@@ -172,7 +200,43 @@
    "updated": "11 November 2026",
    "note": "The page is mainly about reporting syringes found on council land. The second sentence quoted is printed that way on the council’s page. Its only words on household bins are about loose needles and syringes in recycling.",
    "bin": false,
-   "declines": false
+   "declines": false,
+   "places": [
+    {
+     "label": "Administration Centre",
+     "address": "245 Sturt Road SA",
+     "source": "https://www.marion.sa.gov.au/resident-information/community-safety/syringes-and-needles",
+     "quote": "Ask a pharmacy, health service or council has a sharp disposal bin located at the front of the Administration Centre at 245 Sturt Road, Sturt."
+    },
+    {
+     "label": "Oaklands Reserve",
+     "address": "The Parade, Marion SA",
+     "source": "https://www.marion.sa.gov.au/resident-information/community-safety/syringes-and-needles",
+     "quote": "Oaklands Reserve - The Parade, Marion",
+     "map": "Oaklands Reserve, The Parade, Marion SA"
+    },
+    {
+     "label": "George Street Reserve",
+     "address": "George Street, Marion SA",
+     "source": "https://www.marion.sa.gov.au/resident-information/community-safety/syringes-and-needles",
+     "quote": "George Street Reserve - George Street, Marion",
+     "map": "George Street Reserve, George Street, Marion SA"
+    },
+    {
+     "label": "Mitchell Park Oval",
+     "address": "Bradley Grove, Mitchell Park SA",
+     "source": "https://www.marion.sa.gov.au/resident-information/community-safety/syringes-and-needles",
+     "quote": "Mitchell Park Oval - Bradley Grove, Mitchell Park",
+     "map": "Mitchell Park Oval, Bradley Grove, Mitchell Park SA"
+    },
+    {
+     "label": "Edwardstown Oval - Football Club",
+     "address": "Raglan Avenue and Robert Street, South Plympton SA",
+     "source": "https://www.marion.sa.gov.au/resident-information/community-safety/syringes-and-needles",
+     "quote": "Edwardstown Oval - Football Club, Raglan Avenue and Robert Street, South Plympton",
+     "map": "Edwardstown Oval - Football Club, Raglan Avenue and Robert Street, South Plympton SA"
+    }
+   ]
   },
   {
    "council": "Mitcham",
@@ -252,7 +316,15 @@
    "updated": null,
    "note": "The page says sharps must not go in regular household bins. The answer is one question in the council’s public health FAQ. It gives no hours for the bin.",
    "bin": false,
-   "declines": false
+   "declines": false,
+   "places": [
+    {
+     "label": "City of Playford Operations Centre",
+     "address": "12 Bishopstone Road, Davoren Park SA",
+     "source": "https://www.playford.sa.gov.au/SharpsDisposal",
+     "quote": "Playford residents can dispose of containers of needles at the sharps bin in the northern carpark of the City of Playford Operations Centre, 12 Bishopstone Road, Davoren Park."
+    }
+   ]
   },
   {
    "council": "Port Adelaide Enfield",
@@ -274,7 +346,28 @@
    "updated": null,
    "note": "The page says sharps containers cannot go in general waste, recycling, organics or street litter bins. The council’s two disposal centres are the Civic Centre at 163 St Vincent Street, Port Adelaide, and Greenacres Library at 2 Fosters Road, Greenacres. The Civic Centre sells a 1.4 litre container for $7 and a 5 litre container for $12.40. The page does not say whether dropping off a full container costs anything.",
    "bin": false,
-   "declines": false
+   "declines": false,
+   "places": [
+    {
+     "label": "Civic Centre",
+     "address": "163 St Vincent Street, Port Adelaide SA",
+     "source": "https://www.cityofpae.sa.gov.au/live/public-and-environmental-health/health-services",
+     "quote": "You can drop off your non-commercial medical waste sharps container at one of our disposal centres: Civic Centre, 163 St Vincent Street, Port Adelaide"
+    },
+    {
+     "label": "Greenacres Library",
+     "address": "2 Fosters Road, Greenacres SA",
+     "source": "https://www.cityofpae.sa.gov.au/live/public-and-environmental-health/health-services",
+     "quote": "You can drop off your non-commercial medical waste sharps container at one of our disposal centres: [...] Greenacres Library, 2 Fosters Road, Greenacres"
+    },
+    {
+     "label": "Wonggangga Turtpandi Aboriginal Primary Health Care Service",
+     "address": "Corner of Church and Dale Streets, Port Adelaide SA",
+     "source": "https://www.cityofpae.sa.gov.au/live/public-and-environmental-health/health-services",
+     "quote": "Wonggangga Turtpandi Aboriginal Primary Health Care Service, Corner of Church and Dale Streets, Port Adelaide",
+     "map": "Wonggangga Turtpandi Aboriginal Primary Health Care Service, Corner of Church and Dale Streets, Port Adelaide SA"
+    }
+   ]
   },
   {
    "council": "Prospect",
@@ -392,5 +485,6 @@
    "bin": false,
    "declines": false
   }
- ]
+ ],
+ "places_checked": "13 December 2026"
 }

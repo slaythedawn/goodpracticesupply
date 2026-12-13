@@ -230,6 +230,8 @@ def sharps_entry(r, checked, gap_advice=GAP_ADVICE, own=None, alone=False):
     if r.get('listed'):
         where += ' <span data-d="k">The page listed %s.</span>' % E(r['listed'])
     summary = '<p>%s</p>' % where
+    if r.get('places'):
+        summary += U.sites(r['places'], 'Drop-off addresses' if len(r['places']) > 1 else 'Drop-off address')
     tags = []
     if r['cost'] == 'Free':
         tags.append(('Free', 'good'))

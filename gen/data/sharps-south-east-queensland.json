@@ -104,7 +104,67 @@
    "phone": "07 3412 3412",
    "updated": null,
    "note": "The page does not offer the household bin for a resident’s own sharps. It says sharps containers can be bought from a pharmacy.",
-   "bin": false
+   "bin": false,
+   "places": [
+    {
+     "label": "Beenleigh Community Health Centre",
+     "address": "10-18 Mount Warren Boulevard, Beenleigh QLD",
+     "source": "https://www.logan.qld.gov.au/community/health-and-wellness/sharps",
+     "quote": "Beenleigh | Beenleigh Community Health Centre 10-18 Mount Warren Boulevard (Queensland Health) | 24 hours"
+    },
+    {
+     "label": "Beenleigh Transfer Station",
+     "address": "Wuraga Road (Corner of Beaudesert-Beenleigh Road) QLD",
+     "source": "https://www.logan.qld.gov.au/community/health-and-wellness/sharps",
+     "quote": "Beenleigh | Beenleigh Transfer Station Wuraga Road (Corner of Beaudesert-Beenleigh Road) | Daily - 7:00am to 4:50pm",
+     "map": "Beenleigh Transfer Station, Wuraga Road (Corner of Beaudesert-Beenleigh Road) QLD"
+    },
+    {
+     "label": "Carbrook SmartTip",
+     "address": "1801 Mount Cotton Road, Cornubia QLD",
+     "source": "https://www.logan.qld.gov.au/community/health-and-wellness/sharps",
+     "quote": "Cornubia | Carbrook SmartTip 1801 Mount Cotton Road | Daily - 7:00am to 5:00pm"
+    },
+    {
+     "label": "Greenbank Transfer Station",
+     "address": "Pub Lane, Greenbank QLD",
+     "source": "https://www.logan.qld.gov.au/community/health-and-wellness/sharps",
+     "quote": "Greenbank | Greenbank Transfer Station Pub Lane | Daily - 7:00am to 5:00pm",
+     "map": "Greenbank Transfer Station, Pub Lane, Greenbank QLD"
+    },
+    {
+     "label": "Browns Plains SmartTip",
+     "address": "349 Browns Plains Road, Heritage Park QLD",
+     "source": "https://www.logan.qld.gov.au/community/health-and-wellness/sharps",
+     "quote": "Heritage Park | Browns Plains SmartTip 349 Browns Plains Road | Daily - 7:00am to 5:00pm"
+    },
+    {
+     "label": "Browns Plains Community Health Centre",
+     "address": "Corner of Middle Road and Wineglass Drive, Hillcrest QLD",
+     "source": "https://www.logan.qld.gov.au/community/health-and-wellness/sharps",
+     "quote": "Hillcrest | Browns Plains Community Health Centre Corner of Middle Road and Wineglass Drive (Queensland Health) | 24 hours",
+     "map": "Browns Plains Community Health Centre, Corner of Middle Road and Wineglass Drive, Hillcrest QLD"
+    },
+    {
+     "label": "Logan Central Community Health Centre",
+     "address": "97 - 103 Wembley Road, Logan Central QLD",
+     "source": "https://www.logan.qld.gov.au/community/health-and-wellness/sharps",
+     "quote": "Logan Central | Logan Central Community Health Centre 97 - 103 Wembley Road (Queensland Health) | 24 hours"
+    },
+    {
+     "label": "Logan Central Library",
+     "address": "26 Wilbur Street, Logan Central QLD",
+     "source": "https://www.logan.qld.gov.au/community/health-and-wellness/sharps",
+     "quote": "Logan Central | Logan Central Library 26 Wilbur Street | 24 hours"
+    },
+    {
+     "label": "Logan Village Transfer Station",
+     "address": "Waterford-Tamborine Road, Logan Village QLD",
+     "source": "https://www.logan.qld.gov.au/community/health-and-wellness/sharps",
+     "quote": "Logan Village | Logan Village Transfer Station Waterford-Tamborine Road | Daily - 7:00am to 5:00pm",
+     "map": "Logan Village Transfer Station, Waterford-Tamborine Road, Logan Village QLD"
+    }
+   ]
   },
   {
    "council": "Moreton Bay",
@@ -163,7 +223,49 @@
    "phone": "(07) 3829 8999",
    "updated": null,
    "note": null,
-   "bin": true
+   "bin": true,
+   "places": [
+    {
+     "label": "Birkdale Recycling and Waste Centre",
+     "address": "537-609 Old Cleveland Rd East, Birkdale QLD",
+     "source": "https://www.redland.qld.gov.au/Community-safety-and-health/Health-risks-and-regulation/Needles-syringes-and-sharps",
+     "quote": "Birkdale 537-609 Old Cleveland Rd East, Birkdale"
+    },
+    {
+     "label": "Redland Bay Recycling and Waste Centre",
+     "address": "761-789 German Church Rd, Redland Bay QLD",
+     "source": "https://www.redland.qld.gov.au/Community-safety-and-health/Health-risks-and-regulation/Needles-syringes-and-sharps",
+     "quote": "Redland Bay 761-789 German Church Rd, Redland Bay"
+    },
+    {
+     "label": "North Stradbroke Island Recycling and Waste Centre",
+     "address": "East Coast Rd, Myora QLD",
+     "source": "https://www.redland.qld.gov.au/Community-safety-and-health/Health-risks-and-regulation/Needles-syringes-and-sharps",
+     "quote": "North Stradbroke Island East Coast Rd, Myora",
+     "map": "North Stradbroke Island Recycling and Waste Centre, East Coast Rd, Myora QLD"
+    },
+    {
+     "label": "Library",
+     "address": "Capalaba Place QLD",
+     "source": "https://www.redland.qld.gov.au/Community-safety-and-health/Health-risks-and-regulation/Needles-syringes-and-sharps",
+     "quote": "Capalaba Library, Capalaba Place, Toilets (mens/womens/disabled)",
+     "map": "Library, Capalaba Place QLD"
+    },
+    {
+     "label": "Weinam Creek Boat Ramp",
+     "address": "Banana Street, Redland Bay QLD",
+     "source": "https://www.redland.qld.gov.au/Community-safety-and-health/Health-risks-and-regulation/Needles-syringes-and-sharps",
+     "quote": "Redland Bay Weinam Creek Boat Ramp, Banana Street Toilet block near Ferry Terminal (mens/womens)",
+     "map": "Weinam Creek Boat Ramp, Banana Street, Redland Bay QLD"
+    },
+    {
+     "label": "Pye Lane",
+     "address": "Pye Lane, Wellington Point QLD",
+     "source": "https://www.redland.qld.gov.au/Community-safety-and-health/Health-risks-and-regulation/Needles-syringes-and-sharps",
+     "quote": "Wellington Point Pye Lane, Toilet block (mens/womens)",
+     "map": "Pye Lane, Pye Lane, Wellington Point QLD"
+    }
+   ]
   },
   {
    "council": "Scenic Rim",
@@ -234,7 +336,81 @@
    "phone": "131 872",
    "updated": null,
    "note": "The first place the page lists is “Your normal garbage bin.” Its two sections do not agree on containers: one rules out a soft drink bottle, and the other allows one for a needle found on private property.",
-   "bin": true
+   "bin": true,
+   "places": [
+    {
+     "label": "Greater Toowoomba Waste Management Facility",
+     "address": "O'Mara Road QLD",
+     "source": "https://www.tr.qld.gov.au/Community/Community-safety/Needles-syringes-and-sharps",
+     "quote": "Greater Toowoomba Waste Management Facility (O'Mara Road)",
+     "map": "Greater Toowoomba Waste Management Facility, O'Mara Road QLD"
+    },
+    {
+     "label": "Ruthven Reserve",
+     "address": "corner of Ruthven Street and Griffith Street, Harlaxton QLD",
+     "source": "https://www.tr.qld.gov.au/Community/Community-safety/Needles-syringes-and-sharps",
+     "quote": "Ruthven Reserve, corner of Ruthven Street and Griffith Street, Harlaxton (park between Weis Frozen Foods and the Railway line)",
+     "map": "Ruthven Reserve, corner of Ruthven Street and Griffith Street, Harlaxton QLD"
+    },
+    {
+     "label": "Kearney’s Spring sporting complex",
+     "address": "corner of Spring Street and Ruthven Street, Kearney’s Spring QLD",
+     "source": "https://www.tr.qld.gov.au/Community/Community-safety/Needles-syringes-and-sharps",
+     "quote": "Kearney’s Spring sporting complex, corner of Spring Street and Ruthven Street, Kearney’s Spring",
+     "map": "Kearney’s Spring sporting complex, corner of Spring Street and Ruthven Street, Kearney’s Spring QLD"
+    },
+    {
+     "label": "Toowoomba Bus Station",
+     "address": "26 Bell Street QLD",
+     "source": "https://www.tr.qld.gov.au/Community/Community-safety/Needles-syringes-and-sharps",
+     "quote": "Toowoomba Bus Station, 26 Bell Street"
+    },
+    {
+     "label": "Central Carpark",
+     "address": "35 Neil Street QLD",
+     "source": "https://www.tr.qld.gov.au/Community/Community-safety/Needles-syringes-and-sharps",
+     "quote": "Central Carpark, 35 Neil Street"
+    },
+    {
+     "label": "City Hall",
+     "address": "541 Ruthven Street QLD",
+     "source": "https://www.tr.qld.gov.au/Community/Community-safety/Needles-syringes-and-sharps",
+     "quote": "City Hall, 541 Ruthven Street (back of building near gardens)"
+    },
+    {
+     "label": "Russell Street historical building",
+     "address": "corner of Russell Street and Victoria Street QLD",
+     "source": "https://www.tr.qld.gov.au/Community/Community-safety/Needles-syringes-and-sharps",
+     "quote": "Russell Street historical building, corner of Russell Street and Victoria Street (not a working toilet)",
+     "map": "Russell Street historical building, corner of Russell Street and Victoria Street QLD"
+    },
+    {
+     "label": "Groom Park",
+     "address": "104 Neil Street QLD",
+     "source": "https://www.tr.qld.gov.au/Community/Community-safety/Needles-syringes-and-sharps",
+     "quote": "Groom Park, 104 Neil Street"
+    },
+    {
+     "label": "Cathro Park",
+     "address": "corner of Ruthven Street and Chalk Drive QLD",
+     "source": "https://www.tr.qld.gov.au/Community/Community-safety/Needles-syringes-and-sharps",
+     "quote": "Cathro Park, corner of Ruthven Street and Chalk Drive",
+     "map": "Cathro Park, corner of Ruthven Street and Chalk Drive QLD"
+    },
+    {
+     "label": "Laurel Bank Park",
+     "address": "50 Hill Street QLD",
+     "source": "https://www.tr.qld.gov.au/Community/Community-safety/Needles-syringes-and-sharps",
+     "quote": "Laurel Bank Park, 50 Hill Street"
+    },
+    {
+     "label": "Queens Park",
+     "address": "43 - 73 Lindsay Street QLD",
+     "source": "https://www.tr.qld.gov.au/Community/Community-safety/Needles-syringes-and-sharps",
+     "quote": "Queens Park, 43 - 73 Lindsay Street"
+    }
+   ]
   }
- ]
+ ],
+ "places_checked": "13 December 2026"
 }

@@ -41,7 +41,41 @@
    "quote": "We work with local pharmacies to collect and safely dispose of these sharps. Residents must deliver needles and syringes in a puncture proof container.",
    "phone": "02 5300 6000",
    "updated": null,
-   "note": null
+   "note": null,
+   "places": [
+    {
+     "label": "Blacktown Community Health Centre",
+     "address": "6 Marcel Crescent (Corner Blacktown Road and Marcel Crescent) NSW",
+     "source": "https://www.blacktown.nsw.gov.au/Services/Waste-services-and-collection/Problem-and-hazardous-waste/Safe-needle-disposal",
+     "quote": "Blacktown Community Health Centre 6 Marcel Crescent (Corner Blacktown Road and Marcel Crescent), Blacktown\nPhone: 9881 8700"
+    },
+    {
+     "label": "Kelly Close Needle and Syringe Program",
+     "address": "Kelly Close, Mount Druitt NSW",
+     "source": "https://www.blacktown.nsw.gov.au/Services/Waste-services-and-collection/Problem-and-hazardous-waste/Safe-needle-disposal",
+     "quote": "Kelly Close Needle and Syringe Program Kelly Close, Mount Druitt\nPhone: 9881 1334",
+     "map": "Kelly Close Needle and Syringe Program, Kelly Close, Mount Druitt NSW"
+    },
+    {
+     "label": "Lethbridge Park Community Centre",
+     "address": "394-396 Luxford Road, Lethbridge Park NSW",
+     "source": "https://www.blacktown.nsw.gov.au/Services/Waste-services-and-collection/Problem-and-hazardous-waste/Safe-needle-disposal",
+     "quote": "Lethbridge Park Community Centre\n394-396 Luxford Road, Lethbridge Park"
+    },
+    {
+     "label": "Mount Druitt Community Health Centre",
+     "address": "Corner Buran Close and Kelly Close, Mount Druitt NSW",
+     "source": "https://www.blacktown.nsw.gov.au/Services/Waste-services-and-collection/Problem-and-hazardous-waste/Safe-needle-disposal",
+     "quote": "Mount Druitt Community Health Centre Corner Buran Close and Kelly Close, Mount Druitt\nPhone: 9881 1200",
+     "map": "Mount Druitt Community Health Centre, Corner Buran Close and Kelly Close, Mount Druitt NSW"
+    },
+    {
+     "label": "Mount Druitt Hospital",
+     "address": "Main Hospital Entrance, 75 Railway Street, Mount Druitt NSW",
+     "source": "https://www.blacktown.nsw.gov.au/Services/Waste-services-and-collection/Problem-and-hazardous-waste/Safe-needle-disposal",
+     "quote": "Mount Druitt Hospital Main Hospital Entrance, 75 Railway Street, Mount Druitt\nPhone: 9881 1555"
+    }
+   ]
   },
   {
    "council": "Blue Mountains",
@@ -78,7 +112,7 @@
   {
    "council": "Camden",
    "slug": "camden",
-   "url": "https://www.camden.nsw.gov.au/waste/problem-waste",
+   "url": "https://www.camden.nsw.gov.au/waste/other-waste",
    "page_title": "Other Waste",
    "status": "found",
    "routes": [
@@ -110,7 +144,7 @@
    "quote": "You can safely drop off sealed sharps containers at the following local pharmacies:",
    "phone": "02 4645 4000",
    "updated": null,
-   "note": null
+   "note": "On 13 December 2026 this page returned “not found”, so what is written here could not be checked again. Call the council before you travel."
   },
   {
    "council": "Canada Bay",
@@ -147,7 +181,23 @@
    "quote": "We provide a free sharps collection program at selected pharmacies across the City. When your container is full, deliver it to an official collection location listed below or visit Safe Sharps to search for a collection location when you are away from home.",
    "phone": "02 9707 9000",
    "updated": null,
-   "note": null
+   "note": null,
+   "places": [
+    {
+     "label": "Bankstown public site",
+     "address": "Cnr Cottam Avenue and Canterbury Road, Bankstown NSW",
+     "source": "https://www.cbcity.nsw.gov.au/residents/waste-and-recycling/community-sharps-disposal",
+     "quote": "| Bankstown | Bankstown public site | Cnr Cottam Avenue and Canterbury Road |",
+     "map": "Bankstown public site, Cnr Cottam Avenue and Canterbury Road, Bankstown NSW"
+    },
+    {
+     "label": "Greenacre public site",
+     "address": "Community Place, Greenacre NSW",
+     "source": "https://www.cbcity.nsw.gov.au/residents/waste-and-recycling/community-sharps-disposal",
+     "quote": "| Greenacre | Greenacre public site | Community Place |",
+     "map": "Greenacre public site, Community Place, Greenacre NSW"
+    }
+   ]
   },
   {
    "council": "Cumberland",
@@ -166,7 +216,16 @@
    "quote": "Council also runs a Community Sharps programs with local chemists. For participating chemists and other places you can safely dispose of your used syringes and other sharps, please the list below.",
    "phone": "(02) 8757 9000",
    "updated": null,
-   "note": null
+   "note": null,
+   "places": [
+    {
+     "label": "Cumberland Council Fixed Bin - Granville",
+     "address": "Corner South Street and Mary Street, GRANVILLE NSW",
+     "source": "https://www.cumberland.nsw.gov.au/mobile-community-recycling-service",
+     "quote": "Cumberland Council Fixed Bin - Granville: Corner South Street and Mary Street, GRANVILLE",
+     "map": "Cumberland Council Fixed Bin - Granville, Corner South Street and Mary Street, GRANVILLE NSW"
+    }
+   ]
   },
   {
    "council": "Fairfield",
@@ -226,7 +285,7 @@
   {
    "council": "Hornsby",
    "slug": "hornsby",
-   "url": "https://www.hornsby.nsw.gov.au/Property/Waste-and-recycling/Recycling/Community-Recycling-Centre/Chemicals-and-hazardous-waste",
+   "url": "https://www.hornsby.nsw.gov.au/Property/Waste-and-recycling/Recycling/Community-Recycling-Centre-CRC/Chemicals-and-hazardous-waste",
    "page_title": "Chemicals and hazardous waste",
    "status": "found",
    "routes": [
@@ -240,7 +299,34 @@
    "quote": "You can safely dispose of needles at many pharmacies throughout Hornsby Shire. The free service accepts medical lancets, syringes and pen needles. However, the sharps items will only be accepted when presented in a sharps disposal container or a puncture-proof container with a screw-top lid.",
    "phone": "02 9847 6666",
    "updated": null,
-   "note": null
+   "note": null,
+   "places": [
+    {
+     "label": "Berowra Community Health Centre",
+     "address": "123 Berowra Waters Road NSW",
+     "source": "https://www.hornsby.nsw.gov.au/Property/Waste-and-recycling/Recycling/Community-Recycling-Centre-CRC/Chemicals-and-hazardous-waste",
+     "quote": "Berowra Community Health Centre\n123 Berowra Waters Road, Berowra"
+    },
+    {
+     "label": "Galston Community Health Centre",
+     "address": "17 Arcadia Street, Galston NSW",
+     "source": "https://www.hornsby.nsw.gov.au/Property/Waste-and-recycling/Recycling/Community-Recycling-Centre-CRC/Chemicals-and-hazardous-waste",
+     "quote": "Galston Community Health Centre\n17 Arcadia Street, Galston"
+    },
+    {
+     "label": "Hornsby Hospital",
+     "address": "Palmerstone Road, Hornsby NSW",
+     "source": "https://www.hornsby.nsw.gov.au/Property/Waste-and-recycling/Recycling/Community-Recycling-Centre-CRC/Chemicals-and-hazardous-waste",
+     "quote": "Hornsby Hospital\nPalmerstone Road, Hornsby (Outside of Building 51, Lowe Road via Gate 3)",
+     "map": "Hornsby Hospital, Palmerstone Road, Hornsby NSW"
+    },
+    {
+     "label": "Pennant Hills CHC",
+     "address": "5 Fisher Avenue, Pennant Hills NSW",
+     "source": "https://www.hornsby.nsw.gov.au/Property/Waste-and-recycling/Recycling/Community-Recycling-Centre-CRC/Chemicals-and-hazardous-waste",
+     "quote": "Pennant Hills CHC\n5 Fisher Avenue, Pennant Hills"
+    }
+   ]
   },
   {
    "council": "Hunters Hill",
@@ -278,7 +364,21 @@
    "quote": "If you use needles, syringes or other sharps at home, you can drop them off for FREE at local pharmacies or hospitals. Always use a sharps container or a strong plastic container (not glass).",
    "phone": "02 9392 5000",
    "updated": "26 October 2026",
-   "note": null
+   "note": null,
+   "places": [
+    {
+     "label": "Leichhardt Community Recycling Centre",
+     "address": "50-54 Moore Street, Leichhardt NSW",
+     "source": "https://www.innerwest.nsw.gov.au/drop-offs-and-recycling-centres/community-sharps-collection",
+     "quote": "| Leichhardt Community Recycling Centre | 50-54 Moore Street, Leichhardt |"
+    },
+    {
+     "label": "Leichhardt Depot sharps bin",
+     "address": "229 Catherine Street, Leichhardt NSW",
+     "source": "https://www.innerwest.nsw.gov.au/drop-offs-and-recycling-centres/community-sharps-collection",
+     "quote": "| Leichhardt Depot sharps bin | 229 Catherine Street, Leichhardt |"
+    }
+   ]
   },
   {
    "council": "Ku-ring-gai",
@@ -388,7 +488,40 @@
    "quote": "Please don't put sharps (anything that could puncture the skin), in recycling or garbage bins. Secure them in a strong puncture resistant container (e.g. Australian Standard Sharps container). Residents (not businesses) can dispose of needles and syringes at the following places;",
    "phone": "1300 434 434",
    "updated": null,
-   "note": null
+   "note": null,
+   "places": [
+    {
+     "label": "Brookvale Community Health Centre",
+     "address": "612-624 Pittwater Rd NSW",
+     "source": "https://www.northernbeaches.nsw.gov.au/services/rubbish-and-recycling/a-to-z-guide-to-recycling-reuse-and-disposal",
+     "quote": "Brookvale Community Health Centre, 612-624 Pittwater Rd (yellow sharp bin is outside behind the building). You can also go inside to participate in the needle exchange, Mon, Tues, Wed & Fri, 9am to 5pm."
+    },
+    {
+     "label": "Mona Vale Hospital",
+     "address": "Coronation St NSW",
+     "source": "https://www.northernbeaches.nsw.gov.au/services/rubbish-and-recycling/a-to-z-guide-to-recycling-reuse-and-disposal",
+     "quote": "Mona Vale Hospital outside the ‘urgent care centre’ on Coronation St",
+     "map": "Mona Vale Hospital, Coronation St NSW"
+    },
+    {
+     "label": "Northern Beaches Hospital",
+     "address": "105 Frenchs Forest Road NSW",
+     "source": "https://www.northernbeaches.nsw.gov.au/services/rubbish-and-recycling/a-to-z-guide-to-recycling-reuse-and-disposal",
+     "quote": "Northern Beaches Hospital, 105 Frenchs Forest Road, outside emergency"
+    },
+    {
+     "label": "Medclinic Family Practice",
+     "address": "shop 1427A Westfield, Warringah Mall NSW",
+     "source": "https://www.northernbeaches.nsw.gov.au/services/rubbish-and-recycling/a-to-z-guide-to-recycling-reuse-and-disposal",
+     "quote": "Medclinic Family Practice, shop 1427A Westfield, Warringah Mall if in an approved sharps container"
+    },
+    {
+     "label": "Manly Drug Education & Counselling Centre",
+     "address": "91 Pittwater Rd NSW",
+     "source": "https://www.northernbeaches.nsw.gov.au/services/rubbish-and-recycling/a-to-z-guide-to-recycling-reuse-and-disposal",
+     "quote": "Manly Drug Education & Counselling Centre, 91 Pittwater Rd, Mon-Fri 9am – 5pm"
+    }
+   ]
   },
   {
    "council": "Parramatta",
@@ -407,7 +540,16 @@
    "quote": "City of Parramatta Council, in conjunction with selected pharmacies, have introduced a Safe Needle Disposal Scheme for people with diabetes and other domestic users of lancets, syringes and pen needles. There are no costs associated with the disposal of your sharps waste container at participating pharmacies.",
    "phone": "1300 617 058",
    "updated": null,
-   "note": null
+   "note": null,
+   "places": [
+    {
+     "label": "Reg Byrne Community Centre",
+     "address": "Cnr Fyall Avenue and Darcy Road, Wentworthville NSW",
+     "source": "https://www.cityofparramatta.nsw.gov.au/residents/bins-waste-and-recycling/other-waste-services/sharps",
+     "quote": "| Reg Byrne Community Centre | Cnr Fyall Avenue and Darcy Road, Wentworthville |",
+     "map": "Reg Byrne Community Centre, Cnr Fyall Avenue and Darcy Road, Wentworthville NSW"
+    }
+   ]
   },
   {
    "council": "Penrith",
@@ -429,7 +571,62 @@
    "quote": "Never waste a chance to be safe with sharps and take them to free drop-off locations around Penrith. You are doing the right thing by never putting them in your household bins, public place bins or bulky waste collections.",
    "phone": "(02) 4732 7777",
    "updated": "5 November 2026",
-   "note": "The page names no pharmacies. Every location is a community sharps bin or a health site, with access hours given."
+   "note": "The page names no pharmacies. Every location is a community sharps bin or a health site, with access hours given.",
+   "places": [
+    {
+     "label": "Cranebrook Community Health Centre",
+     "address": "Cnr Laycock and Borrowdale Way, Cranebrook NSW",
+     "source": "https://www.penrithcity.nsw.gov.au/waste-environment/waste/right-waste-right-place",
+     "quote": "| Cranebrook Community Health Centre\nCommunity bin access 24/7 | Cnr Laycock and Borrowdale Way, Cranebrook |",
+     "map": "Cranebrook Community Health Centre, Cnr Laycock and Borrowdale Way, Cranebrook NSW"
+    },
+    {
+     "label": "Exchange on Parker, Needle and Syringe Program",
+     "address": "Building C, Nepean Hospital, Parker Street, Kingswood NSW",
+     "source": "https://www.penrithcity.nsw.gov.au/waste-environment/waste/right-waste-right-place",
+     "quote": "| Exchange on Parker, Needle and Syringe Program\nCommunity bin access 24/7 | Building C, Nepean Hospital, Parker Street, Kingswood |",
+     "map": "Exchange on Parker, Needle and Syringe Program, Building C, Nepean Hospital, Parker Street, Kingswood NSW"
+    },
+    {
+     "label": "Koolyangarra Aboriginal Family Centre",
+     "address": "1-2 Kington Place, Cranebrook NSW",
+     "source": "https://www.penrithcity.nsw.gov.au/waste-environment/waste/right-waste-right-place",
+     "quote": "| Koolyangarra Aboriginal Family Centre\nCommunity bin access 24/7 | 1-2 Kington Place, Cranebrook |"
+    },
+    {
+     "label": "Lemongrove Community Health Centre",
+     "address": "13-29 Gascoigne St, Penrith NSW",
+     "source": "https://www.penrithcity.nsw.gov.au/waste-environment/waste/right-waste-right-place",
+     "quote": "| Lemongrove Community Health Centre\nCommunity bin access within opening hours | 13-29 Gascoigne St, Penrith\nMonday to Friday: 8:30am – 5pm |"
+    },
+    {
+     "label": "Penrith Community Health Centre",
+     "address": "Soper Place, Penrith NSW",
+     "source": "https://www.penrithcity.nsw.gov.au/waste-environment/waste/right-waste-right-place",
+     "quote": "| Penrith Community Health Centre\nCommunity bin access 24/7 | Soper Place, Penrith |",
+     "map": "Penrith Community Health Centre, Soper Place, Penrith NSW"
+    },
+    {
+     "label": "St Clair Community Health Centre",
+     "address": "Botany Lane, St Clair NSW",
+     "source": "https://www.penrithcity.nsw.gov.au/waste-environment/waste/right-waste-right-place",
+     "quote": "| St Clair Community Health Centre\nCommunity bin access within opening hours | Botany Lane, St Clair\nMonday to Friday: 8:30am – 5pm |",
+     "map": "St Clair Community Health Centre, Botany Lane, St Clair NSW"
+    },
+    {
+     "label": "St Marys Community Health Centre",
+     "address": "26 Gidley Street, St Marys NSW",
+     "source": "https://www.penrithcity.nsw.gov.au/waste-environment/waste/right-waste-right-place",
+     "quote": "| St Marys Community Health Centre\nCommunity bin access 24/7 | 26 Gidley Street, St Marys |"
+    },
+    {
+     "label": "St Marys East Lane Toilet Block",
+     "address": "East Lane, St Marys NSW",
+     "source": "https://www.penrithcity.nsw.gov.au/waste-environment/waste/right-waste-right-place",
+     "quote": "| St Marys East Lane Toilet Block\nCommunity bin access 24/7 | East Lane, St Marys |",
+     "map": "St Marys East Lane Toilet Block, East Lane, St Marys NSW"
+    }
+   ]
   },
   {
    "council": "Randwick",
@@ -504,7 +701,34 @@
    "quote": null,
    "phone": "02 9710 0333",
    "updated": null,
-   "note": "The entry is a list of places with no instructions about containers or cost."
+   "note": "The entry is a list of places with no instructions about containers or cost.",
+   "places": [
+    {
+     "label": "Central Access Service Needle Exchange",
+     "address": "Sutherland Hospital & Community Health Service, Kareena Road, Caringbah NSW",
+     "source": "https://www.sutherlandshire.nsw.gov.au/living-here/waste-and-recycling/recycling-and-disposal-directory",
+     "quote": "Caringbah - Central Access Service Needle Exchange\nSutherland Hospital & Community Health Service,\nKareena Road, Caringbah\n9522 1046",
+     "map": "Central Access Service Needle Exchange, Sutherland Hospital & Community Health Service, Kareena Road, Caringbah NSW"
+    },
+    {
+     "label": "Kirkton Road Centre",
+     "address": "The Sutherland Hospital, KRC South, 430 Kingsway, Caringbah NSW",
+     "source": "https://www.sutherlandshire.nsw.gov.au/living-here/waste-and-recycling/recycling-and-disposal-directory",
+     "quote": "Caringbah - Kirkton Road Centre\nThe Sutherland Hospital\nKRC South, 430 Kingsway, Caringbah\n9522 1046"
+    },
+    {
+     "label": "Essential Community Solutions",
+     "address": "1034, 1036 Old Princes Highway, Engadine NSW",
+     "source": "https://www.sutherlandshire.nsw.gov.au/living-here/waste-and-recycling/recycling-and-disposal-directory",
+     "quote": "Engadine - Essential Community Solutions\n1034 – 1036 Old Princes Highway, Engadine\n9520 7022"
+    },
+    {
+     "label": "Community Aid and Information Service",
+     "address": "39 Gymea Bay Road NSW",
+     "source": "https://www.sutherlandshire.nsw.gov.au/living-here/waste-and-recycling/recycling-and-disposal-directory",
+     "quote": "Gymea - Community Aid and Information Service\n39 Gymea Bay Road, Gymea\n9524 9559"
+    }
+   ]
   },
   {
    "council": "City of Sydney",
@@ -559,12 +783,12 @@
    "quote": "If you or a family member uses needles, syringes or lancets for health reasons, you can safely dispose of them at any of the participating chemists and pharmacies below. No loose needles, syringes or lancets will be accepted.",
    "phone": "(02) 9083 8000",
    "updated": null,
-   "note": null
+   "note": "On 13 December 2026 this address led to a general waste page with nothing about sharps, so what is written here could not be checked again. Call the council before you travel."
   },
   {
    "council": "Willoughby",
    "slug": "willoughby",
-   "url": "https://www.willoughby.nsw.gov.au/Residents/Waste-and-recycling/Drop-off-and-recycling-centres/Needles-and-sharps",
+   "url": "https://www.willoughby.nsw.gov.au/Residents/Waste-and-recycling/Drop-off-and-home-collection-recycling/Needles-and-sharps",
    "page_title": "Needles and sharps",
    "status": "found",
    "routes": [
@@ -578,7 +802,15 @@
    "quote": "Willoughby City Council and local pharmacies provide free sharps disposal containers and needle collection facilities for used sharps - syringes, needles and lancets. All sharps must be contained in an approved sharps container.",
    "phone": "02 9777 1000",
    "updated": null,
-   "note": null
+   "note": null,
+   "places": [
+    {
+     "label": "Community Health Building",
+     "address": "2C Herbert Street, St Leonards NSW",
+     "source": "https://www.willoughby.nsw.gov.au/Residents/Waste-and-recycling/Drop-off-and-home-collection-recycling/Needles-and-sharps",
+     "quote": "| Community Health Building | 2C Herbert Street, St Leonards (part of Royal North Shore Hospital complex) |"
+    }
+   ]
   },
   {
    "council": "Wollondilly",
@@ -618,5 +850,6 @@
    "updated": null,
    "note": "The page says the council does not provide public sharps disposal."
   }
- ]
+ ],
+ "places_checked": "13 December 2026"
 }
