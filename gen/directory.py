@@ -28,7 +28,7 @@
 # Data lives in gen/data/*.json so a scheduled run can re-check an entry and
 # change one value without touching this file.
 
-import io, json, os, pathlib, sys
+import io, json, os, pathlib, re, sys
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import seo as SEO
 from shop import (LEARNCOLS, MENUCOLS, HEADER_VALS, REVEAL, SCRIPT_OPEN, MONO, WRAP,
@@ -89,9 +89,18 @@ def head_photo(text):
     return PHOTOS['sharps'], 'A yellow sharps container beside a paper roll'
 
 
+def first_sentence(text):
+    """The header carries one line. The detail is on the page below it."""
+    if not text:
+        return text
+    m = re.match(r'(.+?[.?!])(\s+[A-Z0-9\[]|$)', text, re.S)
+    return m.group(1) if m else text
+
+
 def page_head(trail, meta, title, answer, note):
     image, alt = head_photo(title + ' ' + meta)
-    return U.page_head(trail, meta, title, answer, note, image=image, alt=alt)
+    return U.page_head(trail, meta, title, first_sentence(answer), first_sentence(note),
+                       image=image, alt=alt)
 
 
 # ------------------------------------------------------------- where to go next
@@ -1603,8 +1612,8 @@ def nsp_state_page(data, group):
         sum(len(x['outlets']) for x in listed['regions']) if listed else 0)
     towns = NSP_TOWNS.get(group, '')
     checked = data.get('sites_checked', data['checked'])
-    answer = ('%d needle and syringe program addresses %s, each copied from the service’s own '
-              'site. %s.' % (places, inwhere, towns))
+    answer = ('%d needle and syringe program addresses %s, including %s.' % (places, inwhere, towns)
+              if places > 2 else '%d needle and syringe program addresses %s: %s.' % (places, inwhere, towns))
     intro = None
     after = ''
     if listed:
