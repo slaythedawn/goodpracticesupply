@@ -69,10 +69,12 @@ https://goodpracticesupply.com.au/llms-full.txt
 - [Flying with needles: what each airline says](https://goodpracticesupply.com.au/directory/flying-with-needles): What airlines and Australian screening rules say about needles and syringes in the cabin, in their own words.
 - [Private wound care services in Australia](https://goodpracticesupply.com.au/directory/wound-care-services): Private wound nurses, nurse practitioners and wound clinics that can be contacted directly, by state.
 - [Clinical waste and sharps collectors for clinics](https://goodpracticesupply.com.au/directory/clinical-waste-collectors): Companies that collect sharps and clinical waste from small clinics, by state.
+- [Stoma associations in Australia](https://goodpracticesupply.com.au/directory/stoma-associations): Every stoma association in Australia with its street address, by state.
 - [Where to donate unused medical supplies](https://goodpracticesupply.com.au/directory/donate-medical-supplies): Organisations that take unused dressings, syringes, gloves and other supplies, and what each will accept.
 - [Schemes that help pay for medical consumables](https://goodpracticesupply.com.au/directory/consumables-schemes): Government schemes that subsidise or supply consumables used at home, and how to apply for each.
 - [Rules for premises that use sharps, state by state](https://goodpracticesupply.com.au/directory/sharps-rules-by-state): The official pages on skin penetration, clinical waste and sharps for businesses in each state and territory.
 - [Needle exchange programs in Australia](https://goodpracticesupply.com.au/directory/needle-and-syringe-programs): Needle and syringe programs, supervised injecting services and peer organisations in each state and territory, from each service’s own page.
+- [Needle and syringe vending machines in Australia](https://goodpracticesupply.com.au/directory/needle-vending-machines): Vending and dispensing machines with street addresses, by state.
 - [Needle exchange in New South Wales](https://goodpracticesupply.com.au/directory/needle-and-syringe-programs-nsw): Needle and syringe program addresses in New South Wales, with maps.
 - [Needle exchange in Victoria](https://goodpracticesupply.com.au/directory/needle-and-syringe-programs-vic): Needle and syringe program addresses in Victoria, with maps.
 - [Needle exchange in Queensland](https://goodpracticesupply.com.au/directory/needle-and-syringe-programs-qld): Needle and syringe program addresses in Queensland, with maps.
@@ -81,6 +83,12 @@ https://goodpracticesupply.com.au/llms-full.txt
 - [Needle exchange in Tasmania](https://goodpracticesupply.com.au/directory/needle-and-syringe-programs-tas): Needle and syringe program addresses in Tasmania, with maps.
 - [Needle exchange in the ACT](https://goodpracticesupply.com.au/directory/needle-and-syringe-programs-act): Needle and syringe program addresses in the ACT, with maps.
 - [Needle exchange in the NT](https://goodpracticesupply.com.au/directory/needle-and-syringe-programs-nt): Needle and syringe program addresses in the NT, with maps.
+- [Clinical waste collection in New South Wales](https://goodpracticesupply.com.au/directory/clinical-waste-collectors-nsw): Companies that collect clinical waste and sharps from clinics in New South Wales.
+- [Clinical waste collection in Victoria](https://goodpracticesupply.com.au/directory/clinical-waste-collectors-vic): Companies that collect clinical waste and sharps from clinics in Victoria.
+- [Clinical waste collection in Queensland](https://goodpracticesupply.com.au/directory/clinical-waste-collectors-qld): Companies that collect clinical waste and sharps from clinics in Queensland.
+- [Clinical waste collection in South Australia](https://goodpracticesupply.com.au/directory/clinical-waste-collectors-sa): Companies that collect clinical waste and sharps from clinics in South Australia.
+- [Clinical waste collection in Western Australia](https://goodpracticesupply.com.au/directory/clinical-waste-collectors-wa): Companies that collect clinical waste and sharps from clinics in Western Australia.
+- [Clinical waste collection in Tasmania](https://goodpracticesupply.com.au/directory/clinical-waste-collectors-tas): Companies that collect clinical waste and sharps from clinics in Tasmania.
 
 ## What the catalogue covers
 

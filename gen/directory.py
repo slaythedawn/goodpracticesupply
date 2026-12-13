@@ -1012,6 +1012,7 @@ def waste_page(data, slug):
         meta='Directory · %d companies · checked %s' % (len(rows), data['checked']),
         crumb='Clinical waste collectors', groups=data['groups'], rows=rows, entry=waste_entry,
         noun='companies', placeholder='Company or state',
+        links=[('By state', [(g, waste_state_path(g)) for g in WASTE_STATES])],
         figures=[(len(rows), 'companies'), (national, 'national operators'),
                  (sum(1 for r in rows if waste_kind(r) == ['Clinical waste specialist']),
                   'clinical waste specialists')],
@@ -1041,6 +1042,164 @@ def waste_page(data, slug):
                              for k, c in SHARPS_REGIONS.items()),
                  'Compiled by Good Practice Supply, an Australian supplier of medical '
                  'consumables. Checked %s.' % data['checked']))
+
+
+# ------------------------------------------------------------ stoma associations
+
+def stoma_entry(r, facets):
+    return U.item(r['name'], r['url'],
+                  summary=U.sites([{'label': None, 'address': r['address']}], 'Address')
+                  + (U.kv('Post', r['postal']) if r.get('postal') else ''),
+                  facets=facets, acts=U.actions(r['url'], phone=r.get('phone')))
+
+
+def stoma_page(data, slug):
+    rows = data['associations']
+    return grouped_page(
+        path='/directory/' + slug, title='Stoma associations in Australia',
+        desc=('The %d stoma associations in Australia with their street addresses, by state: '
+              'where members order and collect ostomy supplies. Checked %s.' % (len(rows), data['checked'])),
+        answer=('%d stoma associations, each with its street address, from the Australian Council '
+                'of Stoma Associations’ list.' % len(rows)),
+        note='Opening hours are not listed. Call before you travel.',
+        meta='%d associations · checked %s' % (len(rows), data['checked']),
+        crumb='Stoma associations', groups=data['groups'], rows=rows, entry=stoma_entry,
+        noun='associations', placeholder='Name, suburb or state', intro=None, expandable=False,
+        closing=('Something wrong?',
+                 'If an association has moved, [tell us](/contact) and we will fix it. The scheme that '
+                 'pays for the products is in [Schemes that help pay for medical consumables]'
+                 '(/directory/consumables-schemes).',
+                 'Compiled by Good Practice Supply, an Australian supplier of medical consumables. '
+                 'We are not connected with any association listed. Checked %s.' % data['checked']))
+
+
+# ------------------------------------------------- clinical waste, state by state
+
+WASTE_STATES = {'New South Wales': ('nsw', 'in New South Wales'), 'Victoria': ('vic', 'in Victoria'),
+                'Queensland': ('qld', 'in Queensland'), 'South Australia': ('sa', 'in South Australia'),
+                'Western Australia': ('wa', 'in Western Australia'), 'Tasmania': ('tas', 'in Tasmania')}
+
+
+def waste_state_path(state):
+    return '/directory/clinical-waste-collectors-' + WASTE_STATES[state][0]
+
+
+def waste_state_rows(data, state):
+    local = [dict(r, group='Named %s' % WASTE_STATES[state][1]) for r in data['companies']
+             if state in waste_states(r)]
+    national = [dict(r, group='National operators') for r in data['companies']
+                if r['group'] == 'National operators']
+    return local, national
+
+
+def waste_state_page(data, state):
+    code, inwhere = WASTE_STATES[state]
+    local, national = waste_state_rows(data, state)
+    rows = local + national
+    rules = [r for r in load('sharps-rules-by-state.json')['pages']
+             if r['group'] == state and r['kind'] in ('Clinical waste', 'Sharps')]
+    after = ''
+    if rules:
+        after = U.prose('The rules %s' % inwhere, [
+            '<p>%s, %s. %s</p>\n' % (U.xlink(r['url'], r['name']), E(r['publisher']), E(r.get('covers') or ''))
+            for r in rules] + ['Every state is on [Rules for premises that use sharps, state by state]'
+                               '(/directory/sharps-rules-by-state).'])
+    others = [(g, waste_state_path(g)) for g in WASTE_STATES if g != state]
+    title = 'Clinical waste collection %s' % inwhere
+    return grouped_page(
+        path=waste_state_path(state), title=title,
+        desc=('Clinical waste and sharps collection for clinics %s: %d companies whose pages name the '
+              'state and %d national operators. Checked %s.' % (inwhere, len(local), len(national), data['checked'])),
+        answer=('%d companies whose own pages name %s, and %d that say they collect nationally.'
+                % (len(local), state, len(national))),
+        note='Not a recommendation. Ask any collector for its licence.',
+        meta='%d companies · checked %s' % (len(rows), data['checked']),
+        crumb='Clinical waste collection, %s' % state,
+        groups=['Named %s' % inwhere, 'National operators'], rows=rows, entry=waste_entry,
+        noun='companies', placeholder='Company or word', intro=None,
+        filters=[('kind', 'Kind of company', waste_kind,
+                  ['Clinical waste specialist', 'Washroom hygiene company', 'General waste company'])],
+        related=RELATED.get('/directory/clinical-waste-collectors', []),
+        links=[('Other states', others),
+               ('The whole country', [('Clinical waste and sharps collectors for clinics',
+                                       '/directory/clinical-waste-collectors')])],
+        after=after,
+        closing=('Something wrong?',
+                 'If you run a collection service that should be here, [tell us](/contact).',
+                 'Compiled by Good Practice Supply, an Australian supplier of medical consumables. '
+                 'No company has paid to be listed. Checked %s.' % data['checked']))
+
+
+def waste_state_meta(data):
+    return [(waste_state_path(g), 'Clinical waste collection %s' % WASTE_STATES[g][1],
+             'Companies that collect clinical waste and sharps from clinics %s.' % WASTE_STATES[g][1])
+            for g in WASTE_STATES]
+
+
+# ------------------------------------------------------- needle vending machines
+
+def machine_rows(data):
+    """Every dispensing or vending machine the needle program data holds, by state."""
+    out = {}
+    def add(group, row, who):
+        note = ((row.get('kind_note') or '') + ' ' + (row.get('label') or '')).lower()
+        if 'machine' not in note and 'vending' not in note:
+            return
+        label = row.get('label') or who
+        out.setdefault(group, []).append(dict(row, label=label, kind_note=None))
+    for r in data['services']:
+        for s_ in r.get('sites') or []:
+            add(r['group'], s_, r['name'])
+    for group, L in (data.get('lists') or {}).items():
+        for x in L['regions']:
+            for o in x['outlets']:
+                add(group, o, None)
+    for group in out:
+        seen, rows = set(), []
+        for row in out[group]:
+            if row['address'] not in seen:
+                seen.add(row['address']); rows.append(row)
+        out[group] = rows
+    return out
+
+
+def machines_page(data):
+    path, title = '/directory/needle-vending-machines', 'Needle and syringe vending machines in Australia'
+    by = machine_rows(data)
+    total = sum(len(v) for v in by.values())
+    checked = data.get('sites_checked', data['checked'])
+    desc = ('%d needle and syringe vending and dispensing machines in Australia with street addresses, '
+            'by state, for when the counter is closed. Checked %s.' % (total, checked))
+    trail = [('Home', '/'), ('Directory', '/directory'), ('Needle vending machines', None)]
+    m = ['<main>\n', page_head(trail, '%d machines · checked %s' % (total, checked), title,
+                               '%d machines with a street address, from each service’s own site or the '
+                               'state health department’s list. Most run 24 hours.' % total,
+                               'Machines move and break down, so check the service’s page before you travel.')]
+    blocks = []
+    for g in data['groups']:
+        if g == 'National' or g not in NSP_STATES:
+            continue
+        rows = by.get(g)
+        link = '[%s](%s)' % ('Needle exchange %s' % NSP_STATES[g][2], nsp_state_path(g))
+        if rows:
+            blocks.append('<section data-d="prose" id="%s" style="scroll-margin-top:136px">\n<h2 data-d="sec-h">%s '
+                          '<span data-d="sec-n">%d</span></h2>\n%s<p data-d="lead">%s</p>\n</section>\n'
+                          % (U.anchor(g), E(g), len(rows), U.sites(rows, 'Addresses'),
+                             EL('Staffed outlets are on %s.' % link)))
+        else:
+            extra = (' WA Health lists free machines at hospitals in Busselton, Carnarvon, Esperance, Geraldton, '
+                     'Kalgoorlie, Katanning, Northam and Tambellup, without street addresses.'
+                     if g == 'Western Australia' else '')
+            blocks.append(U.prose(g, ['We have no machine with a street address here yet.%s Staffed outlets '
+                                      'are on %s.' % (extra, link)]))
+    blocks.append(U.prose('Something wrong?', [
+        'If a machine has moved or gone, [tell us](/contact) and we will fix it.',
+        U.fine(NSP_US % checked)]))
+    m.append('    <div data-d="shell" style="display:block">\n<div data-d="main">\n%s</div>\n    </div>\n\n' % ''.join(blocks))
+    m.append('  </main>')
+    return path, title, desc, ''.join(m), head(path, title, desc,
+                                               [('Home', '/'), ('Directory', '/directory'), (title, path)])
+
 
 
 def prose_section(heading, paras, shaded=False):
@@ -1645,6 +1804,10 @@ def listing():
         ('/directory/clinical-waste-collectors', 'Clinical waste and sharps collectors for clinics',
          'Companies that collect sharps and clinical waste from small clinics, by state.',
          '%d companies' % len(waste['companies']), waste['checked']),
+        ('/directory/stoma-associations', 'Stoma associations in Australia',
+         'Every stoma association in Australia with its street address, by state.',
+         '%d associations' % len(load('stoma-associations.json')['associations']),
+         load('stoma-associations.json')['checked']),
         ('/directory/donate-medical-supplies', 'Where to donate unused medical supplies',
          'Organisations that take unused dressings, syringes, gloves and other supplies, '
          'and what each will accept.',
@@ -1664,6 +1827,11 @@ def listing():
              'Needle and syringe programs, supervised injecting services and peer organisations '
              'in each state and territory, from each service’s own page.',
              '%d services' % len(nsp['services']), nsp['checked']))
+        out.append(
+            ('/directory/needle-vending-machines', 'Needle and syringe vending machines in Australia',
+             'Vending and dispensing machines with street addresses, by state.',
+             '%d machines' % sum(len(v) for v in machine_rows(nsp).values()),
+             nsp.get('sites_checked', nsp['checked'])))
     return out
 
 
@@ -1672,7 +1840,9 @@ def listing():
 HUB_GROUPS = [
     ('Sharps disposal, council by council', lambda p: p.startswith('/directory/sharps-disposal-'),
      'Where a full sharps container goes in each council area, from each council’s own page.'),
-    ('Services and support', lambda p: p in ('/directory/' + NSP_BASE, '/directory/wound-care-services',
+    ('Services and support', lambda p: p in ('/directory/' + NSP_BASE, '/directory/needle-vending-machines',
+                                             '/directory/wound-care-services',
+                                             '/directory/stoma-associations',
                                              '/directory/support-organisations'), ''),
     ('Paying for supplies, passing them on, and travelling',
      lambda p: p in ('/directory/consumables-schemes', '/directory/donate-medical-supplies',
@@ -1682,7 +1852,8 @@ HUB_GROUPS = [
 ]
 
 
-HUB_ICONS = [('sharps-disposal-', 'container'), ('needle-and-syringe', 'pin'), ('wound-care', 'plus'),
+HUB_ICONS = [('sharps-disposal-', 'container'), ('needle-and-syringe', 'pin'), ('needle-vending', 'pin'),
+             ('stoma', 'people'), ('wound-care', 'plus'),
              ('support-organisations', 'people'), ('consumables-schemes', 'coin'),
              ('donate-medical', 'box'), ('flying-with', 'plane'), ('clinical-waste', 'truck'),
              ('sharps-rules', 'doc')]
@@ -1747,6 +1918,7 @@ def pages():
     out += [(href, name, line) for href, name, line, _, _ in listing()]
     if nsp_data():
         out += nsp_page_meta(nsp_data())
+    out += waste_state_meta(load('clinical-waste-collectors.json'))
     return out
 
 
@@ -1781,6 +1953,9 @@ def main():
               lambda: wound_page(load('wound-care-services.json'), 'wound-care-services'),
               lambda: waste_page(load('clinical-waste-collectors.json'), 'clinical-waste-collectors'),
               lambda: donate_page(load('donate-medical-supplies.json'), 'donate-medical-supplies'),
+              lambda: stoma_page(load('stoma-associations.json'), 'stoma-associations'),
+              *[(lambda g=g: waste_state_page(load('clinical-waste-collectors.json'), g)) for g in WASTE_STATES],
+              *([lambda: machines_page(nsp)] if nsp else []),
               lambda: schemes_page(load('consumables-schemes.json'), 'consumables-schemes'),
               lambda: rules_page(load('sharps-rules-by-state.json'), 'sharps-rules-by-state'),
               *([lambda: nsp_national_page(nsp)] if nsp else []),

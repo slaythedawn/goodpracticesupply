@@ -21,11 +21,35 @@
  },
  "/directory": {
   "date": "2026-12-13",
-  "hash": "102fd1c7952b1d6f"
+  "hash": "ca7dd62a3612b285"
  },
  "/directory/clinical-waste-collectors": {
   "date": "2026-12-13",
-  "hash": "b94765c22a15a06e"
+  "hash": "71fca9b19b0b8a47"
+ },
+ "/directory/clinical-waste-collectors-nsw": {
+  "date": "2026-12-13",
+  "hash": "237a3ddf07f4c6d9"
+ },
+ "/directory/clinical-waste-collectors-qld": {
+  "date": "2026-12-13",
+  "hash": "7a88ec2280b8a1f5"
+ },
+ "/directory/clinical-waste-collectors-sa": {
+  "date": "2026-12-13",
+  "hash": "e5a6b85394eb880e"
+ },
+ "/directory/clinical-waste-collectors-tas": {
+  "date": "2026-12-13",
+  "hash": "1b2ffec27255f070"
+ },
+ "/directory/clinical-waste-collectors-vic": {
+  "date": "2026-12-13",
+  "hash": "0649f07420096965"
+ },
+ "/directory/clinical-waste-collectors-wa": {
+  "date": "2026-12-13",
+  "hash": "a8161fde113c10de"
  },
  "/directory/consumables-schemes": {
   "date": "2026-12-13",
@@ -74,6 +98,10 @@
  "/directory/needle-and-syringe-programs-wa": {
   "date": "2026-12-13",
   "hash": "6bada493b1950177"
+ },
+ "/directory/needle-vending-machines": {
+  "date": "2026-12-13",
+  "hash": "7a4c04a862bd8f00"
  },
  "/directory/sharps-disposal-adelaide": {
   "date": "2026-12-13",
@@ -602,6 +630,10 @@
  "/directory/sharps-rules-by-state": {
   "date": "2026-12-13",
   "hash": "4b003af029908d3b"
+ },
+ "/directory/stoma-associations": {
+  "date": "2026-12-13",
+  "hash": "c9529f0c5ad0cec6"
  },
  "/directory/support-organisations": {
   "date": "2026-12-13",
