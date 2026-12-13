@@ -239,7 +239,7 @@
             <span style="display:inline-block;font-family:'IBM Plex Mono',monospace;font-weight:500;font-size:12px;letter-spacing:.16em;text-transform:uppercase;color:#1C4034;border:1px solid rgba(28,64,52,.3);border-radius:1000px;padding:7px 13px;margin-bottom:20px">About us</span>
             <h1 style="font-family:'Archivo',sans-serif;font-weight:600;font-size:clamp(32px,3.8vw,52px);letter-spacing:-.035em;line-height:1.02;margin:0 0 18px;max-width:18ch">Medical supply, without the gatekeeping.</h1>
             <p style="margin:0 0 16px;font-size:17.5px;line-height:1.55;color:#3A3A38;max-width:46ch">Australian medical consumables have always been sold one way. You apply for an account, wait for approval, then ask what something costs. If you are a person rather than a practice, you are not served at all.</p>
-            <p style="margin:0;font-size:17.5px;line-height:1.55;color:#3A3A38;max-width:46ch">We started Good Practice Supply to sell the same hospital-grade stock to whoever needs it, at a price printed on the page.</p>
+            <p style="margin:0;font-size:17.5px;line-height:1.55;color:#3A3A38;max-width:46ch">We started Good Practice Supply to supply the same grade of stock to whoever needs it, with the price on the page.</p>
           </div>
           <div style="border-radius:28px;overflow:hidden;background:#EDEDEB;aspect-ratio:4/3">
             <img src="/_vercel/image?url=https%3A%2F%2Fd8j0ntlcm91z4.cloudfront.net%2Fuser_302vtY04kC9nbtUjJJAhLoDVMFw%2Fhf_20260912_014655_ff570e50-4d34-4cd4-882b-4e40b83438e1.png&w=1080&q=75" alt="A sharps container beside a roll of couch covering" style="width:100%;height:100%;object-fit:cover" fetchpriority="high" decoding="async" srcset="/_vercel/image?url=https%3A%2F%2Fd8j0ntlcm91z4.cloudfront.net%2Fuser_302vtY04kC9nbtUjJJAhLoDVMFw%2Fhf_20260912_014655_ff570e50-4d34-4cd4-882b-4e40b83438e1.png&w=480&q=75 480w, /_vercel/image?url=https%3A%2F%2Fd8j0ntlcm91z4.cloudfront.net%2Fuser_302vtY04kC9nbtUjJJAhLoDVMFw%2Fhf_20260912_014655_ff570e50-4d34-4cd4-882b-4e40b83438e1.png&w=828&q=75 828w, /_vercel/image?url=https%3A%2F%2Fd8j0ntlcm91z4.cloudfront.net%2Fuser_302vtY04kC9nbtUjJJAhLoDVMFw%2Fhf_20260912_014655_ff570e50-4d34-4cd4-882b-4e40b83438e1.png&w=1440&q=75 1440w" sizes="(max-width: 900px) 100vw, 50vw">
@@ -268,8 +268,8 @@
         <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(min(320px,100%),1fr));gap:clamp(28px,4vw,64px);align-items:start">
           <div>
             <span style="display:inline-block;font-family:'IBM Plex Mono',monospace;font-weight:500;font-size:12px;letter-spacing:.16em;text-transform:uppercase;color:#143026;background:#8FBFA6;border-radius:1000px;padding:8px 14px;margin-bottom:22px">The business</span>
-            <h2 style="font-family:'Archivo',sans-serif;font-weight:600;font-size:clamp(26px,3vw,40px);letter-spacing:-.03em;line-height:1.05;margin:0 0 18px;color:#FAFAFA;max-width:18ch">Australian owned, Sydney held.</h2>
-            <p style="margin:0;font-size:17px;line-height:1.55;color:#B7CFC3;max-width:44ch">Australian owned and run from Sydney. The model is one warehouse, no rep network and no minimum order, buying direct from the manufacturers behind hospital tenders and the major pharmacy groups rather than through a distributor. Prices will be on the page, for everyone, including search engines, when ordering opens. A price you have to apply for is the thing we are trying to get rid of, so publishing the catalogue openly is the whole point rather than a stage we pass through. No account, no rep, no quote request to see what something costs.</p>
+            <h2 style="font-family:'Archivo',sans-serif;font-weight:600;font-size:clamp(26px,3vw,40px);letter-spacing:-.03em;line-height:1.05;margin:0 0 18px;color:#FAFAFA;max-width:18ch">Australian owned, run from Sydney.</h2>
+            <p style="margin:0;font-size:17px;line-height:1.55;color:#B7CFC3;max-width:44ch">Australian owned and run from Sydney. We are sourcing the range now and ordering is not open yet. When it opens, the prices will be on the page for everyone, with no account needed to see them.</p>
           </div>
           <div style="border-top:1px solid #2A5245">
             <sc-for list="{{ facts }}" as="f" hint-placeholder-count="5">
@@ -287,7 +287,7 @@
       <div style="max-width:1440px;margin:0 auto;padding:clamp(48px,7vw,96px) clamp(20px,5vw,72px);display:flex;justify-content:space-between;align-items:center;gap:24px 40px;flex-wrap:wrap">
         <div>
           <h2 style="font-family:'Archivo',sans-serif;font-weight:600;font-size:clamp(24px,2.8vw,36px);letter-spacing:-.03em;line-height:1.1;margin:0 0 10px;max-width:22ch">Questions, quotes or press</h2>
-          <p style="margin:0;font-size:16.5px;line-height:1.5;color:#3A3A38;max-width:44ch">One form, routed to the right team.</p>
+          <p style="margin:0;font-size:16.5px;line-height:1.5;color:#3A3A38;max-width:44ch">One form. A person reads it.</p>
         </div>
         <a href="/contact" style="background:#0E0E0E;color:#FAFAFA;border-radius:1000px;padding:16px 30px;font-size:16px;font-weight:600;white-space:nowrap">Contact us</a>
       </div>
@@ -506,10 +506,6 @@ class Component extends DCLogic {
           { label: 'Vaccination clinics', href: '/shop' }
         ] },
         { title: 'Featured', links: [
-          { label: 'Specials & clearance', href: '/shop' },
-          { label: 'New this month', href: '/shop' },
-          { label: 'Bestsellers', href: '/shop' },
-          { label: 'Quick order by code', href: '/shop' },
           { label: 'Shop all 57', href: '/shop' }
         ] }
       ],
@@ -521,10 +517,9 @@ class Component extends DCLogic {
       ],
       facts: [
         { k: 'Founded', v: '2026' },
-        { k: 'Based', v: 'Alexandria, Sydney' },
-        { k: 'Range', v: '57 products' },
-        { k: 'Dispatch', v: 'From Sydney' },
-        { k: 'Minimum order', v: 'None' }
+        { k: 'Based', v: 'Sydney' },
+        { k: 'Range', v: 'Consumables only' },
+        { k: 'Ordering', v: 'Not open yet' }
       ]
     };
   }

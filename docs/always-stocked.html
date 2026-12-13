@@ -238,8 +238,8 @@
         <div data-gp-pagehead-grid style="display:grid;grid-template-columns:repeat(auto-fit,minmax(min(340px,100%),1fr));gap:clamp(28px,4vw,64px);align-items:center">
           <div>
             <span style="display:inline-block;font-family:'IBM Plex Mono',monospace;font-weight:500;font-size:12px;letter-spacing:.16em;text-transform:uppercase;color:#1C4034;border:1px solid rgba(28,64,52,.3);border-radius:1000px;padding:7px 13px;margin-bottom:20px">Always Stocked</span>
-            <h1 style="font-family:'Archivo',sans-serif;font-weight:600;font-size:clamp(32px,3.8vw,52px);letter-spacing:-.035em;line-height:1.02;margin:0 0 18px;max-width:16ch">Software that keeps your shelf full.</h1>
-            <p style="margin:0 0 30px;font-size:17.5px;line-height:1.55;color:#3A3A38;max-width:46ch">Connect your practice software or set a rhythm by hand. Always Stocked tracks what you get through, sees a line running low and sends it before anyone notices, at 15% off every time. You can see exactly how it works, and what it costs, before you commit to anything, because the schedule and the list are yours to change or cancel at any point. Nothing is charged until a delivery actually goes out.</p>
+            <h1 style="font-family:'Archivo',sans-serif;font-weight:600;font-size:clamp(32px,3.8vw,52px);letter-spacing:-.035em;line-height:1.02;margin:0 0 18px;max-width:16ch">Your shelf, kept full.</h1>
+            <p style="margin:0 0 30px;font-size:17.5px;line-height:1.55;color:#3A3A38;max-width:46ch">Always Stocked is planned, not running yet. Set how often you get through something and it arrives before you run out. The list and the schedule stay yours to change or stop.</p>
             <div style="display:flex;gap:12px;flex-wrap:wrap">
               <a href="/shop" style="background:#0E0E0E;color:#FAFAFA;border-radius:1000px;padding:16px 30px;font-size:16px;font-weight:600">Build a list</a>
               <a href="/clinic-portal" style="border:1px solid #0E0E0E;border-radius:1000px;padding:16px 30px;font-size:16px;font-weight:600">For clinics</a>
@@ -322,7 +322,7 @@
       <div style="max-width:1440px;margin:0 auto;padding:clamp(48px,7vw,96px) clamp(20px,5vw,72px);display:flex;justify-content:space-between;align-items:center;gap:24px 40px;flex-wrap:wrap">
         <div>
           <h2 style="font-family:'Archivo',sans-serif;font-weight:600;font-size:clamp(24px,2.8vw,36px);letter-spacing:-.03em;line-height:1.1;margin:0 0 10px;color:#FAFAFA;max-width:24ch">Running more than one room?</h2>
-          <p style="margin:0;font-size:16.5px;line-height:1.5;color:#B7CFC3;max-width:46ch">Clinic accounts keep a separate list and schedule per site, at trade pricing, so a practice with three treatment rooms is not sharing one list that nobody owns and everybody edits. Each site sees its own usage, and the person who orders for that room is the person who changes it.</p>
+          <p style="margin:0;font-size:16.5px;line-height:1.5;color:#B7CFC3;max-width:46ch">Clinic accounts are planned to keep a separate list and schedule for each site.</p>
         </div>
         <a href="/clinic-portal" style="background:#8FBFA6;color:#143026;border-radius:1000px;padding:16px 30px;font-size:16px;font-weight:600;white-space:nowrap">Clinic Portal</a>
       </div>
@@ -557,10 +557,6 @@ class Component extends DCLogic {
           { label: 'Vaccination clinics', href: '/shop' }
         ] },
         { title: 'Featured', links: [
-          { label: 'Specials & clearance', href: '/shop' },
-          { label: 'New this month', href: '/shop' },
-          { label: 'Bestsellers', href: '/shop' },
-          { label: 'Quick order by code', href: '/shop' },
           { label: 'Shop all 57', href: '/shop' }
         ] }
       ],
@@ -579,16 +575,16 @@ class Component extends DCLogic {
       items: [
         { name: 'U-100 insulin syringes', spec: '30G × 8mm · 100' },
         { name: 'Alcohol swabs', spec: '70% IPA · 100' },
-        { name: 'Bacteriostatic water', spec: '10mL vial' },
+        { name: 'Pen needles', spec: '32G × 4mm · 100' },
         { name: 'Sharps container', spec: '1.4L' }
       ],
-      total: money(total),
-      saving: 'Saving ' + money(base - total) + ' against buying each time',
+      total: 'Price to come',
+      saving: 'Ordering is not open yet',
       rules: [
-        { title: 'Skip a delivery', body: 'One tap to push the next one back. Nothing is charged until it ships.' },
+        { title: 'Skip a delivery', body: 'One tap to push the next one back.' },
         { title: 'Change anything', body: 'Swap a gauge, add a product or change the quantity between deliveries.' },
         { title: 'Stop whenever', body: 'Cancel in a click. No notice period, no phone call, no retention offer.' },
-        { title: 'Told before it ships', body: 'An email three days before each delivery, with what is in it and what it costs.' }
+        { title: 'Told before it ships', body: 'An email before each delivery, with what is in it.' }
       ]
     };
   }

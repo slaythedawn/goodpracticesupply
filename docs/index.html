@@ -551,56 +551,12 @@
     </section>
     </section>
 
-    <section id="sourcing" style="background:#1C4034;color:#FAFAFA">
-      <div style="max-width:1440px;margin:0 auto;padding:clamp(56px,9vw,120px) clamp(20px,5vw,72px)">
-        <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(min(320px,100%),1fr));gap:clamp(28px,4vw,72px);align-items:start">
-          <div>
-            <span style="display:inline-block;font-family:'IBM Plex Mono',monospace;font-weight:500;font-size:12px;letter-spacing:.16em;text-transform:uppercase;color:#143026;background:#8FBFA6;border-radius:1000px;padding:8px 14px;margin-bottom:22px">Sourcing &amp; standards</span>
-            <h2 style="font-family:'Archivo',sans-serif;font-weight:600;font-size:clamp(28px,3.4vw,46px);letter-spacing:-.03em;line-height:1.05;margin:0 0 18px;color:#FAFAFA;max-width:16ch">The same supply chain. Without the markup.</h2>
-            <p style="margin:0;font-size:17.5px;line-height:1.55;color:#B7CFC3;max-width:44ch">We are sourcing from the manufacturers behind Australian hospital tenders and the major pharmacy groups. Same factories, same standards, same lot numbers. The difference is who you buy them through.</p>
-          </div>
-          <div style="border-top:1px solid #2A5245">
-            <sc-for list="{{ sourcingRows }}" as="s" hint-placeholder-count="4">
-              <div style="display:flex;gap:20px;padding:20px 0;border-bottom:1px solid #2A5245">
-                <span style="font-family:'IBM Plex Mono',monospace;font-weight:500;font-size:12px;color:#B7CFC3;padding-top:5px">{{ s.n }}</span>
-                <span>
-                  <span style="display:block;font-family:'Archivo',sans-serif;font-weight:600;font-size:18px;letter-spacing:-.02em;margin-bottom:6px;color:#FAFAFA">{{ s.title }}</span>
-                  <span style="display:block;font-size:16px;line-height:1.55;color:#B7CFC3">{{ s.body }}</span>
-                </span>
-              </div>
-            </sc-for>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <section id="home" style="background:#FAFAFA;border-bottom:1px solid #E3E3E1">
-      <div style="max-width:1440px;margin:0 auto;padding:clamp(56px,9vw,120px) clamp(20px,5vw,72px)">
-        <div style="border-radius:28px;overflow:hidden;background:#EDEDEB;aspect-ratio:16/7;margin-bottom:clamp(32px,4vw,48px)">
-          <img src="/_vercel/image?url=https%3A%2F%2Fd2ol7oe51mr4n9.cloudfront.net%2Fuser_302vtY04kC9nbtUjJJAhLoDVMFw%2F71131261-d711-47b8-bf50-d56993ffeffb.png&w=1080&q=75" alt="A man reaching for a carton of supplies at his kitchen bench" style="width:100%;height:100%;object-fit:cover;object-position:center 42%" loading="lazy" decoding="async" srcset="/_vercel/image?url=https%3A%2F%2Fd2ol7oe51mr4n9.cloudfront.net%2Fuser_302vtY04kC9nbtUjJJAhLoDVMFw%2F71131261-d711-47b8-bf50-d56993ffeffb.png&w=480&q=75 480w, /_vercel/image?url=https%3A%2F%2Fd2ol7oe51mr4n9.cloudfront.net%2Fuser_302vtY04kC9nbtUjJJAhLoDVMFw%2F71131261-d711-47b8-bf50-d56993ffeffb.png&w=828&q=75 828w, /_vercel/image?url=https%3A%2F%2Fd2ol7oe51mr4n9.cloudfront.net%2Fuser_302vtY04kC9nbtUjJJAhLoDVMFw%2F71131261-d711-47b8-bf50-d56993ffeffb.png&w=1440&q=75 1440w" sizes="(max-width: 700px) 100vw, (max-width: 1200px) 50vw, 33vw">
-        </div>
-        <div style="max-width:46ch;margin-bottom:clamp(32px,4vw,48px)">
-          <span style="display:inline-block;font-family:'IBM Plex Mono',monospace;font-weight:500;font-size:12px;letter-spacing:.16em;text-transform:uppercase;color:#1C4034;border:1px solid rgba(28,64,52,.3);border-radius:1000px;padding:7px 13px;margin-bottom:20px">For home</span>
-          <h2 data-reveal style="font-family:'Archivo',sans-serif;font-weight:600;font-size:clamp(28px,3.4vw,46px);letter-spacing:-.03em;line-height:1.05;margin:0 0 16px">Clinical supplies, without the quote form.</h2>
-          <p style="margin:0;font-size:17.5px;line-height:1.55;color:#3A3A38">Whatever quantity you need, from a single box to a month of supplies. When ordering opens there will be no account needed to see a price, and no minimum.</p>
-        </div>
-        <div data-reveal style="display:grid;grid-template-columns:repeat(auto-fit,minmax(min(190px,100%),1fr));gap:14px">
-          <sc-for list="{{ standards }}" as="s" hint-placeholder-count="4">
-            <div style="background:#F2F2F1;border:1px solid #E3E3E1;border-radius:22px;padding:26px 24px 24px">
-              <div style="font-family:'Archivo',sans-serif;font-weight:600;font-size:17px;letter-spacing:-.02em;margin-bottom:9px">{{ s.title }}</div>
-              <div style="font-size:15.5px;line-height:1.55;color:#3A3A38">{{ s.body }}</div>
-            </div>
-          </sc-for>
-        </div>
-      </div>
-    </section>
-
-    <section id="tools" style="background:#F2F2F1;border-bottom:1px solid #E3E3E1">
+<section id="tools" style="background:#F2F2F1;border-bottom:1px solid #E3E3E1">
       <div style="max-width:1440px;margin:0 auto;padding:clamp(56px,9vw,120px) clamp(20px,5vw,72px)">
         <div style="max-width:50ch;margin-bottom:clamp(32px,4vw,48px)">
           <span style="display:inline-block;font-family:'IBM Plex Mono',monospace;font-weight:500;font-size:12px;letter-spacing:.16em;text-transform:uppercase;color:#1C4034;border:1px solid rgba(28,64,52,.3);border-radius:1000px;padding:7px 13px;margin-bottom:20px">Tools to help you</span>
           <h2 data-reveal style="font-family:'Archivo',sans-serif;font-weight:600;font-size:clamp(26px,3vw,40px);letter-spacing:-.03em;line-height:1.05;margin:0 0 16px">Not sure what you need? Start here.</h2>
-          <p style="margin:0;font-size:17px;line-height:1.55;color:#3A3A38">Three free tools, no account and nothing stored. They answer the question first and then point you at the box.</p>
+          <p style="margin:0;font-size:17px;line-height:1.55;color:#3A3A38">Three free tools. No account needed.</p>
         </div>
         <div data-reveal style="display:grid;grid-template-columns:repeat(auto-fit,minmax(min(300px,100%),1fr));gap:14px">
           <a href="/gauge-finder" data-card style="background:#FAFAFA;border:1px solid #E3E3E1;border-radius:22px;display:block;overflow:hidden" style-hover="border-color:#0E0E0E">
@@ -644,7 +600,7 @@
             <span style="display:inline-block;font-family:'IBM Plex Mono',monospace;font-weight:500;font-size:12px;letter-spacing:.16em;text-transform:uppercase;color:#1C4034;background:#FAFAFA;border-radius:1000px;padding:8px 14px;margin-bottom:22px">Clinic Portal</span>
             <h2 style="font-family:'Archivo',sans-serif;font-weight:600;font-size:clamp(28px,3.4vw,46px);letter-spacing:-.03em;line-height:1.05;margin:0 0 18px;color:#FAFAFA;max-width:18ch">You trained for medicine, not stocktake.</h2>
             <p style="margin:0 0 30px;font-size:17.5px;line-height:1.55;color:#DCE5E1;max-width:42ch">Set the list once and the room looks after itself.</p>
-            <a href="/clinic-portal" data-cta style="display:inline-block;background:#FAFAFA;color:#1C4034;border-radius:1000px;padding:15px 28px;font-size:16px;font-weight:600" style-hover="background:#FFFFFF;color:#1C4034">Open a clinic account</a>
+            <a href="/clinic-portal" data-cta style="display:inline-block;background:#FAFAFA;color:#1C4034;border-radius:1000px;padding:15px 28px;font-size:16px;font-weight:600" style-hover="background:#FFFFFF;color:#1C4034">Register your clinic</a>
           </div>
           <div>
             <div data-reveal style="border-radius:28px;overflow:hidden;background:#143026;aspect-ratio:3/2;margin-bottom:24px">
@@ -896,10 +852,6 @@ class Component extends DCLogic {
           { label: 'Vaccination clinics', href: '/shop' }
         ] },
         { title: 'Featured', links: [
-          { label: 'Specials & clearance', href: '/shop' },
-          { label: 'New this month', href: '/shop' },
-          { label: 'Bestsellers', href: '/shop' },
-          { label: 'Quick order by code', href: '/shop' },
           { label: 'Shop all 57', href: '/shop' }
         ] }
       ],
@@ -937,31 +889,19 @@ class Component extends DCLogic {
       ],
 
       steps: [
-        { n: '01', title: 'Connect or set a rhythm', body: 'Link your practice software, or just tell us how often. Either way takes a minute.' },
-        { n: '02', title: 'It watches the levels', body: 'Always Stocked learns what you get through and spots a line running low before you do.' },
-        { n: '03', title: 'It arrives before you notice', body: 'Shipped at 15% off, with an email three days out. Skip, change or stop in a click.' }
+        { n: '01', title: 'Set a rhythm', body: 'Say how often you get through a box.' },
+        { n: '02', title: 'It watches the levels', body: 'It will spot a line running low before you do.' },
+        { n: '03', title: 'It arrives in time', body: 'With an email before it ships. Skip, change or stop in a click.' }
       ],
 
-      sourcingRows: [
-        { n: '01', title: 'The suppliers hospitals use', body: 'The same manufacturers behind government tenders and the major pharmacy groups, bought direct rather than through a broker.' },
-        { n: '02', title: 'Regulatory grade, not consumer grade', body: 'ARTG listed where the class requires it, made to the relevant ISO standard, and sterilised to EN 556.' },
-        { n: '03', title: 'Traceable to the lot', body: 'Every carton is logged on arrival, so the batch and expiry you see is the one in the box you open.' },
-        { n: '04', title: 'Priced without the middle', body: 'One warehouse, no rep network, no minimum order. That is where the difference in price comes from.' }
-      ],
+      sourcingRows: [],
 
-      standards: [
-        { title: 'Any quantity', body: 'One box or twenty. Order what you need, when you need it.' },
-        { title: 'Plain at the door', body: 'Nothing on the outside says what is inside.' },
-        { title: 'Use-by up front', body: 'Shown before you pay, and again in your order history.' },
-        { title: 'Plain English', body: 'Every product says what it is for, not just what it is called.' }
-      ],
+      standards: [],
 
       tradeRows: [
-        { k: 'Pricing', v: 'Trade, tiered by volume' },
-        { k: 'Payment', v: 'Card or transfer, up front' },
-        { k: 'Invoice terms', v: 'By application later' },
-        { k: 'Delivery', v: 'Multiple sites' },
-        { k: 'Approval', v: '1 business day' }
+        { k: 'Status', v: 'Taking registrations' },
+        { k: 'Ordering', v: 'Not open yet' },
+        { k: 'For', v: 'Clinics with an ABN' }
       ],
 
       footerCols: [
