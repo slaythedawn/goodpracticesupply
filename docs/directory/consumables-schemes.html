@@ -167,6 +167,7 @@
           Learn
           <span aria-hidden="true" style="display:inline-block;font-size:10px;transform:{{ learnCaret }};transition:transform var(--dur-base) var(--ease-out)">&#9662;</span>
         </button>
+        <a href="/directory" style="color:#FAFAFA;white-space:nowrap">Directory</a>
         <a href="/clinic-portal" style="color:#FAFAFA;white-space:nowrap">Clinic Portal</a>
       </nav>
       <div style="display:flex;align-items:center;gap:16px;flex:none;margin-left:auto">
@@ -206,6 +207,7 @@
           <a href="/gauge-finder" style="color:#FAFAFA;font-size:17px;font-weight:500;padding:11px 0">Gauge Finder</a>
           <a href="/always-stocked" style="color:#FAFAFA;font-size:17px;font-weight:500;padding:11px 0">Always Stocked</a>
           <a href="/learn" style="color:#FAFAFA;font-size:17px;font-weight:500;padding:11px 0">Learn</a>
+          <a href="/directory" style="color:#FAFAFA;font-size:17px;font-weight:500;padding:11px 0">Directory</a>
           <a href="/tools/reconstitution-calculator" style="color:#FAFAFA;font-size:17px;font-weight:500;padding:11px 0">Reconstitution calculator</a>
           <a href="/clinic-portal" style="color:#FAFAFA;font-size:17px;font-weight:500;padding:11px 0">Clinic Portal</a>
           <div style="border-top:1px solid rgba(143,191,166,.24);margin-top:10px;padding-top:14px">
@@ -229,20 +231,19 @@
   <div data-gp-spacer aria-hidden="true"></div>
 
   <main>
-    <section>
+    <section data-d="band">
       <div data-gp-pagehead data-d="head">
-        <div style="font-family:'IBM Plex Mono',monospace;font-weight:500;font-size:11.5px;letter-spacing:.14em;text-transform:uppercase;color:#59595A;margin-bottom:clamp(20px,3vw,28px)">
-          <a href="/" style="color:#59595A">Home</a> / <a href="/directory" style="color:#59595A">Directory</a> / <span style="color:#0E0E0E">Schemes for consumables</span>
+        <div style="font-family:'IBM Plex Mono',monospace;font-weight:500;font-size:11.5px;letter-spacing:.14em;text-transform:uppercase;color:rgba(250,250,250,.72);margin-bottom:clamp(20px,3vw,28px)">
+          <a href="/" style="color:rgba(250,250,250,.72)">Home</a> / <a href="/directory" style="color:rgba(250,250,250,.72)">Directory</a> / <span style="color:#FAFAFA">Schemes for consumables</span>
         </div>
         <div data-d="head-grid">
           <div>
             <div data-d="eyebrow">Directory · 12 schemes · checked 2 December 2026</div>
             <h1 data-d="h1">Schemes that help pay for medical consumables</h1>
-          </div>
-          <div>
-            <div data-d="answer"><b>The short answer</b>There are 12 schemes here, 6 of them national. Between them they cover diabetes consumables, stoma appliances, continence products, dressings for one skin condition and supplies for veterans. Most need a health professional to sign or apply, and most will not pay for something another scheme already covers.</div>
+            <p data-d="band-lead">There are 12 schemes here, 6 of them national. Between them they cover diabetes consumables, stoma appliances, continence products, dressings for one skin condition and supplies for veterans. Most need a health professional to sign or apply, and most will not pay for something another scheme already covers.</p>
             <p data-d="note">General information, not advice. We have no connection with any scheme. Eligibility is summarised here and the scheme’s own page, linked from each entry, is the authority. Amounts are quoted as the page printed them on the date shown and change from year to year.</p>
           </div>
+          <div data-d="head-pic"><img src="/_vercel/image?url=https%3A%2F%2Fd8j0ntlcm91z4.cloudfront.net%2Fuser_302vtY04kC9nbtUjJJAhLoDVMFw%2Fhf_20260912_023904_70721a4d-07ea-42bc-b730-aba9835e34b7.png&amp;w=828&amp;q=75" srcset="/_vercel/image?url=https%3A%2F%2Fd8j0ntlcm91z4.cloudfront.net%2Fuser_302vtY04kC9nbtUjJJAhLoDVMFw%2Fhf_20260912_023904_70721a4d-07ea-42bc-b730-aba9835e34b7.png&w=480&q=75 480w, /_vercel/image?url=https%3A%2F%2Fd8j0ntlcm91z4.cloudfront.net%2Fuser_302vtY04kC9nbtUjJJAhLoDVMFw%2Fhf_20260912_023904_70721a4d-07ea-42bc-b730-aba9835e34b7.png&w=828&q=75 828w, /_vercel/image?url=https%3A%2F%2Fd8j0ntlcm91z4.cloudfront.net%2Fuser_302vtY04kC9nbtUjJJAhLoDVMFw%2Fhf_20260912_023904_70721a4d-07ea-42bc-b730-aba9835e34b7.png&w=1440&q=75 1440w" alt="An open carton of supplies" decoding="async"></div>
         </div>
       </div>
     </section>
@@ -256,7 +257,7 @@
 <div data-d="tools">
 <div data-d="status"><strong data-d="count" data-noun="schemes">12 schemes</strong><span><button type="button" data-d="expand">Open all</button> <button type="button" data-d="clear">Clear</button></span></div>
 </div>
-<div>
+<div data-more>
 <span data-d="lab">On this page</span>
 <nav data-d="nav" aria-label="Sections">
 <a href="#australia-wide" data-nav="australia-wide">Australia wide <span>6</span></a>
@@ -268,7 +269,7 @@
 <a href="#northern-territory" data-nav="northern-territory">Northern Territory <span>1</span></a>
 </nav>
 </div>
-<div>
+<div data-more>
 <span data-d="lab">Related on this site</span>
 <nav data-d="nav" aria-label="Related on this site">
 <a href="/directory/support-organisations">Patient and carer support organisations</a>

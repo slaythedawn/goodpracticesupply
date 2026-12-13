@@ -165,3 +165,33 @@ html:not([data-dir-js]) [data-d="allbox"] { display: none; }
 /* One line on the council lists, pointing to the guide on containers. */
 [data-d="tip"] { margin: 0; padding: 12px 16px; border-left: 3px solid #1C4034; background: #F2F2F1; border-radius: 0 10px 10px 0; font-size: 15px; line-height: 1.5; color: #3A3A38; }
 [data-d="tip"] a { color: #1C4034; text-decoration: underline; text-underline-offset: 3px; }
+
+[data-d="band"] { background: #16352B; color: #FAFAFA; }
+[data-d="band"] [data-d="head"] { padding-bottom: clamp(30px,4vw,52px); }
+[data-d="band"] [data-d="head-grid"] { align-items: center; grid-template-columns: minmax(0,1.15fr) minmax(0,.85fr); }
+[data-d="band"] [data-d="eyebrow"] { color: #8FBFA6; }
+[data-d="band"] [data-d="h1"] { color: #FAFAFA; font-size: clamp(32px,4vw,56px); }
+[data-d="band-lead"] { margin: 18px 0 0; font-size: clamp(16.5px,1.4vw,19px); line-height: 1.45; color: rgba(250,250,250,.92); max-width: 44ch; }
+[data-d="band"] [data-d="note"] { color: rgba(250,250,250,.7); max-width: 56ch; }
+[data-d="band"] [data-d="note"] a { color: #FAFAFA; }
+[data-d="head-pic"] { border-radius: 22px; overflow: hidden; aspect-ratio: 16/10; background: #C9CDD3; }
+[data-d="head-pic"] img { width: 100%; height: 100%; object-fit: cover; display: block; }
+[data-d="tile"][data-pic] { padding: 0; overflow: hidden; border-radius: 18px; }
+[data-d="tile"][data-pic] i { display: block; aspect-ratio: 16/10; background: #C9CDD3; overflow: hidden; }
+[data-d="tile"][data-pic] i img { width: 100%; height: 100%; object-fit: cover; display: block; transition: transform .4s ease; }
+[data-d="tile"][data-pic]:hover i img { transform: scale(1.04); }
+[data-d="tile"][data-pic] > div { padding: 14px 16px 16px; }
+@media (max-width: 900px) {
+  [data-d="band"] [data-d="head-grid"] { grid-template-columns: 1fr; }
+  [data-d="head-pic"] { aspect-ratio: 16/8; }
+}
+[data-d="prose"] [data-d="sites"] { margin-top: 22px; }
+[data-d="prose"] [data-d="sites"] > p { font-family: 'Archivo',sans-serif; font-weight: 600; font-size: 18px; letter-spacing: -.015em; color: #0E0E0E; margin-bottom: 6px; }
+@media (max-width: 980px) {
+  [data-d="head-pic"] { display: none; }
+  [data-d="shell"] { display: flex; flex-direction: column; align-items: stretch; gap: 18px; }
+  [data-d="side"] { display: contents; }
+  [data-d="side"] > * + * { margin-top: 0; }
+  [data-d="main"] { order: 1; }
+  [data-d="side"] > [data-more] { order: 2; }
+}

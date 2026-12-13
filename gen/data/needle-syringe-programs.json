@@ -1074,7 +1074,7 @@
    "phone": "(08) 9222 2355",
    "quote": "Needle and syringe programs (NSPs) can be found across metropolitan and regional Western Australia. All NSPs must supply a safe disposal container with any needles and syringes they provide.",
    "dated": "12 August 2026",
-   "note": "The phone number is for the Sexual Health and Blood-borne Virus Program, for information on where to find programs. We could not read the map application without JavaScript."
+   "note": "The phone number is for the Sexual Health and Blood-borne Virus Program, for information on where to find programs. We could not read the map application without JavaScript. WA Health also lists free dispensing machines at hospitals in Busselton, Carnarvon, Esperance, Geraldton, Kalgoorlie, Katanning, Northam and Tambellup, without street addresses."
   },
   {
    "group": "Western Australia",
@@ -1152,7 +1152,7 @@
    "run_by": "WAAC",
    "url": "https://www.waac.com.au/nsep/",
    "kind": "Fixed-site service",
-   "where": "West Perth and Fremantle, with van sites around Perth",
+   "where": "West Perth and Fremantle",
    "offers": "Needle and syringe units, barrels and tips, safe disposal of used injecting equipment, education on harm reduction and safer drug use, and referrals and information.",
    "pied": null,
    "pied_note": null,
@@ -1180,8 +1180,7 @@
      "quote": "Fremantle: 12 – 3pm Fremantle Hospital Block A, 65 South Tce",
      "hours": "Timetable lists Fremantle on Monday, Wednesday and Friday: 12 – 3pm. The NSEP service does not operate on weekends or public holidays."
     }
-   ],
-   "sites_note": "WAAC’s page also lists van stops at Rockingham, Mirrabooka, Joondalup, Belmont, Midland, Armadale and Gosnells at set times. We do not copy them, because van stops and times change."
+   ]
   },
   {
    "group": "Western Australia",
@@ -1809,7 +1808,713 @@
     }
    ],
    "sites_note": "The page says appointments are encouraged at every clinic and that Darwin is not taking walk-in appointments, so call before you go."
+  },
+  {
+   "group": "Western Australia",
+   "name": "Goldfields Population Health",
+   "run_by": "Listed by the WA Department of Health",
+   "url": "https://www.healthywa.wa.gov.au/Articles/U_Z/Where-to-find-needle-and-syringe-programs-in-WA",
+   "kind": "Fixed-site service",
+   "where": "South Kalgoorlie",
+   "offers": "A fixed-site needle and syringe exchange on WA Health’s list of outlets.",
+   "pied": null,
+   "pied_note": null,
+   "limits": null,
+   "access": null,
+   "outlets": null,
+   "phone": "(08) 9080 8200",
+   "quote": null,
+   "dated": null,
+   "note": "Taken from WA Health’s list, which says it was last reviewed on 12 August 2026.",
+   "sites": [
+    {
+     "label": null,
+     "address": "Rear of Population Health Building, 36-42 Ware Street, South Kalgoorlie (entrance via Hopetoun Street)",
+     "type": "walk-in",
+     "source": "https://www.healthywa.wa.gov.au/Articles/U_Z/Where-to-find-needle-and-syringe-programs-in-WA",
+     "quote": "Rear of Population Health Building, 36-42 Ware Street, South Kalgoorlie (entrance via Hopetoun Street) / Phone: (08) 9080 8200 / Hours: Monday, Thursday and Friday, (9.00am – 12.pm & 1.00pm – 4.30pm)",
+     "hours": "Monday, Thursday and Friday, (9.00am – 12.pm & 1.00pm – 4.30pm)"
+    }
+   ]
+  },
+  {
+   "group": "Western Australia",
+   "name": "Albany NSEP",
+   "run_by": "Listed by the WA Department of Health",
+   "url": "https://www.healthywa.wa.gov.au/Articles/U_Z/Where-to-find-needle-and-syringe-programs-in-WA",
+   "kind": "Fixed-site service",
+   "where": "Albany",
+   "offers": "A fixed-site needle and syringe exchange on WA Health’s list of outlets.",
+   "pied": null,
+   "pied_note": null,
+   "limits": null,
+   "access": null,
+   "outlets": null,
+   "phone": "9842 7508",
+   "quote": null,
+   "dated": null,
+   "note": "Taken from WA Health’s list, which says it was last reviewed on 12 August 2026.",
+   "sites": [
+    {
+     "label": null,
+     "address": "Albany Health Campus Emergency Department, 30 Warden Avenue, Spencer Park Albany WA 6330",
+     "type": "walk-in",
+     "source": "https://www.healthywa.wa.gov.au/Articles/U_Z/Where-to-find-needle-and-syringe-programs-in-WA",
+     "quote": "Albany Health Campus Emergency Department, 30 Warden Avenue, Spencer Park Albany WA 6330 / 9842 7508 / Hours: Monday to Friday 8:30am to 4:30pm",
+     "hours": "Monday to Friday 8:30am to 4:30pm"
+    }
+   ]
+  },
+  {
+   "group": "Western Australia",
+   "name": "Katanning Health Campus NSEP",
+   "run_by": "Listed by the WA Department of Health",
+   "url": "https://www.healthywa.wa.gov.au/Articles/U_Z/Where-to-find-needle-and-syringe-programs-in-WA",
+   "kind": "Fixed-site service",
+   "where": "Katanning",
+   "offers": "A fixed-site needle and syringe exchange on WA Health’s list of outlets.",
+   "pied": null,
+   "pied_note": null,
+   "limits": null,
+   "access": null,
+   "outlets": null,
+   "phone": "(08) 9821 6846",
+   "quote": null,
+   "dated": null,
+   "note": "Taken from WA Health’s list, which says it was last reviewed on 12 August 2026.",
+   "sites": [
+    {
+     "label": null,
+     "address": "Katanning Health Service,11-31 Kobeelya Avenue, Katanning, WA 6317",
+     "type": "walk-in",
+     "source": "https://www.healthywa.wa.gov.au/Articles/U_Z/Where-to-find-needle-and-syringe-programs-in-WA",
+     "quote": "Katanning Health Service,11-31 Kobeelya Avenue, Katanning, WA 6317 / (08) 9821 6846 / Hours: Monday to Thursday 12:00pm to 3:00pm",
+     "hours": "Monday to Thursday 12:00pm to 3:00pm"
+    }
+   ]
+  },
+  {
+   "group": "Western Australia",
+   "name": "Hedland Health Campus NSEP",
+   "run_by": "Listed by the WA Department of Health",
+   "url": "https://www.healthywa.wa.gov.au/Articles/U_Z/Where-to-find-needle-and-syringe-programs-in-WA",
+   "kind": "Fixed-site service",
+   "where": "South Hedland",
+   "offers": "A fixed-site needle and syringe exchange on WA Health’s list of outlets.",
+   "pied": null,
+   "pied_note": null,
+   "limits": null,
+   "access": null,
+   "outlets": null,
+   "phone": "(08) 9174 1507",
+   "quote": null,
+   "dated": null,
+   "note": "Taken from WA Health’s list, which says it was last reviewed on 12 August 2026.",
+   "sites": [
+    {
+     "label": null,
+     "address": "13 Collier Drive, South Hedland, WA 6722",
+     "type": "walk-in",
+     "source": "https://www.healthywa.wa.gov.au/Articles/U_Z/Where-to-find-needle-and-syringe-programs-in-WA",
+     "quote": "Address: 13 Collier Drive, South Hedland, WA 6722 / Phone: (08) 9174 1507 / Hours: Wednesday to Friday 9am to 4pm",
+     "hours": "Wednesday to Friday 9am to 4pm"
+    }
+   ]
+  },
+  {
+   "group": "Western Australia",
+   "name": "Kimberley Community Mental Health and Drug Service NSEP",
+   "run_by": "Listed by the WA Department of Health",
+   "url": "https://www.healthywa.wa.gov.au/Articles/U_Z/Where-to-find-needle-and-syringe-programs-in-WA",
+   "kind": "Fixed-site service",
+   "where": "Broome",
+   "offers": "A fixed-site needle and syringe exchange on WA Health’s list of outlets.",
+   "pied": null,
+   "pied_note": null,
+   "limits": null,
+   "access": null,
+   "outlets": null,
+   "phone": "(08) 9194 2328",
+   "quote": null,
+   "dated": null,
+   "note": "Taken from WA Health’s list, which says it was last reviewed on 12 August 2026.",
+   "sites": [
+    {
+     "label": null,
+     "address": "Corner Anne and Robinson Streets, Broome, WA 6725",
+     "type": "walk-in",
+     "source": "https://www.healthywa.wa.gov.au/Articles/U_Z/Where-to-find-needle-and-syringe-programs-in-WA",
+     "quote": "Corner Anne and Robinson Streets, Broome, WA 6725 / (08) 9194 2328 / Hours: Monday to Friday 9.00am to 4.00pm",
+     "hours": "Monday to Friday 9.00am to 4.00pm"
+    }
+   ]
+  },
+  {
+   "group": "Western Australia",
+   "name": "Midwest Community Alcohol and Drug Service (MCADS)",
+   "run_by": "Listed by the WA Department of Health",
+   "url": "https://www.healthywa.wa.gov.au/Articles/U_Z/Where-to-find-needle-and-syringe-programs-in-WA",
+   "kind": "Fixed-site service",
+   "where": "Geraldton",
+   "offers": "A fixed-site needle and syringe exchange on WA Health’s list of outlets.",
+   "pied": null,
+   "pied_note": null,
+   "limits": null,
+   "access": null,
+   "outlets": null,
+   "phone": "9956 2424",
+   "quote": null,
+   "dated": null,
+   "note": "Taken from WA Health’s list, which says it was last reviewed on 12 August 2026.",
+   "sites": [
+    {
+     "label": null,
+     "address": "Community Health Building, 51-85 Shenton Street, Geraldton",
+     "type": "walk-in",
+     "source": "https://www.healthywa.wa.gov.au/Articles/U_Z/Where-to-find-needle-and-syringe-programs-in-WA",
+     "quote": "Community Health Building, 51-85 Shenton Street, Geraldton / Phone: 9956 2424 / Hours: Monday to Friday, 8.30am – 4.30pm",
+     "hours": "Monday to Friday, 8.30am – 4.30pm"
+    }
+   ]
+  },
+  {
+   "group": "Western Australia",
+   "name": "Cockburn Super Clinic Pharmacy",
+   "run_by": "Listed by the WA Department of Health",
+   "url": "https://www.healthywa.wa.gov.au/Articles/U_Z/Where-to-find-needle-and-syringe-programs-in-WA",
+   "kind": "Fixed-site service",
+   "where": "Success",
+   "offers": "A pharmacy that gives out free injecting equipment through a needle and syringe program, on WA Health’s list.",
+   "pied": null,
+   "pied_note": null,
+   "limits": null,
+   "access": null,
+   "outlets": null,
+   "phone": "08 9414 3851",
+   "quote": null,
+   "dated": null,
+   "note": "Taken from WA Health’s list, which says it was last reviewed on 12 August 2026.",
+   "sites": [
+    {
+     "label": null,
+     "address": "11 Wentworth Parade, Success WA 6164 (Ground Floor, Unit 2)",
+     "type": "walk-in",
+     "source": "https://www.healthywa.wa.gov.au/Articles/U_Z/Where-to-find-needle-and-syringe-programs-in-WA",
+     "quote": "11 Wentworth Parade, Success WA 6164 (Ground Floor, Unit 2) / Phone: 08 9414 3851 / Email: info@csclinicpharmacy.com.au / Open hours: Monday – Friday 8am – 8pm / Saturday 9am – 5pm / Sundays and public holidays closed",
+     "hours": "Monday – Friday 8am – 8pm; Saturday 9am – 5pm; Sundays and public holidays closed"
+    }
+   ]
   }
  ],
- "sites_checked": "12 December 2026"
+ "sites_checked": "12 December 2026",
+ "lists": {
+  "South Australia": {
+   "publisher": "SA Health",
+   "title": "More outlets on SA Health’s list",
+   "source": "https://www.sahealth.sa.gov.au/wps/wcm/connect/1973eb1d-ef95-48a7-8e0e-519bce7d062d/NSP+list+by+region+November+2026.pdf?MOD=AJPERES&CACHEID=ROOTWORKSPACE-1973eb1d-ef95-48a7-8e0e-519bce7d062d-q7I-zqe",
+   "dated": "November 2026",
+   "regions": [
+    {
+     "name": "Metropolitan Adelaide",
+     "outlets": [
+      {
+       "label": "Adelaide Sexual Health Centre",
+       "address": "260 Currie Street, Adelaide SA 5000"
+      },
+      {
+       "label": "Clinic H - Dr Benny Tang",
+       "address": "Basement, 82 King William Street, Adelaide SA 5000"
+      },
+      {
+       "label": "SHINE SA - Hyde Street Practice",
+       "address": "57 Hyde Street, Adelaide SA 5000"
+      },
+      {
+       "label": "Community Access & Services SA (CAASSA), Vietnamese Community in Australia (SA)",
+       "address": "62 Athol Street, Athol Park SA 5012"
+      },
+      {
+       "label": "GP Plus Health Care Centre - Elizabeth",
+       "address": "16 Playford Boulevard, Elizabeth SA 5112"
+      },
+      {
+       "label": "SIN (Sex Industry Network)",
+       "address": "220 South Road, Mile End SA 5031",
+       "kind_note": "vending machine, 24 hours"
+      },
+      {
+       "label": "DASSA Southern Services",
+       "address": "209 Main South Road, Morphett Vale SA 5163",
+       "kind_note": "vending machine, 24 hours"
+      },
+      {
+       "label": "Southern Primary Health - Noarlunga Village",
+       "address": "Alexander Kelly Drive, Noarlunga Centre SA 5168",
+       "kind_note": "vending machine, 24 hours",
+       "map": "Southern Primary Health - Noarlunga Village, Alexander Kelly Drive, Noarlunga Centre SA 5168"
+      },
+      {
+       "label": "Watto Purrunna Aboriginal Primary Health Care Service",
+       "address": "Cnr Church & Dale Street, Port Adelaide SA 5015",
+       "map": "Watto Purrunna Aboriginal Primary Health Care Service, Cnr Church & Dale Street, Port Adelaide SA 5015"
+      },
+      {
+       "label": "Uniting Communities - Smithfield",
+       "address": "26 Anderson Walk, Smithfield SA 5114"
+      },
+      {
+       "label": "Aboriginal Drug & Alcohol Council (ADAC)",
+       "address": "155 Holbrooks Rd, Underdale SA 5032"
+      },
+      {
+       "label": "SHINE SA - Woodville",
+       "address": "64C Woodville Road, Woodville SA 5011"
+      }
+     ]
+    },
+    {
+     "name": "Barossa Hills Fleurieu Local Health Network",
+     "outlets": [
+      {
+       "label": "Angaston District Hospital",
+       "address": "29 North Street, Angaston SA 5353"
+      },
+      {
+       "label": "Gawler Community Health Services",
+       "address": "21 Hutchinson Road, Gawler SA 5118",
+       "kind_note": "vending machine, 24 hours"
+      },
+      {
+       "label": "Kangaroo Island Health Services",
+       "address": "The Esplanade, Kingscote SA 5223",
+       "kind_note": "vending machine, 24 hours",
+       "map": "Kangaroo Island Health Services, The Esplanade, Kingscote SA 5223"
+      },
+      {
+       "label": "Mount Barker & Districts Health Service",
+       "address": "Accident & Emergency, Wellington Road, Mount Barker SA 5251",
+       "map": "Mount Barker & Districts Health Service, Accident & Emergency, Wellington Road, Mount Barker SA 5251"
+      },
+      {
+       "label": "Strathalbyn & District Health Service",
+       "address": "16 Alfred Place, Strathalbyn SA 5255"
+      },
+      {
+       "label": "Tanunda War Memorial Hospital",
+       "address": "15 Mill Street, Tanunda SA 5352"
+      },
+      {
+       "label": "South Coast District Hospital Inc",
+       "address": "Bay Road, Victor Harbor SA 5211",
+       "map": "South Coast District Hospital Inc, Bay Road, Victor Harbor SA 5211"
+      }
+     ]
+    },
+    {
+     "name": "Flinders & Upper North Local Health Network",
+     "outlets": [
+      {
+       "label": "Leigh Creek Hospital",
+       "address": "Blackoak Drive, Leigh Creek SA 5731",
+       "map": "Leigh Creek Hospital, Blackoak Drive, Leigh Creek SA 5731"
+      },
+      {
+       "label": "Marree District Hospital",
+       "address": "First Street, Marree SA 5733",
+       "map": "Marree District Hospital, First Street, Marree SA 5733"
+      },
+      {
+       "label": "Port Augusta Hospital & Regional Health Services Inc.",
+       "address": "Hospital Road, Port Augusta SA 5700",
+       "kind_note": "vending machine, 24 hours",
+       "map": "Port Augusta Hospital & Regional Health Services Inc., Hospital Road, Port Augusta SA 5700"
+      },
+      {
+       "label": "Port Augusta Substance Misuse Services",
+       "address": "Elizabeth Terrace, Port Augusta SA 5700",
+       "kind_note": "vending machine, 24 hours",
+       "map": "Port Augusta Substance Misuse Services, Elizabeth Terrace, Port Augusta SA 5700"
+      },
+      {
+       "label": "Roxby Downs Health Services Community Health",
+       "address": "16–28 Burgoyne Street, Roxby Downs SA 5725"
+      },
+      {
+       "label": "Whyalla Hospital & Health Services Inc",
+       "address": "20 Wood Terrace, Whyalla SA 5600"
+      },
+      {
+       "label": "Nunyara Aboriginal Health Service",
+       "address": "76 Bastyan Crescent, Whyalla Stuart SA 5600"
+      }
+     ]
+    },
+    {
+     "name": "Eyre & Far North Local Health Network",
+     "outlets": [
+      {
+       "label": "Ceduna District Health Services Inc",
+       "address": "Eyre Highway, Ceduna SA 5690",
+       "map": "Ceduna District Health Services Inc, Eyre Highway, Ceduna SA 5690"
+      },
+      {
+       "label": "Eastern Eyre Health & Aged Care - Cleve Campus",
+       "address": "North Terrace, Cleve SA 5640",
+       "map": "Eastern Eyre Health & Aged Care - Cleve Campus, North Terrace, Cleve SA 5640"
+      },
+      {
+       "label": "Coober Pedy Hospital & Health Services",
+       "address": "89 Hospital Road, Coober Pedy SA 5723"
+      },
+      {
+       "label": "Mid West Health - Elliston",
+       "address": "4-6 Memorial Drive, Elliston SA 5670"
+      },
+      {
+       "label": "Kimba Hospital",
+       "address": "7–13 Martin Terrace, Kimba SA 5641"
+      },
+      {
+       "label": "Port Lincoln Community Health Port Lincoln Hospital A&E Depart",
+       "address": "Oxford Terrace, Port Lincoln SA 5606",
+       "map": "Port Lincoln Community Health Port Lincoln Hospital A&E Depart, Oxford Terrace, Port Lincoln SA 5606"
+      },
+      {
+       "label": "Port Lincoln Aboriginal Health Service",
+       "address": "19A Oxford Terrace, Port Lincoln SA 5606",
+       "kind_note": "vending machine, 24 hours"
+      },
+      {
+       "label": "West Coast Youth & Community Support",
+       "address": "1/7 Mortlock Terrace, Port Lincoln SA 5606"
+      },
+      {
+       "label": "Mid-West Health - Streaky Bay",
+       "address": "1 Flinders Drive, Streaky Bay SA 5680"
+      },
+      {
+       "label": "Lower Eyre Health Service - Tumby Bay",
+       "address": "9 Esplanade, Tumby Bay SA 5605"
+      },
+      {
+       "label": "Mid-West Health - Wudinna",
+       "address": "Richards Street, Wudinna SA 5652",
+       "map": "Mid-West Health - Wudinna, Richards Street, Wudinna SA 5652"
+      }
+     ]
+    },
+    {
+     "name": "Riverland Mallee Coorong Local Health Network",
+     "outlets": [
+      {
+       "label": "Riverland Regional Health Service Inc - Barmera Campus",
+       "address": "Hawdon Street, Barmera SA 5345",
+       "map": "Riverland Regional Health Service Inc - Barmera Campus, Hawdon Street, Barmera SA 5345"
+      },
+      {
+       "label": "Riverland General Hospital - Berri",
+       "address": "Maddern Street, Berri SA 5343",
+       "map": "Riverland General Hospital - Berri, Maddern Street, Berri SA 5343"
+      },
+      {
+       "label": "Riverland ADAC",
+       "address": "23 Cornwall street, Berri SA 5343"
+      },
+      {
+       "label": "Loxton Hospital Complex",
+       "address": "Drabsch Street, Loxton SA 5333",
+       "map": "Loxton Hospital Complex, Drabsch Street, Loxton SA 5333"
+      },
+      {
+       "label": "Mannum District Hospital",
+       "address": "Parker St, Mannum SA 5238",
+       "map": "Mannum District Hospital, Parker St, Mannum SA 5238"
+      },
+      {
+       "label": "Meningie & Districts Memorial Hospital & Health Service",
+       "address": "South Terrace, Meningie SA 5264",
+       "map": "Meningie & Districts Memorial Hospital & Health Service, South Terrace, Meningie SA 5264"
+      },
+      {
+       "label": "Moorundi Aboriginal Community Controlled Health Service",
+       "address": "11a Standen Street, Murray Bridge SA 5253"
+      },
+      {
+       "label": "Murray Bridge Soldiers Memorial Hospital Inc",
+       "address": "Swanport Rd, Murray Bridge SA 5253",
+       "kind_note": "vending machine, 24 hours",
+       "map": "Murray Bridge Soldiers Memorial Hospital Inc, Swanport Rd, Murray Bridge SA 5253"
+      },
+      {
+       "label": "Murray Mallee Community Health",
+       "address": "104 Swanport Rd, Murray Bridge SA 5253"
+      },
+      {
+       "label": "iREACH Rural Health Inc",
+       "address": "Level 1/55 Adelaide Road, Murray Bridge SA 5253"
+      },
+      {
+       "label": "Pinnaroo Soldier Memorial Hospital",
+       "address": "Bundy Tce, Pinnaroo SA 5304",
+       "map": "Pinnaroo Soldier Memorial Hospital, Bundy Tce, Pinnaroo SA 5304"
+      },
+      {
+       "label": "Renmark Paringa District Health Service Inc",
+       "address": "Ral Ral Avenue, Renmark SA 5341",
+       "map": "Renmark Paringa District Health Service Inc, Ral Ral Avenue, Renmark SA 5341"
+      },
+      {
+       "label": "Tailem Bend District Hospital",
+       "address": "74 Princes Hwy, Tailem Bend SA 5260"
+      }
+     ]
+    },
+    {
+     "name": "Limestone Coast Local Health Network",
+     "outlets": [
+      {
+       "label": "Bordertown Memorial Hospital",
+       "address": "23 South Terrace, Bordertown SA 5268"
+      },
+      {
+       "label": "Kingston Soldiers Memorial Hospital Inc",
+       "address": "Young Street, Kingston Se SA 5275",
+       "map": "Kingston Soldiers Memorial Hospital Inc, Young Street, Kingston Se SA 5275"
+      },
+      {
+       "label": "Millicent & Districts Hospital & Health Service Inc",
+       "address": "Mount Gambier Road, Millicent SA 5280",
+       "map": "Millicent & Districts Hospital & Health Service Inc, Mount Gambier Road, Millicent SA 5280"
+      },
+      {
+       "label": "Mount Gambier & Districts Health Service Inc",
+       "address": "Accident & Emergency, Wehl St North, Mount Gambier SA 5290",
+       "map": "Mount Gambier & Districts Health Service Inc, Accident & Emergency, Wehl St North, Mount Gambier SA 5290"
+      },
+      {
+       "label": "Pangula Mannamurna Aboriginal Corporation",
+       "address": "191 Commercial Street West, Mount Gambier SA 5290"
+      },
+      {
+       "label": "Uniting Communities Mt Gambier",
+       "address": "2B Helen st, Mount Gambier SA 5290"
+      },
+      {
+       "label": "Naracoorte Health Service Inc",
+       "address": "Jenkins Terrace, Naracoorte SA 5271",
+       "map": "Naracoorte Health Service Inc, Jenkins Terrace, Naracoorte SA 5271"
+      },
+      {
+       "label": "Penola War Memorial Hospital Inc",
+       "address": "18 Church Street, Penola SA 5277"
+      }
+     ]
+    },
+    {
+     "name": "Yorke & Northern Local Health Network",
+     "outlets": [
+      {
+       "label": "Ardrossan Community Hospital",
+       "address": "37 Fifth Street, Ardrossan SA 5571"
+      },
+      {
+       "label": "Balaklava Hospital & Health Service",
+       "address": "16 War Memorial Drive, Balaklava SA 5461"
+      },
+      {
+       "label": "Burra Hospital",
+       "address": "46 Commercial Street, Burra SA 5417"
+      },
+      {
+       "label": "Clare Hospital & Health Services",
+       "address": "47 Farrell Flat Road, Clare SA 5453"
+      },
+      {
+       "label": "Jamestown Hospital",
+       "address": "South Terrace, Jamestown SA 5491",
+       "map": "Jamestown Hospital, South Terrace, Jamestown SA 5491"
+      },
+      {
+       "label": "Maitland Hospital & Health Services",
+       "address": "65 Roberts Street, Maitland SA 5573"
+      },
+      {
+       "label": "Minlaton Medical Centre",
+       "address": "7 South Terrace, Minlaton SA 5575"
+      },
+      {
+       "label": "Peterborough Hospital",
+       "address": "23 Hurlstone Street, Peterborough SA 5422"
+      },
+      {
+       "label": "Point Pearce Health Centre",
+       "address": "Parrys Avenue, Point Pearce SA 5523",
+       "map": "Point Pearce Health Centre, Parrys Avenue, Point Pearce SA 5523"
+      },
+      {
+       "label": "Port Broughton District Hospital",
+       "address": "Bay Street, Port Broughton SA 5522",
+       "map": "Port Broughton District Hospital, Bay Street, Port Broughton SA 5522"
+      },
+      {
+       "label": "Port Pirie Regional Health Service",
+       "address": "Alexander Street, Port Pirie SA 5540",
+       "kind_note": "vending machine, 24 hours",
+       "map": "Port Pirie Regional Health Service, Alexander Street, Port Pirie SA 5540"
+      },
+      {
+       "label": "Snowtown Hospital",
+       "address": "Snowtown Terrace, Snowtown SA 5520",
+       "map": "Snowtown Hospital, Snowtown Terrace, Snowtown SA 5520"
+      },
+      {
+       "label": "Northern Yorke Peninsula Hospital - Wallaroo",
+       "address": "Ernest Terrace, Wallaroo SA 5556",
+       "kind_note": "vending machine, 24 hours",
+       "map": "Northern Yorke Peninsula Hospital - Wallaroo, Ernest Terrace, Wallaroo SA 5556"
+      },
+      {
+       "label": "Yorketown Hospital and Health Service",
+       "address": "Waterloo Bay Road, Yorketown SA 5576",
+       "map": "Yorketown Hospital and Health Service, Waterloo Bay Road, Yorketown SA 5576"
+      }
+     ]
+    }
+   ]
+  },
+  "Tasmania": {
+   "publisher": "the Tasmanian Department of Health",
+   "title": "More outlets on the Department of Health’s list",
+   "source": "https://www.health.tas.gov.au/health-topics/alcohol-and-drugs/needle-and-syringe-program",
+   "dated": "29 September 2026",
+   "note": "The Department also lists 93 community pharmacies that supply fit packs for a fee.",
+   "regions": [
+    {
+     "name": "South",
+     "outlets": [
+      {
+       "label": "Bridgewater Community Centre",
+       "address": "6 Bowden Drive, Bridgewater TAS"
+      },
+      {
+       "label": "Clarence Integrated Care Centre",
+       "address": "18-22 Bayfield Street, Rosny TAS"
+      },
+      {
+       "label": "Jordan River Service Inc + Gagebrook Community Centre",
+       "address": "191 Lamprill Circle, Gagebrook TAS"
+      },
+      {
+       "label": "Geeveston Community Centre",
+       "address": "9b School Road, Geeveston TAS"
+      },
+      {
+       "label": "Tasmanian Aboriginal Centre - Hobart",
+       "address": "56 Patrick Street, Hobart TAS",
+       "kind_note": "for Aboriginal Health Service clients only"
+      },
+      {
+       "label": "The Link - Youth Health Service",
+       "address": "57 Liverpool Street, Hobart TAS",
+       "kind_note": "for people aged 12 to 25 only"
+      },
+      {
+       "label": "Bridge Treatment and Recovery Services",
+       "address": "63-83 Creek Road, New Town TAS"
+      },
+      {
+       "label": "Karadi Aboriginal Corporation",
+       "address": "4 Rothesay Circle, Goodwood TAS"
+      }
+     ]
+    },
+    {
+     "name": "North",
+     "outlets": [
+      {
+       "label": "Cape Barren Island Health Centre",
+       "address": "5 Everett Court, Cape Barren Island TAS"
+      },
+      {
+       "label": "Flinders Island Aboriginal Association Inc",
+       "address": "16 West Street, Lady Baron, Flinders Island TAS"
+      },
+      {
+       "label": "Flinders Island Multi-Purpose Centre",
+       "address": "James Street, Flinders Island TAS",
+       "map": "Flinders Island Multi-Purpose Centre, James Street, Flinders Island TAS"
+      },
+      {
+       "label": "Ravenswood Community Health Centre",
+       "address": "39-41 Lambert Street, Ravenswood TAS"
+      },
+      {
+       "label": "Spring Bay Community Centre",
+       "address": "3 Melbourne Street, Triabunna TAS"
+      },
+      {
+       "label": "St Helens District Hospital - St Helens",
+       "address": "10 Annie Street, St Helens TAS"
+      },
+      {
+       "label": "Tasmanian Aboriginal Centre - Launceston",
+       "address": "182 Charles Street, Launceston TAS",
+       "kind_note": "for Aboriginal Health Service clients only"
+      },
+      {
+       "label": "Campbell Town Community Health Centre",
+       "address": "70 High Street, Campbell Town TAS"
+      },
+      {
+       "label": "Youngtown Pharmacy",
+       "address": "369 Hobart Road, Youngtown TAS",
+       "kind_note": "vending machine, for a fee"
+      }
+     ]
+    },
+    {
+     "name": "North West",
+     "outlets": [
+      {
+       "label": "Burnie Community House",
+       "address": "24 Wiseman Street, Burnie TAS"
+      },
+      {
+       "label": "Devonport Community Health Centre",
+       "address": "23 Steele Street, Devonport TAS"
+      },
+      {
+       "label": "King Island Hospital",
+       "address": "35 Edward Street, Currie TAS"
+      },
+      {
+       "label": "North West Regional Hospital",
+       "address": "23 Brickport Road, Burnie TAS"
+      },
+      {
+       "label": "Rosebery Community Hospital",
+       "address": "1 Hospital Road, Roseberry TAS"
+      },
+      {
+       "label": "Smithton District Hospital",
+       "address": "74 Brittons Road, Smithton TAS"
+      },
+      {
+       "label": "West Coast District Hospital",
+       "address": "60-64 Orr Street, Queenstown TAS"
+      },
+      {
+       "label": "Wyndarra Centre Inc. - Smithton",
+       "address": "43 Smith Street, Smithton TAS"
+      },
+      {
+       "label": null,
+       "address": "40-48 Best Street, Devonport (Ground level, multi-level carpark) TAS",
+       "kind_note": "vending machine, for a fee"
+      }
+     ]
+    }
+   ]
+  }
+ }
 }

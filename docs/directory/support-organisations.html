@@ -167,6 +167,7 @@
           Learn
           <span aria-hidden="true" style="display:inline-block;font-size:10px;transform:{{ learnCaret }};transition:transform var(--dur-base) var(--ease-out)">&#9662;</span>
         </button>
+        <a href="/directory" style="color:#FAFAFA;white-space:nowrap">Directory</a>
         <a href="/clinic-portal" style="color:#FAFAFA;white-space:nowrap">Clinic Portal</a>
       </nav>
       <div style="display:flex;align-items:center;gap:16px;flex:none;margin-left:auto">
@@ -206,6 +207,7 @@
           <a href="/gauge-finder" style="color:#FAFAFA;font-size:17px;font-weight:500;padding:11px 0">Gauge Finder</a>
           <a href="/always-stocked" style="color:#FAFAFA;font-size:17px;font-weight:500;padding:11px 0">Always Stocked</a>
           <a href="/learn" style="color:#FAFAFA;font-size:17px;font-weight:500;padding:11px 0">Learn</a>
+          <a href="/directory" style="color:#FAFAFA;font-size:17px;font-weight:500;padding:11px 0">Directory</a>
           <a href="/tools/reconstitution-calculator" style="color:#FAFAFA;font-size:17px;font-weight:500;padding:11px 0">Reconstitution calculator</a>
           <a href="/clinic-portal" style="color:#FAFAFA;font-size:17px;font-weight:500;padding:11px 0">Clinic Portal</a>
           <div style="border-top:1px solid rgba(143,191,166,.24);margin-top:10px;padding-top:14px">
@@ -229,20 +231,19 @@
   <div data-gp-spacer aria-hidden="true"></div>
 
   <main>
-    <section>
+    <section data-d="band">
       <div data-gp-pagehead data-d="head">
-        <div style="font-family:'IBM Plex Mono',monospace;font-weight:500;font-size:11.5px;letter-spacing:.14em;text-transform:uppercase;color:#59595A;margin-bottom:clamp(20px,3vw,28px)">
-          <a href="/" style="color:#59595A">Home</a> / <a href="/directory" style="color:#59595A">Directory</a> / <span style="color:#0E0E0E">Support organisations</span>
+        <div style="font-family:'IBM Plex Mono',monospace;font-weight:500;font-size:11.5px;letter-spacing:.14em;text-transform:uppercase;color:rgba(250,250,250,.72);margin-bottom:clamp(20px,3vw,28px)">
+          <a href="/" style="color:rgba(250,250,250,.72)">Home</a> / <a href="/directory" style="color:rgba(250,250,250,.72)">Directory</a> / <span style="color:#FAFAFA">Support organisations</span>
         </div>
         <div data-d="head-grid">
           <div>
             <div data-d="eyebrow">Directory · 84 organisations · checked 2 December 2026</div>
             <h1 data-d="h1">Patient and carer support organisations</h1>
-          </div>
-          <div>
-            <div data-d="answer"><b>The short answer</b>There are 84 organisations here, in 17 groups, from national bodies to volunteer run local associations. Each one supports people who manage part of their own treatment at home, or the people who care for them. Every name links to the organisation’s own site.</div>
+            <p data-d="band-lead">There are 84 organisations here, in 17 groups, from national bodies to volunteer run local associations. Each one supports people who manage part of their own treatment at home, or the people who care for them. Every name links to the organisation’s own site.</p>
             <p data-d="note">General information, not advice. We have no affiliation with any organisation listed and none has paid to be here. The one line about each is our summary of what its own site says it offers.</p>
           </div>
+          <div data-d="head-pic"><img src="/_vercel/image?url=https%3A%2F%2Fd8j0ntlcm91z4.cloudfront.net%2Fuser_302vtY04kC9nbtUjJJAhLoDVMFw%2Fhf_20260915_111902_73529e6d-85a5-4ad0-b520-6895ba5d18d8.png&amp;w=828&amp;q=75" srcset="/_vercel/image?url=https%3A%2F%2Fd8j0ntlcm91z4.cloudfront.net%2Fuser_302vtY04kC9nbtUjJJAhLoDVMFw%2Fhf_20260915_111902_73529e6d-85a5-4ad0-b520-6895ba5d18d8.png&w=480&q=75 480w, /_vercel/image?url=https%3A%2F%2Fd8j0ntlcm91z4.cloudfront.net%2Fuser_302vtY04kC9nbtUjJJAhLoDVMFw%2Fhf_20260915_111902_73529e6d-85a5-4ad0-b520-6895ba5d18d8.png&w=828&q=75 828w, /_vercel/image?url=https%3A%2F%2Fd8j0ntlcm91z4.cloudfront.net%2Fuser_302vtY04kC9nbtUjJJAhLoDVMFw%2Fhf_20260915_111902_73529e6d-85a5-4ad0-b520-6895ba5d18d8.png&w=1440&q=75 1440w" alt="Rolled crepe bandages" decoding="async"></div>
         </div>
       </div>
     </section>
@@ -270,7 +271,7 @@
 <div data-d="tools">
 <div data-d="status"><strong data-d="count" data-noun="organisations">84 organisations</strong><span><button type="button" data-d="clear">Clear</button></span></div>
 </div>
-<div>
+<div data-more>
 <span data-d="lab">On this page</span>
 <nav data-d="nav" aria-label="Sections">
 <a href="#stoma" data-nav="stoma">Stoma <span>16</span></a>
@@ -292,7 +293,7 @@
 <a href="#carers" data-nav="carers">Carers <span>9</span></a>
 </nav>
 </div>
-<div>
+<div data-more>
 <span data-d="lab">Related on this site</span>
 <nav data-d="nav" aria-label="Related on this site">
 <a href="/directory/consumables-schemes">Schemes that help pay for medical consumables</a>

@@ -305,6 +305,7 @@
           Learn
           <span aria-hidden="true" style="display:inline-block;font-size:10px;transform:{{ learnCaret }};transition:transform var(--dur-base) var(--ease-out)">&#9662;</span>
         </button>
+        <a href="/directory" style="color:#FAFAFA;white-space:nowrap">Directory</a>
         <a href="/clinic-portal" style="color:#FAFAFA;white-space:nowrap">Clinic Portal</a>
       </nav>
       <div style="display:flex;align-items:center;gap:16px;flex:none;margin-left:auto">
@@ -344,6 +345,7 @@
           <a href="/gauge-finder" style="color:#FAFAFA;font-size:17px;font-weight:500;padding:11px 0">Gauge Finder</a>
           <a href="/always-stocked" style="color:#FAFAFA;font-size:17px;font-weight:500;padding:11px 0">Always Stocked</a>
           <a href="/learn" style="color:#FAFAFA;font-size:17px;font-weight:500;padding:11px 0">Learn</a>
+          <a href="/directory" style="color:#FAFAFA;font-size:17px;font-weight:500;padding:11px 0">Directory</a>
           <a href="/tools/reconstitution-calculator" style="color:#FAFAFA;font-size:17px;font-weight:500;padding:11px 0">Reconstitution calculator</a>
           <a href="/clinic-portal" style="color:#FAFAFA;font-size:17px;font-weight:500;padding:11px 0">Clinic Portal</a>
           <div style="border-top:1px solid rgba(143,191,166,.24);margin-top:10px;padding-top:14px">
@@ -380,10 +382,10 @@
         <div>
           <span style="display:inline-block;font-family:'IBM Plex Mono',monospace;font-weight:500;font-size:12px;letter-spacing:.16em;text-transform:uppercase;color:#143026;background:#8FBFA6;border-radius:1000px;padding:8px 14px;margin-bottom:24px">Australian medical supplies</span>
           <h1 style="font-family:'Archivo',sans-serif;font-weight:600;font-size:clamp(38px,5vw,68px);line-height:.96;letter-spacing:-.045em;margin:0 0 20px;max-width:13ch;color:#FAFAFA">Better medical supplies, for everyone.</h1>
-          <p style="margin:0 0 30px;font-size:18.5px;line-height:1.45;color:rgba(250,250,250,.9);max-width:42ch">Medical supplies for clinics and home. One box for the bathroom cupboard or a whole treatment room, from the same Australian supply. When ordering opens, the price will be on the page rather than behind a quote.</p>
+          <p style="margin:0 0 30px;font-size:18.5px;line-height:1.45;color:rgba(250,250,250,.9);max-width:42ch">Consumables for clinics and for treatment at home. Ordering is not open yet. Until it is, the directory and the guides are here to use.</p>
           <div style="display:flex;gap:12px;flex-wrap:wrap">
             <a href="#shop" data-cta style="background:#8FBFA6;color:#143026;border-radius:1000px;padding:16px 30px;font-size:16px;font-weight:600" style-hover="background:#FAFAFA;color:#143026">Shop the range</a>
-            <a href="#how" data-cta style="border:1px solid rgba(250,250,250,.45);color:#FAFAFA;border-radius:1000px;padding:16px 30px;font-size:16px;font-weight:600" style-hover="background:rgba(250,250,250,.16);color:#FAFAFA">How it works</a>
+            <a href="#directory" data-cta style="border:1px solid rgba(250,250,250,.45);color:#FAFAFA;border-radius:1000px;padding:16px 30px;font-size:16px;font-weight:600" style-hover="background:rgba(250,250,250,.16);color:#FAFAFA">Find it near you</a>
           </div>
         </div>
       </div>
@@ -396,6 +398,56 @@
               <div style="font-size:15px;font-weight:500;color:#FAFAFA;line-height:1.35">{{ f.v }}</div>
             </div>
           </sc-for>
+        </div>
+      </div>
+    </section>
+
+    <section id="directory" style="background:#16352B;color:#FAFAFA">
+      <div style="max-width:1440px;margin:0 auto;padding:clamp(56px,8vw,104px) clamp(20px,5vw,72px)">
+        <div style="display:flex;justify-content:space-between;align-items:flex-end;gap:32px;flex-wrap:wrap;margin-bottom:36px">
+          <div>
+            <span style="display:inline-block;font-family:'IBM Plex Mono',monospace;font-weight:500;font-size:12px;letter-spacing:.16em;text-transform:uppercase;color:#143026;background:#8FBFA6;border-radius:1000px;padding:7px 13px;margin-bottom:20px">Directory</span>
+            <h2 data-reveal style="font-family:'Archivo',sans-serif;font-weight:600;font-size:clamp(30px,4vw,56px);letter-spacing:-.035em;line-height:1.02;margin:0;color:#FAFAFA">Find it near you.</h2>
+          </div>
+          <a href="/directory" data-link style="font-size:15px;font-weight:600;color:#FAFAFA;border-bottom:1.5px solid rgba(143,191,166,.6);padding-bottom:3px;white-space:nowrap">See every list <span data-arrow>→</span></a>
+        </div>
+        <div data-reveal style="display:grid;grid-template-columns:repeat(auto-fit,minmax(min(260px,100%),1fr));gap:14px">
+          <a href="/directory/needle-and-syringe-programs" data-card style="border-radius:22px;overflow:hidden;display:block;background:rgba(250,250,250,.06);border:1px solid rgba(143,191,166,.28)" style-hover="border-color:#8FBFA6">
+            <span style="display:block;background:#C9CDD3;aspect-ratio:4/3;overflow:hidden">
+              <img src="/_vercel/image?url=https%3A%2F%2Fd8j0ntlcm91z4.cloudfront.net%2Fuser_302vtY04kC9nbtUjJJAhLoDVMFw%2Fhf_20260912_014655_c87ec5d7-96f6-4729-b6ef-fc062184ab3f.png&w=1080&q=75" alt="A plain box of syringes with three laid in front of it" style="width:100%;height:100%;object-fit:cover" loading="lazy" decoding="async" srcset="/_vercel/image?url=https%3A%2F%2Fd8j0ntlcm91z4.cloudfront.net%2Fuser_302vtY04kC9nbtUjJJAhLoDVMFw%2Fhf_20260912_014655_c87ec5d7-96f6-4729-b6ef-fc062184ab3f.png&w=480&q=75 480w, /_vercel/image?url=https%3A%2F%2Fd8j0ntlcm91z4.cloudfront.net%2Fuser_302vtY04kC9nbtUjJJAhLoDVMFw%2Fhf_20260912_014655_c87ec5d7-96f6-4729-b6ef-fc062184ab3f.png&w=828&q=75 828w, /_vercel/image?url=https%3A%2F%2Fd8j0ntlcm91z4.cloudfront.net%2Fuser_302vtY04kC9nbtUjJJAhLoDVMFw%2Fhf_20260912_014655_c87ec5d7-96f6-4729-b6ef-fc062184ab3f.png&w=1080&q=75 1080w">
+            </span>
+            <span style="display:block;padding:18px 20px 22px">
+              <span style="display:block;font-family:'Archivo',sans-serif;font-weight:600;font-size:21px;letter-spacing:-.02em;color:#FAFAFA">Needle exchange</span>
+              <span style="display:block;margin-top:6px;font-size:15px;line-height:1.45;color:rgba(250,250,250,.78)">Addresses in every state and territory</span>
+            </span>
+          </a>
+          <a href="/directory#sharps-disposal-council-by-council" data-card style="border-radius:22px;overflow:hidden;display:block;background:rgba(250,250,250,.06);border:1px solid rgba(143,191,166,.28)" style-hover="border-color:#8FBFA6">
+            <span style="display:block;background:#C9CDD3;aspect-ratio:4/3;overflow:hidden">
+              <img src="/_vercel/image?url=https%3A%2F%2Fd8j0ntlcm91z4.cloudfront.net%2Fuser_302vtY04kC9nbtUjJJAhLoDVMFw%2Fhf_20260912_014655_ff570e50-4d34-4cd4-882b-4e40b83438e1.png&w=1080&q=75" alt="A yellow sharps container beside a paper roll" style="width:100%;height:100%;object-fit:cover" loading="lazy" decoding="async" srcset="/_vercel/image?url=https%3A%2F%2Fd8j0ntlcm91z4.cloudfront.net%2Fuser_302vtY04kC9nbtUjJJAhLoDVMFw%2Fhf_20260912_014655_ff570e50-4d34-4cd4-882b-4e40b83438e1.png&w=480&q=75 480w, /_vercel/image?url=https%3A%2F%2Fd8j0ntlcm91z4.cloudfront.net%2Fuser_302vtY04kC9nbtUjJJAhLoDVMFw%2Fhf_20260912_014655_ff570e50-4d34-4cd4-882b-4e40b83438e1.png&w=828&q=75 828w, /_vercel/image?url=https%3A%2F%2Fd8j0ntlcm91z4.cloudfront.net%2Fuser_302vtY04kC9nbtUjJJAhLoDVMFw%2Fhf_20260912_014655_ff570e50-4d34-4cd4-882b-4e40b83438e1.png&w=1080&q=75 1080w">
+            </span>
+            <span style="display:block;padding:18px 20px 22px">
+              <span style="display:block;font-family:'Archivo',sans-serif;font-weight:600;font-size:21px;letter-spacing:-.02em;color:#FAFAFA">Sharps disposal</span>
+              <span style="display:block;margin-top:6px;font-size:15px;line-height:1.45;color:rgba(250,250,250,.78)">Where a full container goes, council by council</span>
+            </span>
+          </a>
+          <a href="/directory/clinical-waste-collectors" data-card style="border-radius:22px;overflow:hidden;display:block;background:rgba(250,250,250,.06);border:1px solid rgba(143,191,166,.28)" style-hover="border-color:#8FBFA6">
+            <span style="display:block;background:#C9CDD3;aspect-ratio:4/3;overflow:hidden">
+              <img src="/_vercel/image?url=https%3A%2F%2Fd8j0ntlcm91z4.cloudfront.net%2Fuser_302vtY04kC9nbtUjJJAhLoDVMFw%2Fhf_20260912_014655_ce0a72ce-81b1-4e0f-9b65-5b02b25a2093.png&w=1080&q=75" alt="A box of blue disposable gloves" style="width:100%;height:100%;object-fit:cover" loading="lazy" decoding="async" srcset="/_vercel/image?url=https%3A%2F%2Fd8j0ntlcm91z4.cloudfront.net%2Fuser_302vtY04kC9nbtUjJJAhLoDVMFw%2Fhf_20260912_014655_ce0a72ce-81b1-4e0f-9b65-5b02b25a2093.png&w=480&q=75 480w, /_vercel/image?url=https%3A%2F%2Fd8j0ntlcm91z4.cloudfront.net%2Fuser_302vtY04kC9nbtUjJJAhLoDVMFw%2Fhf_20260912_014655_ce0a72ce-81b1-4e0f-9b65-5b02b25a2093.png&w=828&q=75 828w, /_vercel/image?url=https%3A%2F%2Fd8j0ntlcm91z4.cloudfront.net%2Fuser_302vtY04kC9nbtUjJJAhLoDVMFw%2Fhf_20260912_014655_ce0a72ce-81b1-4e0f-9b65-5b02b25a2093.png&w=1080&q=75 1080w">
+            </span>
+            <span style="display:block;padding:18px 20px 22px">
+              <span style="display:block;font-family:'Archivo',sans-serif;font-weight:600;font-size:21px;letter-spacing:-.02em;color:#FAFAFA">Clinical waste collection</span>
+              <span style="display:block;margin-top:6px;font-size:15px;line-height:1.45;color:rgba(250,250,250,.78)">Collectors for clinics, by state</span>
+            </span>
+          </a>
+          <a href="/directory/wound-care-services" data-card style="border-radius:22px;overflow:hidden;display:block;background:rgba(250,250,250,.06);border:1px solid rgba(143,191,166,.28)" style-hover="border-color:#8FBFA6">
+            <span style="display:block;background:#C9CDD3;aspect-ratio:4/3;overflow:hidden">
+              <img src="/_vercel/image?url=https%3A%2F%2Fd8j0ntlcm91z4.cloudfront.net%2Fuser_302vtY04kC9nbtUjJJAhLoDVMFw%2Fhf_20260912_014655_fc63b5f4-f8cb-41c5-9e1d-bb51f3eb6a8a.png&w=1080&q=75" alt="Gauze squares, tape and dressing pouches" style="width:100%;height:100%;object-fit:cover" loading="lazy" decoding="async" srcset="/_vercel/image?url=https%3A%2F%2Fd8j0ntlcm91z4.cloudfront.net%2Fuser_302vtY04kC9nbtUjJJAhLoDVMFw%2Fhf_20260912_014655_fc63b5f4-f8cb-41c5-9e1d-bb51f3eb6a8a.png&w=480&q=75 480w, /_vercel/image?url=https%3A%2F%2Fd8j0ntlcm91z4.cloudfront.net%2Fuser_302vtY04kC9nbtUjJJAhLoDVMFw%2Fhf_20260912_014655_fc63b5f4-f8cb-41c5-9e1d-bb51f3eb6a8a.png&w=828&q=75 828w, /_vercel/image?url=https%3A%2F%2Fd8j0ntlcm91z4.cloudfront.net%2Fuser_302vtY04kC9nbtUjJJAhLoDVMFw%2Fhf_20260912_014655_fc63b5f4-f8cb-41c5-9e1d-bb51f3eb6a8a.png&w=1080&q=75 1080w">
+            </span>
+            <span style="display:block;padding:18px 20px 22px">
+              <span style="display:block;font-family:'Archivo',sans-serif;font-weight:600;font-size:21px;letter-spacing:-.02em;color:#FAFAFA">Wound care services</span>
+              <span style="display:block;margin-top:6px;font-size:15px;line-height:1.45;color:rgba(250,250,250,.78)">Private wound nurses and clinics</span>
+            </span>
+          </a>
         </div>
       </div>
     </section>
@@ -853,10 +905,10 @@ class Component extends DCLogic {
       ],
 
       facts: [
-        { k: 'No account', v: 'One box or a pallet' },
-        { k: 'Ships from', v: 'Sydney' },
-        { k: 'Free freight', v: 'Over $' + threshold },
-        { k: 'Plain box', v: 'Unmarked' }
+        { k: 'Ordering', v: 'Not open yet' },
+        { k: 'Our range', v: 'Consumables only' },
+        { k: 'Directory', v: 'Addresses in every state' },
+        { k: 'Guides', v: 'In plain words' }
       ],
 
       jump: [

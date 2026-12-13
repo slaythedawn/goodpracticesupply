@@ -27,9 +27,9 @@ https://goodpracticesupply.com.au/llms-full.txt
 
 ## Guides
 
-- [Needle gauge chart](https://goodpracticesupply.com.au/learn/needle-gauge-chart): Every needle gauge with its hub colour, outer diameter in millimetres and what it is actually used for. The scale runs backwards, and here is why.
+- [Needle gauge chart](https://goodpracticesupply.com.au/learn/needle-gauge-chart): Needle gauge colours and sizes in mm: pink is 18G, blue 23G, orange 25G, brown 26G, grey 27G. Every gauge with its hub colour, diameter and what it is used for.
 - [What you need to inject a GLP-1 at home](https://goodpracticesupply.com.au/for/glp-1-injections): Pen needles if your medicine comes in an injector pen, or insulin syringes if it comes in a vial, plus alcohol swabs and a sharps container. The medicine itself comes from your pharmacy on a script.
-- [TRT injection supplies: needles, syringes, swabs](https://goodpracticesupply.com.au/for/trt-injections): A drawing-up needle, a separate injecting needle, a luer-lock syringe, alcohol swabs, gauze and a sharps container. The testosterone is a prescription medicine and comes from your pharmacy.
+- [TRT injection kit: needles, syringes and swabs](https://goodpracticesupply.com.au/for/trt-injections): A drawing-up needle, a separate injecting needle, a luer-lock syringe, alcohol swabs, gauze and a sharps container. The testosterone is a prescription medicine and comes from your pharmacy.
 - [Bacteriostatic water and reconstitution supplies](https://goodpracticesupply.com.au/for/peptide-reconstitution): Bacteriostatic water, a vial adapter or drawing-up needle, U-100 insulin syringes and alcohol swabs. We supply the diluent and the equipment, never the compound.
 - [Insulin syringes, pen needles and diabetes supplies](https://goodpracticesupply.com.au/for/diabetes-at-home): Test strips and lancets that match your meter, U-100 syringes or pen needles, alcohol swabs and a sharps container. Insulin comes from your pharmacy, and some consumables are subsidised through the NDSS.
 - [Dressings and wound care supplies for home use](https://goodpracticesupply.com.au/for/wound-care-at-home): Sterile saline, gauze, a dressing suited to the wound, fixation tape, gloves and a bandage if it needs holding. Prescription ointments and an infected wound are a conversation with a doctor.
@@ -72,15 +72,15 @@ https://goodpracticesupply.com.au/llms-full.txt
 - [Where to donate unused medical supplies](https://goodpracticesupply.com.au/directory/donate-medical-supplies): Organisations that take unused dressings, syringes, gloves and other supplies, and what each will accept.
 - [Schemes that help pay for medical consumables](https://goodpracticesupply.com.au/directory/consumables-schemes): Government schemes that subsidise or supply consumables used at home, and how to apply for each.
 - [Rules for premises that use sharps, state by state](https://goodpracticesupply.com.au/directory/sharps-rules-by-state): The official pages on skin penetration, clinical waste and sharps for businesses in each state and territory.
-- [Needle and syringe programs in Australia](https://goodpracticesupply.com.au/directory/needle-and-syringe-programs): Needle and syringe programs, supervised injecting services and peer organisations in each state and territory, from each service’s own page.
-- [Needle and syringe programs in New South Wales](https://goodpracticesupply.com.au/directory/needle-and-syringe-programs-nsw): The government program, its outlet finder and the services with a page of their own in New South Wales.
-- [Needle and syringe programs in Victoria](https://goodpracticesupply.com.au/directory/needle-and-syringe-programs-vic): The government program, its outlet finder and the services with a page of their own in Victoria.
-- [Needle and syringe programs in Queensland](https://goodpracticesupply.com.au/directory/needle-and-syringe-programs-qld): The government program, its outlet finder and the services with a page of their own in Queensland.
-- [Needle and syringe programs in Western Australia](https://goodpracticesupply.com.au/directory/needle-and-syringe-programs-wa): The government program, its outlet finder and the services with a page of their own in Western Australia.
-- [Needle and syringe programs in South Australia](https://goodpracticesupply.com.au/directory/needle-and-syringe-programs-sa): The government program, its outlet finder and the services with a page of their own in South Australia.
-- [Needle and syringe programs in Tasmania](https://goodpracticesupply.com.au/directory/needle-and-syringe-programs-tas): The government program, its outlet finder and the services with a page of their own in Tasmania.
-- [Needle and syringe programs in the ACT](https://goodpracticesupply.com.au/directory/needle-and-syringe-programs-act): The government program, its outlet finder and the services with a page of their own in the ACT.
-- [Needle and syringe programs in the NT](https://goodpracticesupply.com.au/directory/needle-and-syringe-programs-nt): The government program, its outlet finder and the services with a page of their own in the NT.
+- [Needle exchange programs in Australia](https://goodpracticesupply.com.au/directory/needle-and-syringe-programs): Needle and syringe programs, supervised injecting services and peer organisations in each state and territory, from each service’s own page.
+- [Needle exchange in New South Wales](https://goodpracticesupply.com.au/directory/needle-and-syringe-programs-nsw): Needle and syringe program addresses in New South Wales, with maps.
+- [Needle exchange in Victoria](https://goodpracticesupply.com.au/directory/needle-and-syringe-programs-vic): Needle and syringe program addresses in Victoria, with maps.
+- [Needle exchange in Queensland](https://goodpracticesupply.com.au/directory/needle-and-syringe-programs-qld): Needle and syringe program addresses in Queensland, with maps.
+- [Needle exchange in Western Australia](https://goodpracticesupply.com.au/directory/needle-and-syringe-programs-wa): Needle and syringe program addresses in Western Australia, with maps.
+- [Needle exchange in South Australia](https://goodpracticesupply.com.au/directory/needle-and-syringe-programs-sa): Needle and syringe program addresses in South Australia, with maps.
+- [Needle exchange in Tasmania](https://goodpracticesupply.com.au/directory/needle-and-syringe-programs-tas): Needle and syringe program addresses in Tasmania, with maps.
+- [Needle exchange in the ACT](https://goodpracticesupply.com.au/directory/needle-and-syringe-programs-act): Needle and syringe program addresses in the ACT, with maps.
+- [Needle exchange in the NT](https://goodpracticesupply.com.au/directory/needle-and-syringe-programs-nt): Needle and syringe program addresses in the NT, with maps.
 
 ## What the catalogue covers
 

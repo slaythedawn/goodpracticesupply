@@ -167,6 +167,7 @@
           Learn
           <span aria-hidden="true" style="display:inline-block;font-size:10px;transform:{{ learnCaret }};transition:transform var(--dur-base) var(--ease-out)">&#9662;</span>
         </button>
+        <a href="/directory" style="color:#FAFAFA;white-space:nowrap">Directory</a>
         <a href="/clinic-portal" style="color:#FAFAFA;white-space:nowrap">Clinic Portal</a>
       </nav>
       <div style="display:flex;align-items:center;gap:16px;flex:none;margin-left:auto">
@@ -206,6 +207,7 @@
           <a href="/gauge-finder" style="color:#FAFAFA;font-size:17px;font-weight:500;padding:11px 0">Gauge Finder</a>
           <a href="/always-stocked" style="color:#FAFAFA;font-size:17px;font-weight:500;padding:11px 0">Always Stocked</a>
           <a href="/learn" style="color:#FAFAFA;font-size:17px;font-weight:500;padding:11px 0">Learn</a>
+          <a href="/directory" style="color:#FAFAFA;font-size:17px;font-weight:500;padding:11px 0">Directory</a>
           <a href="/tools/reconstitution-calculator" style="color:#FAFAFA;font-size:17px;font-weight:500;padding:11px 0">Reconstitution calculator</a>
           <a href="/clinic-portal" style="color:#FAFAFA;font-size:17px;font-weight:500;padding:11px 0">Clinic Portal</a>
           <div style="border-top:1px solid rgba(143,191,166,.24);margin-top:10px;padding-top:14px">
@@ -229,20 +231,19 @@
   <div data-gp-spacer aria-hidden="true"></div>
 
   <main>
-    <section>
+    <section data-d="band">
       <div data-gp-pagehead data-d="head">
-        <div style="font-family:'IBM Plex Mono',monospace;font-weight:500;font-size:11.5px;letter-spacing:.14em;text-transform:uppercase;color:#59595A;margin-bottom:clamp(20px,3vw,28px)">
-          <a href="/" style="color:#59595A">Home</a> / <a href="/directory" style="color:#59595A">Directory</a> / <span style="color:#0E0E0E">Wound care services</span>
+        <div style="font-family:'IBM Plex Mono',monospace;font-weight:500;font-size:11.5px;letter-spacing:.14em;text-transform:uppercase;color:rgba(250,250,250,.72);margin-bottom:clamp(20px,3vw,28px)">
+          <a href="/" style="color:rgba(250,250,250,.72)">Home</a> / <a href="/directory" style="color:rgba(250,250,250,.72)">Directory</a> / <span style="color:#FAFAFA">Wound care services</span>
         </div>
         <div data-d="head-grid">
           <div>
             <div data-d="eyebrow">Directory · 22 services · checked 2 December 2026</div>
             <h1 data-d="h1">Private wound care services in Australia</h1>
-          </div>
-          <div>
-            <div data-d="answer"><b>The short answer</b>There are 22 services here: wound nurse practitioners and consultants in private practice, mobile wound nurses, and private wound clinics. Several see patients anywhere in Australia by telehealth. This is a start, not a complete list, and we found none we could confirm in South Australia, Tasmania, the ACT or the Northern Territory.</div>
+            <p data-d="band-lead">There are 22 services here: wound nurse practitioners and consultants in private practice, mobile wound nurses, and private wound clinics. Several see patients anywhere in Australia by telehealth. This is a start, not a complete list, and we found none we could confirm in South Australia, Tasmania, the ACT or the Northern Territory.</p>
             <p data-d="note">General information, not advice or a recommendation. We have no affiliation with any service listed and none has paid to be here. Check with the service that it is taking new patients.</p>
           </div>
+          <div data-d="head-pic"><img src="/_vercel/image?url=https%3A%2F%2Fd8j0ntlcm91z4.cloudfront.net%2Fuser_302vtY04kC9nbtUjJJAhLoDVMFw%2Fhf_20260912_014655_fc63b5f4-f8cb-41c5-9e1d-bb51f3eb6a8a.png&amp;w=828&amp;q=75" srcset="/_vercel/image?url=https%3A%2F%2Fd8j0ntlcm91z4.cloudfront.net%2Fuser_302vtY04kC9nbtUjJJAhLoDVMFw%2Fhf_20260912_014655_fc63b5f4-f8cb-41c5-9e1d-bb51f3eb6a8a.png&w=480&q=75 480w, /_vercel/image?url=https%3A%2F%2Fd8j0ntlcm91z4.cloudfront.net%2Fuser_302vtY04kC9nbtUjJJAhLoDVMFw%2Fhf_20260912_014655_fc63b5f4-f8cb-41c5-9e1d-bb51f3eb6a8a.png&w=828&q=75 828w, /_vercel/image?url=https%3A%2F%2Fd8j0ntlcm91z4.cloudfront.net%2Fuser_302vtY04kC9nbtUjJJAhLoDVMFw%2Fhf_20260912_014655_fc63b5f4-f8cb-41c5-9e1d-bb51f3eb6a8a.png&w=1440&q=75 1440w" alt="Gauze squares, tape and dressing pouches" decoding="async"></div>
         </div>
       </div>
     </section>
@@ -276,7 +277,7 @@
 <div data-d="tools">
 <div data-d="status"><strong data-d="count" data-noun="services">22 services</strong><span><button type="button" data-d="expand">Open all</button> <button type="button" data-d="clear">Clear</button></span></div>
 </div>
-<div>
+<div data-more>
 <span data-d="lab">On this page</span>
 <nav data-d="nav" aria-label="Sections">
 <a href="#australia-wide-and-telehealth" data-nav="australia-wide-and-telehealth">Australia wide and telehealth <span>3</span></a>
@@ -286,7 +287,7 @@
 <a href="#western-australia" data-nav="western-australia">Western Australia <span>1</span></a>
 </nav>
 </div>
-<div>
+<div data-more>
 <span data-d="lab">Related on this site</span>
 <nav data-d="nav" aria-label="Related on this site">
 <a href="/learn/wound-dressing-types">Wound dressing types, and what each one is</a>

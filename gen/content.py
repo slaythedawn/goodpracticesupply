@@ -63,7 +63,7 @@ PAGES = [
   'answer': 'A drawing-up needle, a separate injecting needle, a luer-lock syringe, alcohol swabs, gauze and a sharps container. The testosterone is a prescription medicine and comes from your pharmacy.',
  "scene": FIXED + "7f9a2187-56bf-4b60-81ea-59230329df49.png",
  "scene_alt": 'Two capped needles, two swabs and a vial laid out in a row on a bathroom counter',
- "title": "TRT injection supplies: needles, syringes, swabs",
+ "title": "TRT injection kit: needles, syringes and swabs",
  "eyebrow": "For TRT",
  "h1": "Supplies for injecting testosterone at home.",
  "lead": [

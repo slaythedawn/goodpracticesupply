@@ -167,6 +167,7 @@
           Learn
           <span aria-hidden="true" style="display:inline-block;font-size:10px;transform:{{ learnCaret }};transition:transform var(--dur-base) var(--ease-out)">&#9662;</span>
         </button>
+        <a href="/directory" style="color:#FAFAFA;white-space:nowrap">Directory</a>
         <a href="/clinic-portal" style="color:#FAFAFA;white-space:nowrap">Clinic Portal</a>
       </nav>
       <div style="display:flex;align-items:center;gap:16px;flex:none;margin-left:auto">
@@ -206,6 +207,7 @@
           <a href="/gauge-finder" style="color:#FAFAFA;font-size:17px;font-weight:500;padding:11px 0">Gauge Finder</a>
           <a href="/always-stocked" style="color:#FAFAFA;font-size:17px;font-weight:500;padding:11px 0">Always Stocked</a>
           <a href="/learn" style="color:#FAFAFA;font-size:17px;font-weight:500;padding:11px 0">Learn</a>
+          <a href="/directory" style="color:#FAFAFA;font-size:17px;font-weight:500;padding:11px 0">Directory</a>
           <a href="/tools/reconstitution-calculator" style="color:#FAFAFA;font-size:17px;font-weight:500;padding:11px 0">Reconstitution calculator</a>
           <a href="/clinic-portal" style="color:#FAFAFA;font-size:17px;font-weight:500;padding:11px 0">Clinic Portal</a>
           <div style="border-top:1px solid rgba(143,191,166,.24);margin-top:10px;padding-top:14px">
@@ -229,20 +231,19 @@
   <div data-gp-spacer aria-hidden="true"></div>
 
   <main>
-    <section>
+    <section data-d="band">
       <div data-gp-pagehead data-d="head">
-        <div style="font-family:'IBM Plex Mono',monospace;font-weight:500;font-size:11.5px;letter-spacing:.14em;text-transform:uppercase;color:#59595A;margin-bottom:clamp(20px,3vw,28px)">
-          <a href="/" style="color:#59595A">Home</a> / <a href="/directory" style="color:#59595A">Directory</a> / <span style="color:#0E0E0E">Flying with needles</span>
+        <div style="font-family:'IBM Plex Mono',monospace;font-weight:500;font-size:11.5px;letter-spacing:.14em;text-transform:uppercase;color:rgba(250,250,250,.72);margin-bottom:clamp(20px,3vw,28px)">
+          <a href="/" style="color:rgba(250,250,250,.72)">Home</a> / <a href="/directory" style="color:rgba(250,250,250,.72)">Directory</a> / <span style="color:#FAFAFA">Flying with needles</span>
         </div>
         <div data-d="head-grid">
           <div>
             <div data-d="eyebrow">Directory · 14 airlines · checked 2 December 2026</div>
             <h1 data-d="h1">Flying with needles: what each airline says</h1>
-          </div>
-          <div>
-            <div data-d="answer"><b>The short answer</b>Australian screening rules exempt medically required hypodermic needles from the ban on sharp objects in the cabin, if you show them and supporting medical documentation at the checkpoint. None of the 14 airline pages below that mention needles bans them for medical use. They differ on what proof to carry, where to declare them and what to do with a used one.</div>
+            <p data-d="band-lead">Australian screening rules exempt medically required hypodermic needles from the ban on sharp objects in the cabin, if you show them and supporting medical documentation at the checkpoint. None of the 14 airline pages below that mention needles bans them for medical use. They differ on what proof to carry, where to declare them and what to do with a used one.</p>
             <p data-d="note">General information, not advice. Each quote is copied from the page linked beside it. Policies change and screening officers have the final say, so read your airline’s page before you fly.</p>
           </div>
+          <div data-d="head-pic"><img src="/_vercel/image?url=https%3A%2F%2Fd8j0ntlcm91z4.cloudfront.net%2Fuser_302vtY04kC9nbtUjJJAhLoDVMFw%2Fhf_20260912_014655_c87ec5d7-96f6-4729-b6ef-fc062184ab3f.png&amp;w=828&amp;q=75" srcset="/_vercel/image?url=https%3A%2F%2Fd8j0ntlcm91z4.cloudfront.net%2Fuser_302vtY04kC9nbtUjJJAhLoDVMFw%2Fhf_20260912_014655_c87ec5d7-96f6-4729-b6ef-fc062184ab3f.png&w=480&q=75 480w, /_vercel/image?url=https%3A%2F%2Fd8j0ntlcm91z4.cloudfront.net%2Fuser_302vtY04kC9nbtUjJJAhLoDVMFw%2Fhf_20260912_014655_c87ec5d7-96f6-4729-b6ef-fc062184ab3f.png&w=828&q=75 828w, /_vercel/image?url=https%3A%2F%2Fd8j0ntlcm91z4.cloudfront.net%2Fuser_302vtY04kC9nbtUjJJAhLoDVMFw%2Fhf_20260912_014655_c87ec5d7-96f6-4729-b6ef-fc062184ab3f.png&w=1440&q=75 1440w" alt="A plain box of syringes with three laid in front of it" decoding="async"></div>
         </div>
       </div>
     </section>
@@ -256,7 +257,7 @@
 <div data-d="tools">
 <div data-d="status"><strong data-d="count" data-noun="entries">18 entries</strong><span><button type="button" data-d="expand">Open all</button> <button type="button" data-d="clear">Clear</button></span></div>
 </div>
-<div>
+<div data-more>
 <span data-d="lab">On this page</span>
 <nav data-d="nav" aria-label="Sections">
 <a href="#the-rule" data-nav="the-rule">The rule at checkpoints <span>2</span></a>
@@ -264,7 +265,7 @@
 <a href="#airports" data-nav="airports">Airports <span>2</span></a>
 </nav>
 </div>
-<div>
+<div data-more>
 <span data-d="lab">Related on this site</span>
 <nav data-d="nav" aria-label="Related on this site">
 <a href="/learn/sharps-disposal-australia">Sharps disposal near you, state by state</a>

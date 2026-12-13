@@ -22,6 +22,7 @@
 import re, sys, os, urllib.parse
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from shop import crumbs, E
+import images as IMG
 from inline import EL
 
 HEAD_EXTRA = ('<link rel="stylesheet" href="/directory.css">\n'
@@ -239,6 +240,13 @@ def tiles(rows, wide=False):
     out = []
     for row in rows:
         href, eyebrow, name, line = row[:4]
+        pic = row[5] if len(row) > 5 else None
+        if pic:
+            out.append('<a data-d="tile" data-pic href="%s"><i>%s</i><div>%s<b>%s</b>%s</div></a>\n'
+                       % (href, photo(pic[0], pic[1], 640),
+                          '<em>%s</em>' % E(eyebrow) if eyebrow else '', E(name),
+                          '<span>%s</span>' % E(line) if line else ''))
+            continue
         out.append('<a data-d="tile" href="%s">%s%s<b>%s</b>%s</a>\n'
                    % (href, icon(row[4]) if len(row) > 4 and row[4] else '',
                       '<em>%s</em>' % E(eyebrow) if eyebrow else '', E(name),
@@ -286,7 +294,7 @@ def sidebar(noun, total, placeholder='', filters=(), nav=(), links=(), expandabl
                  % (E(noun), total, E(noun),
                     '<button type="button" data-d="expand">Open all</button> ' if expandable else ''))
     if len(nav) > 1:
-        o.append('<div>\n<span data-d="lab">On this page</span>\n<nav data-d="nav" aria-label="Sections">\n')
+        o.append('<div data-more>\n<span data-d="lab">On this page</span>\n<nav data-d="nav" aria-label="Sections">\n')
         for label, key, n in nav:
             o.append('<a href="#%s" data-nav="%s">%s%s</a>\n'
                      % (key, key, E(label), ' <span>%d</span>' % n if n is not None else ''))
@@ -294,7 +302,7 @@ def sidebar(noun, total, placeholder='', filters=(), nav=(), links=(), expandabl
     for heading, rows in links:
         if not rows:
             continue
-        o.append('<div>\n<span data-d="lab">%s</span>\n<nav data-d="nav" aria-label="%s">\n' % (E(heading), E(heading)))
+        o.append('<div data-more>\n<span data-d="lab">%s</span>\n<nav data-d="nav" aria-label="%s">\n' % (E(heading), E(heading)))
         for label, href in rows:
             o.append('<a href="%s">%s</a>\n' % (href, E(label)))
         o.append('</nav>\n</div>\n')
@@ -324,7 +332,29 @@ def finder(region=''):
             % (E(region), E(idle), E(idle)))
 
 
-def page_head(trail, meta, title, answer, note):
+def photo(url, alt, width=828, lazy=True):
+    """A photograph from the site's own library, resized at the edge."""
+    return ('<img src="%s"%s alt="%s"%s decoding="async">'
+            % (E(IMG.optimised(url, width)), IMG.srcset(url), E(alt), ' loading="lazy"' if lazy else ''))
+
+
+def page_head(trail, meta, title, answer, note, image=None, alt=''):
+    """The top of a directory page. With an image it is a dark band with the
+    photograph beside the heading, and the answer is one plain line under it."""
+    if image:
+        light = (crumbs(trail).replace('color:#59595A', 'color:rgba(250,250,250,.72)')
+                 .replace('color:#0E0E0E', 'color:#FAFAFA'))
+        o = ['    <section data-d="band">\n      <div data-gp-pagehead data-d="head">\n', light,
+             '        <div data-d="head-grid">\n          <div>\n',
+             '            <div data-d="eyebrow">%s</div>\n' % E(meta),
+             '            <h1 data-d="h1">%s</h1>\n' % E(title)]
+        if answer:
+            o.append('            <p data-d="band-lead">%s</p>\n' % E(answer))
+        if note:
+            o.append('            <p data-d="note">%s</p>\n' % EL(note))
+        o.append('          </div>\n          <div data-d="head-pic">%s</div>\n' % photo(image, alt, lazy=False))
+        o.append('        </div>\n      </div>\n    </section>\n\n')
+        return ''.join(o)
     o = ['    <section>\n      <div data-gp-pagehead data-d="head">\n', crumbs(trail),
          '        <div data-d="head-grid">\n          <div>\n',
          '            <div data-d="eyebrow">%s</div>\n' % E(meta),

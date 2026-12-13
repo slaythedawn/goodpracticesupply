@@ -504,7 +504,7 @@ def main():
              path='/tools/reconstitution-calculator'))
     mn,sc=gauge_chart()
     io.open(DOCS+'/learn/needle-gauge-chart.html','w',encoding='utf-8').write(
-        page('Needle gauge chart, sizes in mm with hub colours',mn,sc,
+        page('Needle gauge chart: colours and sizes in mm',mn,sc,
              head_extra=META.blocks('/learn/needle-gauge-chart',
                  META.FIXED['/learn/needle-gauge-chart']),
              path='/learn/needle-gauge-chart'))

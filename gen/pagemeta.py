@@ -62,8 +62,8 @@ FIXED = {
 
  '/learn/needle-gauge-chart': dict(
    title='Needle gauge chart',
-   desc=('Every needle gauge with its hub colour, outer diameter in millimetres and '
-         'what it is actually used for. The scale runs backwards, and here is why.'),
+   desc=('Needle gauge colours and sizes in mm: pink is 18G, blue 23G, orange 25G, brown 26G, '
+         'grey 27G. Every gauge with its hub colour, diameter and what it is used for.'),
    kind='Article'),
 
  '/tools/reconstitution-calculator': dict(
