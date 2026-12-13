@@ -1,0 +1,176 @@
+{
+ "region": "Geelong, the Bellarine and the Surf Coast",
+ "state": "VIC",
+ "checked": "13 December 2026",
+ "checked_iso": "2026-12-13",
+ "places_checked": "13 December 2026",
+ "councils": [
+  {
+   "council": "Greater Geelong",
+   "slug": "greater-geelong",
+   "url": "https://www.geelongcity.vic.gov.au/services/rubbish-and-recycling/safe-disposal-hazardous-waste",
+   "page_title": "Safe disposal of hazardous waste",
+   "status": "found",
+   "routes": [
+    "Sharps disposal bins at community health centres",
+    "Sharps disposal bins at libraries",
+    "A bin at the front emergency entrance of Geelong Hospital"
+   ],
+   "listed": "13 bins at 12 sites, each with an address",
+   "container": null,
+   "cost": "Not stated on the page",
+   "who": null,
+   "quote": "Medical sharps (syringes and needles) disposal bins can be found at the following locations:",
+   "phone": null,
+   "updated": "22 April 2026",
+   "note": "The sharps section is one heading on the council’s hazardous waste page. The page says hazardous waste “should not be placed in your kerbside waste or recycling bin”. After the list it says: “Sharps disposal locations are subject to change. Always check with the centre/organisation beforehand.” It says nothing about the container, the cost or pharmacies.",
+   "bin": false,
+   "places": [
+    {
+     "label": "Geelong Hospital",
+     "address": "Ryrie Street, Geelong VIC",
+     "quote": "Geelong Hospital (Front Emergency Entrance) - Ryrie Street Geelong",
+     "kind_note": "front emergency entrance",
+     "map": "Geelong Hospital, Ryrie Street, Geelong VIC",
+     "source": "https://www.geelongcity.vic.gov.au/services/rubbish-and-recycling/safe-disposal-hazardous-waste"
+    },
+    {
+     "label": "Geelong Library",
+     "address": "51 Little Malop Street, Geelong VIC",
+     "quote": "Geelong Library - 51 Little Malop Street Geelong",
+     "source": "https://www.geelongcity.vic.gov.au/services/rubbish-and-recycling/safe-disposal-hazardous-waste"
+    },
+    {
+     "label": "Renal Services, Home Dialysis",
+     "address": "Unit 74-76 Swanston Street, Geelong VIC",
+     "quote": "Renal Services - Home Dialysis - Unit 74-76 Swanston Street Geelong",
+     "source": "https://www.geelongcity.vic.gov.au/services/rubbish-and-recycling/safe-disposal-hazardous-waste"
+    },
+    {
+     "label": "Geelong West Library",
+     "address": "153a Pakington Street, Geelong West VIC",
+     "quote": "Geelong West Library - 153a Pakington Street Geelong West",
+     "source": "https://www.geelongcity.vic.gov.au/services/rubbish-and-recycling/safe-disposal-hazardous-waste"
+    },
+    {
+     "label": "Newcomb Community Health Centre",
+     "address": "104-108 Bellarine Highway, East Geelong VIC",
+     "quote": "Newcomb Community Health Centre - 104-108 Bellarine Highway East Geelong",
+     "source": "https://www.geelongcity.vic.gov.au/services/rubbish-and-recycling/safe-disposal-hazardous-waste"
+    },
+    {
+     "label": "Belmont Community Health Centre",
+     "address": "Reynolds Rd, Belmont VIC",
+     "quote": "Belmont Community Health Centre - Reynolds Rd Belmont",
+     "map": "Belmont Community Health Centre, Reynolds Rd, Belmont VIC",
+     "source": "https://www.geelongcity.vic.gov.au/services/rubbish-and-recycling/safe-disposal-hazardous-waste"
+    },
+    {
+     "label": "Belmont Library",
+     "address": "163 High Street, Belmont VIC",
+     "quote": "Belmont Library - 163 High Street Belmont",
+     "source": "https://www.geelongcity.vic.gov.au/services/rubbish-and-recycling/safe-disposal-hazardous-waste"
+    },
+    {
+     "label": "Waurn Ponds Library",
+     "address": "140 Pioneer Road, Grovedale VIC",
+     "quote": "Waurn Ponds Library - 140 Pioneer Road Grovedale",
+     "source": "https://www.geelongcity.vic.gov.au/services/rubbish-and-recycling/safe-disposal-hazardous-waste"
+    },
+    {
+     "label": "Corio Community Health Centre",
+     "address": "Gellibrand Street, Corio VIC",
+     "quote": "Corio Community Health Centre (Carpark of building) - Gellibrand Street Corio",
+     "kind_note": "two bins: carpark and street side",
+     "map": "Corio Community Health Centre, Gellibrand Street, Corio VIC",
+     "source": "https://www.geelongcity.vic.gov.au/services/rubbish-and-recycling/safe-disposal-hazardous-waste"
+    },
+    {
+     "label": null,
+     "address": "Labuan Square, Norlane VIC",
+     "quote": "Labuan Square - Labuan Square Norlane",
+     "source": "https://www.geelongcity.vic.gov.au/services/rubbish-and-recycling/safe-disposal-hazardous-waste"
+    },
+    {
+     "label": "Drysdale Library",
+     "address": "2-8 Wyndham Street, Drysdale VIC",
+     "quote": "Drysdale Library - 2-8 Wyndham Street Drysdale",
+     "source": "https://www.geelongcity.vic.gov.au/services/rubbish-and-recycling/safe-disposal-hazardous-waste"
+    },
+    {
+     "label": "Bellarine Community Health Centre",
+     "address": "78 Presidents Avenue, Ocean Grove VIC",
+     "quote": "Bellarine Community Health Centre - 78 Presidents Avenue Ocean Grove",
+     "source": "https://www.geelongcity.vic.gov.au/services/rubbish-and-recycling/safe-disposal-hazardous-waste"
+    }
+   ]
+  },
+  {
+   "council": "Golden Plains",
+   "slug": "golden-plains",
+   "url": "https://www.goldenplains.vic.gov.au/property-planning/waste-management-and-septic-systems/needle-and-syringe-disposal",
+   "page_title": "Needle and Syringe Disposal",
+   "status": "found",
+   "routes": [
+    "Sharps disposal units outside the council’s two customer hubs"
+   ],
+   "listed": null,
+   "container": "Once a container is full and properly sealed, it can be dropped off to one of Council’s disposal units outside of the Smythesdale and Bannockburn Customer Hubs.",
+   "cost": "Free",
+   "who": "Residents. The page says a business that uses sharps must arrange a private contractor.",
+   "quote": "Residents are asked to ensure that their needles and syringes are secured safely in a sharps container and placed carefully down the chute.",
+   "phone": "(03) 5220 7111",
+   "updated": null,
+   "note": "The council gives residents free sharps containers, in 4 litre and 1.4 litre sizes, from the Smythesdale and Bannockburn Customer Hubs. The page says the disposal units can be used at any hour. It does not mention the household bin.",
+   "bin": false,
+   "places": [
+    {
+     "label": "Bannockburn Sharps Disposal Unit",
+     "address": "2 Pope Street, Bannockburn VIC",
+     "quote": "Bannockburn Sharps Disposal Unit 2 Pope Street Bannockburn Located left of the main entrance at the end of the footpath.",
+     "kind_note": "left of the main entrance, at the end of the footpath",
+     "source": "https://www.goldenplains.vic.gov.au/property-planning/waste-management-and-septic-systems/needle-and-syringe-disposal"
+    },
+    {
+     "label": "Smythesdale Sharps Disposal Unit",
+     "address": "19 Heales Street, Smythesdale VIC",
+     "quote": "Smythesdale Sharps Disposal Unit 19 Heales Street Smythesdale Located on Ireland Street, next to the back entrance of The Well.",
+     "kind_note": "on Ireland Street, next to the back entrance of The Well",
+     "source": "https://www.goldenplains.vic.gov.au/property-planning/waste-management-and-septic-systems/needle-and-syringe-disposal"
+    }
+   ]
+  },
+  {
+   "council": "Queenscliffe",
+   "slug": "queenscliffe",
+   "url": "https://www.queenscliffe.vic.gov.au/Residents/Waste-and-environment/Waste-and-recycling/Kerbside-bins/Rubbish-collection",
+   "page_title": "Rubbish collection",
+   "status": "none",
+   "routes": [],
+   "listed": null,
+   "container": null,
+   "cost": null,
+   "who": null,
+   "quote": null,
+   "phone": null,
+   "updated": null,
+   "note": "The council’s Rubbish collection page lists “Syringes and needles” under “What can’t be collected?” for the general waste bin, and names nowhere else to take them. Its waste index and specialist recycling pages do not mention sharps."
+  },
+  {
+   "council": "Surf Coast",
+   "slug": "surf-coast",
+   "url": "https://www.surfcoast.vic.gov.au/Property/Waste-and-recycling/A-Z-waste-recycling-guide",
+   "page_title": "A-Z waste & recycling guide",
+   "status": "none",
+   "routes": [],
+   "listed": null,
+   "container": null,
+   "cost": null,
+   "who": null,
+   "quote": null,
+   "phone": null,
+   "updated": null,
+   "note": "Most of the council’s site timed out when we read it on 13 December 2026. The one page that loaded in full, on the yellow recycling bin, lists “Hazardous or medical waste such as sharps, or sharps containers” as not accepted. The A-Z waste and recycling guide did not show its entries to us, so an entry may exist there."
+  }
+ ]
+}

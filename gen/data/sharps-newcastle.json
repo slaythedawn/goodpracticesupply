@@ -1,0 +1,330 @@
+{
+ "region": "Newcastle, the Hunter and the Central Coast",
+ "state": "NSW",
+ "checked": "13 December 2026",
+ "checked_iso": "2026-12-13",
+ "places_checked": "13 December 2026",
+ "state_page": {
+  "name": "Community sharps management",
+  "publisher": "NSW Health",
+  "url": "https://www.health.nsw.gov.au/community-sharps/Pages/default.aspx",
+  "intro": "Two of these councils send residents to the state health department’s page, which says:",
+  "quote": [
+   "Once the sharps container is full, you can take it to a public sharps bin to be disposed.",
+   "If your sharps container does not fit into a public sharps bin, some pharmacies, medical centres and hospitals can help you to dispose of your sharps."
+  ],
+  "updated": "2 October 2024",
+  "updated_label": "says it is current as at"
+ },
+ "councils": [
+  {
+   "council": "Newcastle",
+   "slug": "newcastle",
+   "url": "https://ncc.nsw.gov.au/living/waste-and-recycling/problem-wastes/medicines-and-sharps/sharps-needles-and-syringes",
+   "page_title": "Sharps disposal",
+   "status": "found",
+   "routes": [
+    "Public hospitals",
+    "Community health centres and needle and syringe program outlets",
+    "Community sharps disposal bins",
+    "Participating pharmacies"
+   ],
+   "listed": "three health and needle and syringe program sites with 24 hour access, and five pharmacies",
+   "container": "All sharps must be securely presented in strong, puncture-resistant plastic containers; please see below for more information.",
+   "cost": "Free",
+   "who": "The council has partnered with the pharmacies it lists. The page says sharps might not be accepted at other locations.",
+   "quote": "Sharps (including those in sharps containers) should not be placed in household or street litter bins.",
+   "phone": "02 4974 2000",
+   "updated": null,
+   "note": "The page accepts an Australian Standard sharps container, or a rigid, puncture resistant plastic container with a well secured screw top lid, such as a laundry detergent bottle. It says the needle and syringe program outlets are “available to everyone, not just NSP clients”. It does not say where the community sharps bins are, and gives the Waste Services number for help finding the nearest place.",
+   "bin": false,
+   "places": [
+    {
+     "label": "Newcastle Community Health Service",
+     "address": "670 Hunter Street, Newcastle West NSW",
+     "quote": "Newcastle Community Health Service, 670 Hunter Street, Newcastle West - 24 hour access",
+     "kind_note": "24 hour access",
+     "source": "https://ncc.nsw.gov.au/living/waste-and-recycling/problem-wastes/medicines-and-sharps/sharps-needles-and-syringes"
+    },
+    {
+     "label": "Newcastle Youth Service",
+     "address": "14 Wood Street, Newcastle West NSW",
+     "quote": "Newcastle Youth Service, 14 Wood Street, Newcastle West - 24 hour access",
+     "kind_note": "24 hour access",
+     "source": "https://ncc.nsw.gov.au/living/waste-and-recycling/problem-wastes/medicines-and-sharps/sharps-needles-and-syringes"
+    },
+    {
+     "label": "ACON",
+     "address": "33 Fern St, Islington NSW",
+     "quote": "ACON, 33 Fern St, Islington - 24 hour access.",
+     "kind_note": "24 hour access",
+     "source": "https://ncc.nsw.gov.au/living/waste-and-recycling/problem-wastes/medicines-and-sharps/sharps-needles-and-syringes"
+    }
+   ]
+  },
+  {
+   "council": "Lake Macquarie",
+   "slug": "lake-macquarie",
+   "url": "https://www.lakemac.com.au/For-residents/Waste-and-recycling/Other-household-waste/Sharps",
+   "page_title": "Sharps",
+   "status": "found",
+   "routes": [
+    "Participating pharmacies",
+    "A sharps bin at Belmont Hospital",
+    "A community health centre with 24 hour drop-off"
+   ],
+   "listed": "six pharmacies, a hospital sharps bin and a community health centre",
+   "container": null,
+   "cost": "Not stated on the page",
+   "who": null,
+   "quote": "Sharps waste should never be disposed of in your household garbage or recycling bin or flushed down toilets or drains.",
+   "phone": null,
+   "updated": null,
+   "note": "The 24 hour drop-off the page names is Westlakes Community Health Centre (Toronto Polyclinic), with no street address printed. The page says 1.4 litre and 3.1 litre medical sharps containers can be bought from selected pharmacies. It does not say what container is accepted.",
+   "bin": false,
+   "places": [
+    {
+     "label": "Belmont Hospital",
+     "address": "16 Croudace Bay Road, Belmont NSW",
+     "quote": "240L outdoor sharps bin, car park access road, Belmont Hospital, 16 Croudace Bay Road, BELMONT",
+     "kind_note": "outdoor sharps bin on the car park access road",
+     "source": "https://www.lakemac.com.au/For-residents/Waste-and-recycling/Other-household-waste/Sharps"
+    }
+   ]
+  },
+  {
+   "council": "Maitland",
+   "slug": "maitland",
+   "url": "https://www.maitland.nsw.gov.au/services/waste-recycling/problem-waste",
+   "page_title": "Problem waste",
+   "status": "found",
+   "routes": [
+    "Community sharps bins at a hospital and two libraries"
+   ],
+   "listed": null,
+   "container": "Use a yellow sharps container or other similar sized appropriate puncture resistant container (e.g. heavy duty plastic, not glass)",
+   "cost": "Free",
+   "who": "Residents. The page says the community sharps bins are not for commercial use.",
+   "quote": "Sharps, needles and syringes can be disposed of at dedicated community sharps bins at the following locations:",
+   "phone": "02 4934 9700",
+   "updated": "23 June 2026",
+   "note": "The container rule and the cost come from the council’s Sharps Safety Brochure, linked from the page. The brochure says the bins can be used 24 hours a day, seven days a week, and that disposal is free of charge. The page says problem wastes must not go in kerbside bins.",
+   "bin": false,
+   "places": [
+    {
+     "label": "Maitland Hospital",
+     "address": "51 Metford Road, Metford NSW",
+     "quote": "Maitland Hospital 51 Metford Road, Metford",
+     "kind_note": "beside the visitor parking",
+     "source": "https://www.maitland.nsw.gov.au/services/waste-recycling/problem-waste"
+    },
+    {
+     "label": "Maitland City Library",
+     "address": "480 High St, Maitland NSW",
+     "quote": "Maitland City Library 480 High St, Maitland",
+     "kind_note": "in the car park under the footbridge",
+     "source": "https://www.maitland.nsw.gov.au/services/waste-recycling/problem-waste"
+    },
+    {
+     "label": "Rutherford Library and Community Centre",
+     "address": "Arthur St, Rutherford NSW",
+     "quote": "Rutherford Library and Community Centre Arthur St, Rutherford",
+     "kind_note": "on the outside wall of the Community Centre, near the library entrance",
+     "map": "Rutherford Library and Community Centre, Arthur St, Rutherford NSW",
+     "source": "https://www.maitland.nsw.gov.au/services/waste-recycling/problem-waste"
+    }
+   ]
+  },
+  {
+   "council": "Cessnock",
+   "slug": "cessnock",
+   "url": "https://www.cessnock.nsw.gov.au/Residents/Waste/Cessnock-Waste-Management-Centre",
+   "page_title": "Cessnock Waste Management Centre",
+   "status": "found",
+   "routes": [
+    "Participating pharmacies",
+    "24 hour drop-off bins at Cessnock Hospital and Kurri Kurri Hospital"
+   ],
+   "listed": "seven pharmacies and two hospitals",
+   "container": null,
+   "cost": "Not stated on the page",
+   "who": null,
+   "quote": "Sharps should never be disposed of in household waste and recycling bins or flushed down toilets or drains due to the high risk of injury to workers and community members.",
+   "phone": null,
+   "updated": null,
+   "note": "The instructions sit on the council’s Waste Management Centre page, but the page does not say the centre takes sharps. It says medical sharps containers can be bought from selected pharmacies, and does not say what container is accepted.",
+   "bin": false,
+   "places": [
+    {
+     "label": "Cessnock Hospital",
+     "address": "in the carpark off Forster Street entrance",
+     "quote": "Cessnock Hospital - Bin is located in the carpark off Forster Street entrance",
+     "kind_note": "24 hour bin",
+     "map": "Cessnock Hospital, Cessnock NSW",
+     "source": "https://www.cessnock.nsw.gov.au/Residents/Waste/Cessnock-Waste-Management-Centre"
+    },
+    {
+     "label": "Kurri Kurri Hospital",
+     "address": "at the rear down the last driveway of Hospital Street",
+     "quote": "Kurri Kurri Hospital - Bin is located at the rear down the last driveway of Hospital Street",
+     "kind_note": "24 hour bin",
+     "map": "Kurri Kurri Hospital, Hospital Street, Kurri Kurri NSW",
+     "source": "https://www.cessnock.nsw.gov.au/Residents/Waste/Cessnock-Waste-Management-Centre"
+    }
+   ]
+  },
+  {
+   "council": "Port Stephens",
+   "slug": "port-stephens",
+   "url": "https://www.portstephens.nsw.gov.au/services/waste-and-recycling/a-to-z-of-waste",
+   "page_title": "A to Z of waste",
+   "status": "none",
+   "routes": [],
+   "listed": null,
+   "container": null,
+   "cost": null,
+   "who": null,
+   "quote": null,
+   "phone": "(02) 4988 0255",
+   "updated": null,
+   "note": "We read six of the council’s waste pages, including the red bin page and its page on help with medical waste. None mentions sharps, needles or syringes. The council’s A to Z of waste would not show its entries to us, so an entry may exist there."
+  },
+  {
+   "council": "Central Coast",
+   "slug": "central-coast",
+   "url": "https://centralcoast.nsw.gov.au/residents/waste-and-recycling/disposing-hazardous-waste",
+   "page_title": "Disposing hazardous waste",
+   "status": "found",
+   "routes": [
+    "Participating pharmacies",
+    "Sharps disposal units at council amenities buildings, parks and reserves",
+    "Syringe disposal bins in the grounds of Gosford and Wyong hospitals"
+   ],
+   "listed": "39 pharmacies and 19 council sites with a sharps disposal unit",
+   "container": "Medical sharps can also be taken to participating pharmacies in a puncture resistant container (glass containers not accepted).",
+   "cost": "Not stated on the page",
+   "who": "The council units are “for single-use purposes”. Bins at the council’s holiday parks are for visitors staying there.",
+   "quote": "Containers for disposing of used sharps, such as needles and syringes are provided at certain Council amenities buildings, parks and reserves and holiday parks for single-use purposes.",
+   "phone": "(02) 4306 7900",
+   "updated": "4 September 2026",
+   "note": "The page does not say whether a sealed container may go in the household bin. It says purpose made containers are available from participating pharmacies. Two of the addresses are printed without a site name.",
+   "bin": false,
+   "places": [
+    {
+     "label": "Canton Beach Foreshore Playground",
+     "address": "9 Beach Parade, Canton Beach, NSW 2263",
+     "quote": "Canton Beach Foreshore Playground: 9 Beach Parade, Canton Beach, NSW 2263",
+     "source": "https://centralcoast.nsw.gov.au/residents/waste-and-recycling/disposing-hazardous-waste"
+    },
+    {
+     "label": "Wallarah Point Reserve",
+     "address": "Wallarah Road, Gorokan, NSW 2263",
+     "quote": "Wallarah Point Reserve: Wallarah Road, Gorokan, NSW 2263",
+     "source": "https://centralcoast.nsw.gov.au/residents/waste-and-recycling/disposing-hazardous-waste"
+    },
+    {
+     "label": "Gosford Leagues Club Park",
+     "address": "10 Vaughan Avenue, Gosford, NSW 2250",
+     "quote": "Gosford Leagues Club Park: 10 Vaughan Avenue, Gosford, NSW 2250",
+     "source": "https://centralcoast.nsw.gov.au/residents/waste-and-recycling/disposing-hazardous-waste"
+    },
+    {
+     "label": "Kibble Park",
+     "address": "118 Donnison Street, Gosford, NSW 2250",
+     "quote": "Kibble Park: 118 Donnison Street, Gosford, NSW 2250",
+     "source": "https://centralcoast.nsw.gov.au/residents/waste-and-recycling/disposing-hazardous-waste"
+    },
+    {
+     "label": "Burns Place Toilets",
+     "address": "200 Mann Street, Gosford, NSW 2250",
+     "quote": "Burns Place Toilets: 200 Mann Street, Gosford, NSW 2250",
+     "source": "https://centralcoast.nsw.gov.au/residents/waste-and-recycling/disposing-hazardous-waste"
+    },
+    {
+     "label": "Donnison Street Carpark",
+     "address": "Donnison Street, Gosford, NSW 2250",
+     "quote": "Donnison Street Carpark: Donnison Street, Gosford, NSW 2250",
+     "source": "https://centralcoast.nsw.gov.au/residents/waste-and-recycling/disposing-hazardous-waste"
+    },
+    {
+     "label": "Coles Carpark",
+     "address": "144 Wyong Road, Tuggerah, NSW 2259",
+     "quote": "Coles Carpark: 144 Wyong Road, Tuggerah, NSW 2259",
+     "source": "https://centralcoast.nsw.gov.au/residents/waste-and-recycling/disposing-hazardous-waste"
+    },
+    {
+     "label": null,
+     "address": "154 Tuggerah Parade, Long Jetty, NSW 2261",
+     "quote": "154 Tuggerah Parade, Long Jetty, NSW 2261",
+     "source": "https://centralcoast.nsw.gov.au/residents/waste-and-recycling/disposing-hazardous-waste"
+    },
+    {
+     "label": "Long Jetty Foreshore Reserve",
+     "address": "Archbold Road, Long Jetty, NSW 2261",
+     "quote": "Long Jetty Foreshore Reserve: Archbold Road, Long Jetty, NSW 2261",
+     "source": "https://centralcoast.nsw.gov.au/residents/waste-and-recycling/disposing-hazardous-waste"
+    },
+    {
+     "label": "Swadling Street Reserve",
+     "address": "Swadling Street, Toowoon Bay, NSW 2261",
+     "quote": "Swadling Street Reserve: Swadling Street, Toowoon Bay, NSW 2261",
+     "source": "https://centralcoast.nsw.gov.au/residents/waste-and-recycling/disposing-hazardous-waste"
+    },
+    {
+     "label": "The Entrance Visitor Centre",
+     "address": "46 Marine Parade, The Entrance, NSW 2261",
+     "quote": "The Entrance Visitor Centre: 46 Marine Parade, The Entrance, NSW 2261",
+     "source": "https://centralcoast.nsw.gov.au/residents/waste-and-recycling/disposing-hazardous-waste"
+    },
+    {
+     "label": "Karagi Point Reserve",
+     "address": "1 Hutton Road, The Entrance North, NSW 2261",
+     "quote": "Karagi Point Reserve: 1 Hutton Road, The Entrance North, NSW 2261",
+     "source": "https://centralcoast.nsw.gov.au/residents/waste-and-recycling/disposing-hazardous-waste"
+    },
+    {
+     "label": "Toukley Village Green",
+     "address": "Ron Alt Lane, Toukley, NSW 2263",
+     "quote": "Toukley Village Green: Ron Alt Lane, Toukley, NSW 2263",
+     "source": "https://centralcoast.nsw.gov.au/residents/waste-and-recycling/disposing-hazardous-waste"
+    },
+    {
+     "label": "Toukley Gardens",
+     "address": "224 Main Road, Toukley, NSW 2263",
+     "quote": "Toukley Gardens: 224 Main Road, Toukley, NSW 2263",
+     "source": "https://centralcoast.nsw.gov.au/residents/waste-and-recycling/disposing-hazardous-waste"
+    },
+    {
+     "label": "Osborne Park Playground",
+     "address": "Peel Street, Toukley, NSW 2263",
+     "quote": "Osborne Park Playground: Peel Street, Toukley, NSW 2263",
+     "source": "https://centralcoast.nsw.gov.au/residents/waste-and-recycling/disposing-hazardous-waste"
+    },
+    {
+     "label": "Umina Library",
+     "address": "275 West Street / Bullion Street, Umina Beach, NSW 2257",
+     "quote": "Umina Library: 275 West Street / Bullion Street, Umina Beach, NSW 2257",
+     "source": "https://centralcoast.nsw.gov.au/residents/waste-and-recycling/disposing-hazardous-waste"
+    },
+    {
+     "label": "Apex Playground",
+     "address": "Watanobbi Road, Watanobbi, NSW 2259",
+     "quote": "Apex Playground: Watanobbi Road, Watanobbi, NSW 2259",
+     "source": "https://centralcoast.nsw.gov.au/residents/waste-and-recycling/disposing-hazardous-waste"
+    },
+    {
+     "label": "Woy Woy Tidal Baths",
+     "address": "Brick Wharf Road, Woy Woy, NSW 2256",
+     "quote": "Woy Woy Tidal Baths: Brick Wharf Road, Woy Woy, NSW 2256",
+     "source": "https://centralcoast.nsw.gov.au/residents/waste-and-recycling/disposing-hazardous-waste"
+    },
+    {
+     "label": null,
+     "address": "8 Rankens Court, Wyong, NSW 2259",
+     "quote": "8 Rankens Court, Wyong, NSW 2259",
+     "source": "https://centralcoast.nsw.gov.au/residents/waste-and-recycling/disposing-hazardous-waste"
+    }
+   ]
+  }
+ ]
+}

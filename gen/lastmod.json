@@ -21,11 +21,11 @@
  },
  "/directory": {
   "date": "2026-12-13",
-  "hash": "7a666988949d695a"
+  "hash": "2ed649de07e2ee86"
  },
  "/directory/clinical-waste-collectors": {
   "date": "2026-12-13",
-  "hash": "dbc46b30ec2e2098"
+  "hash": "65730c1968fe135e"
  },
  "/directory/clinical-waste-collectors-nsw": {
   "date": "2026-12-13",
@@ -57,7 +57,7 @@
  },
  "/directory/donate-medical-supplies": {
   "date": "2026-12-13",
-  "hash": "dba6c7fe9e232e1b"
+  "hash": "72638c2fd6b55a6e"
  },
  "/directory/flying-with-needles": {
   "date": "2026-12-13",
@@ -69,15 +69,15 @@
  },
  "/directory/needle-and-syringe-programs-act": {
   "date": "2026-12-13",
-  "hash": "7835b2e7e89a7702"
+  "hash": "63489028bd830a4a"
  },
  "/directory/needle-and-syringe-programs-nsw": {
   "date": "2026-12-13",
-  "hash": "664093b5a9d3847c"
+  "hash": "3a54332322eb5fc8"
  },
  "/directory/needle-and-syringe-programs-nt": {
   "date": "2026-12-13",
-  "hash": "3f8b0199c0a2f7cb"
+  "hash": "c2d8321c6fda97b6"
  },
  "/directory/needle-and-syringe-programs-qld": {
   "date": "2026-12-13",
@@ -89,11 +89,11 @@
  },
  "/directory/needle-and-syringe-programs-tas": {
   "date": "2026-12-13",
-  "hash": "21f6c3c431eb65d6"
+  "hash": "d2050396364122ec"
  },
  "/directory/needle-and-syringe-programs-vic": {
   "date": "2026-12-13",
-  "hash": "2f5220eb9e1f63c1"
+  "hash": "625f11f1520ca605"
  },
  "/directory/needle-and-syringe-programs-wa": {
   "date": "2026-12-13",
@@ -105,7 +105,7 @@
  },
  "/directory/sharps-disposal-adelaide": {
   "date": "2026-12-13",
-  "hash": "928d832b2a5742d1"
+  "hash": "2685bf1e1cc5bf10"
  },
  "/directory/sharps-disposal-adelaide/adelaide": {
   "date": "2026-12-13",
@@ -185,7 +185,7 @@
  },
  "/directory/sharps-disposal-brisbane": {
   "date": "2026-12-13",
-  "hash": "9ca3d8a066a28d41"
+  "hash": "1abb84c2c19a693e"
  },
  "/directory/sharps-disposal-brisbane/brisbane": {
   "date": "2026-12-13",
@@ -235,9 +235,77 @@
   "date": "2026-12-13",
   "hash": "6656e28984bdbbed"
  },
+ "/directory/sharps-disposal-canberra": {
+  "date": "2026-12-13",
+  "hash": "64f728289db23f0c"
+ },
+ "/directory/sharps-disposal-darwin": {
+  "date": "2026-12-13",
+  "hash": "2c9983ab1b75fa05"
+ },
+ "/directory/sharps-disposal-darwin/darwin": {
+  "date": "2026-12-13",
+  "hash": "341d07ae52dab127"
+ },
+ "/directory/sharps-disposal-darwin/litchfield": {
+  "date": "2026-12-13",
+  "hash": "2e7b87ab38aff6c3"
+ },
+ "/directory/sharps-disposal-darwin/palmerston": {
+  "date": "2026-12-13",
+  "hash": "4a6fb88bc3752a55"
+ },
+ "/directory/sharps-disposal-geelong": {
+  "date": "2026-12-13",
+  "hash": "33c54c02ba9e8ceb"
+ },
+ "/directory/sharps-disposal-geelong/golden-plains": {
+  "date": "2026-12-13",
+  "hash": "6e14bf9d8996a81a"
+ },
+ "/directory/sharps-disposal-geelong/greater-geelong": {
+  "date": "2026-12-13",
+  "hash": "ad4f02b1135d0817"
+ },
+ "/directory/sharps-disposal-geelong/queenscliffe": {
+  "date": "2026-12-13",
+  "hash": "afae14046f75a83e"
+ },
+ "/directory/sharps-disposal-geelong/surf-coast": {
+  "date": "2026-12-13",
+  "hash": "ac39553bfd2993c8"
+ },
+ "/directory/sharps-disposal-hobart": {
+  "date": "2026-12-13",
+  "hash": "730df48fbb342289"
+ },
+ "/directory/sharps-disposal-hobart/brighton": {
+  "date": "2026-12-13",
+  "hash": "efc96221c8ec99d6"
+ },
+ "/directory/sharps-disposal-hobart/clarence": {
+  "date": "2026-12-13",
+  "hash": "bb9426a9a122765e"
+ },
+ "/directory/sharps-disposal-hobart/glenorchy": {
+  "date": "2026-12-13",
+  "hash": "1ae2677e50042469"
+ },
+ "/directory/sharps-disposal-hobart/hobart": {
+  "date": "2026-12-13",
+  "hash": "60e764eb0b6252a4"
+ },
+ "/directory/sharps-disposal-hobart/kingborough": {
+  "date": "2026-12-13",
+  "hash": "1897eafac94927a4"
+ },
+ "/directory/sharps-disposal-hobart/sorell": {
+  "date": "2026-12-13",
+  "hash": "5a82f371a4bb58d0"
+ },
  "/directory/sharps-disposal-melbourne": {
   "date": "2026-12-13",
-  "hash": "d9456ba178e66ba8"
+  "hash": "e71210fde47a4ddd"
  },
  "/directory/sharps-disposal-melbourne/banyule": {
   "date": "2026-12-13",
@@ -363,9 +431,37 @@
   "date": "2026-12-13",
   "hash": "db318370f80501aa"
  },
+ "/directory/sharps-disposal-newcastle": {
+  "date": "2026-12-13",
+  "hash": "b2f0f7f66b7f4304"
+ },
+ "/directory/sharps-disposal-newcastle/central-coast": {
+  "date": "2026-12-13",
+  "hash": "1e4c85568c0128b2"
+ },
+ "/directory/sharps-disposal-newcastle/cessnock": {
+  "date": "2026-12-13",
+  "hash": "502e20bc087fc3ee"
+ },
+ "/directory/sharps-disposal-newcastle/lake-macquarie": {
+  "date": "2026-12-13",
+  "hash": "fc207efb5567b4fe"
+ },
+ "/directory/sharps-disposal-newcastle/maitland": {
+  "date": "2026-12-13",
+  "hash": "3f0fccf7f5b93176"
+ },
+ "/directory/sharps-disposal-newcastle/newcastle": {
+  "date": "2026-12-13",
+  "hash": "604db19f5e5f68de"
+ },
+ "/directory/sharps-disposal-newcastle/port-stephens": {
+  "date": "2026-12-13",
+  "hash": "3b8fe8f62b9c9768"
+ },
  "/directory/sharps-disposal-perth": {
   "date": "2026-12-13",
-  "hash": "ba734ae60f4269d9"
+  "hash": "475b9c3b53d06d86"
  },
  "/directory/sharps-disposal-perth/armadale": {
   "date": "2026-12-13",
@@ -493,7 +589,7 @@
  },
  "/directory/sharps-disposal-sydney": {
   "date": "2026-12-13",
-  "hash": "4368f5fecaa2c673"
+  "hash": "08ca7fe51dd8beae"
  },
  "/directory/sharps-disposal-sydney/bayside": {
   "date": "2026-12-13",
@@ -721,7 +817,7 @@
  },
  "/learn/sharps-disposal-australia": {
   "date": "2026-12-13",
-  "hash": "64ca756f5248ad66"
+  "hash": "28ba43734f2b8120"
  },
  "/learn/storing-supplies": {
   "date": "2026-12-13",

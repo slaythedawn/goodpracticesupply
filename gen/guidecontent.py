@@ -646,26 +646,31 @@ GUIDES = [
             'service counter or waste facility, a participating pharmacy, a public '
             'hospital or community health centre, or a public sharps bin. Which of '
             'those exist near you is decided council by council, so your council’s '
-            'own waste page is the authority. We have read that page for 126 councils '
-            'across Sydney, Melbourne, South East Queensland, Perth and Adelaide and '
-            'listed what each one says.'),
+            'own waste page is the authority. We have read that page for 145 councils '
+            'in nine regions, from Sydney to Darwin, and for the ACT, and listed what '
+            'each one says.'),
  'body': [
   ('Sharps disposal near you: where to look first', [
-   'There is no national list of places that take household sharps, and none of the '
-   'states we have checked keeps a single list either. The arrangement is made '
+   'There is no national list of places that take household sharps, and most '
+   'states keep no single list either. The arrangement is made '
    'council by council. The quickest route to a real answer is your own council’s '
    'website: search the council name with "sharps" or "needle disposal" and read its '
    'waste page. That page is kept by the people who run the service.',
-   'We have done that search for five regions and put each council’s answer on one '
+   'We have done that search for nine regions and put each council’s answer on one '
    'page, with a link to the council page it came from: '
    '[Sydney](/directory/sharps-disposal-sydney), 33 councils, '
    '[Melbourne](/directory/sharps-disposal-melbourne), 31 councils, '
    '[Brisbane and South East Queensland](/directory/sharps-disposal-brisbane), 12 '
-   'councils, [Perth](/directory/sharps-disposal-perth), 31 councils, and '
-   '[Adelaide](/directory/sharps-disposal-adelaide), 19 councils. Each list says '
-   'the day it was checked.',
-   'Not every council publishes an answer. Of those 126, we found a page that says '
-   'where household sharps go for 90. The gaps are not spread evenly: 18 of the 36 '
+   'councils, [Perth](/directory/sharps-disposal-perth), 31 councils, '
+   '[Adelaide](/directory/sharps-disposal-adelaide), 19 councils, '
+   '[Hobart](/directory/sharps-disposal-hobart), 6 councils, '
+   '[Newcastle and the Hunter](/directory/sharps-disposal-newcastle), 6 councils, '
+   '[Geelong](/directory/sharps-disposal-geelong), 4 councils, and '
+   '[Darwin](/directory/sharps-disposal-darwin), 3 councils. '
+   '[Canberra](/directory/sharps-disposal-canberra) has a single page, because the '
+   'ACT has no councils. Each list says the day it was checked.',
+   'Not every council publishes an answer. Of those 145, we found a page that says '
+   'where household sharps go for 101. The gaps are not spread evenly: 18 of the 44 '
    'are in Perth. Where a council says nothing, ring it, or ask the pharmacy that '
    'dispenses for you. A pharmacy knows whether it takes containers itself, and '
    'usually which nearby one does.',

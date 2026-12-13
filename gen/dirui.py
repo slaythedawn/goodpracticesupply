@@ -19,7 +19,7 @@
 # hides what does not match. docs/directory.css holds the styles, and the three
 # files have to agree on the data-d names.
 
-import re, sys, os, urllib.parse
+import io, json, re, sys, os, urllib.parse
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from shop import crumbs, E
 import images as IMG
@@ -319,7 +319,9 @@ def finder(region=''):
     script that fills the results is docs/directory.js. `region` is the address
     of the list the box sits on, so its own councils are shown first.
     """
-    idle = 'Type a suburb or a postcode. It covers the 126 councils in these lists.'
+    councils = len(json.load(io.open(os.path.join(os.path.dirname(os.path.abspath(__file__)), 'data',
+                                                  'suburbs.json'), encoding='utf-8'))['councils'])
+    idle = 'Type a suburb or a postcode. It covers the %d councils in these lists.' % councils
     return ('<div data-d="allbox" data-finder id="find-your-council" style="scroll-margin-top:136px">\n'
             '<label for="dir-sub">Not sure which council you are in?</label>\n'
             '<input data-d="subq" id="dir-sub" type="search" autocomplete="off" '

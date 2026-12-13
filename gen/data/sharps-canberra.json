@@ -1,0 +1,96 @@
+{
+ "region": "Canberra",
+ "state": "ACT",
+ "checked": "13 December 2026",
+ "checked_iso": "2026-12-13",
+ "entry": {
+  "council": "ACT Government",
+  "slug": "act-government",
+  "url": "https://www.cityservices.act.gov.au/recyclopaedia/items/s/syringes",
+  "page_title": "Syringes, in the Recyclopaedia",
+  "status": "found",
+  "routes": [
+   "Recycling drop off centres",
+   "Resource management centres",
+   "Needle and syringe program sites at two health centres",
+   "Containers in public toilets, for single sharps"
+  ],
+  "listed": "nine places for bulk disposal",
+  "container": null,
+  "cost": "Not stated on the page",
+  "who": null,
+  "quote": "Used sharps or syringes must not go in household bins, even if sealed in a sharps container.",
+  "phone": null,
+  "updated": null,
+  "note": "For single sharps the page says: “the ACT Government provide containers in all public toilets in urban open space”. For bulk disposal it lists the nine places shown here. It gives no container rule, cost or opening hours, so check before you travel. To report a syringe found on public land, the ACT Government’s Sharps Hotline is 13 22 81.",
+  "bin": false,
+  "places": [
+   {
+    "label": "Belconnen Recycling Drop Off Centre",
+    "address": "Jolly Street, Belconnen ACT",
+    "quote": "Belconnen Recycling Drop Off Centre - Jolly Street, Belconnen",
+    "map": "Belconnen Recycling Drop Off Centre, Jolly Street, Belconnen ACT",
+    "source": "https://www.cityservices.act.gov.au/recyclopaedia/items/s/syringes"
+   },
+   {
+    "label": "Gungahlin Recycling Drop Off Centre",
+    "address": "3 O’Brien Pl, Gungahlin ACT",
+    "quote": "Gungahlin Recycling Drop Off Centre - 3 O'Brien Pl, Gungahlin",
+    "map": "3 O'Brien Place, Gungahlin ACT",
+    "source": "https://www.cityservices.act.gov.au/recyclopaedia/items/s/syringes"
+   },
+   {
+    "label": "Mitchell Recycling Drop Off Centre",
+    "address": "Baillieu Court, Mitchell ACT",
+    "quote": "Mitchell Recycling Drop Off Centre - Baillieu Court, Mitchell",
+    "map": "Mitchell Recycling Drop Off Centre, Baillieu Court, Mitchell ACT",
+    "source": "https://www.cityservices.act.gov.au/recyclopaedia/items/s/syringes"
+   },
+   {
+    "label": "Mitchell Resource Management Centre",
+    "address": "Flemington Road, Mitchell ACT",
+    "quote": "Mitchell Resource Management Centre, Flemington Road, Mitchell",
+    "map": "Mitchell Resource Management Centre, Flemington Road, Mitchell ACT",
+    "source": "https://www.cityservices.act.gov.au/recyclopaedia/items/s/syringes"
+   },
+   {
+    "label": "Phillip Recycling Drop Off Centre",
+    "address": "Botany Court, Phillip ACT",
+    "quote": "Phillip Recycling Drop Off Centre - Botany Court, Phillip",
+    "map": "Phillip Recycling Drop Off Centre, Botany Court, Phillip ACT",
+    "source": "https://www.cityservices.act.gov.au/recyclopaedia/items/s/syringes"
+   },
+   {
+    "label": "Tuggeranong Recycling Drop Off Centre",
+    "address": "Scollay Street, Greenway ACT",
+    "quote": "Tuggeranong Recycling Drop Off Centre - Scollay Street, Greenway",
+    "map": "Tuggeranong Recycling Drop Off Centre, Scollay Street, Greenway ACT",
+    "source": "https://www.cityservices.act.gov.au/recyclopaedia/items/s/syringes"
+   },
+   {
+    "label": "Mugga Lane Resource Management Centre",
+    "address": "Mugga Lane, Symonston ACT",
+    "quote": "Mugga Lane Resource Management Centre, Mugga Lane, Symonston",
+    "map": "Mugga Lane Resource Management Centre, Mugga Lane, Symonston ACT",
+    "source": "https://www.cityservices.act.gov.au/recyclopaedia/items/s/syringes"
+   },
+   {
+    "label": "Community Health Centre",
+    "address": "1 Moore Street, Canberra City ACT",
+    "quote": "Community Health Centre - (Needle and Syringe Program) 1 Moore Streets, Canberra City",
+    "kind_note": "needle and syringe program",
+    "source": "https://www.cityservices.act.gov.au/recyclopaedia/items/s/syringes"
+   },
+   {
+    "label": "Phillip Health Centre",
+    "address": "Corner Keltie and Corinna Streets, Woden ACT",
+    "quote": "Phillip Health Centre - (Needle and Syringe Program) Corner Keltie and Corinna Streets, Woden",
+    "kind_note": "needle and syringe program",
+    "map": "Phillip Health Centre, Corner Keltie and Corinna Streets, Woden ACT",
+    "source": "https://www.cityservices.act.gov.au/recyclopaedia/items/s/syringes"
+   }
+  ],
+  "page_label": "ACT Government page",
+  "owner_s": "the ACT Government’s"
+ }
+}

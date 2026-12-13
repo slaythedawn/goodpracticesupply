@@ -42,7 +42,11 @@ FILES = {'sharps-sydney.json': 'sharps-disposal-sydney',
          'sharps-melbourne.json': 'sharps-disposal-melbourne',
          'sharps-south-east-queensland.json': 'sharps-disposal-brisbane',
          'sharps-perth.json': 'sharps-disposal-perth',
-         'sharps-adelaide.json': 'sharps-disposal-adelaide'}
+         'sharps-adelaide.json': 'sharps-disposal-adelaide',
+         'sharps-hobart.json': 'sharps-disposal-hobart',
+         'sharps-newcastle.json': 'sharps-disposal-newcastle',
+         'sharps-geelong.json': 'sharps-disposal-geelong',
+         'sharps-darwin.json': 'sharps-disposal-darwin'}
 MIN_SHARE = 0.03
 
 

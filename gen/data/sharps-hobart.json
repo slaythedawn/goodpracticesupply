@@ -1,0 +1,182 @@
+{
+ "region": "Greater Hobart",
+ "state": "TAS",
+ "checked": "13 December 2026",
+ "checked_iso": "2026-12-13",
+ "places_checked": "13 December 2026",
+ "state_page": {
+  "name": "Needle and syringe program",
+  "publisher": "Tasmanian Department of Health",
+  "url": "https://www.health.tas.gov.au/health-topics/alcohol-and-drugs/needle-and-syringe-program",
+  "intro": "The state health department lists where a full container can go. Its list, run together:",
+  "quote": [
+   "Members of the public can return sharps containers to: all local councils (excluding Tasman council) a number of 24hr community sharps bins located across the state a small number of community pharmacies"
+  ],
+  "updated": "29 September 2026",
+  "updated_label": "says it was last updated on"
+ },
+ "state_places_head": "24 hour sharps bins in the south",
+ "state_places_note": "These are the 24 hour community sharps bins the Tasmanian Department of Health lists for the south of the state. The pharmacies it lists as taking containers are all in the Launceston area.",
+ "state_places": [
+  {
+   "label": "Outside Royal Hobart Hospital",
+   "address": "58 Collins Street, Hobart TAS",
+   "quote": "Outside Royal Hobart Hospital - 58 Collins Street, Hobart",
+   "source": "https://www.health.tas.gov.au/health-topics/alcohol-and-drugs/needle-and-syringe-program"
+  },
+  {
+   "label": "Back of Anglicare Tasmania",
+   "address": "Victoria Street, Hobart TAS",
+   "quote": "Back of Anglicare Tasmania - Victoria Street, Hobart",
+   "map": "Anglicare Tasmania, Victoria Street, Hobart TAS",
+   "source": "https://www.health.tas.gov.au/health-topics/alcohol-and-drugs/needle-and-syringe-program"
+  },
+  {
+   "label": "Back of Carruthers Building",
+   "address": "St Johns Avenue",
+   "quote": "St Johns Avenue (Back of Carruthers Building)",
+   "map": "Carruthers Building, St Johns Avenue, Tasmania",
+   "source": "https://www.health.tas.gov.au/health-topics/alcohol-and-drugs/needle-and-syringe-program"
+  },
+  {
+   "label": "Glenorchy bus mall",
+   "address": "1 Tolosa Street, Glenorchy TAS",
+   "quote": "Glenorchy bus mall – 1 Tolosa Street, Glenorchy",
+   "source": "https://www.health.tas.gov.au/health-topics/alcohol-and-drugs/needle-and-syringe-program"
+  },
+  {
+   "label": "Clarence Integrated Health Centre carpark",
+   "address": "18-22 Bayfield Street, Rosny TAS",
+   "quote": "Clarence Integrated Health Centre carpark - 18-22 Bayfield Street, Rosny",
+   "source": "https://www.health.tas.gov.au/health-topics/alcohol-and-drugs/needle-and-syringe-program"
+  },
+  {
+   "label": "Bridgewater Community Centre carpark",
+   "address": "6 Bowden Drive, Bridgewater TAS",
+   "quote": "Bridgewater Community Centre carpark - 6 Bowden Drive, Bridgewater",
+   "source": "https://www.health.tas.gov.au/health-topics/alcohol-and-drugs/needle-and-syringe-program"
+  }
+ ],
+ "councils": [
+  {
+   "council": "Hobart",
+   "slug": "hobart",
+   "url": "https://www.hobartcity.com.au/Services/Waste-and-recycling/A-to-Z-waste-guide",
+   "page_title": "A to Z waste guide",
+   "status": "found",
+   "routes": [
+    "A City of Hobart sharps bin",
+    "Participating pharmacies"
+   ],
+   "listed": null,
+   "container": null,
+   "cost": "Not stated on the page",
+   "who": null,
+   "quote": "City of Hobart sharps bin (opposite 58 Collins Street, outside Hobart Private Hospital) or participating pharmacies",
+   "phone": null,
+   "updated": null,
+   "note": "This is one row of the council’s A to Z waste guide, headed “Needles, syringes and sharps”. It names no pharmacy and says nothing about the container, the cost or the household bin. For more locations it points to the Department of Health.",
+   "bin": false,
+   "places": [
+    {
+     "label": "City of Hobart sharps bin",
+     "address": "opposite 58 Collins Street, outside Hobart Private Hospital",
+     "quote": "City of Hobart sharps bin (opposite 58 Collins Street, outside Hobart Private Hospital) or participating pharmacies",
+     "map": "58 Collins Street, Hobart TAS",
+     "source": "https://www.hobartcity.com.au/Services/Waste-and-recycling/A-to-Z-waste-guide"
+    }
+   ]
+  },
+  {
+   "council": "Glenorchy",
+   "slug": "glenorchy",
+   "url": "https://www.gcc.tas.gov.au/for-residents/waste-management/rubbish-collection/",
+   "page_title": "Rubbish Collection",
+   "status": "none",
+   "routes": [],
+   "listed": null,
+   "container": null,
+   "cost": null,
+   "who": null,
+   "quote": null,
+   "phone": "(03) 6216 6800",
+   "updated": null,
+   "note": "The council’s Rubbish Collection page lists “Medical waste (sharps)” among the things that must not go in the general waste bin. Its Jackson Street Landfill and Recycling Centre page lists “syringes/medical waste” among the things the centre will not accept. Neither names a place that takes them. The state lists a 24 hour sharps bin at the Glenorchy bus mall, 1 Tolosa Street."
+  },
+  {
+   "council": "Clarence",
+   "slug": "clarence",
+   "url": "https://www.ccc.tas.gov.au/living/waste-recycling/waste-faqs/",
+   "page_title": "Waste FAQs",
+   "status": "found",
+   "routes": [
+    "A designated disposal location",
+    "The council’s free container and disposal service for medical patients"
+   ],
+   "listed": null,
+   "container": "Used needles and syringes should be placed in an approved sharps container and taken to a designated disposal location.",
+   "cost": "Free",
+   "who": "Medical patients who live in the council area. Not commercial operators.",
+   "quote": "Do not place needles or syringes in household, recycling or public bins.",
+   "phone": "(03) 6217 9500",
+   "updated": null,
+   "note": "The page is written about needles found in public and ends with a general instruction. Its “designated disposal location” links to the Department of Health. The free service is in the council’s Waste and Resource Recovery Services Policy 2024, section 7.15, which says containers are collected from Customer Contact during business hours. It does not say where a full one is handed back, so ring first.",
+   "bin": false
+  },
+  {
+   "council": "Kingborough",
+   "slug": "kingborough",
+   "url": "https://www.kingborough.tas.gov.au/services/public-health/needle-and-syringe-disposal/",
+   "page_title": "Needle and syringe disposal",
+   "status": "none",
+   "routes": [],
+   "listed": null,
+   "container": null,
+   "cost": null,
+   "who": null,
+   "quote": null,
+   "phone": null,
+   "updated": null,
+   "note": "The council has a needle and syringe disposal page. It would not load for us on 13 December 2026, so nothing from it is recorded here.",
+   "gap_label": "The council has a page on this, which would not load for us.",
+   "gap_advice": "Read the council’s page, or ring and ask. Its page is",
+   "gap_answer": "The council has a needle and syringe disposal page, which would not load for us on 13 December 2026. Read it on the council’s site, or ring.",
+   "gap_desc": "Kingborough Council has a needle and syringe disposal page, which we could not load on 13 December 2026. The link, and what Tasmania says."
+  },
+  {
+   "council": "Brighton",
+   "slug": "brighton",
+   "url": "https://www.brighton.tas.gov.au/property/waste/",
+   "page_title": "Waste",
+   "status": "none",
+   "routes": [],
+   "listed": null,
+   "container": null,
+   "cost": null,
+   "who": null,
+   "quote": null,
+   "phone": null,
+   "updated": null,
+   "note": "We read the council’s Waste page, which covers the transfer station, kerbside collection and the recycling booth at the council offices. It does not mention sharps, needles or syringes, and the site’s own search finds nothing for either word. The state lists a 24 hour sharps bin at the Bridgewater Community Centre carpark, 6 Bowden Drive."
+  },
+  {
+   "council": "Sorell",
+   "slug": "sorell",
+   "url": "https://www.sorell.tas.gov.au/kerbside-services/",
+   "page_title": "Kerbside Services",
+   "status": "found",
+   "routes": [
+    "The council offices"
+   ],
+   "listed": null,
+   "container": null,
+   "cost": "Not stated on the page",
+   "who": null,
+   "quote": "Medical waste (including sharps – Can be taken to the Council Offices)",
+   "phone": "03 6269 0000",
+   "updated": null,
+   "note": "That line is all the page says. It sits in the list headed “What You CANNOT Put in Your Garbage Bin”. The page gives no address for the offices, no container rule and no cost.",
+   "bin": false
+  }
+ ]
+}

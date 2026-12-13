@@ -1,0 +1,72 @@
+{
+ "region": "Greater Darwin",
+ "state": "NT",
+ "checked": "13 December 2026",
+ "checked_iso": "2026-12-13",
+ "places_checked": "13 December 2026",
+ "councils": [
+  {
+   "council": "Darwin",
+   "slug": "darwin",
+   "url": "https://www.darwin.nt.gov.au/resident-services/waste-recycling/a-z-recycling-guide",
+   "page_title": "A-Z Recycling Guide",
+   "status": "none",
+   "routes": [],
+   "listed": null,
+   "container": null,
+   "cost": null,
+   "who": null,
+   "quote": null,
+   "phone": "(08) 8930 0300",
+   "updated": null,
+   "note": "The council’s A-Z Recycling Guide has an entry for “Needles”. Its only instruction is “Contact City of Darwin on 8930 0300”. The guide has no entry for sharps, syringes or lancets, and names no drop-off place or bin.",
+   "gap_label": "The council’s guide says only to ring it, on 8930 0300.",
+   "gap_answer": "The council’s recycling guide says only to ring the council about needles, on 8930 0300. It names no drop-off place. We read it on 13 December 2026.",
+   "gap_desc": "The City of Darwin’s recycling guide says to ring the council about needles and names no drop-off place. What we found on 13 December 2026."
+  },
+  {
+   "council": "Palmerston",
+   "slug": "palmerston",
+   "url": "https://palmerston.nt.gov.au/your-services/waste-management/recycling-guide",
+   "page_title": "Recycling guide",
+   "status": "found",
+   "routes": [
+    "A 24 hour bin at the Palmerston needle and syringe program"
+   ],
+   "listed": null,
+   "container": null,
+   "cost": "Not stated on the page",
+   "who": null,
+   "quote": "This type of hazardous waste must be disposed of at NTAHC NSP Palmerston. The 24 hour access bin is located outside the NSP entrance.",
+   "phone": null,
+   "updated": null,
+   "note": "This is the “Needles” entry in the council’s recycling guide. NTAHC is the NT AIDS and Hepatitis Council, not a council service. The guide also says “Do not dispose of hazardous/chemical waste products in your household bin.” It does not mention a container or a cost.",
+   "bin": false,
+   "places": [
+    {
+     "label": "NTAHC NSP Palmerston",
+     "address": "Suite 7, 3 Gurd St, Palmerston Health Precinct, Farrar NT 0830",
+     "quote": "Address: Suite 7, 3 Gurd St, Palmerston Health Precinct, Farrar NT 0830",
+     "kind_note": "24 hour bin outside the entrance",
+     "source": "https://palmerston.nt.gov.au/your-services/waste-management/recycling-guide"
+    }
+   ]
+  },
+  {
+   "council": "Litchfield",
+   "slug": "litchfield",
+   "url": "https://litchfield.nt.gov.au/services-projects/waste-and-recycling",
+   "page_title": "Waste and Recycling",
+   "status": "none",
+   "routes": [],
+   "listed": null,
+   "container": null,
+   "cost": null,
+   "who": null,
+   "quote": null,
+   "phone": "(08) 8983 0600",
+   "updated": null,
+   "note": "The council’s Waste and Recycling page lists “Medical and clinical waste, including sharps” among the things its three waste transfer stations cannot accept. It names nowhere else to take them, and asks residents who are unsure about an item to contact the council."
+  }
+ ]
+}
