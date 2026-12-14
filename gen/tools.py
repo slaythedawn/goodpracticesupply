@@ -274,26 +274,36 @@ class Component extends DCLogic {
 # Birmingham gauge, which cites the standard. Until then five rows were wrong:
 # 14G was given the orange of an IV cannula, and 31G to 34G carried colours the
 # standard does not use. IV cannulas have their own scheme and are not this one.
+# 10G to 13G, 15G and 17G, and the inner diameters, were added on 14 December
+# 2026 from the same table, read again that day: people search those sizes and
+# the chart had no row for them. Inner diameter is nominal for a regular-wall
+# needle and is not strictly defined, which the note under the table says.
 GAUGES = [
- ('14G','2.11','Pale green','Large bore transfer. Rarely used outside a hospital.','draw'),
- ('16G','1.65','White','Transfer and rapid infusion.','draw'),
- ('18G','1.27','Pink','Drawing up a thick oil. Too wide to inject with.','draw'),
- ('19G','1.07','Cream','Drawing up. Also blunt fill needles.','draw'),
- ('20G','0.91','Yellow','Drawing up, or intramuscular in a large muscle.','draw'),
- ('21G','0.82','Deep green','The common drawing-up gauge. Also venepuncture.','draw'),
- ('22G','0.72','Black','Intramuscular, or drawing a thinner solution.','im'),
- ('23G','0.64','Deep blue','Intramuscular. A frequent choice for the deltoid.','im'),
- ('24G','0.57','Medium purple','Between 23G and 25G. Less common as a hypodermic needle.','im'),
- ('25G','0.51','Orange','Intramuscular in a smaller muscle, or intradermal.','im'),
- ('26G','0.46','Brown','Fine intramuscular and subcutaneous.','sub'),
- ('27G','0.41','Medium grey','Subcutaneous. Noticeably more comfortable.','sub'),
- ('28G','0.36','Blue-green','Insulin syringes. Less common than 29G.','insulin'),
- ('29G','0.34','Red','Insulin syringes. Fills fastest of the fine gauges.','insulin'),
- ('30G','0.31','Yellow','Insulin syringes and pen needles. The middle choice.','insulin'),
- ('31G','0.26','White','Insulin syringes and pen needles. Least sensation.','insulin'),
- ('32G','0.23','Deep green','Pen needles. The finest in common use.','insulin'),
- ('33G','0.21','Black','Speciality pen needles.','insulin'),
- ('34G','0.18','Orange','The finest made. Speciality use only.','insulin'),
+ ('10G','3.40','2.69','Olive brown','Very large bore. Hospital, laboratory and veterinary use.','large'),
+ ('11G','3.05','2.39','Green-yellow','Very large bore. Hospital, laboratory and veterinary use.','large'),
+ ('12G','2.77','2.16','Pale blue','Very large bore. Hospital, laboratory and veterinary use.','large'),
+ ('13G','2.41','1.80','Purple','Very large bore. Hospital, laboratory and veterinary use.','large'),
+ ('14G','2.11','1.60','Pale green','Large bore transfer. Rarely used outside a hospital.','draw'),
+ ('15G','1.83','1.37','Blue-grey','Large bore. Hospital use.','large'),
+ ('16G','1.65','1.19','White','Transfer and rapid infusion.','draw'),
+ ('17G','1.47','1.07','Red-violet','Large bore. Hospital use.','large'),
+ ('18G','1.27','0.84','Pink','Drawing up a thick oil. Too wide to inject with.','draw'),
+ ('19G','1.07','0.69','Cream','Drawing up. Also blunt fill needles.','draw'),
+ ('20G','0.91','0.60','Yellow','Drawing up, or intramuscular in a large muscle.','draw'),
+ ('21G','0.82','0.51','Deep green','The common drawing-up gauge. Also venepuncture.','draw'),
+ ('22G','0.72','0.41','Black','Intramuscular, or drawing a thinner solution.','im'),
+ ('23G','0.64','0.34','Deep blue','Intramuscular. A frequent choice for the deltoid.','im'),
+ ('24G','0.57','0.31','Medium purple','Between 23G and 25G. Less common as a hypodermic needle.','im'),
+ ('25G','0.51','0.26','Orange','Intramuscular in a smaller muscle, or intradermal.','im'),
+ ('26G','0.46','0.26','Brown','Fine intramuscular and subcutaneous.','sub'),
+ ('27G','0.41','0.21','Medium grey','Subcutaneous. Noticeably more comfortable.','sub'),
+ ('28G','0.36','0.18','Blue-green','Insulin syringes. Less common than 29G.','insulin'),
+ ('29G','0.34','0.18','Red','Insulin syringes. Fills fastest of the fine gauges.','insulin'),
+ ('30G','0.31','0.16','Yellow','Insulin syringes and pen needles. The middle choice.','insulin'),
+ ('31G','0.26','0.13','White','Insulin syringes and pen needles. Least sensation.','insulin'),
+ ('32G','0.23','0.11','Deep green','Pen needles. The finest in common use.','insulin'),
+ ('33G','0.21','0.11','Black','Speciality pen needles.','insulin'),
+ ('34G','0.18','0.08','Orange','The finest made. Speciality use only.','insulin'),
 ]
 # What each gauge is actually for, in words.
 #
@@ -328,7 +338,8 @@ GAUGE_NOTES = [
  ]),
  ('Needle gauge by hub colour', [
   'The colour on the hub is a second way of reading the gauge. Pale green is 14G. '
-  'White is 16G. Pink is 18G. Cream is 19G. Yellow is 20G. Deep green is 21G. '
+  'Blue-grey is 15G. White is 16G. Red-violet is 17G. Pink is 18G. Cream is 19G. '
+  'Yellow is 20G. Deep green is 21G. '
   'Black is 22G. Deep blue is 23G. Medium purple is 24G. Orange is 25G. Brown is '
   '26G. Medium grey is 27G. Blue-green is 28G. Red is 29G.',
   'Five colours come round a second time at the fine end: yellow for 30G, white '
@@ -336,6 +347,8 @@ GAUGE_NOTES = [
   'that share a colour are never close. A yellow 20G is nearly three times as '
   'wide as a yellow 30G, so the needle itself tells you which one you are '
   'holding.',
+  'The very large gauges have colours too: olive brown for 10G, green-yellow for '
+  '11G, pale blue for 12G and purple for 13G.',
   'An IV cannula is coloured on a different scheme, which is where most of the '
   'confusion comes from. On a cannula, 14G is orange, 16G is grey, 18G is green, '
   '20G is pink, 22G is blue and 24G is yellow. So a pink hypodermic needle is '
@@ -371,8 +384,11 @@ GAUGE_FAQ = [
   '0.41mm. These are outer diameters. The length is a separate number, printed '
   'after the gauge on the carton.'),
  ('What is the biggest needle gauge?',
-  'The lowest number is the thickest needle. Of the gauges in this chart, 14G is '
-  'the thickest at 2.11mm and 34G is the finest at 0.18mm.'),
+  'The lowest number is the thickest needle. Of the gauges in this chart, 10G is '
+  'the thickest at 3.40mm and 34G is the finest at 0.18mm.'),
+ ('How many millimetres is a 16 gauge needle?',
+  'About 1.65mm across on the outside and about 1.19mm inside. 14G is 2.11mm '
+  'across, 12G is 2.77mm and 10G is 3.40mm.'),
  ('What gauge is an orange needle?',
   'On a hypodermic needle, orange is 25G, 0.51mm across. The colour is used again '
   'for 34G, which is far finer. An orange IV cannula is a different thing: 14G.'),
@@ -402,7 +418,7 @@ def gauge_chart():
     a(head_grid_open())
     a('        <div style="max-width:54ch">\n          %s\n'%(EYE_L%'Reference'))
     a('          <h1 style="%s">Needle gauge chart</h1>\n'%H1)
-    a('          <p style="%s">Every gauge in common use, its outer diameter in millimetres, the ISO hub colour and what it is actually for. The scale runs backwards: the higher the number, the thinner the needle.</p>\n        </div>\n'%LEAD)
+    a('          <p style="%s">Every gauge from 10G to 34G, its outer and inner diameter in millimetres, the ISO hub colour and what it is for. The scale runs backwards: the higher the number, the thinner the needle.</p>\n        </div>\n'%LEAD)
     a(head_shot(SHOT_NEEDLES, 'Seven capped needles laid side by side, largest to smallest'))
     a('      </div>\n    </section>\n\n')
     a('    <section id="chart" style="border-bottom:1px solid #E3E3E1">\n      <div style="max-width:1440px;margin:0 auto;padding:clamp(28px,4vw,44px) clamp(20px,5vw,72px) clamp(48px,7vw,96px)">\n')
@@ -411,19 +427,20 @@ def gauge_chart():
     a('            <button type="button" onClick="{{ fl.pick }}" aria-pressed="{{ fl.on }}" data-chip style="cursor:pointer;font-family:\'Archivo\',sans-serif;font-size:15px;font-weight:500;border:1px solid {{ fl.border }};background:{{ fl.bg }};color:{{ fl.fg }};border-radius:1000px;padding:10px 18px">{{ fl.label }}</button>\n')
     a('          </sc-for>\n        </div>\n')
     a('        <div style="overflow-x:auto;border:1px solid #E3E3E1;border-radius:22px;background:#FAFAFA">\n')
-    a('          <div style="min-width:640px">\n')
-    a('            <div style="display:grid;grid-template-columns:90px 120px 130px 1fr;gap:0;background:#F2F2F1;border-bottom:1px solid #E3E3E1">\n')
-    for h in ['Gauge','Outer diameter','Hub colour','Typical use']:
+    a('          <div style="min-width:740px">\n')
+    a('            <div style="display:grid;grid-template-columns:80px 110px 110px 130px 1fr;gap:0;background:#F2F2F1;border-bottom:1px solid #E3E3E1">\n')
+    for h in ['Gauge','Outer diameter','Inner diameter','Hub colour','Typical use']:
         a('              <div style="%s;font-size:11px;letter-spacing:.16em;text-transform:uppercase;color:#1C4034;padding:16px 18px">%s</div>\n'%(MONO,h))
     a('            </div>\n')
-    for g,od,col,use,tag in GAUGES:
-        a('            <div data-tag="%s" style="display:grid;grid-template-columns:90px 120px 130px 1fr;gap:0;border-bottom:1px solid #E3E3E1;align-items:center">\n'%tag)
+    for g,od,idm,col,use,tag in GAUGES:
+        a('            <div data-tag="%s" style="display:grid;grid-template-columns:80px 110px 110px 130px 1fr;gap:0;border-bottom:1px solid #E3E3E1;align-items:center">\n'%tag)
         a('              <div style="%s;font-size:15px;color:#0E0E0E;padding:16px 18px">%s</div>\n'%(MONO,g))
         a('              <div style="%s;font-size:14px;color:#3A3A38;padding:16px 18px">%smm</div>\n'%(MONO,od))
+        a('              <div style="%s;font-size:14px;color:#3A3A38;padding:16px 18px">%smm</div>\n'%(MONO,idm))
         a('              <div style="font-size:15px;color:#3A3A38;padding:16px 18px">%s</div>\n'%E(col))
         a('              <div style="font-size:15px;line-height:1.5;color:#3A3A38;padding:16px 18px">%s</div>\n            </div>\n'%E(use))
     a('          </div>\n        </div>\n')
-    a('        <div style="%s;font-size:11.5px;color:#59595A;margin-top:24px;line-height:1.7;max-width:80ch">Hub colours are the ISO 6009 colours for single-use hypodermic needles. IV cannulas use a different scheme, and insulin syringes and pen needles do not always follow this one, so read the carton rather than trusting the colour alone. Diameters are nominal outer diameter.</div>\n'%MONO)
+    a('        <div style="%s;font-size:11.5px;color:#59595A;margin-top:24px;line-height:1.7;max-width:80ch">Hub colours are the ISO 6009 colours for single-use hypodermic needles. IV cannulas use a different scheme, and insulin syringes and pen needles do not always follow this one, so read the carton rather than trusting the colour alone. Diameters are nominal. The inner diameter is for a regular-wall needle and varies by maker: a thin-wall needle is the same width outside and wider inside.</div>\n'%MONO)
     a('      </div>\n    </section>\n\n')
     # shop the gauges
     a('    <section style="background:#F2F2F1;border-bottom:1px solid #E3E3E1">\n      <div style="%s">\n'%WRAP)
