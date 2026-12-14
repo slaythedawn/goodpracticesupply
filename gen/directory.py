@@ -907,11 +907,9 @@ def support_page(data, slug):
     blocks = [U.stats([(len(orgs), 'organisations'), (len(groups), 'conditions and needs'),
                        (sum(1 for r in orgs if org_area(r) == 'National'), 'national bodies')]),
               U.about('About this list', [
-        'Managing treatment at home is easier with people who have done it before you. '
-        'These organisations exist for that. Some run a phone line or local meetings, '
-        'some lend or supply equipment under a government scheme, and most publish plain '
-        'information written by people living with the condition. National bodies are '
-        'listed first in each group, then state and local ones in alphabetical order.'])]
+        'Organisations for people who manage treatment at home. Some run a phone line or '
+        'local meetings, and some lend or supply equipment under a government scheme. '
+        'National bodies are listed first in each group.'])]
     for g in groups:
         mine = sorted([r for r in orgs if r['group'] == g],
                       key=lambda r: (not r['national'], r['scope'].lower(), r['name'].lower()))
@@ -994,17 +992,11 @@ def travel_page(data, slug):
         U.stats([(len(airlines), 'airlines'), (len(rule), 'government pages on screening'),
                  (len(airports), 'airports with their own wording')]),
         U.about('How to read this', [
-            'An airline’s page and the screening rule are two different things. The checkpoint '
-            'applies the government rule whatever the airline says, and the airline’s conditions '
-            'apply once you are on board. Overseas airports apply their own rules, which this page '
-            'does not cover.',
-            'Where a page is silent on something, the entry says not stated. Not stated does '
-            'not mean not allowed. No page we read covers a passenger’s own sharps container '
-            'on board, and only one names lancets.',
-            'What a sharps container is, and where a full one goes once you are home, is in '
-            '[Sharps disposal, state by state](/learn/sharps-disposal-australia). What to carry '
-            'and how much is a question for your prescriber. If a quote here no longer matches '
-            'the airline’s page, [tell us](/contact) and we will correct it.']),
+            'The checkpoint applies the government rule whatever the airline says, and the '
+            'airline’s conditions apply once you are on board. Overseas airports apply their '
+            'own rules, which this page does not cover.',
+            'Where a page is silent, the entry says not stated. Not stated does not mean not '
+            'allowed. What to carry and how much is a question for your prescriber.']),
         U.section('The rule at Australian checkpoints', rule, key='the-rule', feature=True, lead=E(
             'Security screening in Australia is set by the Department of Home Affairs, not by '
             'the airline. Two of its pages cover needles, and they are worded differently, so '
@@ -1143,15 +1135,10 @@ def wound_page(data, slug):
                   ['In clinic', 'Home visits', 'Visits to care facilities', 'Telehealth']),
                  ('funding', 'Funding its site names', wound_funding, [n for n, _ in FUNDING_WORDS])],
         intro=('Who these are',
-               'A wound that is slow to heal needs somebody to look at it, and outside a '
-               'hospital that somebody is often hard to find. These are services whose own '
-               'websites say they assess and manage wounds for the public, for aged care '
-               'homes or for NDIS participants, and can be contacted directly.',
-               'Each entry states what the service’s own site says: who the clinicians '
-               'are, how patients are seen, the area it covers and the funding it names. '
-               'Where a site does not say, the entry leaves it out. Public hospital clinics '
-               'are not listed, and neither are general home care providers that mention '
-               'wound care among many services.'),
+               'Services whose own websites say they assess and manage wounds for the '
+               'public, for aged care homes or for NDIS participants. Each entry is what the '
+               'service’s own site says. Public hospital clinics and general home care '
+               'providers are not listed.'),
         closing=('Missing, or out of date?',
                  'Sole practitioners often work under their own name with no website, so '
                  'many are not here. If you run a wound care service that should be listed, '
@@ -1223,15 +1210,10 @@ def waste_page(data, slug):
                  ('kind', 'Kind of company', waste_kind,
                   ['Clinical waste specialist', 'Washroom hygiene company', 'General waste company'])],
         intro=('Who these are',
-               'Household sharps go back through a council or pharmacy scheme. A business '
-               'cannot use those. A clinic arranges its own collection, and most small '
-               'practices do not know who to ring beyond the two or three national names.',
-               'Each entry is taken from the company’s own page about clinical or sharps '
-               'waste: what kind of operator it is, the states it names, the kinds of waste '
-               'it says it takes and how it collects. Some are clinical waste specialists. '
-               'Others are washroom hygiene companies whose service is a sharps unit that '
-               'is swapped on a schedule, which suits a room that produces a little. '
-               'Brokers who arrange a collection through somebody else are not listed.'),
+               'A business cannot use the council and pharmacy schemes that take household '
+               'sharps, so a clinic arranges its own collection. Each entry is taken from the '
+               'company’s own page: the states it names, the waste it takes and how it '
+               'collects. Brokers are not listed.'),
         closing=('Missing, or out of date?',
                  'Local and regional operators are the hardest to find, and we expect many '
                  'are missing. If you run a collection service that should be here, or your '
@@ -1485,17 +1467,10 @@ def donate_page(data, slug):
         figures=[(len(rows), 'organisations'), (public, 'say an individual can donate'),
                  (0, 'take medicines')],
         intro=('Who these are',
-               'A treatment ends, or somebody dies, and there is a cupboard of unopened '
-               'dressings, syringes, gloves and pads that nobody in the house needs. A clinic '
-               'changes supplier and has boxes it will never open. Most of it goes in the bin, '
-               'because finding somebody who wants it takes longer than throwing it out.',
-               'These are Australian organisations whose own websites say they accept unused '
-               'medical supplies. Each entry gives what that organisation’s page says it '
-               'takes, what it refuses, its rule on expiry dates, how to offer something and '
-               'where the goods end up. They are grouped by who the site says can donate, '
-               'because that is the first thing a person with one box needs to know.',
-               'It is a short list. We read more sites than this and left out those that take '
-               'money but not goods.'),
+               'Australian organisations whose own websites say they accept unused medical '
+               'supplies. Each entry gives what its page says it takes, what it refuses, its '
+               'rule on expiry dates and how to offer something. They are grouped by who can '
+               'donate.'),
         after=after,
         closing=('Looked at and not listed',
                  'We read the sites of %s and %s and found nothing on them saying they accept '
@@ -1558,17 +1533,12 @@ def schemes_page(data, slug):
         figures=[(len(rows), 'schemes'), (national, 'Australia wide'),
                  (len(rows) - national, 'run by a state or territory')],
         intro=('What these are',
-               'Somebody who uses consumables every day, for years, can spend a great deal on '
-               'them. Several government schemes meet part of the cost, and they are run by '
-               'different departments on different websites, each with its own form. People '
-               'often learn that a scheme exists from another patient, long after they became '
-               'eligible.',
-               'Each entry is taken from the scheme’s own official page: who runs it, what it '
-               'covers, who can get it, how it works and how to apply. Where the page prints an '
-               'amount, the sentence is quoted. Where a page says nothing, the entry says so.',
-               'The schemes overlap, and most exclude a person who is funded for the same '
-               'product elsewhere. If you might qualify for more than one, ask the health '
-               'professional who would sign the form which one to use.'),
+               'Government schemes that meet part of the cost of everyday consumables, each '
+               'run by a different department. Each entry is taken from the scheme’s own '
+               'official page: who runs it, what it covers, who can get it and how to apply.',
+               'Most exclude a person who is funded for the same product elsewhere. If you '
+               'might qualify for more than one, ask the health professional who would sign '
+               'the form which one to use.'),
         after=after,
         closing=('Missing, or out of date?',
                  'Rules and rates change, usually on 1 July or 1 January. If something here is '
@@ -1643,16 +1613,10 @@ def rules_page(data, slug):
                   ['Businesses that pierce the skin', 'Clinical waste', 'Sharps'])],
         sort_key=lambda r: r['sort'],
         intro=('Who this is for',
-               'A tattoo or piercing studio, a cosmetic or beauty practice, an acupuncture or '
-               'dry needling practice, a small clinic. Anybody who opens premises where a needle '
-               'goes into skin has two sets of rules to find: the health rules on infection '
-               'control, and the environment rules on the waste. Neither set is national.',
-               'For each state and territory we looked for the health department’s page for '
-               'businesses that pierce the skin, the page on clinical waste, and any separate '
-               'page on sharps. Each entry says who publishes the page, what it covers, the '
-               'laws and guidelines it names, and a sentence in its own words.',
-               'Some of these pages are written for hospitals or for households, not for small '
-               'businesses, and the entry says so. Where we found nothing, that is said too. '
+               'For anybody who opens premises where a needle goes into skin: a tattoo or '
+               'piercing studio, a cosmetic practice, an acupuncture practice, a small clinic. '
+               'For each state and territory this lists the official pages on skin penetration, '
+               'clinical waste and sharps, with a sentence from each in its own words.',
                'Who collects the waste is a separate list: '
                '[clinical waste and sharps collectors](/directory/clinical-waste-collectors).'),
         after=after,
@@ -1917,9 +1881,10 @@ def nsp_national_page(data):
         'peer organisation, and fixed-site services that have a page of their own. Every '
         'entry is taken from that page, read on %s, and links to it.' % data['checked'],
         'Where a service prints the street address of a place you can walk into, the entry '
-        'gives it, copied from the service’s own site. We do not copy opening hours or whole '
-        'outlet lists, because they change: check the service’s page or call before you '
-        'travel. Each state’s own list or finder is where the current outlets are.'])]
+        'gives it, copied from the service’s own site. The pages for New South Wales, '
+        'Victoria, Queensland, South Australia and Tasmania also carry the outlets the state '
+        'health department lists, without the pharmacies. Hours are as printed and change, '
+        'so check the service’s page or call before you travel.'])]
 
     tiles = []
     for g in states:
