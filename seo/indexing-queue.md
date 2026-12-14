@@ -57,6 +57,51 @@ again, queues whatever is still not indexed, and says how many are left.
 - https://goodpracticesupply.com.au/shop/diagnostics
 - https://goodpracticesupply.com.au/shop/hygiene-cleaning
 
+## New pages, 14 December 2026
+
+Published 12 to 14 December and inspected on 14 December: every one tested was "URL is unknown to Google", so these go ahead of Batch 4. The NSW needle exchange page, which had been "Crawled, currently not indexed", is now indexed and needs nothing. These batches are run from a session on the owner's computer, through his own signed-in browser, because the button has no API. Bing was told about all 276 pages on 14 December through IndexNow, which the failing daily job had been skipping.
+
+## New A
+
+- https://goodpracticesupply.com.au/directory/needle-vending-machines
+- https://goodpracticesupply.com.au/directory/stoma-associations
+- https://goodpracticesupply.com.au/directory/sharps-disposal-hobart
+- https://goodpracticesupply.com.au/directory/sharps-disposal-newcastle
+- https://goodpracticesupply.com.au/directory/sharps-disposal-geelong
+- https://goodpracticesupply.com.au/directory/sharps-disposal-canberra
+- https://goodpracticesupply.com.au/directory/sharps-disposal-darwin
+- https://goodpracticesupply.com.au/directory/clinical-waste-collectors-nsw
+- https://goodpracticesupply.com.au/directory/clinical-waste-collectors-vic
+- https://goodpracticesupply.com.au/directory/clinical-waste-collectors-qld
+- https://goodpracticesupply.com.au/directory/sharps-disposal-newcastle/central-coast
+- https://goodpracticesupply.com.au/directory/sharps-disposal-geelong/greater-geelong
+
+## New B
+
+- https://goodpracticesupply.com.au/directory/clinical-waste-collectors-wa
+- https://goodpracticesupply.com.au/directory/clinical-waste-collectors-sa
+- https://goodpracticesupply.com.au/directory/clinical-waste-collectors-tas
+- https://goodpracticesupply.com.au/directory/sharps-disposal-newcastle/newcastle
+- https://goodpracticesupply.com.au/directory/sharps-disposal-newcastle/lake-macquarie
+- https://goodpracticesupply.com.au/directory/sharps-disposal-newcastle/maitland
+- https://goodpracticesupply.com.au/directory/sharps-disposal-newcastle/cessnock
+- https://goodpracticesupply.com.au/directory/sharps-disposal-hobart/hobart
+- https://goodpracticesupply.com.au/directory/sharps-disposal-hobart/clarence
+- https://goodpracticesupply.com.au/directory/sharps-disposal-geelong/golden-plains
+- https://goodpracticesupply.com.au/directory/sharps-disposal-darwin/palmerston
+- https://goodpracticesupply.com.au/directory/sharps-disposal-hobart/sorell
+
+## New C
+
+- https://goodpracticesupply.com.au/directory/sharps-disposal-hobart/glenorchy
+- https://goodpracticesupply.com.au/directory/sharps-disposal-hobart/kingborough
+- https://goodpracticesupply.com.au/directory/sharps-disposal-hobart/brighton
+- https://goodpracticesupply.com.au/directory/sharps-disposal-newcastle/port-stephens
+- https://goodpracticesupply.com.au/directory/sharps-disposal-geelong/surf-coast
+- https://goodpracticesupply.com.au/directory/sharps-disposal-geelong/queenscliffe
+- https://goodpracticesupply.com.au/directory/sharps-disposal-darwin/darwin
+- https://goodpracticesupply.com.au/directory/sharps-disposal-darwin/litchfield
+
 ## Batch 4
 
 - https://goodpracticesupply.com.au/shop/taping-supports
