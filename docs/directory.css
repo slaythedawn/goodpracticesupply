@@ -76,6 +76,10 @@ details[data-d="more"][open] > summary::before, details[data-d="about"][open] > 
 [data-d="site-pin"] [data-d="ico"] { width: 18px; height: 18px; margin: 0; }
 [data-d="site-text"] { flex: 1; min-width: 0; }
 [data-d="site-kind"] { color: #59595A; font-size: 13px; white-space: nowrap; }
+[data-d="site-town"] { font-weight: 600; margin-right: 4px; }
+[data-d="site-town"] + [data-d="site-kind"], [data-d="sites"] li [data-d="site-town"] ~ [data-d="site-kind"] { white-space: normal; display: block; }
+[data-d="allbox"][data-list] { margin: 14px 0 6px; }
+[data-d="sites"] li[hidden], [data-d="sites"][hidden] { display: none; }
 [data-d="site-map"] { flex: none; font-size: 13px; font-weight: 500; line-height: 1.2; padding: 7px 12px; border: 1px solid #1C4034; border-radius: 1000px; color: #1C4034; text-decoration: none; background: #FAFAFA; }
 [data-d="site-map"]:hover { background: #143026; border-color: #143026; color: #FAFAFA; }
 
@@ -156,8 +160,8 @@ details[data-d="about"] > summary { font-size: 14.5px; }
 html:not([data-dir-js]) [data-d="allbox"] { display: none; }
 /* The council finder shares the look of the all-lists search. */
 [data-d="allbox"][data-finder] { margin-top: 14px; }
-[data-d="subq"] { width: 100%; box-sizing: border-box; padding: 14px; border: 1px solid #C4C4C2; border-radius: 12px; font: inherit; font-size: 16.5px; color: #0E0E0E; background: #FAFAFA; }
-[data-d="subq"]:focus { outline: 2px solid #1C4034; outline-offset: 1px; border-color: #1C4034; }
+[data-d="subq"], [data-d="listq"] { width: 100%; box-sizing: border-box; padding: 14px; border: 1px solid #C4C4C2; border-radius: 12px; font: inherit; font-size: 16.5px; color: #0E0E0E; background: #FAFAFA; }
+[data-d="subq"]:focus, [data-d="listq"]:focus { outline: 2px solid #1C4034; outline-offset: 1px; border-color: #1C4034; }
 [data-d="subnote"] { margin: 12px 0 0; font-size: 12.5px; line-height: 1.5; color: #59595A; max-width: 78ch; }
 [data-d="hit"][data-off] { background: transparent; border-style: dashed; color: #59595A; }
 [data-d="hit"][data-off]:hover { border-color: #E3E3E1; }

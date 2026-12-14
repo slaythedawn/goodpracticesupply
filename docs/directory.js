@@ -243,6 +243,32 @@
     if (el && el.getAttribute && el.getAttribute('data-d') === 'subq') findCouncil(el);
   });
 
+  // The long outlet lists are read by town, so one box narrows them to a town.
+  function filterList(box) {
+    var want = norm(box.value), shown = 0;
+    var root = box.closest('section') || doc;
+    all('[data-d="sites"]', root).forEach(function (block) {
+      var any = false;
+      all('li', block).forEach(function (li) {
+        if (!li._t) li._t = ' ' + norm(li.textContent) + ' ';
+        var hit = !want || li._t.indexOf(want) > -1;
+        li.hidden = !hit;
+        if (hit) { any = true; shown++; }
+      });
+      block.hidden = !any;
+    });
+    var hint = root.querySelector('[data-listhint]');
+    if (hint) {
+      hint.textContent = !want ? hint.getAttribute('data-idle')
+        : shown ? shown + (shown === 1 ? ' outlet matches.' : ' outlets match.')
+        : 'Nothing on this list matches. Try the suburb next door.';
+    }
+  }
+  doc.addEventListener('input', function (e) {
+    var el = e.target;
+    if (el && el.getAttribute && el.getAttribute('data-d') === 'listq') filterList(el);
+  });
+
   // A link to one entry opens it.
   function openTarget(scroll) {
     var id = decodeURIComponent((location.hash || '').slice(1));

@@ -2515,6 +2515,4095 @@
      ]
     }
    ]
+  },
+  "Victoria": {
+   "publisher": "the Victorian Department of Health",
+   "title": "More outlets, town by town",
+   "source": "https://www.health.vic.gov.au/aod-treatment-services/needle-and-syringe-program",
+   "when": "read on 14 December 2026 (the department’s page is dated 5 January 2026)",
+   "by_town": true,
+   "note": "Its list also has 396 pharmacies, which are not copied here. Hours are as the list prints them and can change, so ring before you travel.",
+   "regions": [
+    {
+     "name": "Towns A to B",
+     "outlets": [
+      {
+       "town": "Altona Meadows",
+       "label": "IPC Health Ltd - Altona Meadows",
+       "address": "330-340 Queen Street, Altona Meadows VIC 3028",
+       "kind_note": "M, W, Th, F 8:30am-7pm; Tu 8.30am to 5pm"
+      },
+      {
+       "town": "Apollo Bay",
+       "label": "Otway Health",
+       "address": "75 McLachlan Street, Apollo Bay VIC 3233",
+       "kind_note": "8am to 8pm, 7 days a week"
+      },
+      {
+       "town": "Ararat",
+       "label": "East Grampians Health Service",
+       "address": "Girdlestone Street, Ararat VIC 3377",
+       "kind_note": "24 hours, 7 days a week",
+       "map": "East Grampians Health Service, Girdlestone Street, Ararat VIC 3377"
+      },
+      {
+       "town": "Bacchus Marsh",
+       "label": "Western Health - Bacchus Marsh",
+       "address": "Grant Street, Bacchus Marsh VIC 3340",
+       "map": "Western Health - Bacchus Marsh, Grant Street, Bacchus Marsh VIC 3340"
+      },
+      {
+       "town": "Bairnsdale",
+       "label": "Gippsland Lakes CH - Bairnsdale",
+       "address": "281-283 Main Street, Bairnsdale VIC 3875",
+       "kind_note": "9.00 am and 4.00 pm, Monday to Friday"
+      },
+      {
+       "town": "Ballarat",
+       "label": "Ballarat CHC - Ballarat",
+       "address": "12 Lilburne Street Lucas, Ballarat VIC 3350"
+      },
+      {
+       "town": "Ballarat",
+       "label": "Headspace - Ballarat",
+       "address": "28 Camp Street, Ballarat VIC 3350",
+       "kind_note": "Mon-Fri 9am - 5pm"
+      },
+      {
+       "town": "Ballarat",
+       "label": "Uniting Ballarat",
+       "address": "105 Dana Street, Ballarat VIC 3350"
+      },
+      {
+       "town": "Ballarat Central",
+       "label": "Ballarat CH - Victoria Street",
+       "address": "28 Victoria Street, Ballarat Central VIC 3350",
+       "kind_note": "Mon - Fri 8:30am - 5pm"
+      },
+      {
+       "town": "Belgrave",
+       "label": "Inspiro Health - Belgrave",
+       "address": "1616-1624 Burwood Highway, Belgrave VIC 3160",
+       "kind_note": "8.30am to 5pm, Monday to Friday"
+      },
+      {
+       "town": "Belmont",
+       "label": "Barwon Health - Belmont",
+       "address": "1-17 Reynolds Road, Belmont VIC 3216",
+       "kind_note": "8.30 am and 5.00 pm Monday to Friday"
+      },
+      {
+       "town": "Benalla",
+       "label": "Benalla Health - Benalla & District Memorial Hospital",
+       "address": "Urgent Care Centre 45-63 Coster Street, Benalla VIC 3672",
+       "kind_note": "After hours"
+      },
+      {
+       "town": "Benalla",
+       "label": "Benalla Health - CHS",
+       "address": "45 Coster Street, Benalla VIC 3672",
+       "kind_note": "8.30am to 5pm, Monday to Friday"
+      },
+      {
+       "town": "Bendigo",
+       "label": "Bendigo CHS - Bendigo",
+       "address": "171 Hargreaves Street, Bendigo VIC 3550",
+       "kind_note": "has a dispensing machine"
+      },
+      {
+       "town": "Bentleigh",
+       "label": "TaskForce Community Agency",
+       "address": "421 South Road, Bentleigh VIC 3204",
+       "kind_note": "M-F 9am-5pm"
+      },
+      {
+       "town": "Berwick",
+       "label": "Monash Health - Casey Hospital",
+       "address": "62-70 Kangan Drive, Berwick VIC 3806",
+       "kind_note": "dispensing machine"
+      },
+      {
+       "town": "Birchip",
+       "label": "East Wimmera Health Service - Birchip",
+       "address": "26 Duncan Street, Birchip VIC 3483",
+       "kind_note": "Open: 24 / 7"
+      },
+      {
+       "town": "Box Hill",
+       "label": "Eastern Health - Turning Point Eastern Treatment Service",
+       "address": "Ground Floor 43 Carrington Rd, Box Hill VIC 3128"
+      },
+      {
+       "town": "Box Hill",
+       "label": "healthAbility - Box Hill CHOPER",
+       "address": "Community Health Outreach Program Eastern Region 43 Carrington Road, Box Hill VIC 3128"
+      },
+      {
+       "town": "Braybrook",
+       "label": "Cohealth - Braybrook Community Centre",
+       "address": "107-139 Churchill Avenue, Braybrook VIC 3019",
+       "kind_note": "has a dispensing machine"
+      },
+      {
+       "town": "Broadmeadows",
+       "label": "DPV Health - Broadmeadows",
+       "address": "42-48 Coleraine Street, Broadmeadows VIC 3047",
+       "kind_note": "M-W 8am-7pm; Th-Sun 9am-9pm"
+      },
+      {
+       "town": "Brunswick",
+       "label": "Harm Reduction Victoria",
+       "address": "299-305 Victoria Street, Brunswick VIC 3056"
+      },
+      {
+       "town": "Brunswick",
+       "label": "Merri CHS - Brunswick",
+       "address": "11 Glenlyon Road, Brunswick VIC 3056",
+       "kind_note": "M-F 8:30am-6pm; Sa 9am-12noon"
+      }
+     ]
+    },
+    {
+     "name": "Towns C to D",
+     "outlets": [
+      {
+       "town": "Camperdown",
+       "label": "South West Healthcare - Manifold Place",
+       "address": "Manifold Place 140 Manifold Street, Camperdown VIC 3260",
+       "kind_note": "During hours of operation"
+      },
+      {
+       "town": "Carlton",
+       "label": "Alfred Health - Melbourne Sexual Health Centre",
+       "address": "580 Swanston Street, Carlton VIC 3053",
+       "kind_note": "M, Tu, W, F 9am-4:30pm, Th 9am-7pm, Sat 9am-12noon"
+      },
+      {
+       "town": "Castlemaine",
+       "label": "Dhelkaya Health - Community Health Program",
+       "address": "Spencely House, 142 Cornish Street, Castlemaine VIC 3450",
+       "kind_note": "9:00 am - 4.30 pm, Monday to Friday"
+      },
+      {
+       "town": "Caulfield",
+       "label": "Alfred Health - Caulfield CHS",
+       "address": "260 Kooyong Road, Caulfield VIC 3162",
+       "kind_note": "9:00 am - 4.30 pm, Monday to Friday"
+      },
+      {
+       "town": "Charlton",
+       "label": "East Wimmera Health Service - Charlton",
+       "address": "94 High Street, Charlton VIC 3525",
+       "kind_note": "Mon-Fri 9am to 4pm"
+      },
+      {
+       "town": "Chelsea",
+       "label": "Central Bayside CHS",
+       "address": "3/1 The Strand, Chelsea VIC 3196",
+       "kind_note": "M-Tu 10am-5 pm, W-F 9am-5 pm"
+      },
+      {
+       "town": "Churchill",
+       "label": "Latrobe Community Health Service - Churchill",
+       "address": "20-24 Philip Parade, Churchill VIC 3842",
+       "kind_note": "M-F 9am-5pm, Sat 9am-12noon"
+      },
+      {
+       "town": "Clayton",
+       "label": "Monash Health - Monash Medical Centre",
+       "address": "246 Clayton Road, Clayton VIC 3168",
+       "kind_note": "dispensing machine"
+      },
+      {
+       "town": "Cobram",
+       "label": "Cobram District Health",
+       "address": "24-32 Broadway Street, Cobram VIC 3644",
+       "kind_note": "24 hours a day, 7 days a week"
+      },
+      {
+       "town": "Coburg",
+       "label": "Merri CHS - Coburg",
+       "address": "93 Bell Street, Coburg VIC 3058",
+       "kind_note": "9am to 5pm, Monday to Friday"
+      },
+      {
+       "town": "Cohuna",
+       "label": "Cohuna District Hospital",
+       "address": "King George Street, Cohuna VIC 3568",
+       "kind_note": "At the Centre 24 hours per day, seven days per week",
+       "map": "Cohuna District Hospital, King George Street, Cohuna VIC 3568"
+      },
+      {
+       "town": "Colac",
+       "label": "Colac Area Health",
+       "address": "Urgent Care Department 2-28 Connor Street, Colac VIC 3250",
+       "kind_note": "24 hours a day, 7 days a week"
+      },
+      {
+       "town": "Collingwood",
+       "label": "Cohealth - Collingwood",
+       "address": "365 Hoddle Street, Collingwood VIC 3066",
+       "kind_note": "has a dispensing machine"
+      },
+      {
+       "town": "Cowes",
+       "label": "Bass Coast Health - Cowes",
+       "address": "50-56 Church St, Cowes VIC 3922",
+       "kind_note": "dispensing machine"
+      },
+      {
+       "town": "Craigieburn",
+       "label": "DPV Health - Craigieburn",
+       "address": "55 Craigieburn Road, Craigieburn VIC 3064",
+       "kind_note": "M-F 9am-5pm"
+      },
+      {
+       "town": "Cranbourne",
+       "label": "Monash Health Community - Cranbourne",
+       "address": "140-155 Sladen St, Cranbourne VIC 3977",
+       "kind_note": "9:00 am - 4:30 pm, Monday to Friday"
+      },
+      {
+       "town": "Dandenong",
+       "label": "Monash Health - Dandenong Hospital",
+       "address": "124 David Street, Dandenong VIC 3175",
+       "kind_note": "dispensing machine"
+      },
+      {
+       "town": "Dandenong",
+       "label": "Monash Health Drug and Alcohol Services",
+       "address": "Ground Floor, 122 Thomas Street, Dandenong VIC 3175"
+      },
+      {
+       "town": "Daylesford",
+       "label": "Central Highlands Rural Health - Daylesford",
+       "address": "13 Hospital Street, Daylesford VIC 3460",
+       "kind_note": "M-F 8:30am-5pm"
+      },
+      {
+       "town": "Donald",
+       "label": "East Wimmera Health Service - Donald",
+       "address": "Atkin Avenue, Donald VIC 3480",
+       "kind_note": "Open: 24 / 7",
+       "map": "East Wimmera Health Service - Donald, Atkin Avenue, Donald VIC 3480"
+      },
+      {
+       "town": "Doncaster East",
+       "label": "Access Health and Community - Doncaster",
+       "address": "Unit 1, 1020 Manningham Road, Doncaster East VIC 3109",
+       "kind_note": "9:00am -4:30pm M-F (Closed Public Holidays)"
+      },
+      {
+       "town": "Drysdale",
+       "label": "Bellarine Community Health Ltd - Drysdale",
+       "address": "21-25 Palmerston Street, Drysdale VIC 3222",
+       "kind_note": "8:30 am - 5:00 pm, Monday to Friday"
+      }
+     ]
+    },
+    {
+     "name": "Towns E to K",
+     "outlets": [
+      {
+       "town": "Eaglehawk",
+       "label": "Bendigo CHS - Eaglehawk",
+       "address": "3 Seymoure Street, Eaglehawk VIC 3556",
+       "kind_note": "has a dispensing machine"
+      },
+      {
+       "town": "Echuca",
+       "label": "Echuca Regional Health",
+       "address": "Primary Care 9-27 Francis Street, Echuca VIC 3564",
+       "kind_note": "has a dispensing machine"
+      },
+      {
+       "town": "Eltham",
+       "label": "Nillumbik Health - Eltham",
+       "address": "917 Main Road, Eltham VIC 3095",
+       "kind_note": "M 9am-9pm; Tu-F 9am-5pm; 9am-12noon"
+      },
+      {
+       "town": "Ferntree Gully",
+       "label": "EACH - Knox",
+       "address": "1063 Burwood Highway, Ferntree Gully VIC 3156",
+       "kind_note": "M - F - 9.00 - 5.00"
+      },
+      {
+       "town": "Fitzroy",
+       "label": "Cohealth - Fitzroy",
+       "address": "75 Brunswick Street, Fitzroy VIC 3065",
+       "kind_note": "has a dispensing machine"
+      },
+      {
+       "town": "Geelong",
+       "label": "Barwon Health - University Hospital Geelong",
+       "address": "Ryrie Street, Geelong VIC 3220",
+       "kind_note": "dispensing machine",
+       "map": "Barwon Health - University Hospital Geelong, Ryrie Street, Geelong VIC 3220"
+      },
+      {
+       "town": "Gisborne",
+       "label": "Macedon Ranges Health",
+       "address": "5 Neal Street, Gisborne VIC 3437",
+       "kind_note": "9am to 5.30pm, Monday to Friday"
+      },
+      {
+       "town": "Greensborough",
+       "label": "Banyule CH - Greensborough",
+       "address": "25 Grimshaw St, Greensborough VIC 3088",
+       "kind_note": "8:30 am - 5:00 pm, Monday to Friday"
+      },
+      {
+       "town": "Hamilton",
+       "label": "Western District Health Service - Frances Hewitt Community Centre",
+       "address": "2 Roberts Street, Hamilton VIC 3300",
+       "kind_note": "9.00 am and 5.00 pm Monday to Friday"
+      },
+      {
+       "town": "Hamilton",
+       "label": "Western District Health Service - Hamilton Base Hospital",
+       "address": "20 Foster Street, Hamilton VIC 3300",
+       "kind_note": "At the Hospital at any time"
+      },
+      {
+       "town": "Hastings",
+       "label": "Peninsula Health - Peninsula CHS Hastings",
+       "address": "185 High Street, Hastings VIC 3915",
+       "kind_note": "9am to 5pm, Monday to Friday"
+      },
+      {
+       "town": "Hawthorn",
+       "label": "Access Health and Community - Hawthorn",
+       "address": "378 Burwood Road, Hawthorn VIC 3122",
+       "kind_note": "M-F 8.30am-6pm; Sat 9.30am-3pm"
+      },
+      {
+       "town": "Healesville",
+       "label": "Eastern Health - Healesville & District Hospital",
+       "address": "377 Maroondah Highway, Healesville VIC 3777",
+       "kind_note": "Mon-Fri: 8:30am - 8pm our NSP cupboard is open. Sat & Sun: 10am to 5pm"
+      },
+      {
+       "town": "Heathcote",
+       "label": "Heathcote Health",
+       "address": "39 Hospital Street, Heathcote VIC 3523",
+       "kind_note": "24 hours a day, 7 days"
+      },
+      {
+       "town": "Heidelberg West",
+       "label": "Banyule CH - Heidelberg",
+       "address": "21 Alamein Road, Heidelberg West VIC 3081",
+       "kind_note": "8:00 am to 5:30 pm, Monday to Friday"
+      },
+      {
+       "town": "Horsham",
+       "label": "Grampians Community Health - Horsham",
+       "address": "70-72 Hamilton Street, Horsham VIC 3400",
+       "kind_note": "At the Centre between the hours of 9am and 5pm, Monday to Friday"
+      },
+      {
+       "town": "Horsham",
+       "label": "Grampians Health - Horsham ED",
+       "address": "Emergency Department Bailie Street, Horsham VIC 3400",
+       "kind_note": "24 hours, 7 days a week",
+       "map": "Grampians Health - Horsham ED, Emergency Department Bailie Street, Horsham VIC 3400"
+      },
+      {
+       "town": "Inglewood",
+       "label": "Inglewood & District Health Service - Inglewood",
+       "address": "3 Hospital Street, Inglewood VIC 3517",
+       "kind_note": "24 hours, 7 days a week"
+      },
+      {
+       "town": "Kangaroo Flat",
+       "label": "Bendigo CHS - Kangaroo Flat",
+       "address": "13-25 Helm Street, Kangaroo Flat VIC 3555",
+       "kind_note": "has a dispensing machine"
+      },
+      {
+       "town": "Kerang",
+       "label": "Kerang District Health - Hospital",
+       "address": "13 Buryne Street, Kerang VIC 3579",
+       "kind_note": "8am to 5pm and 6.30pm to 8.30pm, Monday to Friday"
+      },
+      {
+       "town": "Kerang",
+       "label": "Mallee District Aboriginal Services - Kerang",
+       "address": "9 Nolan Street, Kerang VIC 3579"
+      },
+      {
+       "town": "Korumburra",
+       "label": "Gippsland Southern Health Service - Korumburra",
+       "address": "65 Bridge Road, Korumburra VIC 3950",
+       "kind_note": "8.30am to 5pm, Monday to Friday"
+      },
+      {
+       "town": "Kyabram",
+       "label": "Kyabram & District Health Services",
+       "address": "88 Fenaughty Street, Kyabram VIC 3620",
+       "kind_note": "24 hours, 7 days a week"
+      },
+      {
+       "town": "Kyneton",
+       "label": "Central Highlands Rural Health - Kyneton",
+       "address": "Caroline Chisholm Drive, Kyneton VIC 3444",
+       "kind_note": "At the Centre 24 hours per day, seven days per week",
+       "map": "Central Highlands Rural Health - Kyneton, Caroline Chisholm Drive, Kyneton VIC 3444"
+      },
+      {
+       "town": "Kyneton",
+       "label": "Sunbury and Cobaw Community Health - Kyneton",
+       "address": "1 Caroline Chisolm Drive, Kyneton VIC 3444",
+       "kind_note": "M-Th 9am-5pm; Fri 9am-4pm"
+      }
+     ]
+    },
+    {
+     "name": "Towns L to M",
+     "outlets": [
+      {
+       "town": "Lakes Entrance",
+       "label": "Gippsland Lakes CH - Lakes Entrance",
+       "address": "18-26 Jemmeson Street, Lakes Entrance VIC 3909",
+       "kind_note": "8am to 8pm, 7 days a week"
+      },
+      {
+       "town": "Leongatha",
+       "label": "Gippsland Southern Health Service - Leongatha",
+       "address": "66 Koonwarra Road, Leongatha VIC 3953",
+       "kind_note": "8.30am to 5pm, Monday to Friday"
+      },
+      {
+       "town": "Lilydale",
+       "label": "Inspiro Health - Lilydale",
+       "address": "17 Clarke Street, Lilydale VIC 3140",
+       "kind_note": "8.30am to 5pm, Monday to Friday"
+      },
+      {
+       "town": "Loch Sport",
+       "label": "Central Gippsland Health Service - Loch Sport",
+       "address": "233 National Park Road, Loch Sport VIC 3851",
+       "kind_note": "Mon - Th 8:30am - 1pm"
+      },
+      {
+       "town": "Mansfield",
+       "label": "Mansfield District Hospital",
+       "address": "Accident & Emergency 53 Highett Street, Mansfield VIC 3722",
+       "kind_note": "24 hours, 7 days a week"
+      },
+      {
+       "town": "Maryborough",
+       "label": "Maryborough District Health Service - CHS",
+       "address": "75-87 Clarendon Street, Maryborough VIC 3465",
+       "kind_note": "9am to 5pm, Monday to Friday"
+      },
+      {
+       "town": "Maryborough",
+       "label": "Maryborough District Health Service - Hospital",
+       "address": "75-87 Clarendon Street, Maryborough VIC 3465",
+       "kind_note": "Hospital A&E at any time"
+      },
+      {
+       "town": "Melton West",
+       "label": "Western Health - Melton Health",
+       "address": "195-209 Barries Road, Melton West VIC 3337",
+       "kind_note": "9am-10pm M-Sun"
+      },
+      {
+       "town": "Mildura",
+       "label": "Sunraysia CHS - Mildura",
+       "address": "137 Thirteenth Street, Mildura VIC 3500",
+       "kind_note": "has a dispensing machine"
+      },
+      {
+       "town": "Moe",
+       "label": "Latrobe Community Health Service - Moe",
+       "address": "42-44 Fowler Street, Moe VIC 3825",
+       "kind_note": "has a dispensing machine"
+      },
+      {
+       "town": "Mornington",
+       "label": "Mornington Community Information and Support Centre",
+       "address": "320 Main Street, Mornington VIC 3931",
+       "kind_note": "9am to 5pm, Monday to Friday"
+      },
+      {
+       "town": "Mortlake",
+       "label": "Terang and Mortlake Health Services - Mortlake",
+       "address": "23 Boundary Road, Mortlake VIC 3272",
+       "kind_note": "Mon - Fri; 8am - 4:00pm; Public Holidays CLOSED"
+      },
+      {
+       "town": "Morwell",
+       "label": "Latrobe Community Health Service - Morwell",
+       "address": "Alcohol & Drug Service 81-87 Buckley Street, Morwell VIC 3840",
+       "kind_note": "has a dispensing machine"
+      },
+      {
+       "town": "Mount Helen",
+       "label": "Federation University Australia",
+       "address": "Student Health Centre Ground Floor - Building T North Chancellor Drive, Mount Helen VIC 3350",
+       "kind_note": "9am to 5pm, Monday to Friday",
+       "map": "Federation University Australia, Student Health Centre Ground Floor - Building T North Chancellor Drive, Mount Helen VIC 3350"
+      }
+     ]
+    },
+    {
+     "name": "Towns N to R",
+     "outlets": [
+      {
+       "town": "Nathalia",
+       "label": "Nathalia District Hospital",
+       "address": "36-44 McDonell Street, Nathalia VIC 3638",
+       "kind_note": "8:00am-8:00pm 7 days"
+      },
+      {
+       "town": "Newcomb",
+       "label": "Barwon Health - Newcomb",
+       "address": "104-108 Bellarine Highway, Newcomb VIC 3219",
+       "kind_note": "8:30 am - 5:00 pm, Monday to Friday"
+      },
+      {
+       "town": "Niddrie",
+       "label": "Cohealth - Niddrie",
+       "address": "3-15 Matthews Avenue, Niddrie VIC 3042",
+       "kind_note": "9am to 5pm, Monday to Friday"
+      },
+      {
+       "town": "North Melbourne",
+       "label": "Vincentcare - Homeless Resource Centre - Ozanam Community Centre",
+       "address": "191 Flemington Road, North Melbourne VIC 3051",
+       "kind_note": "Mon - Fri 9am to 2:30pm"
+      },
+      {
+       "town": "Northcote",
+       "label": "Your Community Health - Northcote",
+       "address": "42 Separation Street, Northcote VIC 3070",
+       "kind_note": "M-F 8.30am-5pm"
+      },
+      {
+       "town": "Numurkah",
+       "label": "Numurkah District Health Service",
+       "address": "2-4 Katamatite-Nathalia Road, Numurkah VIC 3636",
+       "kind_note": "24 hours, 7 days a week"
+      },
+      {
+       "town": "Numurkah",
+       "label": "Numurkah District Health Service - Numurkah District Hospital",
+       "address": "2-4 Katamatite-Nathalia Road, Numurkah VIC 3636",
+       "kind_note": "24 hours, 7 days a week"
+      },
+      {
+       "town": "Ocean Grove",
+       "label": "Bellarine Community Health Ltd - Ocean Grove",
+       "address": "78 Presidents Ave, Ocean Grove VIC 3226"
+      },
+      {
+       "town": "Orbost",
+       "label": "Orbost Regional Health",
+       "address": "104-107 Boundary Road, Orbost VIC 3888",
+       "kind_note": "24 hours, 7 days a week"
+      },
+      {
+       "town": "Pakenham",
+       "label": "Monash Health Community - Pakenham",
+       "address": "2 Henty Way, Pakenham VIC 3810",
+       "kind_note": "has a dispensing machine"
+      },
+      {
+       "town": "Point Lonsdale",
+       "label": "Bellarine Community Health Ltd - Point Lonsdale",
+       "address": "2-16 Nelson Road, Point Lonsdale VIC 3225",
+       "kind_note": "8:30 am - 5:00 pm, Monday to Friday"
+      },
+      {
+       "town": "Port Fairy",
+       "label": "Moyne Health Services",
+       "address": "Villiers Street, Port Fairy VIC 3284",
+       "kind_note": "24 hours per day 7 days per week",
+       "map": "Moyne Health Services, Villiers Street, Port Fairy VIC 3284"
+      },
+      {
+       "town": "Portarlington",
+       "label": "Bellarine Community Health Ltd - Portarlington",
+       "address": "39 Fenwick Street, Portarlington VIC 3223",
+       "kind_note": "8:30 am - 5:00 pm, Monday to Thursday"
+      },
+      {
+       "town": "Portland",
+       "label": "Portland District Health - Hospital",
+       "address": "Bentinck Street, Portland VIC 3305",
+       "kind_note": "24 hours a day, 7 days a week",
+       "map": "Portland District Health - Hospital, Bentinck Street, Portland VIC 3305"
+      },
+      {
+       "town": "Preston",
+       "label": "Your Community Health - PANCH",
+       "address": "300 Bell Street, Preston VIC 3072",
+       "kind_note": "M-F 8.30am-5pm"
+      },
+      {
+       "town": "Reservoir",
+       "label": "Your Community Health - Reservoir",
+       "address": "North Eastern AIDS Prevention Program 125 Blake Street (Cnr Crevelli Street), Reservoir VIC 3073",
+       "kind_note": "Fixed Site: M-F 8.30am-5pm"
+      },
+      {
+       "town": "Richmond",
+       "label": "Eastern Health - Turning Point Drug and Alcohol Centre",
+       "address": "110 Church Street, Richmond VIC 3121",
+       "kind_note": "9am to 5pm, Monday to Friday 10am to 2pm, Saturday"
+      },
+      {
+       "town": "Ringwood",
+       "label": "EACH - Ringwood",
+       "address": "46 Warrandyte Road, Ringwood VIC 3134",
+       "kind_note": "9am to 5pm, Monday to Friday"
+      },
+      {
+       "town": "Ringwood East",
+       "label": "EACH - Ringwood East",
+       "address": "75 Patterson Street, Ringwood East VIC 3135",
+       "kind_note": "9am to 5pm, Monday to Friday"
+      },
+      {
+       "town": "Robinvale",
+       "label": "Robinvale District Health Services",
+       "address": "Latje Road, Robinvale VIC 3549",
+       "kind_note": "At the Centre between 8.30am and 5.00pm Monday to Friday",
+       "map": "Robinvale District Health Services, Latje Road, Robinvale VIC 3549"
+      },
+      {
+       "town": "Rosebud",
+       "label": "Southern Peninsula Community Support",
+       "address": "878 Point Nepean Road, Rosebud VIC 3939",
+       "kind_note": "Mon - Fri: 9:30am-3:30pm"
+      },
+      {
+       "town": "Rosedale",
+       "label": "Central Gippsland Health Service - Rosedale",
+       "address": "2-8 Cansick Street, Rosedale VIC 2847",
+       "kind_note": "Mon - Th 9am - 4:30pm"
+      }
+     ]
+    },
+    {
+     "name": "Towns S to T",
+     "outlets": [
+      {
+       "town": "Sale",
+       "label": "Central Gippsland Health Service - Community Services",
+       "address": "Cnr Palmerston & Cunningham Streets, Sale VIC 3850",
+       "kind_note": "has a dispensing machine",
+       "map": "Central Gippsland Health Service - Community Services, Cnr Palmerston & Cunningham Streets, Sale VIC 3850"
+      },
+      {
+       "town": "Sale",
+       "label": "Central Gippsland Health Service - Emergency Department",
+       "address": "155 Guthridge Parade, Sale VIC 3850",
+       "kind_note": "7:00 am - 10:00 pm, 7 days"
+      },
+      {
+       "town": "Sebastopol",
+       "label": "Ballarat CHC - Sebastopol",
+       "address": "260 Vickers Street, Sebastopol VIC 3356",
+       "kind_note": "9:00 am - 5:00 pm, Monday to Friday"
+      },
+      {
+       "town": "Seymour",
+       "label": "Seymour Health - Acute Services",
+       "address": "Bretonneux Street, Seymour VIC 3660",
+       "kind_note": "24 hours a day, 7 days a week",
+       "map": "Seymour Health - Acute Services, Bretonneux Street, Seymour VIC 3660"
+      },
+      {
+       "town": "Shepparton",
+       "label": "Primary Care Connect",
+       "address": "399 Wyndham Street, Shepparton VIC 3630",
+       "kind_note": "has a dispensing machine"
+      },
+      {
+       "town": "Smythesdale",
+       "label": "Ballarat CHC - Smythesdale The Well",
+       "address": "19 Heales Street, Smythesdale VIC 3351",
+       "kind_note": "Mon - Thurs: 8:30am - 5pm; Fri 9am - 5pm"
+      },
+      {
+       "town": "Springvale",
+       "label": "Monash Health - Springvale",
+       "address": "Springvale AIDS & Hepatitis Prevention Team 55 Buckingham Avenue, Springvale VIC 3171",
+       "kind_note": "M-F 9am-5pm"
+      },
+      {
+       "town": "St Albans",
+       "label": "IPC Health Ltd - St Albans",
+       "address": "1 Andrea Street, St Albans VIC 3021",
+       "kind_note": "9am to 5.30pm, Monday to Friday"
+      },
+      {
+       "town": "St Arnaud",
+       "label": "East Wimmera Health Service - St Arnaud",
+       "address": "52 North Western Road, St Arnaud VIC 3478",
+       "kind_note": "Open: 24 / 7"
+      },
+      {
+       "town": "St Kilda",
+       "label": "Star Health - Fitzroy Street",
+       "address": "22-28 Fitzroy Street, St Kilda VIC 3182",
+       "kind_note": "Mon-Fri: 9am - 5pm"
+      },
+      {
+       "town": "St Kilda",
+       "label": "Star Health Group - MhOS",
+       "address": "Mobile Health Outreach Service 10 Inkerman Street, St Kilda VIC 3182"
+      },
+      {
+       "town": "St Kilda",
+       "label": "Star Health Group - Mitford St",
+       "address": "18 Mitford Street, St Kilda VIC 3182",
+       "kind_note": "9:00am-5:00pm M-F"
+      },
+      {
+       "town": "St Kilda",
+       "label": "The Salvation Army - St Kilda 24/7 NSP",
+       "address": "29 Grey Street, St Kilda VIC 3182",
+       "kind_note": "24 hours, 7 days"
+      },
+      {
+       "town": "Stawell",
+       "label": "Grampians Community Health - Stawell",
+       "address": "8-22 Patrick Street, Stawell VIC 3380"
+      },
+      {
+       "town": "Sunbury",
+       "label": "Sunbury and Cobaw Community Health - Sunbury",
+       "address": "12-28 Macedon Street, Sunbury VIC 3429",
+       "kind_note": "8.30am to 5pm, Monday to Friday"
+      },
+      {
+       "town": "Swan Hill",
+       "label": "Swan Hill District Health",
+       "address": "48 Splatt Street, Swan Hill VIC 3585",
+       "kind_note": "24 hours, 7 days a week"
+      },
+      {
+       "town": "Swan Hill",
+       "label": "Swan Hill District Health - Pritchard",
+       "address": "13 Pritchard Street, Swan Hill VIC 3585",
+       "kind_note": "Mon - Fri: 8:30am - 5pm"
+      },
+      {
+       "town": "Terang",
+       "label": "Terang and Mortlake Health Services - Terang CHC",
+       "address": "66 High Street, Terang VIC 3264",
+       "kind_note": "At the Centre between 8.30 am and 5.00 pm Monday to Friday"
+      },
+      {
+       "town": "Terang",
+       "label": "Terang and Mortlake Health Services - Terang Hospital",
+       "address": "13 Austin Avenue, Terang VIC 3264",
+       "kind_note": "24 hours per day 7 days per week"
+      },
+      {
+       "town": "Torquay",
+       "label": "Barwon Health - Torquay",
+       "address": "Surf Coast Medical Centre 100 Surf Coast Highway, Torquay VIC 3228",
+       "kind_note": "8.30 am - 5:00 pm, Monday to Friday; 9:00 am -12-noon, Saturday"
+      },
+      {
+       "town": "Traralgon",
+       "label": "Latrobe Community Health Service - Traralgon",
+       "address": "Cnr Seymour Street & Princes Highway, Traralgon VIC 3844",
+       "kind_note": "has a dispensing machine",
+       "map": "Latrobe Community Health Service - Traralgon, Cnr Seymour Street & Princes Highway, Traralgon VIC 3844"
+      },
+      {
+       "town": "Traralgon",
+       "label": "Latrobe Regional Hospital",
+       "address": "Emergency Department Princes Highway, Traralgon VIC 3844",
+       "kind_note": "24 hours, 7 days a week",
+       "map": "Latrobe Regional Hospital, Emergency Department Princes Highway, Traralgon VIC 3844"
+      }
+     ]
+    },
+    {
+     "name": "Towns U to Z",
+     "outlets": [
+      {
+       "town": "Wangaratta",
+       "label": "Gateway Health - Wangaratta",
+       "address": "1st Floor 45-47 MacKay Street, Wangaratta VIC 3677",
+       "kind_note": "9am to 5pm, Monday to Friday"
+      },
+      {
+       "town": "Wangaratta",
+       "label": "North East Health - Wangaratta",
+       "address": "Emergency Department 24 Green Street, Wangaratta VIC 3677",
+       "kind_note": "24 hours, 7 days a week"
+      },
+      {
+       "town": "Warragul",
+       "label": "West Gippsland Health Care Group - Community Services Division",
+       "address": "Needle & Syringe Program 31-35 Gladstone Street, Warragul VIC 3820",
+       "kind_note": "9am to 5.15pm, Monday to Friday"
+      },
+      {
+       "town": "Warragul",
+       "label": "West Gippsland Health Care Group - Hospital",
+       "address": "41 Landsborough Street, Warragul VIC 3820",
+       "kind_note": "24 hours, 7 days a week"
+      },
+      {
+       "town": "Warrnambool",
+       "label": "South West Healthcare - Koroit Street (Community Health)",
+       "address": "279 Koroit Street, Warrnambool VIC 3280",
+       "kind_note": "During hours of operation"
+      },
+      {
+       "town": "Warrnambool",
+       "label": "South West Healthcare - Warrnambool and District Base Hospital (Emergency)",
+       "address": "Ryot Street, Warrnambool VIC 3280",
+       "kind_note": "At the Hospital at any time",
+       "map": "South West Healthcare - Warrnambool and District Base Hospital (Emergency), Ryot Street, Warrnambool VIC 3280"
+      },
+      {
+       "town": "Warrnambool",
+       "label": "Western Region Alcohol & Drug Centre",
+       "address": "172 Merri Street, Warrnambool VIC 3280",
+       "kind_note": "9am to 5.00pm, Monday to Friday"
+      },
+      {
+       "town": "Wendouree",
+       "label": "Ballarat CH - Howitt Street",
+       "address": "1042 Howitt Street, Wendouree VIC 3355",
+       "kind_note": "Mon-Fri: 8:30am - 5pm"
+      },
+      {
+       "town": "Wendouree",
+       "label": "Ballarat CHC - Wendouree",
+       "address": "10 Learmonth Road, Wendouree VIC 3355",
+       "kind_note": "has a dispensing machine"
+      },
+      {
+       "town": "Werribee",
+       "label": "Anglicare - Werribee Family Services",
+       "address": "2 Market Road, Werribee VIC 3030",
+       "kind_note": "M-W 9am-5pm; Th-F 9am-8pm"
+      },
+      {
+       "town": "Werribee",
+       "label": "Mercy Health - Werribee Mercy Hospital",
+       "address": "Accident & Emergency Department 300 Princes Highway, Werribee VIC 3030",
+       "kind_note": "24 hours, 7 days a week"
+      },
+      {
+       "town": "Whittlesea",
+       "label": "DPV Health - Whittlesea",
+       "address": "40-42 Walnut Street, Whittlesea VIC 3757",
+       "kind_note": "M-F 9am-5pm"
+      },
+      {
+       "town": "Wodonga",
+       "label": "Gateway Health - Wodonga",
+       "address": "155 High Street, Wodonga VIC 3690",
+       "kind_note": "During normal hours of operatio"
+      },
+      {
+       "town": "Wonthaggi",
+       "label": "Bass Coast Health - Wonthaggi",
+       "address": "235 Graham Street, Wonthaggi VIC 3995",
+       "kind_note": "9am-5pm, Mon - Fri"
+      },
+      {
+       "town": "Wonthaggi",
+       "label": "Bass Coast Health - Wonthaggi Hospital",
+       "address": "235 Graham Street, Wonthaggi VIC 3995",
+       "kind_note": "dispensing machine"
+      },
+      {
+       "town": "Wycheproof",
+       "label": "East Wimmera Health Service - Wycheproof",
+       "address": "19 Grandview Street, Wycheproof VIC 3527",
+       "kind_note": "Open: 24 / 7"
+      },
+      {
+       "town": "Yarram",
+       "label": "Yarram & District Health Services - Hospital",
+       "address": "89-91 Commercial Road, Yarram VIC 3971",
+       "kind_note": "24 hours, 7 days a week"
+      },
+      {
+       "town": "Yarrawonga",
+       "label": "Yarrawonga Health",
+       "address": "33 Piper Street, Yarrawonga VIC 3730",
+       "kind_note": "24 hours, 7 days a week"
+      },
+      {
+       "town": "Yea",
+       "label": "Yea & District Memorial Hospital",
+       "address": "45 Station Street, Yea VIC 3717",
+       "kind_note": "24 hours, 7 days a week"
+      }
+     ]
+    }
+   ]
+  },
+  "Queensland": {
+   "publisher": "Queensland Health",
+   "title": "More outlets, town by town",
+   "source": "https://www.health.qld.gov.au/public-health/topics/mhaod/for-healthcare-providers/programs-and-services/queensland-needle-and-syringe-program",
+   "when": "read on 14 December 2026 (the page is dated 24 June 2026)",
+   "by_town": true,
+   "note": "Hours are as the list prints them and can change, so ring before you travel.",
+   "regions": [
+    {
+     "name": "Towns A to B",
+     "outlets": [
+      {
+       "town": "Agnes Water",
+       "label": "Agnes Water Impact Community Health",
+       "address": "2 Rafting Ground Road, Agnes Water QLD 4677",
+       "kind_note": "Mon-Fri 8:30am-4:30pm"
+      },
+      {
+       "town": "Alpha",
+       "label": "Alpha Hospital MPHS",
+       "address": "Gordon Street, Alpha QLD 4724",
+       "kind_note": "Mon-Sun 24h",
+       "map": "Alpha Hospital MPHS, Gordon Street, Alpha QLD 4724"
+      },
+      {
+       "town": "Aramac",
+       "label": "Aramac Hospital",
+       "address": "2 Lodge Street, Aramac QLD 4726",
+       "kind_note": "Mon-Sun 24h"
+      },
+      {
+       "town": "Atherton",
+       "label": "Atherton Community Health Centre",
+       "address": "8 Louise Street, Atherton QLD 4883",
+       "kind_note": "Mon-Fri 8am-5pm"
+      },
+      {
+       "town": "Atherton",
+       "label": "Atherton Hospital",
+       "address": "Jack Street, Atherton QLD 4883",
+       "kind_note": "Weekends, PH After hours",
+       "map": "Atherton Hospital, Jack Street, Atherton QLD 4883"
+      },
+      {
+       "town": "Augathella",
+       "label": "Augathella Hospital",
+       "address": "Cavanaugh Street, Augathella QLD 4477",
+       "kind_note": "Mon-Sun 24h",
+       "map": "Augathella Hospital, Cavanaugh Street, Augathella QLD 4477"
+      },
+      {
+       "town": "Ayr",
+       "label": "Ayr Hospital",
+       "address": "2 Chippendale Street, Ayr QLD 4807",
+       "kind_note": "Mon-Sun 24h"
+      },
+      {
+       "town": "Babinda",
+       "label": "Babinda Hospital",
+       "address": "128 Munro Street, Babinda QLD 4861",
+       "kind_note": "Mon-Sun 24h"
+      },
+      {
+       "town": "Badu Island",
+       "label": "Badu Island Primary Health Care Centre",
+       "address": "181 Tamwoy Street, Badu Island QLD 4875",
+       "kind_note": "Mon-Fri 8am-5pm"
+      },
+      {
+       "town": "Bamaga",
+       "label": "Bamaga Hospital",
+       "address": "82 Sagaukaz Street, Bamaga QLD 4876",
+       "kind_note": "Mon-Fri 8:30am-5pm"
+      },
+      {
+       "town": "Baralaba",
+       "label": "Baralaba Hospital",
+       "address": "1 Stopford Street, Baralaba QLD 4702",
+       "kind_note": "Mon-Sun 24h"
+      },
+      {
+       "town": "Barcaldine",
+       "label": "Barcaldine Hospital NSP",
+       "address": "Oak Street, Barcaldine QLD 4725",
+       "kind_note": "Mon-Sun 24h",
+       "map": "Barcaldine Hospital NSP, Oak Street, Barcaldine QLD 4725"
+      },
+      {
+       "town": "Beaudesert",
+       "label": "Beaudesert Hospital",
+       "address": "64 Tina Street, Beaudesert QLD 4285",
+       "kind_note": "Mon-Sun 8am-6pm"
+      },
+      {
+       "town": "Bentley Park",
+       "label": "Edmonton Community Health",
+       "address": "10-12 Robert Road, Bentley Park QLD 4868",
+       "kind_note": "Mon-Fri 8am-5pm"
+      },
+      {
+       "town": "Biggenden",
+       "label": "Biggenden Health Service",
+       "address": "57 Alice Street, Biggenden QLD 4621",
+       "kind_note": "Mon-Sun 24h"
+      },
+      {
+       "town": "Biloela",
+       "label": "Biloela Hospital",
+       "address": "2 Hospital Road, Biloela QLD 4715",
+       "kind_note": "Mon-Sun 24h"
+      },
+      {
+       "town": "Blackall",
+       "label": "Blackall Hospital NSP",
+       "address": "Shamrock Street, Blackall QLD 4472",
+       "kind_note": "Mon-Sun 24h",
+       "map": "Blackall Hospital NSP, Shamrock Street, Blackall QLD 4472"
+      },
+      {
+       "town": "Blackwater",
+       "label": "Blackwater Hospital",
+       "address": "41 McKenzie Street, Blackwater QLD 4717",
+       "kind_note": "Mon-Sun 24h"
+      },
+      {
+       "town": "Boonah",
+       "label": "Boonah Hospital",
+       "address": "11-17 Leonard Street, Boonah QLD 4310",
+       "kind_note": "Mon-Fri 8am-4pm"
+      },
+      {
+       "town": "Bowen",
+       "label": "Bowen Hospital",
+       "address": "61-65 Gregory Street, Bowen QLD 4805",
+       "kind_note": "Mon-Fri 8:30am-5pm"
+      },
+      {
+       "town": "Bundaberg",
+       "label": "Bundaberg ATODS",
+       "address": "312 Bourbong Street, Bundaberg QLD 4670",
+       "kind_note": "Mon-Fri 8.30am to 4.30pm"
+      },
+      {
+       "town": "Burketown",
+       "label": "Burketown Primary Health Clinic",
+       "address": "Beames Street, Burketown QLD 4830",
+       "kind_note": "Mon-Sun 8am-4.30pm",
+       "map": "Burketown Primary Health Clinic, Beames Street, Burketown QLD 4830"
+      }
+     ]
+    },
+    {
+     "name": "Towns C to D",
+     "outlets": [
+      {
+       "town": "Caboolture",
+       "label": "Caboolture Community Health",
+       "address": "Corner of Bury and Manley Streets, Caboolture QLD 4510",
+       "kind_note": "Mon-Fri 8:30am-4:30pm closed 1pm to 1:30pm daily",
+       "map": "Caboolture Community Health, Corner of Bury and Manley Streets, Caboolture QLD 4510"
+      },
+      {
+       "town": "Caboolture",
+       "label": "Micah Projects",
+       "address": "Women & Girls Health Hub, Level 1, 23 - 25 George Street, Caboolture QLD 4510",
+       "kind_note": "Mon-Fri M 8am-6pm T,W,F 8am-5pm Th 8am-3pm"
+      },
+      {
+       "town": "Cairns",
+       "label": "Cairns Hospital Emergency Department",
+       "address": "165 The Esplanade, Cairns QLD 4870",
+       "kind_note": "Mon-Sun 4:30pm-8am (Mon-Fri), 24h Sat + Sun"
+      },
+      {
+       "town": "Cairns North",
+       "label": "Cairns Sexual Health",
+       "address": "381 Sheridan Street, Cairns North QLD 4870",
+       "kind_note": "Mon-Fri 8:30am-4:30pm (M-W) 8:30am-6:30pm (Th) 1pm-4:30pm (F)"
+      },
+      {
+       "town": "Caloundra",
+       "label": "Caloundra Community Health",
+       "address": "2 West Terrace, Caloundra QLD 4551",
+       "kind_note": "Mon-Fri 8am-4:30pm"
+      },
+      {
+       "town": "Cannonvale",
+       "label": "Whitsunday Community Health",
+       "address": "12 Altmann Avenue, Cannonvale QLD 4802",
+       "kind_note": "Mon-Fri 8:30am-5pm"
+      },
+      {
+       "town": "Charleville",
+       "label": "Charleville Hospital",
+       "address": "72 King Street, Charleville QLD 4470",
+       "kind_note": "Mon-Fri 9am-12:30pm & 1:30pm-5pm"
+      },
+      {
+       "town": "Charters Towers",
+       "label": "Charters Towers Community Health",
+       "address": "137-139 Gill Street, Charters Towers QLD 4820",
+       "kind_note": "Mon-Fri 8:30am-4:30pm"
+      },
+      {
+       "town": "Cherbourg",
+       "label": "Cherbourg Hospital",
+       "address": "Fisher Street, Cherbourg QLD 4605",
+       "kind_note": "Mon-Sun 24h",
+       "map": "Cherbourg Hospital, Fisher Street, Cherbourg QLD 4605"
+      },
+      {
+       "town": "Childers",
+       "label": "Childers Hospital",
+       "address": "44 Broad Hurst Street, Childers QLD 4660",
+       "kind_note": "Mon-Sun 24h"
+      },
+      {
+       "town": "Chillagoe",
+       "label": "Chillagoe Clinic",
+       "address": "Hospital Road, Chillagoe QLD 4871",
+       "kind_note": "Mon-Sun 24h",
+       "map": "Chillagoe Clinic, Hospital Road, Chillagoe QLD 4871"
+      },
+      {
+       "town": "Chinchilla",
+       "label": "Chinchilla Health Service",
+       "address": "106 Slessar Street, Chinchilla QLD 4413",
+       "kind_note": "Mon-Sun 24h"
+      },
+      {
+       "town": "Clermont",
+       "label": "Clermont Multi Purpose Health Service",
+       "address": "Francis Street, Clermont QLD 4721",
+       "kind_note": "Mon-Sun 24h",
+       "map": "Clermont Multi Purpose Health Service, Francis Street, Clermont QLD 4721"
+      },
+      {
+       "town": "Cleveland",
+       "label": "Bayside Alcohol and Drug Service",
+       "address": "2A Weippin Street, Cleveland QLD 4163",
+       "kind_note": "Mon-Fri 8:30am-4:30pm"
+      },
+      {
+       "town": "Cloncurry",
+       "label": "Cloncurry Hospital",
+       "address": "Musgrave Street, Cloncurry QLD 4824",
+       "kind_note": "Mon-Sun 24h",
+       "map": "Cloncurry Hospital, Musgrave Street, Cloncurry QLD 4824"
+      },
+      {
+       "town": "Collinsville",
+       "label": "Collinsville Hospital",
+       "address": "91 Garrick Street, Collinsville QLD 4804",
+       "kind_note": "Mon-Sun 24h"
+      },
+      {
+       "town": "Cooktown",
+       "label": "Cooktown Hospital",
+       "address": "48 Hope Street, Cooktown QLD 4895",
+       "kind_note": "Mon-Sun 24h"
+      },
+      {
+       "town": "Cunnamulla",
+       "label": "Cunnamulla Hospital",
+       "address": "56 Wicks Street, Cunnamulla QLD 4490",
+       "kind_note": "Mon-Sun 24h"
+      },
+      {
+       "town": "Dalby",
+       "label": "Dalby Hospital",
+       "address": "Hospital Road, Dalby QLD 4405",
+       "kind_note": "Mon-Sun 24h",
+       "map": "Dalby Hospital, Hospital Road, Dalby QLD 4405"
+      },
+      {
+       "town": "Dirranbandi",
+       "label": "Dirranbandi Hospital",
+       "address": "Cnr Jane & Crothers Street, Dirranbandi QLD 4486",
+       "kind_note": "Mon-Sun 24h",
+       "map": "Dirranbandi Hospital, Cnr Jane & Crothers Street, Dirranbandi QLD 4486"
+      },
+      {
+       "town": "Dunwich",
+       "label": "Dunwich Health Service",
+       "address": "Cnr Petrie & Oxley Parade, Dunwich QLD 4183",
+       "kind_note": "Mon-Sun 9am-12pm",
+       "map": "Dunwich Health Service, Cnr Petrie & Oxley Parade, Dunwich QLD 4183"
+      },
+      {
+       "town": "Dysart",
+       "label": "Dysart Hospital",
+       "address": "28 Queen Elizabeth Drive, Dysart QLD 4745",
+       "kind_note": "Mon-Sun 24h"
+      }
+     ]
+    },
+    {
+     "name": "Towns E to K",
+     "outlets": [
+      {
+       "town": "Eidsvold",
+       "label": "Eidsvold Hospital",
+       "address": "Eidsvold Theodore Rd, Eidsvold QLD 4627",
+       "kind_note": "Mon-Fri 9am-5pm",
+       "map": "Eidsvold Hospital, Eidsvold Theodore Rd, Eidsvold QLD 4627"
+      },
+      {
+       "town": "Emerald",
+       "label": "Emerald Hospital",
+       "address": "69 Hospital Road, Emerald QLD 4720",
+       "kind_note": "Mon-Sun 24h"
+      },
+      {
+       "town": "Esk",
+       "label": "Esk Hospital",
+       "address": "30 Highlands Street, Esk QLD 4312",
+       "kind_note": "Mon-Sun 24h"
+      },
+      {
+       "town": "Fortitude Valley",
+       "label": "Brisbane Youth Service",
+       "address": "518 Brunswick Street, Fortitude Valley QLD 4006",
+       "kind_note": "Mon-Fri 9am-12pm & 1pm-4pm"
+      },
+      {
+       "town": "Gayndah",
+       "label": "Gayndah Hospital",
+       "address": "69 Wharton Street, Gayndah QLD 4625",
+       "kind_note": "Mon-Sun 24h"
+      },
+      {
+       "town": "Gin Gin",
+       "label": "Gin Gin Hospital",
+       "address": "5 King Street, Gin Gin QLD 4671",
+       "kind_note": "Mon-Sun 24h"
+      },
+      {
+       "town": "Gladstone",
+       "label": "Gladstone ATODS",
+       "address": "Flinders Street, Gladstone QLD 4680",
+       "kind_note": "Mon-Fri 8:30am-4:30pm",
+       "map": "Gladstone ATODS, Flinders Street, Gladstone QLD 4680"
+      },
+      {
+       "town": "Goondiwindi",
+       "label": "Goondiwindi Health Service",
+       "address": "4-20 Bowen Street, Goondiwindi QLD 4390",
+       "kind_note": "Mon-Sun 24h"
+      },
+      {
+       "town": "Gordonvale",
+       "label": "Gordonvale Hospital",
+       "address": "1-11 Highleigh Road, Gordonvale QLD 4865",
+       "kind_note": "Mon-Fri 7am-4:30pm"
+      },
+      {
+       "town": "Gympie",
+       "label": "Gympie Community Health",
+       "address": "20 Alfred Street, Gympie QLD 4570",
+       "kind_note": "Mon-Fri 8:30am-4pm"
+      },
+      {
+       "town": "Herberton",
+       "label": "Herberton Hospital",
+       "address": "23 Grace Street, Herberton QLD 4887",
+       "kind_note": "Mon-Sun 24h"
+      },
+      {
+       "town": "Hervey Bay",
+       "label": "Hervey Bay Hospital",
+       "address": "Cnr Nissen Street & Urraween Road, Hervey Bay QLD 4655",
+       "kind_note": "Mon-Sun 24h",
+       "map": "Hervey Bay Hospital, Cnr Nissen Street & Urraween Road, Hervey Bay QLD 4655"
+      },
+      {
+       "town": "Hillcrest",
+       "label": "Browns Plains Community Health",
+       "address": "Cnr Middle Road & Wineglass Drive, Hillcrest QLD 4118",
+       "kind_note": "Mon-Fri 8:30am-4:30pm",
+       "map": "Browns Plains Community Health, Cnr Middle Road & Wineglass Drive, Hillcrest QLD 4118"
+      },
+      {
+       "town": "Home Hill",
+       "label": "Home Hill Hospital",
+       "address": "Cnr Eighth Street & Tenth Avenue, Home Hill QLD 4806",
+       "kind_note": "Mon-Sun 24h",
+       "map": "Home Hill Hospital, Cnr Eighth Street & Tenth Avenue, Home Hill QLD 4806"
+      },
+      {
+       "town": "Hughenden",
+       "label": "Hughenden Health Centre",
+       "address": "Richmond Hill Drive, Hughenden QLD 4821",
+       "kind_note": "Mon-Fri 9am-5pm",
+       "map": "Hughenden Health Centre, Richmond Hill Drive, Hughenden QLD 4821"
+      },
+      {
+       "town": "Inala",
+       "label": "Inala Community Health",
+       "address": "64 Wirraway Parade, Inala QLD 4077",
+       "kind_note": "Mon-Fri 8:30am-4:30pm"
+      },
+      {
+       "town": "Ingham",
+       "label": "Ingham Hospital",
+       "address": "2-16 McIlwraith Street, Ingham QLD 4850",
+       "kind_note": "Mon-Sun 24h"
+      },
+      {
+       "town": "Inglewood",
+       "label": "Inglewood Hospital",
+       "address": "Cunningham Highway, Inglewood QLD 4387",
+       "kind_note": "Mon-Sun 24h",
+       "map": "Inglewood Hospital, Cunningham Highway, Inglewood QLD 4387"
+      },
+      {
+       "town": "Injune",
+       "label": "Injune Hospital",
+       "address": "Fifth Avenue, Injune QLD 4454",
+       "kind_note": "Mon-Sun 24h",
+       "map": "Injune Hospital, Fifth Avenue, Injune QLD 4454"
+      },
+      {
+       "town": "Innisfail",
+       "label": "Innisfail NSP",
+       "address": "Innisfail Hospital Community Health, 2 Alice Street, Innisfail QLD 4860",
+       "kind_note": "Mon-Fri 8:30am-4pm"
+      },
+      {
+       "town": "Ipswich",
+       "label": "Ipswich NSP",
+       "address": "11-21 Bell Street, Ipswich QLD 4305",
+       "kind_note": "Mon-Fri 8am-4pm"
+      },
+      {
+       "town": "Isisford",
+       "label": "Isisford Primary Health Centre",
+       "address": "2 St Helena Street, Isisford QLD 4731",
+       "kind_note": "Mon-Fri 8am-12pm & 2pm-4pm"
+      },
+      {
+       "town": "Jandowae",
+       "label": "Jandowae Hospital",
+       "address": "13 Dalby Street, Jandowae QLD 4410",
+       "kind_note": "Mon-Sun 24h"
+      },
+      {
+       "town": "Julia Creek",
+       "label": "McKinlay Multi Purpose Health Service",
+       "address": "1 Burke Street, Julia Creek QLD 4823",
+       "kind_note": "Mon-Sun 24h"
+      },
+      {
+       "town": "Karumba",
+       "label": "Karumba Clinic",
+       "address": "160 Walker Street, Karumba QLD 4891",
+       "kind_note": "Mon-Fri 2pm-4pm"
+      },
+      {
+       "town": "Keperra",
+       "label": "North West Community Health Centre",
+       "address": "49 Corrigan Street, Keperra QLD 4054",
+       "kind_note": "Mon-Fri 8:30am-4:30pm"
+      },
+      {
+       "town": "Kilcoy",
+       "label": "Kilcoy Hospital",
+       "address": "19 Brown Street, Kilcoy QLD 4515",
+       "kind_note": "Mon-Sun 24h"
+      },
+      {
+       "town": "Kingaroy",
+       "label": "Kingaroy Community Health",
+       "address": "166 Youngman Street, Kingaroy QLD 4610",
+       "kind_note": "Mon-Fri 8:30am-5pm"
+      },
+      {
+       "town": "Kingaroy",
+       "label": "Kingaroy Hospital",
+       "address": "166 Youngman Street, Kingaroy QLD 4610",
+       "kind_note": "Mon-Sun 24h"
+      },
+      {
+       "town": "Kirwan",
+       "label": "Townsville Kirwan Community Health",
+       "address": "138 Thuringowa Drive, Kirwan QLD 4817",
+       "kind_note": "Mon-Fri 8am-4:30pm"
+      }
+     ]
+    },
+    {
+     "name": "Towns L to M",
+     "outlets": [
+      {
+       "town": "Laidley",
+       "label": "Laidley Rural Community Health",
+       "address": "75 William Street, Laidley QLD 4341",
+       "kind_note": "Mon-Sun 24h"
+      },
+      {
+       "town": "Lockhart River",
+       "label": "Lockhart River Clinic",
+       "address": "2 Puchewoo Street, Lockhart River QLD 4892",
+       "kind_note": "Mon-Fri 8am-5pm"
+      },
+      {
+       "town": "Logan Central",
+       "label": "Logan Central Community Health",
+       "address": "Cnr Wembley & Ewing Roads, Logan Central QLD 4114",
+       "kind_note": "Mon-Fri 8am-4:30pm",
+       "map": "Logan Central Community Health, Cnr Wembley & Ewing Roads, Logan Central QLD 4114"
+      },
+      {
+       "town": "Longreach",
+       "label": "Longreach Hospital NSP",
+       "address": "Jabiru Street, Longreach QLD 4730",
+       "kind_note": "Mon-Sun 24h",
+       "map": "Longreach Hospital NSP, Jabiru Street, Longreach QLD 4730"
+      },
+      {
+       "town": "Mackay",
+       "label": "Mackay AODS",
+       "address": "12-14 Nelson Street, Mackay QLD 4740"
+      },
+      {
+       "town": "Mackay",
+       "label": "Mackay Base Hospital Emergency Department",
+       "address": "475 Bridge Road, Mackay QLD 4740",
+       "kind_note": "Mon-Sun 24h"
+      },
+      {
+       "town": "Maleny",
+       "label": "Maleny Soldiers Memorial Hospital",
+       "address": "17 Bean Street, Maleny QLD 4552",
+       "kind_note": "Mon-Sun 24h"
+      },
+      {
+       "town": "Mareeba",
+       "label": "Mareeba Hospital",
+       "address": "21 Lloyd Street, Mareeba QLD 4880",
+       "kind_note": "Mon-Sun 24h"
+      },
+      {
+       "town": "Maroochydore",
+       "label": "QuIHN Sunshine Coast",
+       "address": "89 Aerodome Road, Maroochydore QLD 4558",
+       "kind_note": "Mon-Fri 9am-7pm *Closed Public Holidays"
+      },
+      {
+       "town": "Maryborough",
+       "label": "Maryborough AODS",
+       "address": "167 Neptune Street, Maryborough QLD 4650",
+       "kind_note": "Mon-Fri 8am-5pm"
+      },
+      {
+       "town": "Maryborough",
+       "label": "Maryborough Base Hospital",
+       "address": "185 Walker Street, Maryborough QLD 4650",
+       "kind_note": "Mon-Sun 24h"
+      },
+      {
+       "town": "Masig Island",
+       "label": "Masig Island Primary Health Care Centre",
+       "address": "115 Aous Street, Masig Island QLD 4875",
+       "kind_note": "Mon-Fri 8:30am-5pm"
+      },
+      {
+       "town": "Miles",
+       "label": "Miles Hospital",
+       "address": "5/11 Colamba St, Miles QLD 4415",
+       "kind_note": "Mon-Sun 24h"
+      },
+      {
+       "town": "Miles End",
+       "label": "Mt Isa Sexual Health (MISH)",
+       "address": "1 Barkly Highway, Miles End QLD 4825",
+       "kind_note": "Mon-Fri 8am-12:30pm, 1:30-4:00PM"
+      },
+      {
+       "town": "Millmerran",
+       "label": "Millmerran Multi Purpose Health Svc",
+       "address": "50 Commons Street, Millmerran QLD 4357",
+       "kind_note": "Mon-Sun 24h"
+      },
+      {
+       "town": "Mitchell",
+       "label": "Mitchell Hospital",
+       "address": "95 Ann Street, Mitchell QLD 4465",
+       "kind_note": "Mon-Sun 24h"
+      },
+      {
+       "town": "Monto",
+       "label": "Monto Hospital",
+       "address": "35 Flinders Street, Monto QLD 4630",
+       "kind_note": "Mon-Sun 24h"
+      },
+      {
+       "town": "Moranbah",
+       "label": "Moranbah Community Health",
+       "address": "Cnr Elliot & Mills Avenue, Moranbah QLD 4744",
+       "kind_note": "Mon-Sun 24h",
+       "map": "Moranbah Community Health, Cnr Elliot & Mills Avenue, Moranbah QLD 4744"
+      },
+      {
+       "town": "Morven",
+       "label": "Morven Health Clinic",
+       "address": "Warrego Highway, Morven QLD 4468",
+       "kind_note": "Mon-Fri 9am-12pm & 2pm-4pm (M-W), 9am-4:30pm (Th) 9am-12pm (F)",
+       "map": "Morven Health Clinic, Warrego Highway, Morven QLD 4468"
+      },
+      {
+       "town": "Mossman",
+       "label": "Douglas Shire MPHS",
+       "address": "9 Hospital Street, Mossman QLD 4873",
+       "kind_note": "Mon-Sun 8am-4pm"
+      },
+      {
+       "town": "Mount Garnet",
+       "label": "Mount Garnet Health Centre",
+       "address": "Gelena Street, Mount Garnet QLD 4872",
+       "kind_note": "Mon-Fri 8am-4:30pm",
+       "map": "Mount Garnet Health Centre, Gelena Street, Mount Garnet QLD 4872"
+      },
+      {
+       "town": "Mount Isa",
+       "label": "Mt Isa AODS",
+       "address": "Suite 6 Mount Isa House 119 Cabooweal Street, Mount Isa QLD 4825",
+       "kind_note": "Mon-Fri 8:30am-4:30pm"
+      },
+      {
+       "town": "Mount Isa",
+       "label": "Mt Isa Emergency Department",
+       "address": "1 Doreen St, Mount Isa QLD 4825",
+       "kind_note": "Weekends, PH After hours"
+      },
+      {
+       "town": "Mount Morgan",
+       "label": "Mount Morgan Hospital",
+       "address": "Black Street, Mount Morgan QLD 4714",
+       "kind_note": "Mon-Fri 8am-5pm",
+       "map": "Mount Morgan Hospital, Black Street, Mount Morgan QLD 4714"
+      },
+      {
+       "town": "Mount Perry",
+       "label": "Mount Perry Health Centre",
+       "address": "150 Heusman Street, Mount Perry QLD 4671",
+       "kind_note": "Mon-Fri 8am-4:30pm"
+      },
+      {
+       "town": "Mount Warren Park",
+       "label": "Beenleigh Com. Health Centre",
+       "address": "10-18 Mount Warren Boulevard, Mount Warren Park QLD 4207",
+       "kind_note": "Mon-Fri 8:30am-4:30pm"
+      },
+      {
+       "town": "Moura",
+       "label": "Moura Hospital",
+       "address": "14 Nott Street, Moura QLD 4718",
+       "kind_note": "Mon-Sun 24h"
+      },
+      {
+       "town": "Mundubbera",
+       "label": "Mundubbera Health",
+       "address": "96 Leichhardt Street, Mundubbera QLD 4626",
+       "kind_note": "Mon-Fri 8:30am-5pm"
+      },
+      {
+       "town": "Mungindi",
+       "label": "Mungindi Hospital",
+       "address": "86-90 Barwon Street, Mungindi QLD 2406",
+       "kind_note": "Mon-Fri 8:30am-5pm"
+      },
+      {
+       "town": "Murgon",
+       "label": "Murgon Hospital",
+       "address": "Coronation Drive, Murgon QLD 4605",
+       "kind_note": "Mon-Sun 24h",
+       "map": "Murgon Hospital, Coronation Drive, Murgon QLD 4605"
+      }
+     ]
+    },
+    {
+     "name": "Towns N to R",
+     "outlets": [
+      {
+       "town": "Nambour",
+       "label": "Nambour",
+       "address": "62-64 Currie Street, Nambour QLD 4560"
+      },
+      {
+       "town": "Nanango",
+       "label": "Nanango Health Service",
+       "address": "135 Brisbane Street, Nanango QLD 4615",
+       "kind_note": "Mon-Sun 24h"
+      },
+      {
+       "town": "Napranum",
+       "label": "Napranum (Malakoola) Primary Health Centre",
+       "address": "Munding Road, Napranum QLD 4874",
+       "kind_note": "Mon-Fri 8am-4pm",
+       "map": "Napranum (Malakoola) Primary Health Centre, Munding Road, Napranum QLD 4874"
+      },
+      {
+       "town": "Noosa Heads",
+       "label": "Noosa Community Health Centre",
+       "address": "14-16 Bottlebrush Avenue, Noosa Heads QLD 4567",
+       "kind_note": "Mon-Fri 8am-4:30pm"
+      },
+      {
+       "town": "Normanton",
+       "label": "Normanton Hospital",
+       "address": "199 Brown Street, Normanton QLD 4890",
+       "kind_note": "Mon-Sun 8am-4.30pm"
+      },
+      {
+       "town": "North Ward",
+       "label": "Townsville North Ward Community Health",
+       "address": "35 Gregory Street, North Ward QLD 4810",
+       "kind_note": "Mon-Fri 8am-4:30pm"
+      },
+      {
+       "town": "Nundah",
+       "label": "Nundah Community Health Centre",
+       "address": "10 Nellie Street, Nundah QLD 4012",
+       "kind_note": "Mon-Fri 8am-4:30pm"
+      },
+      {
+       "town": "Palm Island",
+       "label": "Palm Island Em Dep & Sexual Health",
+       "address": "Beach Road, Palm Island QLD 4816",
+       "kind_note": "Mon-Fri 9am-5pm",
+       "map": "Palm Island Em Dep & Sexual Health, Beach Road, Palm Island QLD 4816"
+      },
+      {
+       "town": "Parramatta Park",
+       "label": "Cairns - Youthlink",
+       "address": "305 Severin Street, Parramatta Park QLD 4870",
+       "kind_note": "Mon-Fri 9:30am-4pm"
+      },
+      {
+       "town": "Pialba",
+       "label": "Hervey Bay The Village Community Health",
+       "address": "34 Torquay Road, Pialba QLD 4655",
+       "kind_note": "Mon-Fri 9am-5pm"
+      },
+      {
+       "town": "Proserpine",
+       "label": "Whitsunday Mental Health and AODS",
+       "address": "32 Chapman Street, Proserpine QLD 4800",
+       "kind_note": "Mon-Fri 8:00am-4:30pm"
+      },
+      {
+       "town": "Proston",
+       "label": "Proston Outpatients Clinic",
+       "address": "30 Wondai Rd, Proston QLD 4613",
+       "kind_note": "Tue-Fri 8:30am-11:30am"
+      },
+      {
+       "town": "Quilpie",
+       "label": "Quilpie Hospital",
+       "address": "30 Gyrica Street, Quilpie QLD 4480",
+       "kind_note": "Mon-Sun 24h"
+      },
+      {
+       "town": "Ravenshoe",
+       "label": "Ravenshoe Primary Health Centre",
+       "address": "27 Kuradilla Street, Ravenshoe QLD 4888",
+       "kind_note": "Mon-Fri"
+      },
+      {
+       "town": "Richmond",
+       "label": "Richmond Hospital",
+       "address": "1 Gallaghers Drive, Richmond QLD 4822",
+       "kind_note": "Mon-Sun 24h"
+      },
+      {
+       "town": "Rockhampton",
+       "label": "Rockhampton AODS",
+       "address": "92 Bolsover Street, Rockhampton QLD 4700",
+       "kind_note": "Mon-Fri 8:30am-4:30pm"
+      },
+      {
+       "town": "Rockhampton",
+       "label": "Rockhampton Community Health",
+       "address": "82-86 Bolsover St, Rockhampton QLD 4700",
+       "kind_note": "Mon-Fri 8am-5pm"
+      },
+      {
+       "town": "Rockhampton",
+       "label": "Rockhampton Hospital",
+       "address": "2 Canning Street, Rockhampton QLD 4700",
+       "kind_note": "Mon-Sun 24h"
+      },
+      {
+       "town": "Roma",
+       "label": "Roma Hospital",
+       "address": "197-234 McDowall Street, Roma QLD 4455",
+       "kind_note": "Mon-Sun 24h"
+      },
+      {
+       "town": "Roma",
+       "label": "Roma Primary Health Care Unit",
+       "address": "197-234 McDowall Street, Roma QLD 4455",
+       "kind_note": "Mon-Fri 8:30am-5pm"
+      }
+     ]
+    },
+    {
+     "name": "Towns S to T",
+     "outlets": [
+      {
+       "town": "Sarina",
+       "label": "Sarina Hospital",
+       "address": "1 Hospital Street, Sarina QLD 4737",
+       "kind_note": "Mon-Sun 24h"
+      },
+      {
+       "town": "Smithfield",
+       "label": "Smithfield Community Health",
+       "address": "16 Danbulan Street, Smithfield QLD 4878",
+       "kind_note": "Mon-Fri 8am-4:30pm"
+      },
+      {
+       "town": "South Brisbane",
+       "label": "Adolescent Drug and Alcohol Withdrawal Service",
+       "address": "36-40 Clarence Street, South Brisbane QLD 4101",
+       "kind_note": "Mon-Fri 8am-4:30pm"
+      },
+      {
+       "town": "Springsure",
+       "label": "Springsure Hospital",
+       "address": "21 Woodbine Street, Springsure QLD 4722",
+       "kind_note": "Mon-Sun 24h"
+      },
+      {
+       "town": "St George",
+       "label": "St George Hospital",
+       "address": "1 Victoria Street, St George QLD 4487",
+       "kind_note": "Mon-Sun 24h"
+      },
+      {
+       "town": "St George",
+       "label": "St George St- Goodnir",
+       "address": "127 Victoria Street, St George QLD 4487",
+       "kind_note": "Mon-Fri 8:30am-4:45pm (M-T), 8am-12pm (F)"
+      },
+      {
+       "town": "Stanthorpe",
+       "label": "Stanthorpe Health Services",
+       "address": "8 McGregor Terrace, Stanthorpe QLD 4380",
+       "kind_note": "Mon-Sun 24h"
+      },
+      {
+       "town": "Steven Island",
+       "label": "Steven Island Primary Health Care Centre",
+       "address": "Lot 10 Orankie Street, Steven Island QLD 4875",
+       "kind_note": "Mon-Fri 8am-1pm"
+      },
+      {
+       "town": "Strathpine",
+       "label": "Pine Rivers Community Team",
+       "address": "568 Gympie Road, Strathpine QLD 4500",
+       "kind_note": "Mon-Fri 8:30am-5pm"
+      },
+      {
+       "town": "Surat",
+       "label": "Surat Hospital",
+       "address": "3 Ivan Street, Surat QLD 4417",
+       "kind_note": "Mon-Sun 24h"
+      },
+      {
+       "town": "Tara",
+       "label": "Tara Hospital",
+       "address": "15 Bilton Street, Tara QLD 4421",
+       "kind_note": "Mon-Sun 24h"
+      },
+      {
+       "town": "Taroom",
+       "label": "Taroom Health Services",
+       "address": "14 Miller Street, Taroom QLD 4420",
+       "kind_note": "Mon-Sun 24h"
+      },
+      {
+       "town": "Texas",
+       "label": "Texas Multipurpose Health Service",
+       "address": "Mingoola Road, Texas QLD 4385",
+       "kind_note": "Mon-Fri 8:30am-5pm",
+       "map": "Texas Multipurpose Health Service, Mingoola Road, Texas QLD 4385"
+      },
+      {
+       "town": "Thargomindah",
+       "label": "Thargomindah Outpatients Centre",
+       "address": "Dowling Street, Thargomindah QLD 4492",
+       "kind_note": "Mon-Fri 9am-11am",
+       "map": "Thargomindah Outpatients Centre, Dowling Street, Thargomindah QLD 4492"
+      },
+      {
+       "town": "Theodore",
+       "label": "Theodore Hospital",
+       "address": "87 The Boulevard, Theodore QLD 4719",
+       "kind_note": "Mon-Sun 24h"
+      },
+      {
+       "town": "Thursday Island",
+       "label": "Thursday Island Hospital",
+       "address": "163 Douglas Street, Thursday Island QLD 4875",
+       "kind_note": "Mon-Fri 8:30am-5pm"
+      },
+      {
+       "town": "Toowoomba",
+       "label": "Kobi Place (Toowomba)",
+       "address": "Cnr of Hogg and Tor St, Toowoomba QLD 4350",
+       "kind_note": "Mon-Sun 24h",
+       "map": "Kobi Place (Toowomba), Cnr of Hogg and Tor St, Toowoomba QLD 4350"
+      },
+      {
+       "town": "Tully",
+       "label": "Tully Hospital",
+       "address": "Cnr Bryant Street & Cook Street, Tully QLD 4854",
+       "kind_note": "Mon-Sun 24h",
+       "map": "Tully Hospital, Cnr Bryant Street & Cook Street, Tully QLD 4854"
+      }
+     ]
+    },
+    {
+     "name": "Towns U to Z",
+     "outlets": [
+      {
+       "town": "Vincent",
+       "label": "Vincent ATODS",
+       "address": "190 Palmerston Street, Vincent QLD 4814",
+       "kind_note": "Mon-Fri 8am-4pm"
+      },
+      {
+       "town": "Wallumbilla",
+       "label": "Wallumbilla Hospital",
+       "address": "Raslie Road, Wallumbilla QLD 4428",
+       "kind_note": "Mon-Fri 9am-5pm",
+       "map": "Wallumbilla Hospital, Raslie Road, Wallumbilla QLD 4428"
+      },
+      {
+       "town": "Wandoan",
+       "label": "Wandoan Primary Health Centre",
+       "address": "14 Henderson Road, Wandoan QLD 4419",
+       "kind_note": "Mon-Fri 8am-4:30pm"
+      },
+      {
+       "town": "Warwick",
+       "label": "Warwick Health Service",
+       "address": "56 Locke Street, Warwick QLD 4370",
+       "kind_note": "Mon-Sun 24h"
+      },
+      {
+       "town": "Weipa",
+       "label": "Weipa Hospital",
+       "address": "John Evans Drive, Weipa QLD 4874",
+       "kind_note": "Mon-Sun 24h",
+       "map": "Weipa Hospital, John Evans Drive, Weipa QLD 4874"
+      },
+      {
+       "town": "West End",
+       "label": "Micah Projects",
+       "address": "162 Boundary Street, West End QLD 4101",
+       "kind_note": "Mon-Sun 24h"
+      },
+      {
+       "town": "Windsor",
+       "label": "Stonewall Medical Centre",
+       "address": "52 Newmarket Road, Windsor QLD 4030",
+       "kind_note": "Mon-Sat 8:30am-1pm & 2pm-7pm (M-F), 8:30am-1pm (S)"
+      },
+      {
+       "town": "Winton",
+       "label": "Winton Hospital NSP",
+       "address": "70 Oondooroo St, Winton QLD 4735",
+       "kind_note": "Mon-Sun 24h"
+      },
+      {
+       "town": "Wondai",
+       "label": "Wondai Health Clinic",
+       "address": "Bramston Street, Wondai QLD 4606",
+       "kind_note": "Mon-Sun 24h",
+       "map": "Wondai Health Clinic, Bramston Street, Wondai QLD 4606"
+      },
+      {
+       "town": "Yarrabah",
+       "label": "Yarrabah Hospital",
+       "address": "1 Bukki Road, Yarrabah QLD 4871",
+       "kind_note": "Mon-Sun 24h"
+      },
+      {
+       "town": "Yeppoon",
+       "label": "Capricorn Coast Health Service",
+       "address": "8 Hoskyn Dr, Yeppoon QLD 4703",
+       "kind_note": "Mon-Fri 8:30am-4:30pm"
+      }
+     ]
+    }
+   ]
+  },
+  "New South Wales": {
+   "publisher": "NSW Health",
+   "title": "More outlets, town by town",
+   "source": "https://www.health.nsw.gov.au/hepatitis/Pages/nsp-outlets.aspx",
+   "when": "read on 14 December 2026 (the page is dated 30 March 2026)",
+   "by_town": true,
+   "note": "Its list also has 603 pharmacies, which are not copied here. What each outlet has, and its hours, are as the list prints them and can change, so ring before you travel.",
+   "regions": [
+    {
+     "name": "Towns A to B",
+     "outlets": [
+      {
+       "town": "Albury",
+       "label": "Albury Community Health Centre",
+       "address": "596 Smollett Street, Albury NSW 2640",
+       "kind_note": "Free dispensing chutes and machine, disposal bin, staffed · Monday to Friday 8:30am-5pm; Machine available 24 hours"
+      },
+      {
+       "town": "Albury",
+       "label": "Albury Hospital",
+       "address": "Borella Road, Albury NSW 2640",
+       "kind_note": "Free dispensing machine, over the counter at ED, disposal bin · Available 24 hours",
+       "map": "Albury Hospital, Borella Road, Albury NSW 2640"
+      },
+      {
+       "town": "Alexandria",
+       "label": "SWOP",
+       "address": "7/110 Botany Road, Alexandria NSW 2015",
+       "kind_note": "Staffed · Services for past or current sex workers only in NSW · Monday, Tuesday, Thursday, Friday 10am-6pm; Wednesday 2pm-6pm"
+      },
+      {
+       "town": "Armidale",
+       "label": "Armidale Accident and Emergency Department",
+       "address": "226 Rusden Street, Armidale NSW 2350",
+       "kind_note": "Free machine, internal dispensing chute, disposal bin · Available 24 hours"
+      },
+      {
+       "town": "Armidale",
+       "label": "Armidale Community Health Centre",
+       "address": "Claire House, Corner of Butler and Rusden Streets, Armidale NSW 2351",
+       "kind_note": "Free machine, disposal bin · Monday to Friday 8:30am-5pm",
+       "map": "Armidale Community Health Centre, Claire House, Corner of Butler and Rusden Streets, Armidale NSW 2351"
+      },
+      {
+       "town": "Auburn",
+       "label": "Auburn Community Health Centre",
+       "address": "Norval Street, Auburn NSW 2144",
+       "kind_note": "Coin operated machine, disposal bin · Monday to Friday 8:30am-5pm",
+       "map": "Auburn Community Health Centre, Norval Street, Auburn NSW 2144"
+      },
+      {
+       "town": "Ballina",
+       "label": "Ballina Hospital - opposite Ambulance Bay",
+       "address": "78-92 Cherry Street, Ballina NSW 2478",
+       "kind_note": "Coin operated machine, internal dispensing chute, disposal bin · Available 24 hours"
+      },
+      {
+       "town": "Balranald",
+       "label": "Balranald Primary and Community Health",
+       "address": "41-43 Court Street, Balranald NSW 2715",
+       "kind_note": "Disposal bin · Monday to Friday 9am-5pm"
+      },
+      {
+       "town": "Bankstown",
+       "label": "Bankstown Community Health Centre",
+       "address": "36-38 Raymond Street, Bankstown NSW 2200",
+       "kind_note": "Staffed, disposal bin · Monday to Friday 8:30am-4.45pm"
+      },
+      {
+       "town": "Bankstown",
+       "label": "Bankstown-Lidcombe Hospital Emergency Department",
+       "address": "Eldridge Road, Bankstown NSW 2200",
+       "kind_note": "Free machine, disposal bin · Available 24 hours",
+       "map": "Bankstown-Lidcombe Hospital Emergency Department, Eldridge Road, Bankstown NSW 2200"
+      },
+      {
+       "town": "Bankstown",
+       "label": "The Corner Youth Health Service",
+       "address": "101 Restwell Street, Bankstown NSW 2200",
+       "kind_note": "Internal dispensing chute, disposal bin · Monday to Friday 8:30am-5pm"
+      },
+      {
+       "town": "Baradine",
+       "label": "Baradine Multi Purpose Service",
+       "address": "37A Macquarie Street, Baradine NSW 2396",
+       "kind_note": "Free dispensing machine, disposal bin · Available 24 hours"
+      },
+      {
+       "town": "Barham",
+       "label": "Barham Hospital",
+       "address": "Punt Road, Barham NSW 2732",
+       "kind_note": "Free dispensing machine, disposal bin · Available 24 hours",
+       "map": "Barham Hospital, Punt Road, Barham NSW 2732"
+      },
+      {
+       "town": "Barraba",
+       "label": "Barraba Multi Purpose Service",
+       "address": "Edward Street, Barraba NSW 2347",
+       "kind_note": "Free machine, disposal bin · Available 24 hours",
+       "map": "Barraba Multi Purpose Service, Edward Street, Barraba NSW 2347"
+      },
+      {
+       "town": "Batemans Bay",
+       "label": "Batemans Bay Community Health Centre",
+       "address": "7 Pacific Street, Batemans Bay NSW 2536",
+       "kind_note": "Disposal bin, staffed · Monday to Friday 8:30am-5pm"
+      },
+      {
+       "town": "Batemans Bay",
+       "label": "Batemans Bay Hospital",
+       "address": "Pacific Street, Batemans Bay NSW 2536",
+       "kind_note": "Free dispensing machine, disposal bin · Available 24 hours",
+       "map": "Batemans Bay Hospital, Pacific Street, Batemans Bay NSW 2536"
+      },
+      {
+       "town": "Batemans Bay",
+       "label": "Batemans Bay Katungul",
+       "address": "1-3 Old Princess Highway, Batemans Bay NSW 2536",
+       "kind_note": "Internal dispensing chute, disposal bin · Monday to Friday 9am-5pm"
+      },
+      {
+       "town": "Bathurst",
+       "label": "Bathurst Base Hospital",
+       "address": "Corner of Howick and Mitre Street, Bathurst NSW 2795",
+       "kind_note": "Free machine, disposal bin · Available 24 hours",
+       "map": "Bathurst Base Hospital, Corner of Howick and Mitre Street, Bathurst NSW 2795"
+      },
+      {
+       "town": "Bathurst",
+       "label": "Bathurst Community Mental Health",
+       "address": "Corner of Howick and Mitre Street, Bathurst NSW 2795",
+       "kind_note": "Disposal bin · Available 24 hours",
+       "map": "Bathurst Community Mental Health, Corner of Howick and Mitre Street, Bathurst NSW 2795"
+      },
+      {
+       "town": "Batlow",
+       "label": "Batlow Adelong Multi Purpose Service",
+       "address": "61-81 Pioneer Street, Batlow NSW 2730",
+       "kind_note": "Free dispensing chute, disposal bin · Available 24 hours"
+      },
+      {
+       "town": "Bega",
+       "label": "Bega Community Health Centre",
+       "address": "McKee Drive, Bega NSW 2550",
+       "kind_note": "Disposal bin, staffed · Monday to Friday 8:30am-5pm",
+       "map": "Bega Community Health Centre, McKee Drive, Bega NSW 2550"
+      },
+      {
+       "town": "Bega",
+       "label": "Bega Hospital",
+       "address": "McKee Drive, Bega NSW 2550",
+       "kind_note": "Internal dispensing chute, disposal bin · Available 24 hours",
+       "map": "Bega Hospital, McKee Drive, Bega NSW 2550"
+      },
+      {
+       "town": "Bega",
+       "label": "Bega Katungul",
+       "address": "25 Bega Street, Bega NSW 2550",
+       "kind_note": "Internal dispensing chute, disposal bin · Monday to Friday 8:30am-5pm"
+      },
+      {
+       "town": "Bega",
+       "label": "The Sapphire Health and Wellbeing Service (SHaWS)",
+       "address": "3/83 Upper Street, Bega NSW 2550",
+       "kind_note": "Free Dispensing chutes and machine, disposal bin, staffed · Monday to Friday 9am-5pm"
+      },
+      {
+       "town": "Bellambi",
+       "label": "Bellambi Neighbourhood Centre",
+       "address": "Rothery Road and Cawley Street, Bellambi NSW 2518",
+       "kind_note": "Disposal bin · Tuesday to Friday 9am-3pm",
+       "map": "Bellambi Neighbourhood Centre, Rothery Road and Cawley Street, Bellambi NSW 2518"
+      },
+      {
+       "town": "Bellingen",
+       "label": "Bellingen River District Hospital Emergency Department",
+       "address": "Church Street, Bellingen NSW 2454",
+       "kind_note": "Coin operated machine, disposal bin · Monday-Sunday 6am-9pm; Machine available 24 hours",
+       "map": "Bellingen River District Hospital Emergency Department, Church Street, Bellingen NSW 2454"
+      },
+      {
+       "town": "Belmont",
+       "label": "Belmont Hospital",
+       "address": "16 Croudace Bay Road, Belmont NSW 2280",
+       "kind_note": "Free machine, disposal bin · Machine available 24 hours"
+      },
+      {
+       "town": "Belmore",
+       "label": "Canterbury Harm Reduction Program",
+       "address": "63 Tudor Street, Belmore NSW 2192",
+       "kind_note": "Staffed, disposal bin"
+      },
+      {
+       "town": "Berkeley",
+       "label": "Watershed Drug and Alcohol Recovery and Education Centre",
+       "address": "Illawon Street, Berkeley NSW 2506",
+       "kind_note": "Disposal bin · Monday to Friday 9am-5pm",
+       "map": "Watershed Drug and Alcohol Recovery and Education Centre, Illawon Street, Berkeley NSW 2506"
+      },
+      {
+       "town": "Berrigan",
+       "label": "Berrigan Health Service",
+       "address": "Davis Street, Berrigan NSW 2712",
+       "kind_note": "Free dispensing machine, disposal bin · Available 24 hours",
+       "map": "Berrigan Health Service, Davis Street, Berrigan NSW 2712"
+      },
+      {
+       "town": "Blacktown",
+       "label": "Blacktown Hospital Emergency Department",
+       "address": "Blacktown Road, Blacktown NSW 2148",
+       "kind_note": "Internal dispensing chute, disposal bin · Available 24 hours",
+       "map": "Blacktown Hospital Emergency Department, Blacktown Road, Blacktown NSW 2148"
+      },
+      {
+       "town": "Blacktown",
+       "label": "Blacktown Needle Syringe Program",
+       "address": "Unit 6, Marcel Crescent, Blacktown NSW 2148",
+       "kind_note": "Staffed, coin operated machine, disposal bin · Monday to Friday 8:30am-4pm; (closed daily 1pm-1:30pm)"
+      },
+      {
+       "town": "Blayney",
+       "label": "Blayney Multi Purpose Service",
+       "address": "1-3 Osman Street Blayney, Blayney NSW 2799",
+       "kind_note": "Free machine, disposal bin · Available 24 hours"
+      },
+      {
+       "town": "Boggabri",
+       "label": "Boggabri Multi Purpose Service",
+       "address": "Wee Waa Street, Boggabri NSW 2382",
+       "kind_note": "Free machine, disposal bin · Available 24 hours",
+       "map": "Boggabri Multi Purpose Service, Wee Waa Street, Boggabri NSW 2382"
+      },
+      {
+       "town": "Bombala",
+       "label": "Bombala Hospital",
+       "address": "126-128 Wellington Street, Bombala NSW 2632",
+       "kind_note": "Free dispensing chute, disposal bin · Available 24 hours"
+      },
+      {
+       "town": "Bonalbo",
+       "label": "Bonalbo Hospital",
+       "address": "Hospital Road, Bonalbo NSW 2469",
+       "kind_note": "Free machine, disposal bin · Available 24 hours",
+       "map": "Bonalbo Hospital, Hospital Road, Bonalbo NSW 2469"
+      },
+      {
+       "town": "Boorowa",
+       "label": "Boorowa Hospital",
+       "address": "Dry Street, Boorowa NSW 2586",
+       "kind_note": "Free dispensing machine, disposal bin · Available 24 hours",
+       "map": "Boorowa Hospital, Dry Street, Boorowa NSW 2586"
+      },
+      {
+       "town": "Bourke",
+       "label": "Bourke Multi Purpose Service",
+       "address": "26 Tarcoon Street, Bourke NSW 2840",
+       "kind_note": "Free machine, disposal bin · Available 24 hours"
+      },
+      {
+       "town": "Bourke",
+       "label": "Bourke Primary and Community Health",
+       "address": "26 Tarcoon Street, Bourke NSW 2840",
+       "kind_note": "Free machine, disposal bin · Available 24 hours"
+      },
+      {
+       "town": "Bowral",
+       "label": "Bowral District Hospital Emergency Department",
+       "address": "97-103 Bowral Street, Bowral NSW 2576",
+       "kind_note": "Counter service, disposal bin · Available 24 hours"
+      },
+      {
+       "town": "Bowral",
+       "label": "Bowral District Hospital Mental Health Service",
+       "address": "Ascot Road, Bowral NSW 2576",
+       "kind_note": "Free machine, disposal bin · Available 24 hours",
+       "map": "Bowral District Hospital Mental Health Service, Ascot Road, Bowral NSW 2576"
+      },
+      {
+       "town": "Bowral",
+       "label": "Wingecarribee Community Health Centre",
+       "address": "Bendooley Place, 20 Bendooley Street, Bowral NSW 2576",
+       "kind_note": "Counter service, disposal bin · Monday to Friday 8:30am-5pm"
+      },
+      {
+       "town": "Bowraville",
+       "label": "Bowraville Health One",
+       "address": "2 George Street, Bowraville NSW 2449",
+       "kind_note": "Coin operated machine, disposal bin · Monday-Thursday 6am-4pm; Machine available 24 hours"
+      },
+      {
+       "town": "Braidwood",
+       "label": "Braidwood Hospital",
+       "address": "73 Monkitee Street, Braidwood NSW 2622",
+       "kind_note": "Free dispensing machine, disposal bin · Available 24 hours"
+      },
+      {
+       "town": "Brewarrina",
+       "label": "Brewarrina Multi Purpose Service",
+       "address": "56 Doyle Street, Brewarrina NSW 2839",
+       "kind_note": "Free machine, disposal bin · Available 24 hours"
+      },
+      {
+       "town": "Broken Hill",
+       "label": "Broken Hill Hospital Accident and Emergency Department",
+       "address": "176 Thomas Street, Broken Hill NSW 2880",
+       "kind_note": "Free machine, disposal bin · Available 24 hours"
+      },
+      {
+       "town": "Broken Hill",
+       "label": "Maari Ma",
+       "address": "428 Argent Street, Broken Hill NSW 2880",
+       "kind_note": "Free machine · Monday to Friday 9am-5pm"
+      },
+      {
+       "town": "Brooklyn",
+       "label": "Brooklyn Community Health Centre",
+       "address": "Corner of Brooklyn Road and Dangar Street, Brooklyn NSW 2083",
+       "kind_note": "Internal dispensing chute, disposal bin",
+       "map": "Brooklyn Community Health Centre, Corner of Brooklyn Road and Dangar Street, Brooklyn NSW 2083"
+      },
+      {
+       "town": "Bulahdelah",
+       "label": "Bulahdelah Hospital",
+       "address": "Richmond Street, Bulahdelah NSW 2423",
+       "kind_note": "Internal dispensing chute, disposal bin · Available 24 hours",
+       "map": "Bulahdelah Hospital, Richmond Street, Bulahdelah NSW 2423"
+      },
+      {
+       "town": "Bulli",
+       "label": "Bulli Community Health Centre",
+       "address": "Hospital Road, Bulli NSW 2516",
+       "kind_note": "Free machine, disposal bin · Monday to Friday 8am-8pm; Machine available 24 hours",
+       "map": "Bulli Community Health Centre, Hospital Road, Bulli NSW 2516"
+      },
+      {
+       "town": "Buronga",
+       "label": "Buronga Health One",
+       "address": "3 Pittman Ave, Buronga NSW 2739",
+       "kind_note": "Free machine, disposal bin · Available 24 hours"
+      },
+      {
+       "town": "Byron Bay",
+       "label": "Byron Central Hospital",
+       "address": "54 Ewingsdale Road, Byron Bay NSW 2481",
+       "kind_note": "Staffed, coin operated machine, dispensing chute, disposal bin · Monday to Friday 1pm-4pm; Machine available 24 hours"
+      },
+      {
+       "town": "Byron Bay",
+       "label": "Byron Emergency, Byron Central Hospital",
+       "address": "54 Ewingsdale Road, Byron Bay NSW 2481",
+       "kind_note": "Coin operated machine, dispensing chute, disposal bin · Available 24 hours"
+      }
+     ]
+    },
+    {
+     "name": "Towns C to D",
+     "outlets": [
+      {
+       "town": "Camden",
+       "label": "Camden Hospital Emergency Department",
+       "address": "Menangle Road, Camden NSW 2570",
+       "kind_note": "Counter service, free machine, disposal bin · Available 24 hours",
+       "map": "Camden Hospital Emergency Department, Menangle Road, Camden NSW 2570"
+      },
+      {
+       "town": "Campbelltown",
+       "label": "Campbelltown Hospital Emergency Department",
+       "address": "Therry Road, Campbelltown NSW 2560",
+       "kind_note": "Free machine, disposal bin · Available 24 hours",
+       "map": "Campbelltown Hospital Emergency Department, Therry Road, Campbelltown NSW 2560"
+      },
+      {
+       "town": "Campbelltown",
+       "label": "Traxside Youth Health Service",
+       "address": "4 Langdon Avenue, Campbelltown NSW 2560",
+       "kind_note": "Counter service, free machine, disposal bin · Monday to Friday 8:30am-5.00pm; Machine available 24 hours"
+      },
+      {
+       "town": "Camperdown",
+       "label": "Common ground",
+       "address": "31 Pyrmont Bridge Road, Camperdown NSW 2050",
+       "kind_note": "Internal dispensing · Monday to Sunday 8am-6pm"
+      },
+      {
+       "town": "Camperdown",
+       "label": "Royal Prince Alfred Hospital",
+       "address": "King George V Building, Missenden Road, Camperdown NSW 2050",
+       "kind_note": "Free machine, disposal bin · Available 24 hours",
+       "map": "Royal Prince Alfred Hospital, King George V Building, Missenden Road, Camperdown NSW 2050"
+      },
+      {
+       "town": "Camperdown",
+       "label": "RPA Sexual Health",
+       "address": "16 Marsden Street, Camperdown NSW 2050",
+       "kind_note": "Internal dispensing chute, disposal bin · Monday to Friday 9am-5pm"
+      },
+      {
+       "town": "Canowindra",
+       "label": "Canowindra Multi Purpose Service",
+       "address": "Brown's Avenue, Canowindra NSW 2804",
+       "kind_note": "Disposal bin · Monday to Friday 9am-5pm",
+       "map": "Canowindra Multi Purpose Service, Brown's Avenue, Canowindra NSW 2804"
+      },
+      {
+       "town": "Canowindra",
+       "label": "Canowindra Primary and Community Health",
+       "address": "Ryall Street, Canowindra NSW 2804",
+       "kind_note": "Free machine, disposal bin · Available 24 hours",
+       "map": "Canowindra Primary and Community Health, Ryall Street, Canowindra NSW 2804"
+      },
+      {
+       "town": "Caringbah",
+       "label": "Sutherland Hospital",
+       "address": "Kingsway and Kareena Road, Caringbah NSW 2229",
+       "kind_note": "Staffed, free machine, disposal bin · Monday to Friday 9am-5pm",
+       "map": "Sutherland Hospital, Kingsway and Kareena Road, Caringbah NSW 2229"
+      },
+      {
+       "town": "Carramar",
+       "label": "Fairfield Community Health Centre",
+       "address": "Corner of Mitchell Street and The Horsley Drive, Carramar NSW 2163",
+       "kind_note": "Counter service, disposal bin · Monday to Friday 8:30am-5pm",
+       "map": "Fairfield Community Health Centre, Corner of Mitchell Street and The Horsley Drive, Carramar NSW 2163"
+      },
+      {
+       "town": "Carramar",
+       "label": "FLYHT (Fairfield-Liverpool Youth Health Team)",
+       "address": "Corner of Mitchell Street and The Horsley Drive, Carramar NSW 2163",
+       "kind_note": "Counter service, disposal bin · Monday to Friday 8:30am-5pm",
+       "map": "FLYHT (Fairfield-Liverpool Youth Health Team), Corner of Mitchell Street and The Horsley Drive, Carramar NSW 2163"
+      },
+      {
+       "town": "Casino",
+       "label": "Casino Hospital",
+       "address": "70A Canterbury Street, Casino NSW 2470",
+       "kind_note": "Coin operated machine, dispensing chute, disposal bin · Available 24 hours"
+      },
+      {
+       "town": "Casino",
+       "label": "Casino Hospital Emergency Department",
+       "address": "Canterbury Street, Casino NSW 2471",
+       "kind_note": "Disposal bin · Available 24 hours",
+       "map": "Casino Hospital Emergency Department, Canterbury Street, Casino NSW 2471"
+      },
+      {
+       "town": "Castle Hill",
+       "label": "Hills Community Health Centre",
+       "address": "183-187 Excelsior Avenue, Castle Hill NSW 2154",
+       "kind_note": "Disposal bin · Monday to Friday 9am-5pm"
+      },
+      {
+       "town": "Cessnock",
+       "label": "Cessnock Pharmacotherapy",
+       "address": "View Street, Cessnock NSW 2325",
+       "kind_note": "Disposal bin · Monday to Friday 8am-4pm",
+       "map": "Cessnock Pharmacotherapy, View Street, Cessnock NSW 2325"
+      },
+      {
+       "town": "Cobar",
+       "label": "Cobar Multi Purpose Service",
+       "address": "35 Woodiwiss Avenue, Cobar NSW 2835",
+       "kind_note": "Free machine, disposal bin · Available 24 hours"
+      },
+      {
+       "town": "Coffs Harbour",
+       "label": "Coffs Harbour Health Campus",
+       "address": "345 Pacific Highway, Entrance D, Coffs Harbour NSW 2450",
+       "kind_note": "Staffed, disposal bin · Monday, Wednesday and Friday 8am to 12:30pm"
+      },
+      {
+       "town": "Collarenebri",
+       "label": "Collarenebri Multi Purpose Service",
+       "address": "62 Walgett Street, Collarenebri NSW 2833",
+       "kind_note": "Disposal bin · Available 24 hours"
+      },
+      {
+       "town": "Concord",
+       "label": "Concord Hospital - Adjacent to Emergency Department",
+       "address": "Hospital Road, Concord NSW 2138",
+       "kind_note": "Free machine, disposal bin · Available 24 hours",
+       "map": "Concord Hospital - Adjacent to Emergency Department, Hospital Road, Concord NSW 2138"
+      },
+      {
+       "town": "Condobolin",
+       "label": "Condobolin Multi Purpose Service",
+       "address": "Madline Street, Condobolin NSW 2877",
+       "kind_note": "Free machine, disposal bin · Available 24 hours",
+       "map": "Condobolin Multi Purpose Service, Madline Street, Condobolin NSW 2877"
+      },
+      {
+       "town": "Coolah",
+       "label": "Coolah Multi Purpose Service",
+       "address": "111-135 Martin Street, Coolah NSW 2843",
+       "kind_note": "Free machine, disposal bin · Available 24 hours"
+      },
+      {
+       "town": "Coolamon",
+       "label": "Coolamon Ganmain Hospital",
+       "address": "Buchanan Drive, Coolamon NSW 2701",
+       "kind_note": "Free dispensing chute, disposal bin · Available 24 hours",
+       "map": "Coolamon Ganmain Hospital, Buchanan Drive, Coolamon NSW 2701"
+      },
+      {
+       "town": "Cooma",
+       "label": "Cooma Community Health Centre",
+       "address": "Victoria Street, Cooma NSW 2630",
+       "kind_note": "Disposal bin, staffed · Monday to Friday 8:30am-5pm",
+       "map": "Cooma Community Health Centre, Victoria Street, Cooma NSW 2630"
+      },
+      {
+       "town": "Cooma",
+       "label": "Cooma Hospital",
+       "address": "2a Bent Street, Cooma NSW 2630",
+       "kind_note": "Internal dispensing chute, disposal bin · Available 24 hours"
+      },
+      {
+       "town": "Cooma",
+       "label": "Cooma Monaro Pathways",
+       "address": "Level 1 64-68 Vale Street, Cooma NSW 2630",
+       "kind_note": "Disposal bin, staffed · Monday to Friday 8:30am-5pm"
+      },
+      {
+       "town": "Coonabarabran",
+       "label": "Coonabarabran Multi Purpose Service",
+       "address": "101-103 Edwards Street, Coonabarabran NSW 2357",
+       "kind_note": "Free machine, disposal bin · Available 24 hours"
+      },
+      {
+       "town": "Coonamble",
+       "label": "Coonamble Multi Purpose Service",
+       "address": "150 Castlereagh Street, Coonamble NSW 2829",
+       "kind_note": "Free machine, disposal bin · Available 24 hours"
+      },
+      {
+       "town": "Cootamundra",
+       "label": "Cootamundra Hospital",
+       "address": "MacKay Street, Cootamundra NSW 2590",
+       "kind_note": "Free dispensing machine, disposal bin · Available 24 hours",
+       "map": "Cootamundra Hospital, MacKay Street, Cootamundra NSW 2590"
+      },
+      {
+       "town": "Corowa",
+       "label": "Corowa Hospital",
+       "address": "Guy Street, Corowa NSW 2646",
+       "kind_note": "Free dispensing machine, disposal bin · Available 24 hours",
+       "map": "Corowa Hospital, Guy Street, Corowa NSW 2646"
+      },
+      {
+       "town": "Cowra",
+       "label": "Cowra District Hospital",
+       "address": "Brisbane Street, Cowra NSW 2794",
+       "kind_note": "Free machine, disposal bin · Available 24 hours",
+       "map": "Cowra District Hospital, Brisbane Street, Cowra NSW 2794"
+      },
+      {
+       "town": "Cranebrook",
+       "label": "Cranebrook Community Health Centre",
+       "address": "Corner of Laycock Street and Borrowdale Way, Cranebrook NSW 2749",
+       "kind_note": "Internal dispensing chute, disposal bin · Monday to Friday 8:30am-5pm; Available 24 hours",
+       "map": "Cranebrook Community Health Centre, Corner of Laycock Street and Borrowdale Way, Cranebrook NSW 2749"
+      },
+      {
+       "town": "Crookwell",
+       "label": "Crookwell Hospital",
+       "address": "Kialla Road, Crookwell NSW 2583",
+       "kind_note": "Free dispensing machine, disposal bin · Available 24 hours",
+       "map": "Crookwell Hospital, Kialla Road, Crookwell NSW 2583"
+      },
+      {
+       "town": "Croydon",
+       "label": "Croydon Health Centre",
+       "address": "24 Liverpool Road, Croydon NSW 2132",
+       "kind_note": "Free machine, disposal bin · Available 24 hours"
+      },
+      {
+       "town": "Cudgen",
+       "label": "Tweed Valley Hospital Health Hub",
+       "address": "771 Cudgen Road, Cudgen NSW 2487",
+       "kind_note": "Staffed, coin operated machine, dispensing chute, disposal bin · Monday, Tuesday, Thursday and Friday 12:30pm-4pm"
+      },
+      {
+       "town": "Culcairn",
+       "label": "Culcairn Multi Purpose Service",
+       "address": "Balfour Street, Culcairn NSW 2660",
+       "kind_note": "Free dispensing machine, disposal bin · Available 24 hours",
+       "map": "Culcairn Multi Purpose Service, Balfour Street, Culcairn NSW 2660"
+      },
+      {
+       "town": "Dapto",
+       "label": "Dapto Community Health Centre",
+       "address": "4 Marshall Street, Dapto NSW 2530",
+       "kind_note": "Disposal bin · Monday to Friday 9am-5pm"
+      },
+      {
+       "town": "Dareton",
+       "label": "Dareton Primary and Community Health",
+       "address": "44-46 Tapio Street, Dareton NSW 2717",
+       "kind_note": "Free machine, disposal bin · Available 24 hours"
+      },
+      {
+       "town": "Darlinghurst",
+       "label": "Kirketon Road Centre",
+       "address": "Victoria Street (Above the fire station), Darlinghurst NSW 2010",
+       "kind_note": "Staffed, free machine, disposal bin",
+       "map": "Kirketon Road Centre, Victoria Street (Above the fire station), Darlinghurst NSW 2010"
+      },
+      {
+       "town": "Darlinghurst",
+       "label": "St Vincents Hospital",
+       "address": "Burton Street, Darlinghurst NSW 2010",
+       "kind_note": "Free machine, disposal bin · Available 24 hours",
+       "map": "St Vincents Hospital, Burton Street, Darlinghurst NSW 2010"
+      },
+      {
+       "town": "Deniliquin",
+       "label": "Deniliquin Community Health Centre",
+       "address": "2 Macauley Street, Deniliquin NSW 2710",
+       "kind_note": "Free dispensing machine, disposal bin · Monday to Friday 8:30am-5pm; Machine available 24 hours"
+      },
+      {
+       "town": "Deniliquin",
+       "label": "Deniliquin Hospital",
+       "address": "411 Charlotte Street, Deniliquin NSW 2710",
+       "kind_note": "Disposal bin · Available 24 hours"
+      },
+      {
+       "town": "Denman",
+       "label": "Denman Multi Purpose Service",
+       "address": "51-53 Ogilvie Street, Denman NSW 2328",
+       "kind_note": "Free machine, disposal bin · Machine available 24 hours"
+      },
+      {
+       "town": "Doonside",
+       "label": "Doonside Community Health Centre",
+       "address": "30 Birdwood Avenue, Doonside NSW 2767",
+       "kind_note": "Internal dispensing chute, disposal bin · Monday to Friday 9am-5pm"
+      },
+      {
+       "town": "Dorrigo",
+       "label": "Dorrigo Health Campus Emergency Department",
+       "address": "Beech Street, Dorrigo NSW 2453",
+       "kind_note": "Coin operated machine, disposal bin · Monday-Sunday 6am-9pm; Machine available 24 hours",
+       "map": "Dorrigo Health Campus Emergency Department, Beech Street, Dorrigo NSW 2453"
+      },
+      {
+       "town": "Dubbo",
+       "label": "Dubbo Base Hospital",
+       "address": "Myall Street, Dubbo NSW 2830",
+       "kind_note": "Coin operated machine, disposal bin · Available 24 hours",
+       "map": "Dubbo Base Hospital, Myall Street, Dubbo NSW 2830"
+      },
+      {
+       "town": "Dubbo",
+       "label": "Dubbo Primary and Community Health",
+       "address": "2 Palmer Street, Dubbo NSW 2830",
+       "kind_note": "Free machine, disposal bin · Available 24 hours"
+      },
+      {
+       "town": "Dubbo",
+       "label": "Dubbo Sexual Health",
+       "address": "203 Brisbane Street, Dubbo NSW 2830",
+       "kind_note": "Internal dispensing chute, disposal bin · Monday to Friday 9am-5pm"
+      },
+      {
+       "town": "Dunedoo",
+       "label": "Dunedoo Multi Purpose Service",
+       "address": "Digilah Street, Dunedoo NSW 2844",
+       "kind_note": "Free machine, disposal bin · Available 24 hours",
+       "map": "Dunedoo Multi Purpose Service, Digilah Street, Dunedoo NSW 2844"
+      },
+      {
+       "town": "Dungog",
+       "label": "Dungog Community Hospital",
+       "address": "22 Hospital Road, Dungog NSW 2420",
+       "kind_note": "Disposal bin · Available 24 hours"
+      },
+      {
+       "town": "Dungog",
+       "label": "Dungog Information Centre",
+       "address": "198 Dowling Street, Dungog NSW 2420",
+       "kind_note": "Disposal bin"
+      }
+     ]
+    },
+    {
+     "name": "Towns E to K",
+     "outlets": [
+      {
+       "town": "Eastwood",
+       "label": "Ryde Hospital Emergency Department",
+       "address": "Denistone Road, Eastwood NSW 2122",
+       "kind_note": "Internal dispensing chute, disposal bin · Available 24 hours",
+       "map": "Ryde Hospital Emergency Department, Denistone Road, Eastwood NSW 2122"
+      },
+      {
+       "town": "Eden",
+       "label": "Eden Community Health Centre",
+       "address": "143 Imlay Street, Eden NSW 2551",
+       "kind_note": "Disposal bin · Monday to Friday 8:30am-5pm"
+      },
+      {
+       "town": "Emmaville",
+       "label": "Emmaville Hospital (Vegetable Creek Hospital)",
+       "address": "13-33 Glen Innes Road, Emmaville NSW 2371",
+       "kind_note": "Free machine, disposal bin · Available 24 hours"
+      },
+      {
+       "town": "Erina",
+       "label": "Erina Community Health",
+       "address": "169 The Entrance Road, Front carpark, Erina NSW 2250",
+       "kind_note": "Disposal bin · Available 24 hours"
+      },
+      {
+       "town": "Eugowra",
+       "label": "Eugowra Memorial Multi Purpose Health Service",
+       "address": "3 Hill Street, Eugowra NSW 2806",
+       "kind_note": "Disposal bin · Available 24 hours"
+      },
+      {
+       "town": "Evans Head",
+       "label": "Evans Head Health One",
+       "address": "2 School Ln, Evans Head NSW 2473",
+       "kind_note": "Coin operated machine, disposal bin · Monday to Friday 8am-4:30pm; Machine available 24 hours"
+      },
+      {
+       "town": "Finley",
+       "label": "Finley Hospital",
+       "address": "Dawe Avenue, Finley NSW 2713",
+       "kind_note": "Free dispensing machine, disposal bin · Available 24 hours",
+       "map": "Finley Hospital, Dawe Avenue, Finley NSW 2713"
+      },
+      {
+       "town": "Forbes",
+       "label": "Forbes Hospital",
+       "address": "Elgin Street, Forbes NSW 2871",
+       "kind_note": "Free machine, disposal bin · Available 24 hours",
+       "map": "Forbes Hospital, Elgin Street, Forbes NSW 2871"
+      },
+      {
+       "town": "Forster",
+       "label": "Forster Community Health Centre",
+       "address": "14 Breese Parade, Forster NSW 2328",
+       "kind_note": "Coin operated machine, disposal bin · Monday to Friday 8:30am-5pm"
+      },
+      {
+       "town": "Forster",
+       "label": "Tobwabba/Cabarita Aboriginal Medical Centre",
+       "address": "68A Macintosh Street, Forster NSW 2428",
+       "kind_note": "Disposal bin · Monday to Thursday 8:30am-5pm; Friday 8:30am-3pm"
+      },
+      {
+       "town": "Frenchs Forest",
+       "label": "Northern Beaches Hospital Emergency Department",
+       "address": "105 Frenchs Forest Road, Frenchs Forest NSW 2086",
+       "kind_note": "Free machine, disposal bin · Available 24 hours"
+      },
+      {
+       "town": "Gilgandra",
+       "label": "Gilgandra Multi Purpose Service",
+       "address": "6 Chelmsford Avenue, Gilgandra NSW 2827",
+       "kind_note": "Free machine, disposal bin · Available 24 hours"
+      },
+      {
+       "town": "Glen Innes",
+       "label": "Glen Innes Community Health Centre",
+       "address": "Taylor Street, Glen Innes NSW 2370",
+       "kind_note": "Free machine, disposal bin · Available 24 hours",
+       "map": "Glen Innes Community Health Centre, Taylor Street, Glen Innes NSW 2370"
+      },
+      {
+       "town": "Glenroy",
+       "label": "Albury Wodonga Aboriginal Health",
+       "address": "644 Daniel Street, Glenroy NSW 2640",
+       "kind_note": "Internal dispensing chute, disposal bin · Monday to Friday 8:30am-5pm"
+      },
+      {
+       "town": "Gloucester",
+       "label": "Gloucester Hospital Roma Ward",
+       "address": "Church Street, Gloucester NSW 2423",
+       "kind_note": "Coin operated machine, disposal bin · Machine available 24 hours",
+       "map": "Gloucester Hospital Roma Ward, Church Street, Gloucester NSW 2423"
+      },
+      {
+       "town": "Gloucester",
+       "label": "Gloucester Soldiers' Memorial Hospital",
+       "address": "166-182 Church Street, Gloucester NSW 2423",
+       "kind_note": "Disposal bin · Available 24 hours"
+      },
+      {
+       "town": "Goodooga",
+       "label": "Goodooga Health Centre",
+       "address": "59 Hammond Street, Goodooga NSW 2831",
+       "kind_note": "Disposal bin · Monday to Friday 9am-5pm"
+      },
+      {
+       "town": "Goonellabah",
+       "label": "Goonellabah Community Health Centre",
+       "address": "37 Oliver Avenue, Goonellabah NSW 2480",
+       "kind_note": "Disposal bin · Monday to Friday 8:30am-4:30pm"
+      },
+      {
+       "town": "Gosford",
+       "label": "Gosford Needle Syringe Program",
+       "address": "Gosford Hospital, Rear of 69-71 Holden Street, Gosford NSW 2250",
+       "kind_note": "Staffed, free machine, disposal bin · Monday to Friday 8:30am-4:30pm"
+      },
+      {
+       "town": "Goulburn",
+       "label": "Goulburn Community Health Centre",
+       "address": "130 Goldsmith Street, Goulburn NSW 2580",
+       "kind_note": "Free dispensing chutes and machine, disposal bin, staffed · Monday to Friday 8:30am-5pm; Available 24 hours"
+      },
+      {
+       "town": "Goulburn",
+       "label": "Goulburn Pathways",
+       "address": "23-25 Montague Street, Goulburn NSW 2580",
+       "kind_note": "Disposal bin, staffed · Monday to Friday 8:30am-5pm"
+      },
+      {
+       "town": "Grafton",
+       "label": "Grafton Emergency Department",
+       "address": "174 Arthur Street, Grafton NSW 2460",
+       "kind_note": "Disposal bin · Available 24 hours"
+      },
+      {
+       "town": "Grafton",
+       "label": "Grafton Hospital",
+       "address": "174 Arthur Street, Grafton NSW 2460",
+       "kind_note": "Staffed, disposal bin · Monday, Wednesday and Friday 8:30am-12:30pm"
+      },
+      {
+       "town": "Grenfell",
+       "label": "Grenfell Multi Purpose Service",
+       "address": "80-96 Cowra Road, Grenfell NSW 2810",
+       "kind_note": "Free machine, disposal bin · Available 24 hours"
+      },
+      {
+       "town": "Griffith",
+       "label": "Griffith Aboriginal Medical Service",
+       "address": "38-42 Jondaryan Avenue, Griffith NSW 2680",
+       "kind_note": "Internal dispensing chute, disposal bin · Monday to Friday 8:30am-5pm"
+      },
+      {
+       "town": "Griffith",
+       "label": "Griffith Ambulatory Care Hub",
+       "address": "Noreebar Avenue, Griffith NSW 2680",
+       "kind_note": "Free Dispensing machine, disposal bin, staffed · Monday to Friday 8:30am-5pm; Machine available 24 hours",
+       "map": "Griffith Ambulatory Care Hub, Noreebar Avenue, Griffith NSW 2680"
+      },
+      {
+       "town": "Griffith",
+       "label": "Griffith Hospital",
+       "address": "Noorebar Avenue, Griffith NSW 2680",
+       "kind_note": "Free dispensing machine, disposal bin · Available 24 hours",
+       "map": "Griffith Hospital, Noorebar Avenue, Griffith NSW 2680"
+      },
+      {
+       "town": "Griffith",
+       "label": "Griffith Murrumbidgee Pathways",
+       "address": "368 Banna Avenue, Griffith NSW 2680",
+       "kind_note": "Free dispensing machine, disposal bin, staffed · Monday to Friday 8:30am-5pm; Machine available 24 hours"
+      },
+      {
+       "town": "Griffith",
+       "label": "Pathways Murrumbidgee Griffith",
+       "address": "368 Banna Avenue, Griffith NSW 2680",
+       "kind_note": "Free dispensing chutes and machine, disposal bin, staffed · Monday to Friday 9am-4pm"
+      },
+      {
+       "town": "Gulargambone",
+       "label": "Gulargambone Multi Purpose Service",
+       "address": "51 Bourbah Street, Gulargambone NSW 2828",
+       "kind_note": "Free machine, disposal bin · Available 24 hours"
+      },
+      {
+       "town": "Gulgong",
+       "label": "Gulgong Multi Purpose Service",
+       "address": "34 Goolma Road, Gulgong NSW 2852",
+       "kind_note": "Free machine, disposal bin · Available 24 hours"
+      },
+      {
+       "town": "Gundagai",
+       "label": "Gundagai Multi Purpose Service",
+       "address": "56 Tor Street, Gundagai NSW 2722",
+       "kind_note": "Free dispensing machine, disposal bin · Available 24 hours"
+      },
+      {
+       "town": "Gunnedah",
+       "label": "Gunnedah District Hospital",
+       "address": "Marquis Street, Gunnedah NSW 2380",
+       "kind_note": "Free machine, disposal bin · Available 24 hours",
+       "map": "Gunnedah District Hospital, Marquis Street, Gunnedah NSW 2380"
+      },
+      {
+       "town": "Guyra",
+       "label": "Guyra Multi Purpose Service",
+       "address": "Sole Street, Guyra NSW 2365",
+       "kind_note": "Free machine, disposal bin · Available 24 hours",
+       "map": "Guyra Multi Purpose Service, Sole Street, Guyra NSW 2365"
+      },
+      {
+       "town": "Hamilton South",
+       "label": "Rosella Cottage",
+       "address": "2A Neill Terrace, Hamilton South NSW 2303",
+       "kind_note": "Disposal bin · Available 24 hours"
+      },
+      {
+       "town": "Harden",
+       "label": "Murrumburrah-Harden District Hospital",
+       "address": "Swift Street, Harden NSW 2587",
+       "kind_note": "Free dispensing machine, disposal bin · Available 24 hours",
+       "map": "Murrumburrah-Harden District Hospital, Swift Street, Harden NSW 2587"
+      },
+      {
+       "town": "Hay",
+       "label": "Hay Hospital",
+       "address": "Murray Street, Hay NSW 2711",
+       "kind_note": "Free dispensing machine, disposal bin · Available 24 hours",
+       "map": "Hay Hospital, Murray Street, Hay NSW 2711"
+      },
+      {
+       "town": "Henty",
+       "label": "Henty Hospital",
+       "address": "7 Keighran Street, Henty NSW 2658",
+       "kind_note": "Free dispensing machine, disposal bin · Available 24 hours"
+      },
+      {
+       "town": "Hillston",
+       "label": "Hillston District Hospital",
+       "address": "Burns Street, Hillston NSW 2675",
+       "kind_note": "Free dispensing machine, disposal bin · Available 24 hours",
+       "map": "Hillston District Hospital, Burns Street, Hillston NSW 2675"
+      },
+      {
+       "town": "Holbrook",
+       "label": "Holbrook District Hospital",
+       "address": "Bowler Street, Holbrook NSW 2644",
+       "kind_note": "Free dispensing machine, disposal bin · Available 24 hours",
+       "map": "Holbrook District Hospital, Bowler Street, Holbrook NSW 2644"
+      },
+      {
+       "town": "Hornsby",
+       "label": "Hornsby Hospital Drug and Alcohol Services",
+       "address": "Between James Park and Building, 51/4 Lowe Road, Hornsby NSW 2077",
+       "kind_note": "Free machine, disposal bin · Available 24 hours"
+      },
+      {
+       "town": "Hornsby",
+       "label": "Hornsby Hospital Emergency Department",
+       "address": "Palmerstone Road, Hornsby NSW 2077",
+       "kind_note": "Free machine, internal dispensing chute, disposal bin · Available 24 hours",
+       "map": "Hornsby Hospital Emergency Department, Palmerstone Road, Hornsby NSW 2077"
+      },
+      {
+       "town": "Iluka",
+       "label": "Iluka Community Health Centre",
+       "address": "Corner of Duke and Micalo Street, Iluka NSW 2466",
+       "kind_note": "Coin operated machine, disposal bin",
+       "map": "Iluka Community Health Centre, Corner of Duke and Micalo Street, Iluka NSW 2466"
+      },
+      {
+       "town": "Ingleburn",
+       "label": "Ingleburn Community Health Centre",
+       "address": "59 A Cumberland Road, Ingleburn NSW 2565",
+       "kind_note": "Counter service, disposal bin · Monday to Friday 8:30am-5pm"
+      },
+      {
+       "town": "Inverell",
+       "label": "Inverell Accident and Emergency Department",
+       "address": "Swanbrook Road, Inverell NSW 2360",
+       "kind_note": "Free machine, disposal bin · Available 24 hours",
+       "map": "Inverell Accident and Emergency Department, Swanbrook Road, Inverell NSW 2360"
+      },
+      {
+       "town": "Inverell",
+       "label": "Inverell Community Health Centre",
+       "address": "Swanbrook Road, Inverell NSW 2360",
+       "kind_note": "Internal dispensing chute, disposal bin · Monday to Friday 8:30am-3pm",
+       "map": "Inverell Community Health Centre, Swanbrook Road, Inverell NSW 2360"
+      },
+      {
+       "town": "Inverell",
+       "label": "Linking Together",
+       "address": "16 Waratah Avenue, Inverell NSW 2360",
+       "kind_note": "Disposal bin · Monday to Friday 8:30am-4:30pm"
+      },
+      {
+       "town": "Islington",
+       "label": "ACON",
+       "address": "129 Maitland Road, Islington NSW 2296",
+       "kind_note": "Disposal bin"
+      },
+      {
+       "town": "Ivanhoe",
+       "label": "Ivanhoe Multi Purpose Service",
+       "address": "93 Columbus Street, Ivanhoe NSW 2878",
+       "kind_note": "Free machine, disposal bin · Monday to Friday 9am-5pm"
+      },
+      {
+       "town": "Jerilderie",
+       "label": "Jerilderie Hospital",
+       "address": "Newell Highway, Jerilderie NSW 2716",
+       "kind_note": "Internal dispensing chute, disposal bin · Available 24 hours",
+       "map": "Jerilderie Hospital, Newell Highway, Jerilderie NSW 2716"
+      },
+      {
+       "town": "Jindabyne",
+       "label": "Jindabyne Health One",
+       "address": "5 Thredbo Place, Jindabyne NSW 2627",
+       "kind_note": "Free dispensing machine, disposal bin · Available 24 hours"
+      },
+      {
+       "town": "Junee",
+       "label": "Junee Health Service",
+       "address": "67 Broadway Street, Junee NSW 2663",
+       "kind_note": "Free dispensing machine, disposal bin · Available 24 hours"
+      },
+      {
+       "town": "Katoomba",
+       "label": "Blue Mountains Hospital Emergency Department",
+       "address": "Great Western Highway, Katoomba NSW 2780",
+       "kind_note": "Free machine, disposal bin · Available 24 hours",
+       "map": "Blue Mountains Hospital Emergency Department, Great Western Highway, Katoomba NSW 2780"
+      },
+      {
+       "town": "Katoomba",
+       "label": "Blue Mountains Hospital Emergency Department",
+       "address": "1 Woodlands Road, Katoomba NSW 2780",
+       "kind_note": "Internal dispensing chute, disposal bin, free machine · Available 24 hours"
+      },
+      {
+       "town": "Katoomba",
+       "label": "Katoomba Community Health Centre",
+       "address": "93 Waratah Street, Katoomba NSW 2780",
+       "kind_note": "Internal dispensing chute, disposal bin · Monday to Friday 8:30am-4:30pm; Available 24 hours"
+      },
+      {
+       "town": "Kempsey",
+       "label": "Kempsey District Hospital",
+       "address": "119 River Street, Kempsey NSW 2440",
+       "kind_note": "Staffed, disposal bin · Monday, Tuesday, Thursday and Friday 9:30am-12:30pm"
+      },
+      {
+       "town": "Kempsey",
+       "label": "Kempsey District Hospital Emergency Department",
+       "address": "119 River Street, Kempsey NSW 2440",
+       "kind_note": "Dispensing chute · Monday to Sunday 6am-9pm; Machine available 24 hours"
+      },
+      {
+       "town": "Kempsey",
+       "label": "Kempsey District Hospital Primary and Community Care",
+       "address": "119 River Street, Kempsey NSW 2440",
+       "kind_note": "Disposal bin · Monday to Friday 8:30am-4:30pm; Machine available 24 hours"
+      },
+      {
+       "town": "Kiama",
+       "label": "Kiama Integrated Primary and Community Health Centre",
+       "address": "14B Bonaira Street, Kiama NSW 2533",
+       "kind_note": "Disposal bin, counter service · Monday to Friday 9am-5pm"
+      },
+      {
+       "town": "Killarney Vale",
+       "label": "Long Jetty Needle Syringe Program Building",
+       "address": "Rear of Long Jetty Hospital, Wyong Road, Killarney Vale NSW 2261",
+       "kind_note": "Staffed, free machine, disposal bin · Monday to Friday 8:30am-5pm",
+       "map": "Long Jetty Needle Syringe Program Building, Rear of Long Jetty Hospital, Wyong Road, Killarney Vale NSW 2261"
+      },
+      {
+       "town": "Kingswood",
+       "label": "Westblock, Nepean Hospital",
+       "address": "Building C, 88 Parker Street, Kingswood NSW 2747",
+       "kind_note": "Free fitpack machine, disposal bin · Available 24 hours"
+      },
+      {
+       "town": "Kogarah",
+       "label": "St George Hospital",
+       "address": "Gray Street, Kogarah NSW 2217",
+       "kind_note": "Disposal bin · Available 24 hours",
+       "map": "St George Hospital, Gray Street, Kogarah NSW 2217"
+      },
+      {
+       "town": "Kyogle",
+       "label": "Kyogle Hospital",
+       "address": "199 Summerland Way, Kyogle NSW 2474",
+       "kind_note": "Free machine, dispensing chute, disposal bin · Available 24 hours"
+      }
+     ]
+    },
+    {
+     "name": "Towns L to M",
+     "outlets": [
+      {
+       "town": "Lake Cargelligo",
+       "label": "Lake Cargelligo Multi Purpose Service",
+       "address": "34 Uabba Street, Lake Cargelligo NSW 2672",
+       "kind_note": "Free dispensing chute, disposal bin · Available 24 hours"
+      },
+      {
+       "town": "Laurieton",
+       "label": "Camden Haven HealthOne",
+       "address": "66 Norman Street, Laurieton NSW 2443",
+       "kind_note": "Coin operated machine, dispensing chute, disposal bin · Monday-Friday 8:30am-4:30pm"
+      },
+      {
+       "town": "Lawson",
+       "label": "Lawson Community Health Centre",
+       "address": "Honour Avenue, Lawson NSW 2783",
+       "kind_note": "Internal dispensing chute, disposal bin · Monday to Friday 8:30am-4:30pm; Available 24 hours",
+       "map": "Lawson Community Health Centre, Honour Avenue, Lawson NSW 2783"
+      },
+      {
+       "town": "Leeton",
+       "label": "Leeton Hospital",
+       "address": "Corner of Palm and Wade Avenue, Leeton NSW 2705",
+       "kind_note": "Free dispensing machine, disposal bin · Available 24 hours",
+       "map": "Leeton Hospital, Corner of Palm and Wade Avenue, Leeton NSW 2705"
+      },
+      {
+       "town": "Lightning Ridge",
+       "label": "Lightning Ridge Multi Purpose Service",
+       "address": "Lot One, Pandora Street, Lightning Ridge NSW 2834",
+       "kind_note": "Free machine, disposal bin · Available 24 hours",
+       "map": "Lightning Ridge Multi Purpose Service, Lot One, Pandora Street, Lightning Ridge NSW 2834"
+      },
+      {
+       "town": "Lightning Ridge",
+       "label": "Lightning Ridge Primary and Community Health",
+       "address": "Lot One Pandora Street, Lightning Ridge NSW 2834",
+       "kind_note": "Disposal bin · Monday to Friday 9am-5pm",
+       "map": "Lightning Ridge Primary and Community Health, Lot One Pandora Street, Lightning Ridge NSW 2834"
+      },
+      {
+       "town": "Lilyfield",
+       "label": "WHOS",
+       "address": "128 Church Street, Lilyfield NSW 2040",
+       "kind_note": "Internal dispensing"
+      },
+      {
+       "town": "Lismore",
+       "label": "ACON Northern Rivers",
+       "address": "Suite 4P/17 Conway Street, Lismore NSW 2480",
+       "kind_note": "Disposal bin · Monday to Friday 8:30am-5pm"
+      },
+      {
+       "town": "Lismore",
+       "label": "Lismore Needle Syringe Program",
+       "address": "50 Hunter Street, Lismore NSW 2480",
+       "kind_note": "Staffed, coin operated machine, disposal bin · Monday to Friday 8:30am-12pm; Machine available 24 hours"
+      },
+      {
+       "town": "Lismore",
+       "label": "Lismore Sexual Health Service",
+       "address": "4 Shepherd Lane, Lismore NSW 2481",
+       "kind_note": "Dispensing chute · Available 24 hours"
+      },
+      {
+       "town": "Lismore",
+       "label": "Little Uralba Street",
+       "address": "Little Uralba Street, next to Ambulance Bay, Lismore NSW 2480",
+       "kind_note": "Free machine, disposal bin · Available 24 hours",
+       "map": "Little Uralba Street, Little Uralba Street, next to Ambulance Bay, Lismore NSW 2480"
+      },
+      {
+       "town": "Lithgow",
+       "label": "Lithgow Community Health Centre",
+       "address": "Cnr Col Drewe Drive and Great Western Hwy, Lithgow NSW 2790",
+       "kind_note": "Internal dispensing chutes, external dispensing chutes, disposal bin · Monday to Friday 8:30am-5pm; Available 24 hours",
+       "map": "Lithgow Community Health Centre, Cnr Col Drewe Drive and Great Western Hwy, Lithgow NSW 2790"
+      },
+      {
+       "town": "Lithgow",
+       "label": "Lithgow Emergency Department Entrance",
+       "address": "Col Crewe Drive, Lithgow NSW 2790",
+       "kind_note": "Disposal bin · Available 24 hours",
+       "map": "Lithgow Emergency Department Entrance, Col Crewe Drive, Lithgow NSW 2790"
+      },
+      {
+       "town": "Liverpool",
+       "label": "Health ConneXions - Health Services Building",
+       "address": "Entrance Q - Liverpool Hospital, Corner of Goulburn and Campbell Streets, Liverpool NSW 2170",
+       "kind_note": "Staffed, disposal bin · Monday to Friday 9am-4:30pm",
+       "map": "Health ConneXions - Health Services Building, Entrance Q - Liverpool Hospital, Corner of Goulburn and Campbell Streets, Liverpool NSW 2170"
+      },
+      {
+       "town": "Liverpool",
+       "label": "Liverpool Hospital Emergency Department",
+       "address": "Corner of Goulburn Street and Elizabeth Street, Liverpool NSW 2170",
+       "kind_note": "Counter service, free machines, disposal bin · Available 24 hours",
+       "map": "Liverpool Hospital Emergency Department, Corner of Goulburn Street and Elizabeth Street, Liverpool NSW 2170"
+      },
+      {
+       "town": "Liverpool",
+       "label": "Liverpool Sexual Health Clinic",
+       "address": "Ground floor, 13 Elizabeth Street, Liverpool NSW 2170",
+       "kind_note": "Internal dispensing chute, disposal bin · Monday to Wednesday 8:30am-5pm, Thursday 1:30pm-7:30pm, Friday 8am-4pm"
+      },
+      {
+       "town": "Lockhart",
+       "label": "Lockhart Hospital",
+       "address": "Hebden Street, Lockhart NSW 2656",
+       "kind_note": "Free dispensing chute, disposal bin · Available 24 hours",
+       "map": "Lockhart Hospital, Hebden Street, Lockhart NSW 2656"
+      },
+      {
+       "town": "Maclean",
+       "label": "Maclean Community Health Centre",
+       "address": "21 Union Street, Maclean NSW 2463",
+       "kind_note": "Coin operated machine, disposal bin · Monday to Friday 8am-4pm; Machine available 24 hours"
+      },
+      {
+       "town": "Maclean",
+       "label": "Maclean Hospital Emergency Department",
+       "address": "21 Union Street, Maclean NSW 2463",
+       "kind_note": "Disposal bin · Monday to Sunday 6am-9pm"
+      },
+      {
+       "town": "Manilla",
+       "label": "Manilla Hospital",
+       "address": "Court Street, Manilla NSW 2346",
+       "kind_note": "Internal dispensing chute, disposal bin · Available 24 hours",
+       "map": "Manilla Hospital, Court Street, Manilla NSW 2346"
+      },
+      {
+       "town": "Marrickville",
+       "label": "The Gender Centre",
+       "address": "10 Lilydale Street, Marrickville NSW 2204",
+       "kind_note": "Internal dispensing · 9-12pm and 1-4:30pm"
+      },
+      {
+       "town": "Menindee",
+       "label": "Menindee Health Service",
+       "address": "21 Perry Street Menindee, Menindee NSW 2879",
+       "kind_note": "Free machine, disposal bin · Available 24 hours"
+      },
+      {
+       "town": "Merriwa",
+       "label": "Merriwa Multi Purpose Service",
+       "address": "60 MacKenzie Street, Merriwa NSW 2329",
+       "kind_note": "Internal dispensing chute, disposal bin · Available 24 hours"
+      },
+      {
+       "town": "Merrylands",
+       "label": "Merrylands Needle Syringe Program",
+       "address": "14 Memorial Avenue, Merrylands NSW 2160",
+       "kind_note": "Coin operated machine, internal dispensing chute, disposal bin · Monday to Friday 9am-5pm"
+      },
+      {
+       "town": "Metford",
+       "label": "Maitland Hospital",
+       "address": "51 Metford Road, Metford NSW 2320",
+       "kind_note": "Disposal bin · Machine available 24 hours"
+      },
+      {
+       "town": "Miller",
+       "label": "Budyari Aboriginal Community Health Centre",
+       "address": "18 Woodward Crescent, Miller NSW 2168",
+       "kind_note": "Counter service, disposal bin · Monday to Friday 8:30am-5pm"
+      },
+      {
+       "town": "Miller",
+       "label": "The Hub (CORE Community Services)",
+       "address": "16 Woodward Crescent, Miller NSW 2168",
+       "kind_note": "Internal dispensing cabinet, disposal bin · Monday to Friday 9am-4:30pm"
+      },
+      {
+       "town": "Milton",
+       "label": "Milton Ulladulla Hospital",
+       "address": "104 Princes Highway, Milton NSW 2538",
+       "kind_note": "Free machine, disposal bin · Monday to Friday 9am-5pm; Machine available 24 hours"
+      },
+      {
+       "town": "Molong",
+       "label": "Molong Health Services",
+       "address": "King Street Molong, Molong NSW 2866",
+       "kind_note": "Free machine, disposal bin · Available 24 hours",
+       "map": "Molong Health Services, King Street Molong, Molong NSW 2866"
+      },
+      {
+       "town": "Molong",
+       "label": "Molong Primary and Community Health",
+       "address": "103 Bank Street, Molong NSW 2866",
+       "kind_note": "Disposal bin · Monday to Friday 9am-5pm"
+      },
+      {
+       "town": "Mona Vale",
+       "label": "Mona Vale Hospital Emergency Department",
+       "address": "Coronation Street, Mona Vale NSW 2103",
+       "kind_note": "Free machine, disposal bin · Available 24 hours",
+       "map": "Mona Vale Hospital Emergency Department, Coronation Street, Mona Vale NSW 2103"
+      },
+      {
+       "town": "Moree",
+       "label": "Moree Accident and Emergency Department",
+       "address": "66 Alice Street, Moree NSW 2400",
+       "kind_note": "Free machine, disposal bin · Available 24 hours"
+      },
+      {
+       "town": "Moree",
+       "label": "PIUS X Aboriginal Medical Centre",
+       "address": "Anne Street, Moree NSW 2400",
+       "kind_note": "Disposal bin · Monday to Friday 9am-5pm",
+       "map": "PIUS X Aboriginal Medical Centre, Anne Street, Moree NSW 2400"
+      },
+      {
+       "town": "Moruya",
+       "label": "Moruya Community Health Centre",
+       "address": "River Street, Moruya NSW 2537",
+       "kind_note": "Disposal bin · Monday to Friday 8:30am-5pm",
+       "map": "Moruya Community Health Centre, River Street, Moruya NSW 2537"
+      },
+      {
+       "town": "Moruya",
+       "label": "Moruya Hospital",
+       "address": "River Street, Moruya NSW 2537",
+       "kind_note": "Free dispensing machine, disposal bin · Available 24 hours",
+       "map": "Moruya Hospital, River Street, Moruya NSW 2537"
+      },
+      {
+       "town": "Mount Druitt",
+       "label": "Mt Druitt Hospital Emergency Department",
+       "address": "75 Railway Street, Mount Druitt NSW 2770",
+       "kind_note": "Internal dispensing chute, disposal bin · Available 24 hours"
+      },
+      {
+       "town": "Mount Druitt",
+       "label": "Mt Druitt Needle Syringe Program",
+       "address": "Kelly Close Services, Mount Druitt NSW 2770",
+       "kind_note": "Staffed, coin operated machine, disposal bin · Monday to Friday 9am-4pm; (closed daily 1-1:30pm)",
+       "map": "Mt Druitt Needle Syringe Program, Kelly Close Services, Mount Druitt NSW 2770"
+      },
+      {
+       "town": "Mount Warrigal",
+       "label": "Shellharbour Hospital",
+       "address": "15-17 Madigan Boulevarde, Mount Warrigal NSW 2528",
+       "kind_note": "Free machine, disposal bin · Available 24 hours"
+      },
+      {
+       "town": "Mudgee",
+       "label": "Mudgee Community Health",
+       "address": "Corner of Church and Meares Streets, Mudgee NSW 2850",
+       "kind_note": "Disposal bin · Monday to Friday 9am-5pm",
+       "map": "Mudgee Community Health, Corner of Church and Meares Streets, Mudgee NSW 2850"
+      },
+      {
+       "town": "Mudgee",
+       "label": "Mudgee Health Service",
+       "address": "Corner of Meares and Lewis Streets, Mudgee NSW 2850",
+       "kind_note": "Coin operated machine, disposal bin · Available 24 hours",
+       "map": "Mudgee Health Service, Corner of Meares and Lewis Streets, Mudgee NSW 2850"
+      },
+      {
+       "town": "Murrurundi",
+       "label": "Murrurundi-Wilson Memorial Community Hospital",
+       "address": "Corner of O'Connell Street and Paradise Road, Murrurundi NSW 2338",
+       "kind_note": "Internal dispensing chute, disposal bin · Available 24 hours",
+       "map": "Murrurundi-Wilson Memorial Community Hospital, Corner of O'Connell Street and Paradise Road, Murrurundi NSW 2338"
+      },
+      {
+       "town": "Murwillumbah",
+       "label": "Murwillumbah Community Health Centre",
+       "address": "8-10 Nullum Street, Murwillumbah NSW 2484",
+       "kind_note": "Staffed, disposal bin · Tuesday and Thursday 10am-12:30pm"
+      },
+      {
+       "town": "Murwillumbah",
+       "label": "Murwillumbah Hospital Emergency Department",
+       "address": "Ewing Street, Murwillumbah NSW 2484",
+       "kind_note": "Coin operated machine, disposal bin · Machine available 24 hours",
+       "map": "Murwillumbah Hospital Emergency Department, Ewing Street, Murwillumbah NSW 2484"
+      },
+      {
+       "town": "Muswellbrook",
+       "label": "Muswellbrook District Hospital",
+       "address": "Brentwood Street, Muswellbrook NSW 2333",
+       "kind_note": "Free machine, coin operated machine, disposal bin · Machine available 24 hours",
+       "map": "Muswellbrook District Hospital, Brentwood Street, Muswellbrook NSW 2333"
+      },
+      {
+       "town": "Muswellbrook",
+       "label": "Upper Hunter Community Services",
+       "address": "Corner of Bridge Street and Market Street, Muswellbrook NSW 2333",
+       "kind_note": "Free machine, disposal bin",
+       "map": "Upper Hunter Community Services, Corner of Bridge Street and Market Street, Muswellbrook NSW 2333"
+      }
+     ]
+    },
+    {
+     "name": "Towns N to R",
+     "outlets": [
+      {
+       "town": "Narellan",
+       "label": "Narellan Community Health Centre",
+       "address": "14 Queen Street, Narellan NSW 2567",
+       "kind_note": "Counter service, disposal bin · Monday to Friday 8:30am-5pm"
+      },
+      {
+       "town": "Narooma",
+       "label": "Narooma Community Health Centre",
+       "address": "Corner of Field Street and Graham Street, Narooma NSW 2546",
+       "kind_note": "Disposal bin · Monday to Friday 8:30am-5pm",
+       "map": "Narooma Community Health Centre, Corner of Field Street and Graham Street, Narooma NSW 2546"
+      },
+      {
+       "town": "Narooma",
+       "label": "Narooma Katungul",
+       "address": "26 Princess Highway, Narooma NSW 2546",
+       "kind_note": "Internal dispensing chute, disposal bin · Monday to Friday 8:30am-5pm"
+      },
+      {
+       "town": "Narrabri",
+       "label": "Narrabri Accident and Emergency Department",
+       "address": "66 Gibbons Street, Narrabri NSW 2390",
+       "kind_note": "Internal dispensing chute, disposal bin · Available 24 hours"
+      },
+      {
+       "town": "Narrabri",
+       "label": "Narrabri Community Health Centre",
+       "address": "66 Gibbons Street, Narrabri NSW 2390",
+       "kind_note": "Free machine, disposal bin · Available 24 hours"
+      },
+      {
+       "town": "Narrandera",
+       "label": "Narrandera Hospital",
+       "address": "Corner of Douglas Street and Adams Street, Narrandera NSW 2700",
+       "kind_note": "Free dispensing machine, disposal bin · Available 24 hours",
+       "map": "Narrandera Hospital, Corner of Douglas Street and Adams Street, Narrandera NSW 2700"
+      },
+      {
+       "town": "Narromine",
+       "label": "Narromine Multi Purpose Service",
+       "address": "128 Cathundril Street, Narromine NSW 2821",
+       "kind_note": "Free machine, disposal bin · Available 24 hours"
+      },
+      {
+       "town": "Nelson Bay",
+       "label": "Nelson Bay Community Health Centre",
+       "address": "Kerrigan Street, Nelson Bay NSW 2315",
+       "kind_note": "Free machine, disposal bin · Available 24 hours",
+       "map": "Nelson Bay Community Health Centre, Kerrigan Street, Nelson Bay NSW 2315"
+      },
+      {
+       "town": "Nelson Bay",
+       "label": "Nelson Bay-Tomaree Community Hospital",
+       "address": "Trevally Street, Nelson Bay NSW 2316",
+       "kind_note": "Disposal bin · Available 24 hours",
+       "map": "Nelson Bay-Tomaree Community Hospital, Trevally Street, Nelson Bay NSW 2316"
+      },
+      {
+       "town": "Newcastle West",
+       "label": "Newcastle Needle and Syringe Program",
+       "address": "670 Hunter Street, Newcastle West NSW 2302",
+       "kind_note": "Staffed, disposal bin, free machine available when service closed · Monday to Friday 8am-4pm; Machine available when service closed"
+      },
+      {
+       "town": "Nimbin",
+       "label": "Nimbin Hospital",
+       "address": "35 Cullen Street, Nimbin NSW 2480",
+       "kind_note": "Staffed, free machine, disposal bin · Tuesday and Thursday 8:30am-12pm"
+      },
+      {
+       "town": "North Macksville",
+       "label": "Macksville Hospital Emergency Department",
+       "address": "100 Darruya Road, North Macksville NSW 2447",
+       "kind_note": "Coin operated machine, dispensing chute, disposal bin · Monday-Sunday 6am-9pm; Machines available 24 hours"
+      },
+      {
+       "town": "North Parramatta",
+       "label": "Fleet Street Clinic",
+       "address": "1A Fleet Street, North Parramatta NSW 2151",
+       "kind_note": "Disposal bin · Monday to Friday 7am-2pm"
+      },
+      {
+       "town": "Nowra",
+       "label": "Nowra Community Health Centre",
+       "address": "5-7 Lawrence Avenue, Nowra NSW 2541",
+       "kind_note": "Disposal bin · Monday to Friday 9am-5pm"
+      },
+      {
+       "town": "Nowra",
+       "label": "Shoalhaven District Hospital",
+       "address": "2 Shoalhaven Street, Nowra NSW 2541",
+       "kind_note": "Free machine, disposal bin · Available 24 hours"
+      },
+      {
+       "town": "Nowra",
+       "label": "Shoalhaven Drug and Alcohol Service",
+       "address": "47 Berry Street, Nowra NSW 2541",
+       "kind_note": "Disposal bin · Monday to Friday 9am-5pm"
+      },
+      {
+       "town": "Nowra",
+       "label": "Shoalhaven Sexual Health",
+       "address": "Shoalhaven Hospital, Shoalhaven Street, Nowra NSW 2541",
+       "kind_note": "Disposal bin · Monday to Friday 9am-5pm",
+       "map": "Shoalhaven Sexual Health, Shoalhaven Hospital, Shoalhaven Street, Nowra NSW 2541"
+      },
+      {
+       "town": "Nowra",
+       "label": "Shoalhaven Womens Health Centre",
+       "address": "5 McGrath Avenue, Nowra NSW 2541",
+       "kind_note": "Disposal bin · Monday to Friday 9am-5pm"
+      },
+      {
+       "town": "Nyngan",
+       "label": "Nyngan Multi Purpose Service",
+       "address": "15 Hoskins Street, Nyngan NSW 2825",
+       "kind_note": "Free machine, disposal bin · Available 24 hours"
+      },
+      {
+       "town": "Oberon",
+       "label": "Oberon Multi Purpose Service",
+       "address": "67-75 North Street, Oberon NSW 2787",
+       "kind_note": "Free machine, disposal bin · Available 24 hours"
+      },
+      {
+       "town": "Orange",
+       "label": "Orange Base Hospital",
+       "address": "1530 Forrest Road, Orange NSW 2800",
+       "kind_note": "Free machine, disposal bin · Available 24 hours"
+      },
+      {
+       "town": "Orange",
+       "label": "Orange Sexual Health",
+       "address": "96 Kite Street, Orange NSW 2800",
+       "kind_note": "Free machine, internal dispensing chute, disposal bin · Available 24 hours"
+      },
+      {
+       "town": "Pambula",
+       "label": "Pambula Community Health Centre",
+       "address": "Merimbola Street, Pambula NSW 2549",
+       "kind_note": "Disposal bin · Monday to Friday 8:30am-5pm",
+       "map": "Pambula Community Health Centre, Merimbola Street, Pambula NSW 2549"
+      },
+      {
+       "town": "Pambula",
+       "label": "Pambula Hospital",
+       "address": "Merimbola Street, Pambula NSW 2549",
+       "kind_note": "Free dispensing machine, disposal bin · Available 24 hours",
+       "map": "Pambula Hospital, Merimbola Street, Pambula NSW 2549"
+      },
+      {
+       "town": "Parkes",
+       "label": "Parkes District Hospital",
+       "address": "18 Coleman Road, Parkes NSW 2870",
+       "kind_note": "Free machine, disposal bin · Available 24 hours"
+      },
+      {
+       "town": "Parramatta",
+       "label": "Parramatta Needle Syringe Program",
+       "address": "Jeffery House, 162 Marsden Street, Parramatta NSW 2150",
+       "kind_note": "Staffed, coin operated machine, disposal bin"
+      },
+      {
+       "town": "Peak Hill",
+       "label": "Peak Hill Multi Purpose Service",
+       "address": "111 Newell Highway, Peak Hill NSW 2869",
+       "kind_note": "Free machine, disposal bin · Available 24 hours"
+      },
+      {
+       "town": "Penrith",
+       "label": "Lemongrove Community Health Centre",
+       "address": "13-29 Gascoigne Street, Penrith NSW 2750",
+       "kind_note": "Internal dispensing chute, disposal bin · Monday to Friday 8:30am-5pm; Saturday and Sunday 8:30am-4:30pm"
+      },
+      {
+       "town": "Penrith",
+       "label": "Penrith Community Health Centre",
+       "address": "Soper Place, Penrith NSW 2750",
+       "kind_note": "Internal dispensing chute, free machine, disposal bin · Monday to Friday 8:30am-5pm; Available 24 hours",
+       "map": "Penrith Community Health Centre, Soper Place, Penrith NSW 2750"
+      },
+      {
+       "town": "Port Kembla",
+       "label": "Baptist Care Hope St",
+       "address": "27-29 Wentworth Street, Port Kembla NSW 2505",
+       "kind_note": "Disposal bin · Monday to Friday 9am-5pm"
+      },
+      {
+       "town": "Port Kembla",
+       "label": "Port Kembla Community Centre",
+       "address": "Corner of Wentworth Street and Church Street, Port Kembla NSW 2505",
+       "kind_note": "Disposal bin · Monday to Friday 9am-5pm",
+       "map": "Port Kembla Community Centre, Corner of Wentworth Street and Church Street, Port Kembla NSW 2505"
+      },
+      {
+       "town": "Port Kembla",
+       "label": "Port Kembla Hospital Sexual Health",
+       "address": "Port Kembla Hospital, Cowper Street, Port Kembla NSW 2502",
+       "kind_note": "Disposal bin · Monday to Friday 9am-5pm",
+       "map": "Port Kembla Hospital Sexual Health, Port Kembla Hospital, Cowper Street, Port Kembla NSW 2502"
+      },
+      {
+       "town": "Port Macquarie",
+       "label": "Port Macquarie Base Hospital",
+       "address": "Wrights Road (use service road underpass), Port Macquarie NSW 2444",
+       "kind_note": "Coin operated machine, disposal bin · Available 24 hours",
+       "map": "Port Macquarie Base Hospital, Wrights Road (use service road underpass), Port Macquarie NSW 2444"
+      },
+      {
+       "town": "Port Macquarie",
+       "label": "Port Macquarie Community Health Alcohol and other Drug Services",
+       "address": "19-31 Morton Street, Port Macquarie NSW 2444",
+       "kind_note": "Coin operated machine, disposal bin · Monday-Friday 8:30am-4:30pm; Machine available 24 hours"
+      },
+      {
+       "town": "Portland",
+       "label": "Tabulam Health Centre",
+       "address": "20 Green Street, Portland NSW 2847",
+       "kind_note": "Free machine, disposal bin · Available 24 hours"
+      },
+      {
+       "town": "Potts Point",
+       "label": "KRC Kellett St",
+       "address": "14 Kellett Street, Potts Point NSW 2011",
+       "kind_note": "Staffed, returns accepted. · Monday to Friday 3:30-9pm; Saturday to Sunday 1:30-9pm"
+      },
+      {
+       "town": "Prairiewood",
+       "label": "Fairfield Hospital",
+       "address": "Corner Prairievale Road and Polding Street, Prairiewood NSW 2176",
+       "kind_note": "Free machine, disposal bin · Available 24 hours",
+       "map": "Fairfield Hospital, Corner Prairievale Road and Polding Street, Prairiewood NSW 2176"
+      },
+      {
+       "town": "Purfleet",
+       "label": "Biripi Aboriginal Medical Centre",
+       "address": "2A Edwards Drive, Purfleet NSW 2430",
+       "kind_note": "Disposal bin · Monday to Thursday 8:30am-5pm; Friday 8:30am-3pm"
+      },
+      {
+       "town": "Queanbeyan",
+       "label": "Queanbeyan Community Health Centre",
+       "address": "Corner of Collette and Erin Streets, Queanbeyan NSW 2620",
+       "kind_note": "Disposal bin · Monday to Friday 8:30am-5pm",
+       "map": "Queanbeyan Community Health Centre, Corner of Collette and Erin Streets, Queanbeyan NSW 2620"
+      },
+      {
+       "town": "Queanbeyan",
+       "label": "Queanbeyan Hospital",
+       "address": "Corner of Collette and Erin Streets, Queanbeyan NSW 2620",
+       "kind_note": "Free dispensing machine, disposal bin · Available 24 hours",
+       "map": "Queanbeyan Hospital, Corner of Collette and Erin Streets, Queanbeyan NSW 2620"
+      },
+      {
+       "town": "Quirindi",
+       "label": "Quirindi Community Hospital",
+       "address": "Nowland Street, Quirindi NSW 2343",
+       "kind_note": "Free machine, disposal bin · Available 24 hours",
+       "map": "Quirindi Community Hospital, Nowland Street, Quirindi NSW 2343"
+      },
+      {
+       "town": "Randwick",
+       "label": "Prince of Wales Hospital",
+       "address": "Barker Street Entrance, Prince of Wales Hospital, Randwick NSW 2031",
+       "kind_note": "Free machine, disposal bin · Available 24 hours",
+       "map": "Prince of Wales Hospital, Barker Street Entrance, Prince of Wales Hospital, Randwick NSW 2031"
+      },
+      {
+       "town": "Raymond Terrace",
+       "label": "Port Stephens Family and Neighbourhood Service",
+       "address": "3 Jacaranda Avenue, Raymond Terrace NSW 2324",
+       "kind_note": "Disposal bin"
+      },
+      {
+       "town": "Raymond Terrace",
+       "label": "Raymond Terrace GP Super Clinic",
+       "address": "4 Jacaranda Avenue, Raymond Terrace NSW 2324",
+       "kind_note": "Free machine, disposal bin · Monday to Friday 8am-5:30pm; Saturday 9am-11am"
+      },
+      {
+       "town": "Redfern",
+       "label": "Redfern Harm Reduction Program",
+       "address": "Rear of Redfern Community Health Centre, Turner Street, Redfern NSW 2016",
+       "kind_note": "Staffed, disposal bin",
+       "map": "Redfern Harm Reduction Program, Rear of Redfern Community Health Centre, Turner Street, Redfern NSW 2016"
+      },
+      {
+       "town": "Rosemeadow",
+       "label": "Rosemeadow Community Health Centre",
+       "address": "5 Thomas Rose Drive, Rosemeadow NSW 2560",
+       "kind_note": "Internal dispensing cabinet, disposal bin · Monday to Friday 8:30am-5pm"
+      },
+      {
+       "town": "Rutherford",
+       "label": "Maitland Neighbourhood Centre",
+       "address": "11 Arthur Street, Rutherford NSW 2322",
+       "kind_note": "Disposal bin"
+      },
+      {
+       "town": "Rylstone",
+       "label": "Rylstone Hospital",
+       "address": "Fitzgerald Street, Rylstone NSW 2849",
+       "kind_note": "Free machine, disposal bin · Available 24 hours",
+       "map": "Rylstone Hospital, Fitzgerald Street, Rylstone NSW 2849"
+      }
+     ]
+    },
+    {
+     "name": "Towns S to T",
+     "outlets": [
+      {
+       "town": "Scone",
+       "label": "Scone Memorial Hospital",
+       "address": "Stafford Street, Scone NSW 2337",
+       "kind_note": "Internal dispensing chute, disposal bin · Internal dispensing chute available 24 hours",
+       "map": "Scone Memorial Hospital, Stafford Street, Scone NSW 2337"
+      },
+      {
+       "town": "Shellharbour",
+       "label": "Shellharbour Hospital",
+       "address": "15-17 Madigan Boulevarde, Shellharbour NSW 2529",
+       "kind_note": "Free machine, disposal bin · Available 24 hours"
+      },
+      {
+       "town": "Singleton",
+       "label": "Singleton District Hospital",
+       "address": "Dangar Road, Singleton NSW 2330",
+       "kind_note": "Free machine, disposal bin · Available 24 hours",
+       "map": "Singleton District Hospital, Dangar Road, Singleton NSW 2330"
+      },
+      {
+       "town": "South West Rocks",
+       "label": "South West Rocks Community Health",
+       "address": "7/9 Steve Eagleton Drive, South West Rocks NSW 2431",
+       "kind_note": "Dispensing chute, disposal bin · Monday-Friday 8am-4:30pm"
+      },
+      {
+       "town": "Springwood",
+       "label": "Springwood Community Health Centre",
+       "address": "288 Macquarie Road, Springwood NSW 2777",
+       "kind_note": "Internal dispensing chutes, free machine, disposal bin · Monday to Friday 8:30am-5pm; Available 24 hours"
+      },
+      {
+       "town": "St Clair",
+       "label": "St Clair Community Health Facility",
+       "address": "Botany Lane, St Clair NSW 2759",
+       "kind_note": "Internal dispensing chute, disposal bin · 8:30pm-5pm",
+       "map": "St Clair Community Health Facility, Botany Lane, St Clair NSW 2759"
+      },
+      {
+       "town": "St Marys",
+       "label": "St Marys Community Health Centre",
+       "address": "26 Gidley Street, St Marys NSW 2760",
+       "kind_note": "Internal dispensing chutes, free machine, disposal bin · Monday to Friday 8:30am-5pm; Available 24 hours"
+      },
+      {
+       "town": "St Marys",
+       "label": "St Marys East Lane Toilet Block",
+       "address": "East Lane, St Marys NSW 2760",
+       "kind_note": "Disposal bin · Available 24 hours",
+       "map": "St Marys East Lane Toilet Block, East Lane, St Marys NSW 2760"
+      },
+      {
+       "town": "Surry Hills",
+       "label": "ACON",
+       "address": "Ground Floor, 414 Elizabeth Street, Surry Hills NSW 2010",
+       "kind_note": "Disposal bin · Monday to Friday 9am-6pm"
+      },
+      {
+       "town": "Surry Hills",
+       "label": "Albion Centre",
+       "address": "150-154 Albion Street, Surry Hills NSW 2010",
+       "kind_note": "Internal dispensing chute, disposal bin"
+      },
+      {
+       "town": "Surry Hills",
+       "label": "Bobby Goldsmith Foundation",
+       "address": "3/111-117 Devonshire Street, Surry Hills NSW 2010",
+       "kind_note": "Disposal bin · Monday to Friday 9am-5pm"
+      },
+      {
+       "town": "Surry Hills",
+       "label": "The Langton Clinic",
+       "address": "591-623 S Dowling Street, Surry Hills NSW 2010",
+       "kind_note": "Free machine, internal dispensing chute, disposal bin · Monday to Friday 9am-5pm; Machine available 24 hours"
+      },
+      {
+       "town": "Sydney",
+       "label": "Sydney Hospital",
+       "address": "Macquarie Street, Sydney NSW 2000",
+       "kind_note": "Free machine, disposal bin · Available 24 hours",
+       "map": "Sydney Hospital, Macquarie Street, Sydney NSW 2000"
+      },
+      {
+       "town": "Tamworth",
+       "label": "Coledale Community Centre",
+       "address": "2B Kenny Drive, Tamworth NSW 2340",
+       "kind_note": "Disposal bin · Monday to Friday 8:30am-4:30pm"
+      },
+      {
+       "town": "Tamworth",
+       "label": "Tamworth Aboriginal Medical Service",
+       "address": "1/180 Peel Street, Tamworth NSW 2340",
+       "kind_note": "Disposal bin · Monday to Friday 8:30am-4:30pm"
+      },
+      {
+       "town": "Tamworth",
+       "label": "Tamworth Base Hospital Accident and Emergency Department",
+       "address": "Dean Street, Tamworth NSW 2340",
+       "kind_note": "Disposal bin · Available 24 hours",
+       "map": "Tamworth Base Hospital Accident and Emergency Department, Dean Street, Tamworth NSW 2340"
+      },
+      {
+       "town": "Taree",
+       "label": "Biripi Town Clinic",
+       "address": "39-41 Mudford St, Taree NSW 2430",
+       "kind_note": "Disposal bin · Monday to Thursday 8:30am-5pm; Friday 8:30am-3pm"
+      },
+      {
+       "town": "Taree",
+       "label": "Manning Rural Referral Hospital Emergency Department",
+       "address": "26 York Street, Taree NSW 2423",
+       "kind_note": "Disposal bin · Monday to Friday 5pm-8am; Saturday to Sunday available 24 hours"
+      },
+      {
+       "town": "Taree",
+       "label": "Taree Community Health Centre",
+       "address": "64 Pulteney Street, Taree NSW 2430",
+       "kind_note": "Coin operated machine, disposal bin · Monday to Friday 8am-5pm"
+      },
+      {
+       "town": "Temora",
+       "label": "Temora Hospital",
+       "address": "Loftus Street, Temora NSW 2666",
+       "kind_note": "Free dispensing machine, disposal bin · Available 24 hours",
+       "map": "Temora Hospital, Loftus Street, Temora NSW 2666"
+      },
+      {
+       "town": "Tenterfield",
+       "label": "Tenterfield Community Hospital",
+       "address": "Naas Street, Tenterfield NSW 2372",
+       "kind_note": "Free machine, disposal bin · Available 24 hours",
+       "map": "Tenterfield Community Hospital, Naas Street, Tenterfield NSW 2372"
+      },
+      {
+       "town": "Tibooburra",
+       "label": "Tibooburra Multipurpose Health Centre",
+       "address": "5 Sturt Street, Tibooburra NSW 2880",
+       "kind_note": "Free machine, disposal bin · Monday to Friday 9am-5pm"
+      },
+      {
+       "town": "Tingha",
+       "label": "Tingha Multi Purpose Service",
+       "address": "13997 Guyra Road, Tingha NSW 2369",
+       "kind_note": "Free machine, disposal bin · Available 24 hours"
+      },
+      {
+       "town": "Tocumwal",
+       "label": "Tocumwal District Hospital",
+       "address": "6-12 Adams Street, Tocumwal NSW 2714",
+       "kind_note": "Free dispensing machine, disposal bin · Available 24 hours"
+      },
+      {
+       "town": "Toronto",
+       "label": "Westlakes Community Health Service",
+       "address": "6 James Street, Toronto NSW 2283",
+       "kind_note": "Free machine, disposal bin · Available 24 hours"
+      },
+      {
+       "town": "Tottenham",
+       "label": "Tottenham Multi Purpose Service",
+       "address": "1 Moondana Street, Tottenham NSW 2873",
+       "kind_note": "Free machine, disposal bin · Available 24 hours"
+      },
+      {
+       "town": "Trangie",
+       "label": "Trangie Multi Purpose Service",
+       "address": "28 Harris Street, Trangie NSW 2821",
+       "kind_note": "Free machine, disposal bin · Available 24 hours"
+      },
+      {
+       "town": "Trundle",
+       "label": "Trundle Multi Purpose Service",
+       "address": "44 Brookview Street, Trundle NSW 2875",
+       "kind_note": "Free machine, disposal bin · Available 24 hours"
+      },
+      {
+       "town": "Tullamore",
+       "label": "Tullamore Multi Purpose Service",
+       "address": "1 Hinkler Street, Tullamore NSW 2874",
+       "kind_note": "Free machine, disposal bin · Available 24 hours"
+      },
+      {
+       "town": "Tumbarumba",
+       "label": "Tumbarumba Multi Purpose Service",
+       "address": "Albury Street, Tumbarumba NSW 2653",
+       "kind_note": "Free dispensing machine, disposal bin · Available 24 hours",
+       "map": "Tumbarumba Multi Purpose Service, Albury Street, Tumbarumba NSW 2653"
+      },
+      {
+       "town": "Tumut",
+       "label": "Tumut Community Health Centre",
+       "address": "Simpson Street, Tumut NSW 2720",
+       "kind_note": "Free dispensing chutes and machine, disposal bin, staffed · Monday to Friday 8:30am-5pm; Machine available 24 hours",
+       "map": "Tumut Community Health Centre, Simpson Street, Tumut NSW 2720"
+      },
+      {
+       "town": "Tweed Heads",
+       "label": "Tweed Community Health Centre",
+       "address": "Powell Street and Florence Street, Tweed Heads NSW 2485",
+       "kind_note": "Coin operated machine, dispensing chute, disposal bin · Available 24 hours",
+       "map": "Tweed Community Health Centre, Powell Street and Florence Street, Tweed Heads NSW 2485"
+      }
+     ]
+    },
+    {
+     "name": "Towns U to Z",
+     "outlets": [
+      {
+       "town": "Ulladulla",
+       "label": "Ulladulla Community Health Centre",
+       "address": "Princes Highway and South Street, Ulladulla NSW 2539",
+       "kind_note": "Disposal bin · Monday to Friday 9am-5pm",
+       "map": "Ulladulla Community Health Centre, Princes Highway and South Street, Ulladulla NSW 2539"
+      },
+      {
+       "town": "Urana",
+       "label": "Urana Hospital",
+       "address": "Princess Street, Urana NSW 2645",
+       "kind_note": "Internal dispensing chute, disposal bin · Available 24 hours",
+       "map": "Urana Hospital, Princess Street, Urana NSW 2645"
+      },
+      {
+       "town": "Urbenville",
+       "label": "Urbenville Hospital",
+       "address": "45 Beaury Street, Urbenville NSW 2475",
+       "kind_note": "Internal dispensing chute, disposal bin · Available 24 hours"
+      },
+      {
+       "town": "Wagga Wagga",
+       "label": "Wagga Wagga Community Health Centre",
+       "address": "Docker Street, Wagga Wagga NSW 2650",
+       "kind_note": "Free dispensing chutes and machine, disposal bin, staffed · Monday to Friday 8:30am-5pm; Machine available 24 hours",
+       "map": "Wagga Wagga Community Health Centre, Docker Street, Wagga Wagga NSW 2650"
+      },
+      {
+       "town": "Wagga Wagga",
+       "label": "Wagga Wagga Hospital",
+       "address": "Edward Street, Wagga Wagga NSW 2650",
+       "kind_note": "Internal dispensing chute, disposal bin · Available 24 hours",
+       "map": "Wagga Wagga Hospital, Edward Street, Wagga Wagga NSW 2650"
+      },
+      {
+       "town": "Wagga Wagga",
+       "label": "Wagga Wagga Murrumbidgee Pathways",
+       "address": "26 Morrow Street, Wagga Wagga NSW 2650",
+       "kind_note": "Internal dispensing chute, disposal bin, staffed · Monday to Friday 8:30am-5pm"
+      },
+      {
+       "town": "Wagga Wagga",
+       "label": "Wagga Wagga Salvation Army Recovery Hub",
+       "address": "192 Edward Street, Wagga Wagga NSW 2650",
+       "kind_note": "Internal dispensing chute, disposal bin, staffed · Monday to Friday 8:30am-5pm"
+      },
+      {
+       "town": "Walcha",
+       "label": "Walcha Multi Purpose Service",
+       "address": "11 South Middle Street, Walcha NSW 2354",
+       "kind_note": "Free machine, disposal bin · Available 24 hours"
+      },
+      {
+       "town": "Walgett",
+       "label": "Walgett Aboriginal Medical Service",
+       "address": "37 Pitt Street, Walgett NSW 2832",
+       "kind_note": "Disposal bin · Monday to Friday 9am-5pm"
+      },
+      {
+       "town": "Walgett",
+       "label": "Walgett Multi Purpose Service",
+       "address": "141 Fox Street, Walgett NSW 2832",
+       "kind_note": "Free machine, disposal bin · Available 24 hours"
+      },
+      {
+       "town": "Warialda",
+       "label": "Warialda Multi Purpose Service",
+       "address": "Long Street, Warialda NSW 2402",
+       "kind_note": "Disposal bin · Available 24 hours",
+       "map": "Warialda Multi Purpose Service, Long Street, Warialda NSW 2402"
+      },
+      {
+       "town": "Warilla",
+       "label": "Illawarra Women's Health Service",
+       "address": "10 Belfast Avenue, Warilla NSW 2528",
+       "kind_note": "Disposal bin · Monday to Friday 9am-5pm"
+      },
+      {
+       "town": "Warilla",
+       "label": "Warilla Community Health Centre",
+       "address": "2 Belfast Avenue, Warilla NSW 2528",
+       "kind_note": "Disposal bin · Monday to Friday 9am-5pm"
+      },
+      {
+       "town": "Warren",
+       "label": "Warren Multi Purpose Service",
+       "address": "Dr Kater Drive, Warren NSW 2824",
+       "kind_note": "Free machine, disposal bin · Available 24 hours",
+       "map": "Warren Multi Purpose Service, Dr Kater Drive, Warren NSW 2824"
+      },
+      {
+       "town": "Wauchope",
+       "label": "Wauchope Community Health",
+       "address": "69 High Street, Wauchope NSW 2446",
+       "kind_note": "Coin operated machine, disposal bin · Monday-Friday 8:30am-4:30pm; Machine available 24 hours"
+      },
+      {
+       "town": "Wauchope",
+       "label": "Wauchope District Memorial Hospital Urgent Care Centre",
+       "address": "69 High Street, Wauchope NSW 2446",
+       "kind_note": "Dispensing chute · Available 24 hours"
+      },
+      {
+       "town": "Wee Waa",
+       "label": "Wee Waa Community Hospital",
+       "address": "Alma Street, Wee Waa NSW 2388",
+       "kind_note": "Free machine, disposal bin · Available 24 hours",
+       "map": "Wee Waa Community Hospital, Alma Street, Wee Waa NSW 2388"
+      },
+      {
+       "town": "Wellington",
+       "label": "Wellington Aboriginal Medical Service",
+       "address": "28 Maxwell Street, Wellington NSW 2820",
+       "kind_note": "Disposal bin · Monday to Friday 9am-5pm"
+      },
+      {
+       "town": "Wellington",
+       "label": "Wellington Multi Purpose Service",
+       "address": "Corner of Gisborne and Thornton Street, Wellington NSW 2820",
+       "kind_note": "Free machine, disposal bin · Available 24 hours",
+       "map": "Wellington Multi Purpose Service, Corner of Gisborne and Thornton Street, Wellington NSW 2820"
+      },
+      {
+       "town": "Wentworth",
+       "label": "Wentworth Health Service",
+       "address": "24 Hospital Road, Silver City Highway, Wentworth NSW 2648",
+       "kind_note": "Free machine, disposal bin · Available 24 hours"
+      },
+      {
+       "town": "Werris Creek",
+       "label": "Werris Creek Community Hospital",
+       "address": "North Street, Werris Creek NSW 2341",
+       "kind_note": "Free machine, disposal bin · Available 24 hours",
+       "map": "Werris Creek Community Hospital, North Street, Werris Creek NSW 2341"
+      },
+      {
+       "town": "West Wallsend",
+       "label": "Sugar Valley Neighbourhood Centre",
+       "address": "65 Carrington Street, West Wallsend NSW 2286",
+       "kind_note": "Disposal bin · Monday to Friday 9am-3:30pm"
+      },
+      {
+       "town": "Westmead",
+       "label": "Centre for Addiction Medicine",
+       "address": "Cumberland Hospital, Hainsworth Avenue, Westmead NSW 2145",
+       "kind_note": "Coin operated machine, disposal bin · Available 24 hours",
+       "map": "Centre for Addiction Medicine, Cumberland Hospital, Hainsworth Avenue, Westmead NSW 2145"
+      },
+      {
+       "town": "White Cliffs",
+       "label": "White Cliffs Nursing Service",
+       "address": "Johnson Street, White Cliffs NSW 2836",
+       "kind_note": "Free machine, disposal bin · Monday to Friday 9am-5pm",
+       "map": "White Cliffs Nursing Service, Johnson Street, White Cliffs NSW 2836"
+      },
+      {
+       "town": "Wilcannia",
+       "label": "Wilcannia Multipurpose Service",
+       "address": "1 - 4 Ross Street, Wilcannia NSW 2836",
+       "kind_note": "Free machine, disposal bin · Available 24 hours"
+      },
+      {
+       "town": "Windale",
+       "label": "Eastlakes Community Health",
+       "address": "19 South Street, Windale NSW 2306",
+       "kind_note": "Disposal bin · Thursday 5:30pm-7:30pm"
+      },
+      {
+       "town": "Windsor",
+       "label": "Hawkesbury Community Health Centre",
+       "address": "Corner of Day and Macquarie Streets, Windsor NSW 2756",
+       "kind_note": "Internal dispensing chutes, free machine, disposal bin · Monday to Friday 8:30am-5pm; Available 24 Hours",
+       "map": "Hawkesbury Community Health Centre, Corner of Day and Macquarie Streets, Windsor NSW 2756"
+      },
+      {
+       "town": "Windsor",
+       "label": "Hawkesbury District Hospital Emergency Department",
+       "address": "Macquarie Street, Windsor NSW 2756",
+       "kind_note": "External dispensing chute, disposal bin · Available 24 hours",
+       "map": "Hawkesbury District Hospital Emergency Department, Macquarie Street, Windsor NSW 2756"
+      },
+      {
+       "town": "Wollongong",
+       "label": "Bungora Methadone Clinic",
+       "address": "2 Urunga Parade, Wollongong NSW 2500",
+       "kind_note": "Disposal bin · Monday to Friday 9am-5pm"
+      },
+      {
+       "town": "Wollongong",
+       "label": "Community Health for Adolescents in Need (CHAIN)",
+       "address": "1 Denison Street, Wollongong NSW 2500",
+       "kind_note": "Disposal bin · Monday to Friday 9am-5pm"
+      },
+      {
+       "town": "Wollongong",
+       "label": "First Step Program",
+       "address": "The Orana Centre Rawson Street, Wollongong NSW 2500",
+       "kind_note": "Staffed, disposal bin · Monday to Friday 8:30am-4pm",
+       "map": "First Step Program, The Orana Centre Rawson Street, Wollongong NSW 2500"
+      },
+      {
+       "town": "Wollongong",
+       "label": "Wollongong Hospital",
+       "address": "Crown Street, Wollongong NSW 2500",
+       "kind_note": "Coin operated machine, disposal bin · Monday to Friday 9am-5pm; Machine available 24 hours",
+       "map": "Wollongong Hospital, Crown Street, Wollongong NSW 2500"
+      },
+      {
+       "town": "Woolgoolga",
+       "label": "Woolgoolga Community Health",
+       "address": "29 Beach Street, Woolgoolga NSW 2456",
+       "kind_note": "Coin operated machine, dispensing chute, disposal bin · Available 24 hours"
+      },
+      {
+       "town": "Woy Woy",
+       "label": "Woy Woy Community Health Centre",
+       "address": "Corner of Ocean Beach Road and Kathleen Street, Woy Woy Hospital, Woy Woy NSW 2256",
+       "kind_note": "Staffed, free machine, disposal bin · Tuesday to Friday 8:30am-5pm",
+       "map": "Woy Woy Community Health Centre, Corner of Ocean Beach Road and Kathleen Street, Woy Woy Hospital, Woy Woy NSW 2256"
+      },
+      {
+       "town": "Wyong",
+       "label": "Wyong Central Community Health Centre",
+       "address": "38A Pacific Highway, Wyong NSW 2259",
+       "kind_note": "Staffed, free machine, disposal bin · Monday to Friday 8am-4:30pm"
+      },
+      {
+       "town": "Yamba",
+       "label": "Yamba Community Health Centre",
+       "address": "3 Roberts Close, Yamba NSW 2464",
+       "kind_note": "Coin operated machine, disposal bin · Monday to Friday 8am-4:30pm; Machine available 24 hours"
+      },
+      {
+       "town": "Yass",
+       "label": "Yass Hospital",
+       "address": "Meehan Street, Yass NSW 2582",
+       "kind_note": "Free dispensing machine, disposal bin · Available 24 hours",
+       "map": "Yass Hospital, Meehan Street, Yass NSW 2582"
+      },
+      {
+       "town": "Zetland",
+       "label": "RPA Health One Green Square",
+       "address": "944 Bourke Street, Zetland NSW 2017",
+       "kind_note": "Free machine, disposal bin · Available 24 hours"
+      }
+     ]
+    }
+   ]
   }
- }
+ },
+ "lists_checked": "14 December 2026"
 }

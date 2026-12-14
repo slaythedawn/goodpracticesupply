@@ -1338,6 +1338,16 @@ def waste_state_meta(data):
 
 # ------------------------------------------------------- needle vending machines
 
+def town_box(idle, label='Find a town'):
+    """The box that narrows a long address list to one town. docs/directory.js
+    filters every address list in the same section, or on the whole page when
+    the box sits outside one."""
+    return ('<div data-d="allbox" data-list>\n<label for="list-q">%s</label>\n'
+            '<input data-d="listq" id="list-q" type="search" autocomplete="off" '
+            'placeholder="Town or suburb">\n'
+            '<p data-d="allhint" data-listhint data-idle="%s">%s</p>\n</div>\n' % (E(label), E(idle), E(idle)))
+
+
 def machine_rows(data):
     """Every dispensing or vending machine the needle program data holds, by state."""
     out = {}
@@ -1346,7 +1356,10 @@ def machine_rows(data):
         if 'machine' not in note and 'vending' not in note:
             return
         label = row.get('label') or who
-        out.setdefault(group, []).append(dict(row, label=label, kind_note=None))
+        # A row from a state's town list says what kind of machine it is and
+        # when, in the state's words. The older rows say only "vending machine".
+        out.setdefault(group, []).append(dict(row, label=label,
+                                              kind_note=row.get('kind_note') if row.get('town') else None))
     for r in data['services']:
         for s_ in r.get('sites') or []:
             add(r['group'], s_, r['name'])
@@ -1367,7 +1380,8 @@ def machines_page(data):
     path, title = '/directory/needle-vending-machines', 'Needle and syringe vending machines in Australia'
     by = machine_rows(data)
     total = sum(len(v) for v in by.values())
-    checked = data.get('sites_checked', data['checked'])
+    # Most machines come from the states' own lists, which carry their own date.
+    checked = data.get('lists_checked') or data.get('sites_checked', data['checked'])
     desc = ('%d needle and syringe vending and dispensing machines in Australia with street addresses, '
             'by state, for when the counter is closed. Checked %s.' % (total, checked))
     trail = [('Home', '/'), ('Directory', '/directory'), ('Needle vending machines', None)]
@@ -1375,7 +1389,7 @@ def machines_page(data):
                                '%d machines with a street address, from each service’s own site or the '
                                'state health department’s list. Most run 24 hours.' % total,
                                'Machines move and break down, so check the service’s page before you travel.')]
-    blocks = []
+    blocks = [town_box('%d machines in %d states and territories.' % (total, len(by)), 'Find a machine by town')]
     for g in data['groups']:
         if g == 'National' or g not in NSP_STATES:
             continue
@@ -1808,9 +1822,14 @@ def nsp_state_page(data, group):
     after = ''
     if listed:
         total = sum(len(x['outlets']) for x in listed['regions'])
-        body = ['<p data-d="lead">From %s, dated %s.%s</p>\n'
-                % (U.xlink(listed['source'], 'the list published by ' + listed['publisher']), E(listed['dated']),
+        body = ['<p data-d="lead">From %s, %s.%s</p>\n'
+                % (U.xlink(listed['source'], 'the list published by ' + listed['publisher']),
+                   E(listed.get('when') or 'dated %s' % listed['dated']),
                    ' ' + E(listed['note']) if listed.get('note') else '')]
+        if listed.get('by_town'):
+            n_towns = len(set(o['town'] for x in listed['regions'] for o in x['outlets']))
+            idle = '%d outlets in %d towns and suburbs.' % (total, n_towns)
+            body.append(town_box(idle))
         body += [U.sites(x['outlets'], x['name']) for x in listed['regions']]
         after = ('<section data-d="prose" id="full-list" style="scroll-margin-top:136px">\n<h2 data-d="sec-h">%s '
                  '<span data-d="sec-n">%d</span></h2>\n%s</section>\n' % (E(listed['title']), total, ''.join(body)))
@@ -1828,7 +1847,9 @@ def nsp_state_page(data, group):
         desc = 'Needle exchange addresses %s, with maps: %s.' % (inwhere, towns)
     return grouped_page(
         path=path, title=title, desc=desc, answer=answer, note=NSP_NOTE,
-        meta='%d addresses · checked %s' % (places, checked),
+        meta='%d addresses · %s' % (places, 'updated %s' % data['lists_checked']
+                                    if listed and listed.get('when') and data.get('lists_checked')
+                                    else 'checked %s' % checked),
         crumb='Needle exchange, %s' % short,
         groups=heads, rows=regrouped, entry=nsp_entry,
         sort_key=lambda r: (kind_rank.get(r['kind'], 2), (r.get('run_by') or '').startswith('Listed by'),
@@ -2034,7 +2055,7 @@ def listing():
             ('/directory/needle-vending-machines', 'Needle and syringe vending machines in Australia',
              'Vending and dispensing machines with street addresses, by state.',
              '%d machines' % sum(len(v) for v in machine_rows(nsp).values()),
-             nsp.get('sites_checked', nsp['checked'])))
+             nsp.get('lists_checked') or nsp.get('sites_checked', nsp['checked'])))
     return out
 
 
