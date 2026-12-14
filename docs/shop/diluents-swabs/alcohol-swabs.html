@@ -266,7 +266,7 @@
             <p style="margin:0 0 26px;font-size:17px;line-height:1.55;color:#3A3A38;max-width:46ch">Two per injection, one for the stopper and one for the skin. Buy the two hundred, it is cheaper per swab and you will not run out mid month.</p>
             <div style="font-family:'IBM Plex Mono',monospace;font-weight:500;font-size:11px;letter-spacing:.16em;text-transform:uppercase;color:#1C4034;margin-bottom:12px">Option</div>
             <div style="display:flex;flex-wrap:wrap;gap:8px;margin-bottom:24px">
-              <sc-for list="{{ variants }}" as="v" hint-placeholder-count="2">
+              <sc-for list="{{ variants }}" as="v" hint-placeholder-count="1">
                 <button type="button" onClick="{{ v.pick }}" aria-pressed="{{ v.on }}" style="cursor:pointer;text-align:left;font-family:'Archivo',sans-serif;font-size:15px;font-weight:500;border:1px solid {{ v.border }};background:{{ v.bg }};color:{{ v.fg }};border-radius:14px;padding:12px 16px">
                   <span style="display:block">{{ v.label }}</span>
                   <span style="display:block;font-family:'IBM Plex Mono',monospace;font-weight:500;font-size:11px;opacity:.7;margin-top:4px">{{ v.hint }}</span>
@@ -564,7 +564,7 @@ class Component extends DCLogic {
 
   renderVals() {
     const s = this.state;
-    const VARIANTS = [{"label": "70% isopropyl", "hint": "Standard"}, {"label": "With chlorhexidine", "hint": "Stronger"}];
+    const VARIANTS = [{"label": "70% isopropyl", "hint": "Standard"}];
     const PACKS = [{"label": "Box of 200", "price": 0}, {"label": "Carton of 20 boxes", "price": 0}];
     const money = c => '$' + (c / 100).toFixed(2);
     const sel = on => ({

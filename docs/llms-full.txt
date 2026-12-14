@@ -188,7 +188,7 @@ Let it come to room temperature if it has been refrigerated and the directions s
 
 ## Drawing up, if you are using a syringe
 
-Swab the rubber stopper on the vial and let it dry. The alcohol does its work as it evaporates, so wiping it off straight away defeats the purpose.
+Swab the rubber stopper on the vial and let it dry before the needle goes through it.
 
 Draw air into the syringe to match the volume you are taking out, push it into the vial, then invert and draw. The air replaces the liquid you remove and stops a vacuum forming, which is what makes a vial fight you.
 
@@ -678,11 +678,11 @@ A sterile dressing is a medical device, and the Australian company behind it is 
 
 ---
 
-# Alcohol swabs and alcohol wipes: the difference
+# Alcohol swabs vs alcohol wipes, and do they expire?
 
 Source: https://goodpracticesupply.com.au/learn/alcohol-swabs-and-wipes
 
-**The short answer.** An alcohol swab is a small pad soaked in 70% isopropyl alcohol and sealed in its own foil sachet, made for skin or the top of a vial. An alcohol wipe usually means a larger sheet from a tub or flat pack, made for hands or hard surfaces. The label says which job a product was made for.
+**The short answer.** An alcohol swab is a small pad soaked in 70% isopropyl alcohol and sealed in its own foil sachet, made for skin or the top of a vial. An alcohol wipe usually means a larger sheet from a tub or flat pack, made for hands or hard surfaces. The label says which job a product was made for. Swabs do expire, because alcohol slowly escapes through the foil seal.
 
 ## What an alcohol swab is
 
@@ -694,9 +694,9 @@ Pads come in one ply and two ply, and in a larger size for covering more skin. T
 
 ## Why 70 per cent and not stronger
 
-Stronger sounds better and is not. Alcohol needs some water to act on microbes, and the water also slows evaporation so the alcohol stays on the surface long enough to work. Close to pure alcohol flashes off too fast. Seventy per cent is the concentration nearly every prep pad settles on for that reason.
+Stronger sounds better and is not. The water in the mix slows evaporation, so the pad stays wet for long enough to wipe with. Close to pure alcohol flashes off almost at once. Seventy per cent is the concentration nearly every prep pad settles on.
 
-It also explains the instruction on every box: let it dry. The drying time is the working time, and alcohol that is still wet stings under a needle. [Your first injection](https://goodpracticesupply.com.au/learn/first-injection) covers where a swab fits in the routine, and whether to swab at all is your prescriber’s call.
+It also explains the instruction on every box: let it dry. Alcohol that is still wet stings under a needle. [Your first injection](https://goodpracticesupply.com.au/learn/first-injection) covers where a swab fits in the routine, and whether to swab at all is your prescriber’s call.
 
 ## What an alcohol wipe is
 
@@ -718,7 +718,7 @@ Isopropyl alcohol is flammable. Boxes belong away from heat and flame, and not i
 
 **Do alcohol swabs expire?** Yes. The sachet slowly loses alcohol through its seal, so the box carries an expiry date. A pad that is dry when the sachet is opened should not be used.
 
-**Is 99% alcohol better than 70%?** Not for this. Seventy per cent stays wet long enough to work and contains the water alcohol needs to act. Stronger alcohol evaporates too quickly.
+**Is 99% alcohol better than 70%?** Not for this. Seventy per cent stays wet for long enough to wipe with. Stronger alcohol evaporates almost at once.
 
 **Can I use an alcohol swab on a phone or a bench?** It is made and labelled for skin, and it is very small. Follow the device maker’s cleaning instructions, and use a product labelled for surfaces on surfaces.
 

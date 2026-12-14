@@ -313,8 +313,8 @@ GUIDES = [
    'on the leaflet.',
   ]),
   ('Drawing up, if you are using a syringe', [
-   'Swab the rubber stopper on the vial and let it dry. The alcohol does its '
-   'work as it evaporates, so wiping it off straight away defeats the purpose.',
+   'Swab the rubber stopper on the vial and let it dry before the needle goes '
+   'through it.',
    'Draw air into the syringe to match the volume you are taking out, push it '
    'into the vial, then invert and draw. The air replaces the liquid you remove '
    'and stops a vacuum forming, which is what makes a vial fight you.',
@@ -1157,17 +1157,18 @@ GUIDES = [
 
 {
  'slug': 'alcohol-swabs-and-wipes',
- 'title': 'Alcohol swabs and alcohol wipes: the difference',
+ 'title': 'Alcohol swabs vs alcohol wipes, and do they expire?',
  'meta': 'Guide · 4 min',
  'blurb': 'What is in the sachet, why it is 70 per cent, and why a surface wipe is a different product.',
- 'desc': ('Alcohol swabs and alcohol wipes are not the same product. What 70% '
-          'isopropyl means, why swabs come in foil sachets, how they expire and '
-          'what each is for.'),
+ 'desc': ('Alcohol swabs and alcohol wipes are different products. What 70% '
+          'isopropyl means, why swabs come in foil sachets, and why they expire: '
+          'the sachet slowly loses alcohol.'),
  'answer': ('An alcohol swab is a small pad soaked in 70% isopropyl alcohol and '
             'sealed in its own foil sachet, made for skin or the top of a vial. An '
             'alcohol wipe usually means a larger sheet from a tub or flat pack, '
             'made for hands or hard surfaces. The label says which job a product '
-            'was made for.'),
+            'was made for. Swabs do expire, because alcohol slowly escapes through '
+            'the foil seal.'),
  'body': [
   ('What an alcohol swab is', [
    'A folded pad of non-woven fabric, usually about 65 by 30 millimetres, '
@@ -1182,13 +1183,12 @@ GUIDES = [
    'difference.',
   ]),
   ('Why 70 per cent and not stronger', [
-   'Stronger sounds better and is not. Alcohol needs some water to act on '
-   'microbes, and the water also slows evaporation so the alcohol stays on the '
-   'surface long enough to work. Close to pure alcohol flashes off too fast. '
-   'Seventy per cent is the concentration nearly every prep pad settles on for '
-   'that reason.',
-   'It also explains the instruction on every box: let it dry. The drying time '
-   'is the working time, and alcohol that is still wet stings under a needle. '
+   'Stronger sounds better and is not. The water in the mix slows evaporation, '
+   'so the pad stays wet for long enough to wipe with. Close to pure alcohol '
+   'flashes off almost at once. Seventy per cent is the concentration nearly '
+   'every prep pad settles on.',
+   'It also explains the instruction on every box: let it dry. Alcohol that is '
+   'still wet stings under a needle. '
    '[Your first injection](/learn/first-injection) covers where a swab fits in '
    'the routine, and whether to swab at all is your prescriber’s call.',
   ]),
@@ -1225,8 +1225,8 @@ GUIDES = [
    'expiry date. A pad that is dry when the sachet is opened should not be '
    'used.'),
   ('Is 99% alcohol better than 70%?',
-   'Not for this. Seventy per cent stays wet long enough to work and contains '
-   'the water alcohol needs to act. Stronger alcohol evaporates too quickly.'),
+   'Not for this. Seventy per cent stays wet for long enough to wipe with. '
+   'Stronger alcohol evaporates almost at once.'),
   ('Can I use an alcohol swab on a phone or a bench?',
    'It is made and labelled for skin, and it is very small. Follow the device '
    'maker’s cleaning instructions, and use a product labelled for surfaces on '

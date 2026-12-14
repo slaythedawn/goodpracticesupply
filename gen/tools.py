@@ -160,7 +160,7 @@ def reconstitution():
       ('Bacteriostatic is not sterile water',
        'Bacteriostatic water is preserved with benzyl alcohol, which is what lets a vial keep for weeks once broached. Sterile water has no preservative and is single use the moment you open it. Substituting one for the other is a genuine infection risk, not a technicality.'),
       ('Swab both stoppers, every time',
-       'The powder vial and the water vial. A stopper looks clean and is not. This is the single cheapest thing you can do to avoid an abscess, and it is the step most often skipped once something becomes routine.'),
+       'The powder vial and the water vial, and let each one dry. It is the step most often skipped once something becomes routine.'),
       ('Never share a vial or a needle',
        'Not with a partner, not with a friend on the same protocol. A multi-dose vial that more than one person draws from is a bloodborne transmission route. Needles are single use and blunt on first pass.'),
       ('Under two units cannot be read',
