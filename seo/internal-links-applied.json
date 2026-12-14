@@ -40,11 +40,6 @@
   "anchor": "under the skin"
  },
  {
-  "source": "/for/peptide-reconstitution.html",
-  "target": "/shop/diluents-swabs/bacteriostatic-water.html",
-  "anchor": "Bacteriostatic water"
- },
- {
   "source": "/for/diabetes-at-home.html",
   "target": "/shop/syringes-needles/pen-needles.html",
   "anchor": "pen needles"
@@ -100,11 +95,6 @@
   "anchor": "Kinesiology tape"
  },
  {
-  "source": "/learn/reconstitution-basics.html",
-  "target": "/shop/diluents-swabs/bacteriostatic-water.html",
-  "anchor": "bacteriostatic water"
- },
- {
   "source": "/shop/taping-supports/elastic-adhesive-bandage.html",
   "target": "/learn/medical-tape-types.html",
   "anchor": "zinc oxide"
@@ -133,11 +123,6 @@
   "source": "/for/glp-1-injections.html",
   "target": "/learn/sharps-disposal-australia.html",
   "anchor": "sharps disposal"
- },
- {
-  "source": "/shop/diluents-swabs/sterile-water-for-injection.html",
-  "target": "/shop/diluents-swabs/bacteriostatic-water.html",
-  "anchor": "bacteriostatic water"
  },
  {
   "source": "/learn/sharps-disposal-australia.html",

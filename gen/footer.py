@@ -9,7 +9,7 @@ MONO="font-family:'IBM Plex Mono',monospace;font-weight:500"
 
 COLS = [
  ('Shop', [('Syringes & needles','/shop/syringes-needles'),('Gloves & PPE','/shop/gloves-ppe'),
-           ('Diluents & swabs','/shop/diluents-swabs'),('Wound care','/shop/wound-care'),
+           ('Swabs & saline','/shop/diluents-swabs'),('Wound care','/shop/wound-care'),
            ('Diagnostics','/shop/diagnostics'),('Clinic & disposal','/shop/clinic-disposal'),
            ('Hygiene & cleaning','/shop/hygiene-cleaning'),('Taping & supports','/shop/taping-supports'),
            ('All products','/shop')]),

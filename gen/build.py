@@ -232,7 +232,7 @@ def build_script(p, learn_cols, menu_cols):
     notes = {
       'glp-1-injections': 'Most weekly medicines need one injection and two swabs. Step it up and the swabs are what run out first.',
       'trt-injections': 'Two needles per injection, one to draw and one to inject. That is what drives the quantities here.',
-      'peptide-reconstitution': 'One vial of bacteriostatic water covers a single reconstitution comfortably, with room for error.',
+      'peptide-reconstitution': 'Each vial takes one adapter or drawing-up needle, and a fresh syringe for every measure.',
       'diabetes-at-home': 'Four or more injections a day gets through a box of 100 in under a month. Buy the bigger box.',
       'wound-care-at-home': 'Daily changes double the dressings and the saline. The gloves and tape last either way.',
       'clinic-fit-out': 'Per room, per month, at a normal clinic load. Gloves scale hardest because three sizes means three boxes.',

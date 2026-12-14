@@ -96,9 +96,6 @@ PACK_SIZE = {
 
     'alcohol-swabs': 'Box of 100',
     'bacteriostatic-water': 'Box of 25',
-    'sterile-water-for-injection': 'Box of 50',
-    'chlorhexidine-skin-prep': {'500mL bottle': 'Each', '*': 'Box of 25'},
-    'povidone-iodine-swabsticks': 'Box of 50',
     'sodium-chloride-sachets': 'Box of 50',
     'cotton-wool-balls': 'Bag of 500',
 

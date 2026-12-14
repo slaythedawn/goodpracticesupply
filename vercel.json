@@ -13,6 +13,21 @@
       ],
       "destination": "https://goodpracticesupply.com.au/:path*",
       "permanent": true
+    },
+    {
+      "source": "/shop/diluents-swabs/sterile-water-for-injection",
+      "destination": "/shop/diluents-swabs",
+      "permanent": false
+    },
+    {
+      "source": "/shop/diluents-swabs/chlorhexidine-skin-prep",
+      "destination": "/shop/diluents-swabs",
+      "permanent": false
+    },
+    {
+      "source": "/shop/diluents-swabs/povidone-iodine-swabsticks",
+      "destination": "/shop/diluents-swabs",
+      "permanent": false
     }
   ],
   "headers": [

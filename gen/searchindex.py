@@ -40,7 +40,6 @@ SYNONYMS = {
     'drawing-up-needles':       'blunt fill needle draw up reconstitution',
     'vial-access-devices':      'vial adapter spike needle free',
     'bacteriostatic-water':     'bac water reconstitution diluent benzyl alcohol',
-    'sterile-water-for-injection': 'wfi diluent reconstitution',
     'sharps-container-bench':   'sharps bin needle disposal yellow bin',
     'sharps-container-wall-mount': 'sharps bin needle disposal wall bracket',
     'blood-glucose-test-strips': 'bgl strips sugar test diabetes',

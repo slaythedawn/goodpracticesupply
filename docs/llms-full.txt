@@ -310,7 +310,7 @@ Source: https://goodpracticesupply.com.au/learn/reconstitution-basics
 
 ## What we do and do not supply
 
-We sell bacteriostatic water, sterile water for injection, vial adapters, drawing-up needles, syringes and swabs. We do not sell peptides, hormones or any prescription medicine, in any form, and we are not going to tell you what to put in the vial or how much of it to use.
+Our range is bacteriostatic water and the equipment: vial adapters, drawing-up needles, syringes and swabs. Sterile water for injection is a registered medicine and comes from your pharmacy, as the compound does. We are not going to tell you what to put in the vial or how much of it to use.
 
 This page is about the equipment and the arithmetic. Everything specific to a compound comes from whoever is managing your treatment.
 
@@ -336,7 +336,7 @@ Bacteriostatic water is sterile water with roughly 0.9 per cent benzyl alcohol i
 
 That preservative is why a vial can be entered more than once. Sterile water for injection has nothing in it to stop something growing, so the moment the stopper is punctured the clock is short and the vial is a single use item in practice whatever its volume.
 
-Nothing in either of them treats anything. They are diluents, which is to say they are the liquid and not the point.
+Both are the liquid a powder is dissolved in. In Australia sterile water for injection is on the register as a medicine, so it comes from a pharmacy.
 
 ## Vial sizes, and how long an opened one is good for
 
@@ -367,13 +367,12 @@ Two needles make this easier than one: a wide blunt one to draw with and a fine 
 | Entries per vial | More than one, within the date on the label | One in practice | One in practice |
 | Common sizes | 10mL, 20mL, 30mL glass | 10mL, 20mL | 10mL ampoule, 30mL sachet |
 | Usual job | A diluent you come back to | A diluent used once | Cleaning and irrigation |
-| What it is not | Not a medicine | Not a medicine | Not a medicine |
 
 ## Questions
 
 **How much water should I add?** The volume your prescriber specified. It sets the concentration, so it changes what every mark on the syringe means.
 
-**What is bacteriostatic water?** Sterile water with about 0.9 per cent benzyl alcohol added as a preservative. The preservative inhibits bacterial growth, which is what lets a vial be entered more than once. It is a diluent and nothing in it treats anything.
+**What is bacteriostatic water?** Sterile water with about 0.9 per cent benzyl alcohol added as a preservative. The preservative inhibits bacterial growth, which is what lets a vial be entered more than once. It is a diluent: the liquid a powder is dissolved in.
 
 **How long does an opened vial last?** The date on the label governs it, and it is usually shorter than people expect. Write the date you first punctured it on the vial.
 

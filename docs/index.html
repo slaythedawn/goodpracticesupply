@@ -486,7 +486,7 @@
               <img src="/_vercel/image?url=https%3A%2F%2Fd8j0ntlcm91z4.cloudfront.net%2Fuser_302vtY04kC9nbtUjJJAhLoDVMFw%2Fhf_20260912_014655_90258385-316a-41e3-ad9d-cb1d75f7eda4.png&w=1080&q=75" alt="A glass vial, a carton and foil swab sachets" style="width:100%;height:100%;object-fit:cover" loading="lazy" decoding="async" srcset="/_vercel/image?url=https%3A%2F%2Fd8j0ntlcm91z4.cloudfront.net%2Fuser_302vtY04kC9nbtUjJJAhLoDVMFw%2Fhf_20260912_014655_90258385-316a-41e3-ad9d-cb1d75f7eda4.png&w=480&q=75 480w, /_vercel/image?url=https%3A%2F%2Fd8j0ntlcm91z4.cloudfront.net%2Fuser_302vtY04kC9nbtUjJJAhLoDVMFw%2Fhf_20260912_014655_90258385-316a-41e3-ad9d-cb1d75f7eda4.png&w=828&q=75 828w, /_vercel/image?url=https%3A%2F%2Fd8j0ntlcm91z4.cloudfront.net%2Fuser_302vtY04kC9nbtUjJJAhLoDVMFw%2Fhf_20260912_014655_90258385-316a-41e3-ad9d-cb1d75f7eda4.png&w=1440&q=75 1440w" sizes="(max-width: 700px) 100vw, (max-width: 1200px) 50vw, 33vw">
             </span>
             <span style="display:flex;justify-content:space-between;align-items:baseline;gap:10px;padding:16px 18px;min-height:62px">
-              <span style="font-family:'Archivo',sans-serif;font-weight:600;font-size:16.5px;letter-spacing:-.02em">Diluents &amp; swabs</span>
+              <span style="font-family:'Archivo',sans-serif;font-weight:600;font-size:16.5px;letter-spacing:-.02em">Swabs &amp; saline</span>
               <span style="font-family:'IBM Plex Mono',monospace;font-weight:500;font-size:12px;color:#59595A">19</span>
             </span>
           </a>
@@ -722,7 +722,7 @@
           <div style="font-size:13.5px;font-weight:600;color:#FAFAFA;margin-bottom:3px">Shop</div>
           <a href="/shop/syringes-needles" style="color:#B7CFC3;font-size:15px" style-hover="color:#FAFAFA">Syringes &amp; needles</a>
           <a href="/shop/gloves-ppe" style="color:#B7CFC3;font-size:15px" style-hover="color:#FAFAFA">Gloves &amp; PPE</a>
-          <a href="/shop/diluents-swabs" style="color:#B7CFC3;font-size:15px" style-hover="color:#FAFAFA">Diluents &amp; swabs</a>
+          <a href="/shop/diluents-swabs" style="color:#B7CFC3;font-size:15px" style-hover="color:#FAFAFA">Swabs &amp; saline</a>
           <a href="/shop/wound-care" style="color:#B7CFC3;font-size:15px" style-hover="color:#FAFAFA">Wound care</a>
           <a href="/shop/diagnostics" style="color:#B7CFC3;font-size:15px" style-hover="color:#FAFAFA">Diagnostics</a>
           <a href="/shop/clinic-disposal" style="color:#B7CFC3;font-size:15px" style-hover="color:#FAFAFA">Clinic &amp; disposal</a>
@@ -790,7 +790,7 @@ class Component extends DCLogic {
 
   renderVals() {
     const threshold = this.props.freeShippingThreshold ?? 99;
-    const productCount = this.props.productCount ?? 57;
+    const productCount = this.props.productCount ?? 54;
 
     return {
       navOpen: this.state.menu === 'nav',
@@ -827,7 +827,7 @@ class Component extends DCLogic {
       menuCols: [
         { title: 'By category', links: [
           { label: 'Syringes & needles', href: '/shop/syringes-needles' },
-          { label: 'Diluents & swabs', href: '/shop/diluents-swabs' },
+          { label: 'Swabs & saline', href: '/shop/diluents-swabs' },
           { label: 'Gloves & PPE', href: '/shop/gloves-ppe' },
           { label: 'Wound care', href: '/shop/wound-care' },
           { label: 'Diagnostics', href: '/shop/diagnostics' },
@@ -852,7 +852,7 @@ class Component extends DCLogic {
           { label: 'Vaccination clinics', href: '/shop' }
         ] },
         { title: 'Featured', links: [
-          { label: 'Shop all 57', href: '/shop' }
+          { label: 'Shop all 54', href: '/shop' }
         ] }
       ],
 
@@ -870,7 +870,6 @@ class Component extends DCLogic {
         { label: 'Drawing-up needles', href: '/shop/syringes-needles' },
         { label: 'Bacteriostatic water', href: '/shop/diluents-swabs' },
         { label: 'Alcohol swabs', href: '/shop/diluents-swabs' },
-        { label: 'Chlorhexidine', href: '/shop/diluents-swabs' },
         { label: 'Nitrile gloves', href: '/shop/gloves-ppe' },
         { label: 'Surgical masks', href: '/shop/gloves-ppe' },
         { label: 'Gowns & aprons', href: '/shop/gloves-ppe' },
@@ -908,7 +907,7 @@ class Component extends DCLogic {
         { title: 'Shop', links: [
           { label: 'Syringes & needles', href: '/shop/syringes-needles' },
           { label: 'Gloves & PPE', href: '/shop/gloves-ppe' },
-          { label: 'Diluents & swabs', href: '/shop/diluents-swabs' },
+          { label: 'Swabs & saline', href: '/shop/diluents-swabs' },
           { label: 'Wound care', href: '/shop/wound-care' },
           { label: 'Diagnostics', href: '/shop/diagnostics' },
           { label: 'Clinic & disposal', href: '/shop/clinic-disposal' }

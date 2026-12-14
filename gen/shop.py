@@ -574,7 +574,7 @@ def build_shop():
     for slug,name,blurb in [
         ('glp-1-injections','GLP-1 and weight loss','What you need to inject a GLP-1 at home.'),
         ('trt-injections','TRT and hormone therapy','Two needles per injection, and why.'),
-        ('peptide-reconstitution','Peptide reconstitution','Bacteriostatic water and the part that goes wrong.'),
+        ('peptide-reconstitution','Peptide reconstitution','The equipment, and the part that goes wrong.'),
         ('diabetes-at-home','Diabetes at home','Syringes, lancets and what the NDSS covers.'),
         ('wound-care-at-home','Wound care at home','What a treatment room does differently.'),
         ('clinic-fit-out','Clinic fit-out',SEO.unprice('The consumables list, per room, priced.'))]:

@@ -109,7 +109,6 @@ Published 12 to 14 December and inspected on 14 December: every one tested was "
 - https://goodpracticesupply.com.au/shop/diluents-swabs
 - https://goodpracticesupply.com.au/shop/clinic-disposal
 - https://goodpracticesupply.com.au/shop/syringes-needles/drawing-up-needles
-- https://goodpracticesupply.com.au/shop/diluents-swabs/povidone-iodine-swabsticks
 - https://goodpracticesupply.com.au/shop/wound-care/sterile-gauze-swabs
 - https://goodpracticesupply.com.au/shop/wound-care/cohesive-bandage
 - https://goodpracticesupply.com.au/shop/wound-care/sutures
@@ -134,8 +133,6 @@ Published 12 to 14 December and inspected on 14 December: every one tested was "
 
 ## Batch 6
 
-- https://goodpracticesupply.com.au/shop/diluents-swabs/sterile-water-for-injection
-- https://goodpracticesupply.com.au/shop/diluents-swabs/chlorhexidine-skin-prep
 - https://goodpracticesupply.com.au/shop/diluents-swabs/sodium-chloride-sachets
 - https://goodpracticesupply.com.au/shop/diluents-swabs/cotton-wool-balls
 - https://goodpracticesupply.com.au/shop/wound-care/non-adherent-dressings

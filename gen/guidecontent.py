@@ -499,18 +499,18 @@ GUIDES = [
  'meta': 'Guide · 8 min',
  'blurb': 'How much to add, how to avoid contaminating the bottle, how long it keeps.',
  'desc': ('What bacteriostatic water is, why the volume you add sets the '
-          'concentration, and how to keep a multi-use vial clean. We supply the '
-          'diluent, never the compound.'),
+          'concentration, and how to keep a multi-use vial clean. Our range is the '
+          'diluent and the equipment.'),
  'answer': ('Reconstituting means adding sterile liquid to a powder to dissolve it. '
             'The volume you add decides the concentration, so it decides what every '
             'mark on the syringe is worth afterwards. Use the volume your '
             'prescriber specified.'),
  'body': [
   ('What we do and do not supply', [
-   'We sell bacteriostatic water, sterile water for injection, vial adapters, '
-   'drawing-up needles, syringes and swabs. We do not sell peptides, hormones or '
-   'any prescription medicine, in any form, and we are not going to tell you '
-   'what to put in the vial or how much of it to use.',
+   'Our range is bacteriostatic water and the equipment: vial adapters, '
+   'drawing-up needles, syringes and swabs. Sterile water for injection is a '
+   'registered medicine and comes from your pharmacy, as the compound does. We '
+   'are not going to tell you what to put in the vial or how much of it to use.',
    'This page is about the equipment and the arithmetic. Everything specific to '
    'a compound comes from whoever is managing your treatment.',
   ]),
@@ -544,8 +544,8 @@ GUIDES = [
    'for injection has nothing in it to stop something growing, so the moment the '
    'stopper is punctured the clock is short and the vial is a single use item in '
    'practice whatever its volume.',
-   'Nothing in either of them treats anything. They are diluents, which is to say '
-   'they are the liquid and not the point.',
+   'Both are the liquid a powder is dissolved in. In Australia sterile water '
+   'for injection is on the register as a medicine, so it comes from a pharmacy.',
   ]),
   ('Vial sizes, and how long an opened one is good for', [
    'Bacteriostatic water is commonly sold in 10mL, 20mL and 30mL glass vials. The '
@@ -582,8 +582,10 @@ GUIDES = [
  # A comparison of the three diluents rather than a dilution table. The searches
  # behind this page are "what is bacteriostatic water" and "bacteriostatic water
  # vs sterile water", which are questions about the liquid, and the liquid is the
- # part this business actually sells. What it gets mixed with is not on this page
- # by design.
+ # part people ask about. Sterile water for injection is not in the range: the
+ # register entries read on 14 December 2026 class it as a medicine. The table
+ # makes no claim about how any of the three is classed. What the liquid gets
+ # mixed with is not on this page by design.
  'table': ('The three of them side by side',
            ['', 'Bacteriostatic water', 'Sterile water for injection',
             'Sodium chloride 0.9%'],
@@ -595,9 +597,7 @@ GUIDES = [
             ['Common sizes', '10mL, 20mL, 30mL glass', '10mL, 20mL',
              '10mL ampoule, 30mL sachet'],
             ['Usual job', 'A diluent you come back to',
-             'A diluent used once', 'Cleaning and irrigation'],
-            ['What it is not', 'Not a medicine', 'Not a medicine',
-             'Not a medicine']]),
+             'A diluent used once', 'Cleaning and irrigation']]),
 
  'faq': [
   ('How much water should I add?',
@@ -606,7 +606,7 @@ GUIDES = [
   ('What is bacteriostatic water?',
    'Sterile water with about 0.9 per cent benzyl alcohol added as a preservative. '
    'The preservative inhibits bacterial growth, which is what lets a vial be '
-   'entered more than once. It is a diluent and nothing in it treats anything.'),
+   'entered more than once. It is a diluent: the liquid a powder is dissolved in.'),
   ('How long does an opened vial last?',
    'The date on the label governs it, and it is usually shorter than people '
    'expect. Write the date you first punctured it on the vial.'),

@@ -581,25 +581,25 @@ PRODUCT_SEO = {
 ),
 
 'bacteriostatic-water': dict(
- title='Bacteriostatic water for injection, 10mL and 30mL',
- desc='Bacteriostatic water for injection in 10mL and 30mL multi-dose glass vials, with 0.9% benzyl alcohol. Priced on the page, no account needed.',
+ title='Bacteriostatic water, 10mL and 30mL vials',
+ desc='Bacteriostatic water in 10mL and 30mL multi-dose glass vials: sterile water with 0.9% benzyl alcohol as a preservative. How it differs from sterile water.',
  body=[
   ('What bacteriostatic water is', [
-   'Sterile water with 0.9% benzyl alcohol added as a preservative. The preservative is what makes the vial multi-dose: it suppresses bacterial growth after the stopper has been punctured, so the vial can be entered more than once within the period its instructions allow.',
-   'That is the entire difference between this and sterile water for injection, which has no preservative and is single use. Both are diluents, which is to say a vehicle rather than the active ingredient in anything. What may be supplied to whom, and on what conditions, is a question for a pharmacist rather than something this page should answer.',
+   'Sterile water with 0.9% benzyl alcohol added as a preservative. The preservative is what makes the vial multi-dose: it inhibits bacterial growth after the stopper has been punctured, so the vial can be entered more than once within the period its label allows.',
+   'That is the difference between this and sterile water for injection, which has no preservative and is single use. Which one is right is part of the prescribing decision, so it is a question for your prescriber or pharmacist and not for this page.',
   ]),
   ('10mL or 30mL', [
-   'Pick on how much you will use before the vial expires after first entry rather than on price per millilitre. A 30mL vial that gets discarded half used is more expensive than two 10mL vials that get finished.',
-   'The vial is glass with a rubber stopper and an aluminium crimp. Swab the stopper before every entry, and use a drawing-up needle rather than the needle you are injecting with, because coring the stopper blunts a needle fast.',
+   'Pick on how much will be used before the in-use period on the label runs out, not on price per millilitre. A 30mL vial that gets discarded half used costs more than two 10mL vials that get finished.',
+   'The vial is glass with a rubber stopper and an aluminium crimp. A drawing-up needle or a vial adapter spares the fine needle from the stopper, which blunts it fast.',
   ]),
  ],
  faq=[
   ('What is the difference between bacteriostatic water and sterile water for injection?',
    'Bacteriostatic water contains 0.9% benzyl alcohol as a preservative, which lets the vial be entered more than once. Sterile water for injection has no preservative and is single use. Which one you need is a question for your prescriber, not for us.'),
   ('How long does a bacteriostatic water vial last once opened?',
-   'The instructions on the carton give the in-use period after first entry, and that is the number to follow. It is shorter than the printed expiry, which applies to an unopened vial.'),
+   'The label gives the in-use period after first entry, and that is the number to follow. It is shorter than the printed expiry, which applies to an unopened vial.'),
   ('Do you sell peptides or any medicine to go with this?',
-   'No. Good Practice Supply supplies consumables only. We do not stock peptides, hormones or any prescription medicine, and we have no view on what goes in the vial.'),
+   'No. Our range is consumables only. We do not stock peptides, hormones or any prescription medicine, and we have no view on what goes in the vial.'),
  ],
 ),
 
@@ -609,20 +609,20 @@ PRODUCT_SEO = {
  body=[
   ('What is in the sachet', [
    'A two ply non-woven pad saturated with 70% isopropyl alcohol, sealed in its own foil sachet so it is still wet when you open it. About 65 by 30mm opened out, which is the size that covers a stopper top and a patch of skin without folding.',
-   'Seventy per cent rather than higher is deliberate. Alcohol needs water present to work on a bacterial cell wall, and neat isopropyl evaporates before it has done the job. Stronger is not better here.',
+   'Seventy per cent rather than higher is deliberate. Neat isopropyl flashes off almost at once, and the water in a seventy per cent mix keeps the pad wet for long enough to wipe with. Stronger is not better here.',
   ]),
   ('Buying them', [
    'Two swabs per injection is the normal rate, one for the top of the vial or the pen and one for the skin, which is why these run out faster than anyone expects. The 200 box works out cheaper per swab than the 100 and takes up almost the same shelf.',
-   'Let the skin dry before the needle goes in. Alcohol stings on a wet injection site, and it has not finished working until it has evaporated.',
+   'Let the skin dry before the needle goes in. Alcohol stings on a wet injection site.',
   ]),
  ],
  faq=[
   ('Are alcohol swabs and alcohol wipes the same thing?',
-   'For this purpose, yes. Both names describe a small individually wrapped pad of 70% isopropyl for skin and stopper prep. Larger surface wipes for benches are a different product and are in clinic and disposal.'),
+   'For this purpose, yes. Both names describe a small individually wrapped pad of 70% isopropyl for cleaning skin and vial stoppers. Larger surface wipes for benches are a different product and are in clinic and disposal.'),
   ('Why 70% isopropyl rather than a higher concentration?',
-   'Alcohol needs water present to break down a bacterial cell wall, and above about 80% it evaporates before it has done that. Seventy per cent is the effective concentration, not the cheap one.'),
+   'Seventy per cent stays wet for long enough to wipe with. Above about 80% it evaporates almost at once. It is the standard concentration, not the cheap one.'),
   ('Do I need to let the swab dry before injecting?',
-   'Yes. It stings otherwise, and the alcohol has not finished working until it has evaporated.'),
+   'Yes. Alcohol that is still wet stings under a needle.'),
  ],
 ),
 
@@ -690,46 +690,6 @@ PRODUCT_SEO = {
    'The smallest one your dose fits in, because the graduations are further apart and easier to read accurately on a smaller barrel.'),
   ('Are these sterile?',
    'Yes, sterilised with ethylene oxide, single use, individually wrapped.'),
- ],
-),
-
-'sterile-water-for-injection': dict(
- title='Sterile water for injection, 10mL plastic ampoule',
- desc='Preservative-free sterile water for injection, 10mL plastic ampoule, box of 20 to 50. Priced on the page, no account needed.' + FULFILMENT,
- body=[
-  ('Preservative free, single use', [
-   'Water for injection with nothing added. No preservative, which means no benzyl alcohol, which means the ampoule is single use: once it is open there is nothing in it suppressing bacterial growth, so what is left over gets discarded rather than kept.',
-   'That is the difference between this and bacteriostatic water, and it is the only difference that matters. Which one you need is a question for your prescriber.',
-  ]),
-  ('Plastic ampoule rather than glass', [
-   'A plastic ampoule twists open rather than snapping, so there is no glass to break off and no filter needed to draw past shards. It is the safer format for anyone doing this at a kitchen bench rather than at a bench with a sharps bin under it.',
-  ]),
- ],
- faq=[
-  ('Can I reuse a sterile water ampoule?',
-   'No. There is no preservative in it, so once it is open it is single use. Bacteriostatic water is the multi-dose option.'),
-  ('Is sterile water for injection the same as distilled water?',
-   'No. Water for injection is manufactured and tested to a pharmacopoeial standard for particulates, endotoxins and sterility. Distilled water is not.'),
- ],
-),
-
-'chlorhexidine-skin-prep': dict(
- title='Chlorhexidine skin prep, 0.5% to 2% in 70% alcohol',
- desc='Chlorhexidine gluconate 0.5% to 2% in 70% alcohol, as swabsticks or a single-use applicator. Box of 30 to 100, priced on the page.',
- body=[
-  ('Chlorhexidine in alcohol', [
-   'Two antiseptics doing two different jobs in the same applicator. The alcohol acts fast and evaporates. The chlorhexidine keeps working after it has dried, which is why the combination is used where the site needs to stay clean for longer than the few seconds an alcohol swab covers.',
-   'It has to dry to work. Rushing the needle in while the site is still wet defeats both halves of it, and stings.',
-  ]),
-  ('Swabstick or applicator', [
-   'Swabsticks come in a sachet and suit a small site. A single use applicator holds more solution and is the better choice for a larger field where you want one pass rather than three.',
-  ]),
- ],
- faq=[
-  ('Chlorhexidine or an alcohol swab?',
-   'An alcohol swab is the everyday choice for an injection site. Chlorhexidine in alcohol is used where the site needs to stay clean longer than alcohol alone manages. Follow whatever your prescriber or your practice protocol specifies.'),
-  ('How long should chlorhexidine be left to dry?',
-   'Until it is visibly dry. The carton gives a time, and that is the one to follow.'),
  ],
 ),
 
@@ -992,12 +952,12 @@ CATEGORY_SEO = {
 ),
 
 'diluents-swabs': dict(
- title='Diluents & swabs',
- desc='Bacteriostatic and sterile water for injection, 70% alcohol swabs, chlorhexidine and povidone iodine skin prep, saline and cotton wool.',
+ title='Swabs & saline',
+ desc='Alcohol swabs in foil sachets, 70% isopropyl, bacteriostatic water in multi-dose vials, single use 0.9% saline sachets and cotton wool.',
  guide=[
   ('Bacteriostatic or sterile water', [
-   'Bacteriostatic water contains 0.9% benzyl alcohol as a preservative, which is what makes a vial multi-dose: it can be entered more than once within the in-use period its instructions give. Sterile water for injection has no preservative and is single use.',
-   'That is the whole difference. Both are diluents, neither is a medicine, and which one you need is a question for your prescriber rather than for us.',
+   'Bacteriostatic water contains 0.9% benzyl alcohol as a preservative, which is what makes a vial multi-dose: it can be entered more than once within the in-use period on its label. Sterile water for injection has no preservative and is single use.',
+   'That is the whole difference. Sterile water for injection is a registered medicine and is not in our range. Which one you need is a question for your prescriber.',
   ]),
   ('What an alcohol swab is, and what size to get', [
    'An alcohol swab is a small pad saturated with seventy per cent isopropyl, '
@@ -1013,15 +973,11 @@ CATEGORY_SEO = {
    'is why they come in 100 and 200.',
   ]),
  ('Seventy per cent, and why stronger is worse', [
-   'Seventy per cent isopropyl in water kills more effectively than ninety or a '
-   'hundred, which sounds wrong and is not. Alcohol works by denaturing protein '
-   'and it needs water present to do it. Pure alcohol dries the outside of a cell '
-   'and stops there.',
-   'The other half of it is evaporation time. Ninety-nine per cent flashes off in '
-   'a couple of seconds, and the contact time is the thing doing the work. '
-   'Seventy per cent stays wet long enough to matter.',
-   'Let it dry rather than wiping it off. A wiped surface has had a few seconds of '
-   'contact and a dry one has had the full thirty.',
+   'Stronger sounds better and is not. Ninety-nine per cent flashes off in a '
+   'couple of seconds. The water in a seventy per cent mix slows that down, so '
+   'the pad stays wet for long enough to wipe with.',
+   'Let it dry rather than wiping it off. Alcohol that is still wet stings under '
+   'a needle.',
   ]),
  ('Saline, and when a sachet beats a bottle', [
    'Sodium chloride at 0.9 per cent is the routine choice for cleaning, and it '
@@ -1032,24 +988,21 @@ CATEGORY_SEO = {
    '30mL, which is about one dressing change. A bottle makes sense for irrigation '
    'volumes and nothing smaller.',
   ]),
- ('Skin prep, in order of how long it keeps working', [
-   'An alcohol swab acts fast and stops working as soon as it has evaporated, which is fine for an injection site. Chlorhexidine in alcohol keeps working after it dries. Povidone iodine is the one to reach for where chlorhexidine is contraindicated.',
-   'All three have to dry before the needle goes in. Wet prep stings and has not finished working.',
-  ]),
  ],
  faq=[
   ('What is the difference between bacteriostatic and sterile water?',
    'Bacteriostatic water has 0.9% benzyl alcohol added as a preservative, so the vial can be entered more than once. Sterile water for injection has no preservative and is single use.'),
+  ('Do you sell sterile water for injection or skin antiseptics?',
+   'No. Sterile water for injection, chlorhexidine and povidone iodine are on the Australian register as medicines, so they come from a pharmacy.'),
   ('Do you sell peptides or hormones?',
-   'No. Good Practice Supply supplies consumables only, and that includes diluents. We do not stock peptides, hormones or any prescription medicine.'),
+   'No. Our range is consumables only. We do not stock peptides, hormones or any prescription medicine.'),
   ('What size is an alcohol swab?',
    'A standard swab opens to roughly 6cm square. Sizes are quoted folded and '
    'unfolded, and unfolded is the figure that tells you the area you can wipe.'),
   ('Should I wipe the alcohol off or let it dry?',
-   'Let it dry. The contact time is what does the work, so wiping it off shortens '
-   'the only part that matters.'),
+   'Let it dry. Alcohol that is still wet stings under a needle.'),
   ('Why 70% isopropyl and not stronger?',
-   'Alcohol needs water present to break down a bacterial cell wall. Above about 80% it evaporates before it has done that.'),
+   'Seventy per cent stays wet for long enough to wipe with. Stronger alcohol evaporates almost at once.'),
  ],
 ),
 

@@ -53,10 +53,6 @@ PRODUCTS = {
                         'syringes',
                         'Graduated in millilitres, with a needle that screws on rather '
                         'than pushes on.'),
- 'bacteriostatic-water': ('Bacteriostatic water, 10mL', '/shop/diluents-swabs/bacteriostatic-water',
-                          'vial_swabs',
-                          'Sterile water with a preservative, sold as a diluent. It is not '
-                          'a medicine and nothing in it treats anything.'),
  'alcohol-swabs': ('Alcohol swabs, 70% isopropyl', '/shop/diluents-swabs/alcohol-swabs',
                    'vial_swabs',
                    'Seventy per cent isopropyl in a foil sachet, which is the standard '

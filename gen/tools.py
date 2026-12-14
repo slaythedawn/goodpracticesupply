@@ -142,8 +142,8 @@ def reconstitution():
     a('            <div style="padding:22px 24px 26px">\n')
     a('              <div style="font-size:15px;line-height:1.6;color:#B7CFC3;margin-bottom:20px">{{ note }}</div>\n')
     a('              <div style="display:flex;gap:12px;flex-wrap:wrap">\n')
-    a('                <a href="/shop/diluents-swabs/bacteriostatic-water" data-cta style="background:#8FBFA6;color:#143026;border-radius:1000px;padding:14px 26px;font-size:15.5px;font-weight:600">Bacteriostatic water</a>\n')
-    a('                <a href="/shop/syringes-needles/u-100-insulin-syringes" data-cta style="border:1px solid rgba(143,191,166,.55);color:#FAFAFA;border-radius:1000px;padding:14px 26px;font-size:15.5px;font-weight:600">U-100 syringes</a>\n')
+    a('                <a href="/shop/syringes-needles/u-100-insulin-syringes" data-cta style="background:#8FBFA6;color:#143026;border-radius:1000px;padding:14px 26px;font-size:15.5px;font-weight:600">U-100 syringes</a>\n')
+    a('                <a href="/shop/syringes-needles/vial-access-devices" data-cta style="border:1px solid rgba(143,191,166,.55);color:#FAFAFA;border-radius:1000px;padding:14px 26px;font-size:15.5px;font-weight:600">Vial adapters</a>\n')
     a('              </div>\n            </div>\n          </div>\n        </div>\n')
     a('        <div style="%s;font-size:11.5px;color:#59595A;margin-top:28px;line-height:1.7;max-width:80ch">Nothing you enter is stored, sent to us or attached to an order. The calculation runs in this browser tab and is gone when you close it. This tool converts a dose you were already given into a volume. It does not suggest a dose, and it is not medical advice.</div>\n'%MONO)
     a('      </div>\n    </section>\n\n')
@@ -158,7 +158,7 @@ def reconstitution():
       ('The maths is only as good as the label',
        'Every number here assumes the vial contains what it says it contains. A vial from outside the regulated supply chain carries no such assurance, and no calculator can tell you otherwise. If you cannot trace what is in it, the output of this tool is meaningless.'),
       ('Bacteriostatic is not sterile water',
-       'Bacteriostatic water is preserved with benzyl alcohol, which is what lets a vial keep for weeks once broached. Sterile water has no preservative and is single use the moment you open it. Substituting one for the other is a genuine infection risk, not a technicality.'),
+       'Bacteriostatic water is preserved with benzyl alcohol, which is what lets a vial be entered more than once. Sterile water has no preservative and is single use the moment you open it. Substituting one for the other is a genuine infection risk, not a technicality.'),
       ('Swab both stoppers, every time',
        'The powder vial and the water vial, and let each one dry. It is the step most often skipped once something becomes routine.'),
       ('Never share a vial or a needle',
