@@ -15,6 +15,11 @@
       "permanent": true
     },
     {
+      "source": "/shop/diluents-swabs/bacteriostatic-water",
+      "destination": "/shop/diluents-swabs",
+      "permanent": false
+    },
+    {
       "source": "/shop/diluents-swabs/sterile-water-for-injection",
       "destination": "/shop/diluents-swabs",
       "permanent": false

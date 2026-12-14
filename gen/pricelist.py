@@ -95,7 +95,6 @@ PACK_SIZE = {
     'alcohol-hand-rub': 'Each',
 
     'alcohol-swabs': 'Box of 100',
-    'bacteriostatic-water': 'Box of 25',
     'sodium-chloride-sachets': 'Box of 50',
     'cotton-wool-balls': 'Bag of 500',
 

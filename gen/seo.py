@@ -580,29 +580,6 @@ PRODUCT_SEO = {
  ],
 ),
 
-'bacteriostatic-water': dict(
- title='Bacteriostatic water, 10mL and 30mL vials',
- desc='Bacteriostatic water in 10mL and 30mL multi-dose glass vials: sterile water with 0.9% benzyl alcohol as a preservative. How it differs from sterile water.',
- body=[
-  ('What bacteriostatic water is', [
-   'Sterile water with 0.9% benzyl alcohol added as a preservative. The preservative is what makes the vial multi-dose: it inhibits bacterial growth after the stopper has been punctured, so the vial can be entered more than once within the period its label allows.',
-   'That is the difference between this and sterile water for injection, which has no preservative and is single use. Which one is right is part of the prescribing decision, so it is a question for your prescriber or pharmacist and not for this page.',
-  ]),
-  ('10mL or 30mL', [
-   'Pick on how much will be used before the in-use period on the label runs out, not on price per millilitre. A 30mL vial that gets discarded half used costs more than two 10mL vials that get finished.',
-   'The vial is glass with a rubber stopper and an aluminium crimp. A drawing-up needle or a vial adapter spares the fine needle from the stopper, which blunts it fast.',
-  ]),
- ],
- faq=[
-  ('What is the difference between bacteriostatic water and sterile water for injection?',
-   'Bacteriostatic water contains 0.9% benzyl alcohol as a preservative, which lets the vial be entered more than once. Sterile water for injection has no preservative and is single use. Which one you need is a question for your prescriber, not for us.'),
-  ('How long does a bacteriostatic water vial last once opened?',
-   'The label gives the in-use period after first entry, and that is the number to follow. It is shorter than the printed expiry, which applies to an unopened vial.'),
-  ('Do you sell peptides or any medicine to go with this?',
-   'No. Our range is consumables only. We do not stock peptides, hormones or any prescription medicine, and we have no view on what goes in the vial.'),
- ],
-),
-
 'alcohol-swabs': dict(
  title='Alcohol swabs, 70% isopropyl, box of 100 or 200',
  desc='70% isopropyl alcohol swabs, two ply non-woven, individually foil wrapped, about 65 x 30mm. Box of 100 or 200, priced on the page, no account needed.',
@@ -953,12 +930,8 @@ CATEGORY_SEO = {
 
 'diluents-swabs': dict(
  title='Swabs & saline',
- desc='Alcohol swabs in foil sachets, 70% isopropyl, bacteriostatic water in multi-dose vials, single use 0.9% saline sachets and cotton wool.',
+ desc='Alcohol swabs in foil sachets, 70% isopropyl, with single use 0.9% saline sachets and cotton wool. Consumables only.',
  guide=[
-  ('Bacteriostatic or sterile water', [
-   'Bacteriostatic water contains 0.9% benzyl alcohol as a preservative, which is what makes a vial multi-dose: it can be entered more than once within the in-use period on its label. Sterile water for injection has no preservative and is single use.',
-   'That is the whole difference. Sterile water for injection is a registered medicine and is not in our range. Which one you need is a question for your prescriber.',
-  ]),
   ('What an alcohol swab is, and what size to get', [
    'An alcohol swab is a small pad saturated with seventy per cent isopropyl, '
    'sealed in a foil sachet so it is still wet when you open it. The sachet is the '
@@ -990,12 +963,8 @@ CATEGORY_SEO = {
   ]),
  ],
  faq=[
-  ('What is the difference between bacteriostatic and sterile water?',
-   'Bacteriostatic water has 0.9% benzyl alcohol added as a preservative, so the vial can be entered more than once. Sterile water for injection has no preservative and is single use.'),
-  ('Do you sell sterile water for injection or skin antiseptics?',
-   'No. Sterile water for injection, chlorhexidine and povidone iodine are on the Australian register as medicines, so they come from a pharmacy.'),
-  ('Do you sell peptides or hormones?',
-   'No. Our range is consumables only. We do not stock peptides, hormones or any prescription medicine.'),
+  ('Do you sell water for injection or skin antiseptics?',
+   'No. Water for injection, chlorhexidine and povidone iodine are on the Australian register as medicines, so they are not part of a consumables range. They come from a pharmacy.'),
   ('What size is an alcohol swab?',
    'A standard swab opens to roughly 6cm square. Sizes are quoted folded and '
    'unfolded, and unfolded is the figure that tells you the area you can wipe.'),

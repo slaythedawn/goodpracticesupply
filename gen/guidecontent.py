@@ -499,18 +499,18 @@ GUIDES = [
  'meta': 'Guide · 8 min',
  'blurb': 'How much to add, how to avoid contaminating the bottle, how long it keeps.',
  'desc': ('What bacteriostatic water is, why the volume you add sets the '
-          'concentration, and how to keep a multi-use vial clean. Our range is the '
-          'diluent and the equipment.'),
+          'concentration, and how to keep a multi-use vial clean. Our range is '
+          'equipment only.'),
  'answer': ('Reconstituting means adding sterile liquid to a powder to dissolve it. '
             'The volume you add decides the concentration, so it decides what every '
             'mark on the syringe is worth afterwards. Use the volume your '
             'prescriber specified.'),
  'body': [
   ('What we do and do not supply', [
-   'Our range is bacteriostatic water and the equipment: vial adapters, '
-   'drawing-up needles, syringes and swabs. Sterile water for injection is a '
-   'registered medicine and comes from your pharmacy, as the compound does. We '
-   'are not going to tell you what to put in the vial or how much of it to use.',
+   'Our range is the equipment: vial adapters, drawing-up needles, syringes and '
+   'swabs. Water for injection is a medicine and comes from your pharmacy, as the '
+   'compound does. We are not going to tell you what to put in the vial or how '
+   'much of it to use.',
    'This page is about the equipment and the arithmetic. Everything specific to '
    'a compound comes from whoever is managing your treatment.',
   ]),
@@ -544,8 +544,8 @@ GUIDES = [
    'for injection has nothing in it to stop something growing, so the moment the '
    'stopper is punctured the clock is short and the vial is a single use item in '
    'practice whatever its volume.',
-   'Both are the liquid a powder is dissolved in. In Australia sterile water '
-   'for injection is on the register as a medicine, so it comes from a pharmacy.',
+   'Both are the liquid a powder is dissolved in. In Australia water for '
+   'injection is on the register as a medicine, so it comes from a pharmacy.',
   ]),
   ('Vial sizes, and how long an opened one is good for', [
    'Bacteriostatic water is commonly sold in 10mL, 20mL and 30mL glass vials. The '
@@ -576,15 +576,14 @@ GUIDES = [
    'Two needles make this easier than one: a wide blunt one to draw with and a '
    'fine one to inject with. Both are in '
    '[syringes and needles](/shop/syringes-needles), alongside the '
-   '[bacteriostatic water and swabs](/shop/diluents-swabs) that go with them.',
+   '[swabs](/shop/diluents-swabs) that go with them.',
   ]),
  ],
  # A comparison of the three diluents rather than a dilution table. The searches
  # behind this page are "what is bacteriostatic water" and "bacteriostatic water
  # vs sterile water", which are questions about the liquid, and the liquid is the
- # part people ask about. Sterile water for injection is not in the range: the
- # register entries read on 14 December 2026 class it as a medicine. The table
- # makes no claim about how any of the three is classed. What the liquid gets
+ # part people ask about. The business does not supply it: the register entries
+ # read on 14 December 2026 class water for injection as a medicine. What it gets
  # mixed with is not on this page by design.
  'table': ('The three of them side by side',
            ['', 'Bacteriostatic water', 'Sterile water for injection',
@@ -597,7 +596,9 @@ GUIDES = [
             ['Common sizes', '10mL, 20mL, 30mL glass', '10mL, 20mL',
              '10mL ampoule, 30mL sachet'],
             ['Usual job', 'A diluent you come back to',
-             'A diluent used once', 'Cleaning and irrigation']]),
+             'A diluent used once', 'Cleaning and irrigation'],
+            ['Where it comes from', 'A pharmacy', 'A pharmacy',
+             'A pharmacy, or a supplier for irrigation sachets']]),
 
  'faq': [
   ('How much water should I add?',
@@ -606,7 +607,7 @@ GUIDES = [
   ('What is bacteriostatic water?',
    'Sterile water with about 0.9 per cent benzyl alcohol added as a preservative. '
    'The preservative inhibits bacterial growth, which is what lets a vial be '
-   'entered more than once. It is a diluent: the liquid a powder is dissolved in.'),
+   'entered more than once. It is a diluent, and it comes from a pharmacy.'),
   ('How long does an opened vial last?',
    'The date on the label governs it, and it is usually shorter than people '
    'expect. Write the date you first punctured it on the vial.'),

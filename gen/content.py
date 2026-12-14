@@ -110,24 +110,23 @@ PAGES = [
 },
 {
  "slug": "peptide-reconstitution",
-  'answer': 'Bacteriostatic water, a vial adapter or drawing-up needle, U-100 insulin syringes and alcohol swabs. Our range is the diluent and the equipment, never the compound, which comes from your pharmacy.',
+  'answer': 'A vial adapter or drawing-up needle, U-100 insulin syringes and alcohol swabs. Our range is the equipment. The water you mix with and the compound are medicines, and both come from your pharmacy.',
  "scene": FIXED + "605f50a3-8fe6-479d-b0b0-7fda0ab96fd4.png",
  "scene_alt": 'Hands holding a vial and a syringe above a clean bench',
- "title": "Bacteriostatic water and reconstitution supplies",
+ "title": "Reconstitution supplies: adapters, needles, syringes",
  "eyebrow": "For reconstitution",
  "h1": "What you need to reconstitute a powder.",
  "lead": [
    "A lyophilised powder is useless until it is mixed, and mixing it badly wastes the vial.",
-   "Bacteriostatic water, something to move it with, and something fine enough to draw the result. That is the whole kit, and [reading a syringe](/learn/reading-a-syringe) is worth five minutes before you measure anything. The [syringes and needles](/shop/syringes-needles) range has both the blunt fill and the fine one."
+   "Something to move the water with, and something fine enough to draw the result. That is the equipment, and [reading a syringe](/learn/reading-a-syringe) is worth five minutes before you measure anything. The [syringes and needles](/shop/syringes-needles) range has both the blunt fill and the fine one."
  ],
  "img": IMG + "hf_20260912_014655_c87ec5d7-96f6-4729-b6ef-fc062184ab3f.png",
  "alt": "A box of insulin syringes with three laid in front",
- "supplies": "Bacteriostatic water, vial adapters, drawing-up needles, insulin syringes and swabs.",
- "pharmacy": "Whatever is in the vial you are reconstituting, and sterile water for injection if that is what you were told to use. Our range is the diluent and the equipment, never the compound, and we do not stock peptides in any form.",
+ "supplies": "Vial adapters, drawing-up needles, insulin syringes and swabs.",
+ "pharmacy": "The water you mix with, and whatever is in the vial you are reconstituting. Our range is the equipment only, and we do not stock peptides in any form.",
  "sel_title": "How many vials a month?",
  "sel": [('one', 'One vial'), ('two', 'Two vials'), ('four', 'Four vials')],
  "kit": [
-   ('Bacteriostatic water, 10mL', 'Benzyl alcohol preserved, in a multi-dose vial', 'Each', 1450, 1, [1, 2, 4]),
    ('Vial adapters', 'Transfers without coring the stopper or bending a needle', 'Pack of 10', 1690, 10, [1, 2, 4]),
    ('Drawing-up needles, 21G 38mm', 'If you would rather transfer with a needle than an adapter', 'Box of 100', 1950, 100, [1, 2, 4]),
    ('Insulin syringes, 31G 8mm', 'Fine graduations, for measuring a small volume accurately', 'Box of 100', 2450, 100, [10, 20, 40]),
@@ -142,7 +141,7 @@ PAGES = [
  ],
  "faq": [
    ("Do you sell peptides?",
-    "No, and we will not. Our range is medical consumables: bacteriostatic water, syringes, needles, vial adapters and swabs. What you put in the vial is between you and your prescriber."),
+    "No, and we will not. Our range is medical consumables: syringes, needles, vial adapters and swabs. Water for injection is on the Australian register as a medicine, so it comes from your pharmacy too. What you put in the vial is between you and your prescriber."),
    ("How much water do I add?",
     "We cannot tell you that. It depends entirely on the compound and the dose you have been prescribed, and getting it wrong changes every subsequent measurement. Ask the person who prescribed it."),
    ("How long does a reconstituted vial last?",

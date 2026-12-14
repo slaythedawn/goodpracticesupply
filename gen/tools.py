@@ -176,8 +176,8 @@ def reconstitution():
     # what we supply
     a('    <section style="background:#F2F2F1;border-bottom:1px solid #E3E3E1">\n      <div style="%s">\n'%WRAP)
     a('        <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(min(300px,100%),1fr));gap:14px">\n')
-    for t,b in [('What we supply',SEO.unprice('Bacteriostatic water, insulin syringes, vial adapters, drawing-up needles and swabs. All of it consumables, all priced on the page without an account.')),
-                ('What we do not','Whatever goes in the vial. Good Practice Supply does not stock peptides, hormones or any prescription medicine, and this calculator does not care what is in there. It only does the arithmetic.')]:
+    for t,b in [('What we supply',SEO.unprice('Insulin syringes, vial adapters, drawing-up needles and swabs. All of it consumables, all priced on the page without an account.')),
+                ('What we do not','The water, and whatever goes in the vial. Water for injection is a medicine and comes from a pharmacy. Good Practice Supply does not stock peptides, hormones or any prescription medicine, and this calculator does not care what is in there. It only does the arithmetic.')]:
         a('          <div style="%s">\n            <div style="%s;font-size:11px;letter-spacing:.16em;text-transform:uppercase;color:#1C4034;margin-bottom:16px">%s</div>\n'%(CARD,MONO,E(t)))
         a('            <div style="font-size:15.5px;line-height:1.55;color:#3A3A38">%s</div>\n          </div>\n'%E(b))
     a('        </div>\n      </div>\n    </section>\n\n')
