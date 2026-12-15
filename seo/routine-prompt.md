@@ -84,16 +84,17 @@ Do these in order. Do not skip the verification at the end.
    `gen/autolink.py` applies the internal links the suggester was confident
    about, so a page written today is linked to today rather than left an orphan.
 
-   The TGA language gate needs TYPESAFE_API_KEY, which is not reachable from this
-   sandbox. Push, then trigger the workflow: it runs
-   `checks/compliance.py` and a finding fails the run. Do not call the page done
-   until that has passed.
+   Before pushing, have the copy reviewed as `seo/copy-review.md` describes: a
+   separate reviewer that did not write the page reads the built page against
+   the fixed questions there, and a finding means the copy is changed and
+   reviewed again. Do not push a page that has not passed. The paid language
+   gate that used to run in the workflow was retired on 15 December 2026.
 
 7. Commit and push to claude/live-link-publishing-7zujix. The commit message says what moved and what was added, in plain words. End it with:
 
        Co-Authored-By: Claude Opus 5 <noreply@anthropic.com>
 
-   Then trigger the workflow so it runs against the fresh data, using the GitHub MCP: actions_run_trigger, method run_workflow, workflow_id daily-seo.yml, ref claude/live-link-publishing-7zujix.
+   The daily workflow picks the fresh data up on its next run. There is no need to trigger it.
 
 House rules, which apply to anything you write: consumables only, never imply this business supplies a peptide, a hormone or any prescription medicine. Australian spelling. No em dashes. No emoji.
 

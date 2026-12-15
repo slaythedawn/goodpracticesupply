@@ -59,6 +59,8 @@ push and start this workflow. The plan holds the backlog and a log, so each fres
 session can see what the last one did. `seo/routine-prompt.md` is the older,
 longer description of the data pulls, and the plan refers to it for those steps.
 
+Note, 15 December 2026: TypeSafe was retired at the owner's request. The workflow no longer judges terms, suggests links or runs a language gate, and the parts of this file that describe those steps are history. Copy is reviewed in the session as `seo/copy-review.md` describes. What follows is how it worked until then.
+
 The workflow still does the TypeSafe judging, the deciding and the language gate.
 That split is not arbitrary: `api.typesafe.ai` is not reachable from the session
 sandbox, and a connector is not reachable from CI, so each half runs where it can

@@ -50,6 +50,8 @@ it stays green as long as every card on a page points at something that exists.
 
 ## The language gate, and what it covers
 
+Retired on 15 December 2026 at the owner's request. Nothing runs `compliance.py` any more, and copy is reviewed as `seo/copy-review.md` describes. The script is kept, and this section describes how it worked.
+
 `compliance.py` asks seven rules of each block of copy through TypeSafe. Two
 modes, both run in `daily-seo.yml` and both blocking:
 

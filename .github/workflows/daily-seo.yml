@@ -1,32 +1,28 @@
 # The daily SEO loop.
 #
-# Six steps, in the only order that makes sense: find out what happened, refresh
-# the market, work out what is worth doing, write it, check it will not get
-# anybody in trouble, publish it.
+# What it does each day, in order: find out what happened, refresh the market
+# figures, work out what is worth doing, rebuild, run the mechanical checks,
+# tell Bing what changed and commit the result.
 #
 #   measure    performance.py reads Search Console, sorts every page into
 #              optimise, expand, watch or silent, and nudges the intent weights
-#              on what the site is actually being shown for. This runs first on
-#              purpose: today's ranking uses yesterday's evidence.
-#   research   refresh.py re-reads every tracked term from Ahrefs and looks for
-#              new ones. Volume moves enough to change decisions.
-#   judge      triage.py and competitors.py ask TypeSafe the two things Ahrefs
-#              cannot answer: whether this business is allowed to target a term,
-#              and whether a rival's term is worth taking or is theirs by right.
-#   decide     opportunities.py merges all of it, clusters it so the site does
-#              not end up competing with itself, and writes one brief.
-#   write      the brief becomes a page. Autonomously when ANTHROPIC_API_KEY is
-#              set, otherwise as an issue for somebody to pick up.
-#   gate       compliance.py plus the whole checks suite. A compliance finding
-#              stops the run. It is not advisory.
+#              on what the site is actually being shown for.
+#   research   refresh.py re-reads every tracked term from Ahrefs when a key is
+#              set, and otherwise reports how old the committed figures are.
+#   decide     opportunities.py merges all of it and writes one brief. It reads
+#              the committed safety judgements in seo/triage-result.json and
+#              holds any term nobody has judged, so nothing new is queued here.
+#   checks     the whole checks suite, then IndexNow, then the commit.
 #
-# One job rather than six, because six jobs do not share a filesystem and passing
-# a working tree between them through artifacts is more moving parts than the
-# thing it would buy.
+# What it no longer does, since 15 December 2026: it writes no page and it runs
+# no language gate. Both depended on a paid judging service (TypeSafe) that the
+# owner has stopped using. New and changed copy is now reviewed in the scheduled
+# publishing session, by a reviewer that did not write it, against the fixed
+# questions in seo/copy-review.md. checks/compliance.py, seo/triage.py,
+# seo/competitors.py and seo/internal_links.py are kept in the repository but
+# nothing here calls them.
 #
 # Repository secrets:
-#   TYPESAFE_API_KEY           required. The safety judgements, and the language
-#                              gate that decides whether anything may be published.
 #   AHREFS_API_KEY             optional. Only needed to refresh the market data from
 #                              inside CI. When it is absent the refresh is skipped
 #                              and the committed keyword data is used, which is the
@@ -35,8 +31,6 @@
 #   GSC_SERVICE_ACCOUNT_JSON   optional. Without it the run falls back to the
 #                              committed Search Console snapshot, which means the
 #                              loop still works but stops learning anything new.
-#   ANTHROPIC_API_KEY          optional. Without it the loop researches, decides
-#                              and briefs, and a person writes the page.
 
 name: Daily SEO loop
 
@@ -55,10 +49,6 @@ on:
     - cron: '27 19 * * 0'
   workflow_dispatch:
     inputs:
-      threshold:
-        description: 'Probability at or above which a judgement counts as yes.'
-        required: false
-        default: '0.75'
       skip_serps:
         description: 'Skip the SERP refresh, which is the expensive part.'
         type: boolean
@@ -82,9 +72,8 @@ permissions:
 
 # Every step here pipes through tee so its output lands in the summary, and
 # bash returns the last command's status in a pipeline, which is tee, which
-# always succeeds. So a failing step reported success. The compliance gate,
-# the one described in this file as not advisory, printed six findings and
-# the run went green. pipefail is the whole fix and it applies to every step.
+# always succeeds. So a failing step reported success. pipefail is the whole
+# fix and it applies to every step.
 defaults:
   run:
     shell: bash -eo pipefail {0}
@@ -92,11 +81,9 @@ defaults:
 jobs:
   loop:
     runs-on: ubuntu-latest
-    # Lifted to the job so the write step can ask whether it exists. A step's own
-    # env block is not visible to that step's own `if`, which is the kind of thing
-    # that silently skips the most important step in the workflow forever.
+    # Lifted to the job so a step's `if` can ask whether the key exists. A step's
+    # own env block is not visible to that step's own `if`.
     env:
-      HAVE_WRITER: ${{ secrets.ANTHROPIC_API_KEY != '' }}
       HAVE_AHREFS: ${{ secrets.AHREFS_API_KEY != '' }}
     steps:
       - uses: actions/checkout@v4
@@ -116,24 +103,6 @@ jobs:
         run: |
           pip install -r requirements.txt
           npm ci && npx playwright install --with-deps chromium
-
-      # Checked before anything is spent, and the message has to be readable in an
-      # email, because that is where it is actually read.
-      - name: Required secrets are present
-        env:
-          TYPESAFE_API_KEY: ${{ secrets.TYPESAFE_API_KEY }}
-          AHREFS_API_KEY: ${{ secrets.AHREFS_API_KEY }}
-        run: |
-          if [ -z "$TYPESAFE_API_KEY" ]; then
-            echo "::error::TYPESAFE_API_KEY is not set, so nothing can be judged and nothing can be published. Add it under Settings, Secrets and variables, Actions on this repository."
-            exit 1
-          fi
-          echo "TYPESAFE_API_KEY is set."
-          if [ -z "$AHREFS_API_KEY" ]; then
-            echo "AHREFS_API_KEY is not set. The keyword refresh will be skipped and the"
-            echo "committed data used instead, which is the intended arrangement when the"
-            echo "refresh runs through the Ahrefs MCP connector from a session."
-          fi
 
       # 1. What happened. Falls back to the committed snapshot with no credentials,
       #    which keeps the run honest instead of pretending it measured something.
@@ -176,31 +145,8 @@ jobs:
           AHREFS_API_KEY: ${{ secrets.AHREFS_API_KEY }}
         run: python seo/backlinks.py --check | tee /tmp/links_in.txt
 
-      # 3. The judgements Ahrefs cannot make. Every new term discovered above has
-      #    to pass through here before it can reach the publishing queue.
-      - name: Judge which terms this business may target
-        env:
-          TYPESAFE_API_KEY: ${{ secrets.TYPESAFE_API_KEY }}
-        run: |
-          python seo/triage.py --threshold "${{ inputs.threshold || '0.75' }}" \
-            | tee /tmp/triage.txt
-
-      - name: Judge which rival terms are worth taking
-        env:
-          TYPESAFE_API_KEY: ${{ secrets.TYPESAFE_API_KEY }}
-        run: |
-          python seo/competitors.py --threshold "${{ inputs.threshold || '0.75' }}" \
-            | tee /tmp/rivals.txt
-
-      # The link graph, refreshed on every run rather than once by hand in
-      # September. The suggester judges, gen/autolink.py applies what it is
-      # confident about, so a page published today is linked to today.
-      - name: Suggest internal links
-        env:
-          TYPESAFE_API_KEY: ${{ secrets.TYPESAFE_API_KEY }}
-        run: python seo/internal_links.py --threshold 0.8 | tee /tmp/links.txt
-
-      # 4. One decision, with the reason attached.
+      # 3. One decision, with the reason attached. It reads the committed safety
+      #    judgements and holds any term that has none.
       - name: Decide today's job
         id: decide
         run: |
@@ -217,7 +163,7 @@ jobs:
           {
             echo "## Daily SEO loop"
             echo
-            for section in measure research serps links_in triage rivals links decide compliance chrome; do
+            for section in measure research serps links_in decide; do
               if [ -f "/tmp/$section.txt" ]; then
                 echo "<details><summary>$section</summary>"
                 echo
@@ -238,31 +184,10 @@ jobs:
             fi
           } >> "$GITHUB_STEP_SUMMARY"
 
-      # 5. The brief becomes a page. Autonomously if the key is there, otherwise
-      #    an issue, because a loop that silently stops at the writing step is a
-      #    loop that looks like it is working and is not.
-      - name: Write the page
-        if: ${{ steps.decide.outputs.brief != '' && inputs.research_only != true && env.HAVE_WRITER == 'true' }}
-        uses: anthropics/claude-code-action@v1
-        with:
-          anthropic_api_key: ${{ secrets.ANTHROPIC_API_KEY }}
-          prompt: |
-            Read ${{ steps.decide.outputs.brief }} and carry it out.
-
-            The brief is the specification. It names the page, the terms it has to
-            answer, the constraint on the subject, and the checks that have to pass.
-            Read .claude/skills/gps-guide/SKILL.md and
-            .claude/skills/gps-compliance/SKILL.md before writing a word, and
-            follow the house rules in gen/guidecontent.py.
-
-            Copy lives in gen/guidecontent.py, never in docs/*.html directly. Run
-            the build, then the checks the brief lists. Do not commit if the
-            compliance check reports a finding: fix the copy and run it again.
-
-            Australian spelling. No em dashes. No emoji.
-
-      - name: Open the brief as an issue instead
-        if: ${{ steps.decide.outputs.brief != '' && inputs.research_only != true && env.HAVE_WRITER != 'true' }}
+      # 4. The brief becomes an issue. Nothing is written here: pages are written
+      #    and reviewed in the scheduled publishing session.
+      - name: Open the brief as an issue
+        if: ${{ steps.decide.outputs.brief != '' && inputs.research_only != true }}
         env:
           GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
           BRIEF: ${{ steps.decide.outputs.brief }}
@@ -299,8 +224,7 @@ jobs:
           gh issue create --title "$title" --body-file /tmp/issue.md --label seo || \
             gh issue create --title "$title" --body-file /tmp/issue.md
 
-      # 6. Nothing published without these. The compliance run is the TGA language
-      #    gate and a finding fails the job.
+      # 5. Rebuild, so the mechanical checks below read what would be committed.
       - name: Rebuild
         run: |
           python gen/build.py
@@ -318,74 +242,6 @@ jobs:
           python gen/searchindex.py
           python gen/llms.py
           python gen/sitemap.py
-
-      # Before either gate spends anything: does the text reach the rules at all.
-      - name: The gate can see what it is judging
-        run: python checks/compliance.py --extraction-only
-
-      # Every page, not 26 of them. This ran with --depth 2 until 2 November,
-      # which judged the guides, the shop categories, the /for/ pages and the
-      # calculator, and never judged the home page, the shop index or any of the
-      # 57 product pages. The filter was there to control cost and it was written
-      # while the product pages were noindex; they are indexed now, so it had
-      # stopped matching the risk. --since-change controls the cost properly
-      # instead: unchanged copy keeps its recorded verdict and a day costs
-      # whatever actually changed.
-      - name: The language gate
-        env:
-          TYPESAFE_API_KEY: ${{ secrets.TYPESAFE_API_KEY }}
-        run: |
-          python checks/compliance.py --since-change \
-            --threshold "${{ inputs.threshold || '0.75' }}" | tee /tmp/compliance.txt
-
-      # The other two thirds of the page. The gate above reads <main> only so the
-      # standing footer disclosure does not false-positive all 91 pages, and the
-      # cost of that was a strip across the top of every page promising free
-      # delivery and dispatch from Sydney on a site with no checkout, while the
-      # gate reported clean. The chrome is identical sitewide, so it is one
-      # request, plus one per title and description.
-      - name: The language gate, outside main
-        env:
-          TYPESAFE_API_KEY: ${{ secrets.TYPESAFE_API_KEY }}
-        run: |
-          python checks/compliance.py --chrome --since-change \
-            --threshold "${{ inputs.threshold || '0.75' }}" | tee /tmp/chrome.txt
-
-      # A failing gate skips the commit below, which threw away the verdict cache
-      # and made every retry pay for all 91 pages again. The first widened run
-      # cost 91 requests, found two real findings, and the retry would have cost
-      # 91 more to re-confirm the 89 that were already clean.
-      #
-      # So on a failure, and only on a failure, the cache alone is committed. It
-      # records which copy passed, which is true whether or not other copy
-      # failed, and committing that one path cannot publish anything the gate
-      # rejected.
-      - name: Keep the verdict cache even though the gate failed
-        if: failure()
-        run: |
-          if [ ! -f checks/judged.json ]; then
-            echo "No cache was written, so there is nothing to keep."
-            exit 0
-          fi
-          git config user.name "github-actions[bot]"
-          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add checks/judged.json
-          if git diff --cached --quiet; then
-            echo "Cache unchanged."
-            exit 0
-          fi
-          git commit -m "Keep the verdicts the failing run already paid for" \
-            -m "The language gate found something, which skips the commit step, which
-          used to discard checks/judged.json and make the retry re-judge every page
-          that had just passed. Only the cache is committed here, so nothing the gate
-          rejected can reach the site through this step." \
-            -m "Co-Authored-By: Claude Opus 5 <noreply@anthropic.com>"
-          for delay in 2 4 8 0; do
-            git push origin HEAD:claude/live-link-publishing-7zujix && break
-            [ "$delay" = 0 ] && exit 1
-            sleep "$delay"
-            git pull --rebase origin claude/live-link-publishing-7zujix || true
-          done
 
       - name: The rest of the checks
         run: |
@@ -434,8 +290,7 @@ jobs:
           git commit -m "Daily SEO loop: ${target:-refresh the research}" \
             -m "Ranked today's opportunities from refreshed Ahrefs data, the
           competitor gaps, and what Search Console says the site is already being
-          shown for. The compliance gate passed before this was committed." \
-            -m "Co-Authored-By: Claude Opus 5 <noreply@anthropic.com>"
+          shown for. No page copy is written by this job."
           for delay in 2 4 8 16 0; do
             git push origin HEAD:claude/live-link-publishing-7zujix && break
             [ "$delay" = 0 ] && exit 1

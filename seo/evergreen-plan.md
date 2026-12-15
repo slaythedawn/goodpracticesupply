@@ -67,13 +67,12 @@ Look at the log at the bottom of this file.
    out from it to the product pages it describes.
 5. The page title plus " | Good Practice Supply" has to fit in 75 characters.
 6. Rebuild in the order in `gen/README.md`, run every check, confirm a second
-   rebuild changes nothing. Then commit, push, and start the Daily SEO loop
-   workflow, which runs the compliance gate:
-
-       gh api -X POST repos/slaythedawn/goodpracticesupply/actions/workflows/daily-seo.yml/dispatches -f ref=claude/live-link-publishing-7zujix
-
-   Check the run. If the gate reports a finding on the new page, fix the copy
-   and push again. A page is not done until the gate has passed.
+   rebuild changes nothing. Then have the built page reviewed as
+   `seo/copy-review.md` describes, by a separate reviewer that did not write
+   it. If the review reports a finding, fix the copy, rebuild and have it
+   reviewed again. Commit and push only when every question passes. A page is
+   not done until the review has passed, and a run that cannot start a separate
+   reviewer publishes nothing and says so.
 7. Mark the item done below, add a log line, and commit that with the page.
 
 ## An optimise run
@@ -89,7 +88,8 @@ Look at the log at the bottom of this file.
    people use, change it. Three pages at most in one run.
 4. Find queries with impressions that no page answers. Add each to the backlog
    below with its volume, unless rule 2 excludes it.
-5. Rebuild, check, commit, push, start the workflow, add a log line.
+5. Rebuild, check, have every changed page reviewed as `seo/copy-review.md`
+   describes, then commit, push and add a log line.
 
 ## The report
 
@@ -205,3 +205,4 @@ An optimise run may spend its three-page allowance on the directory instead:
   person to look at the data first.
 - 2026-12-08 working session, not the schedule: the lawyer's privacy policy published at /privacy in place of the short notice, and the privacy promises taken off the Gauge Finder and the lines that repeated them. A suburb and postcode lookup added to the sharps lists, from Bureau of Statistics data. The email sign-up was found to save contacts outside this business's own list and was fixed.
 - 2026-12-08 publish: artg-explained expanded, not a new page. Retitled "ARTG search: look a product up and read the entry", with three new sections (how to search, how to read an entry, what an entry does and does not tell you) and two new questions. The entry fields were taken from a TGA entry page read that morning. The TGA site refused this session's own requests during the run, so the search page itself was not re-read and the steps say only what the entry page and its address show. Linked from wound-dressing-types, and the existing link in alcohol-swabs-and-wipes reworded. Ahrefs was not called: the keyword file was seven days old and refresh.py --age passed it, and the owner has asked for Ahrefs credits to be spared. Search Console refreshed to 5 December: 296 rows, 3 clicks, 541 impressions. Watch item, untouched: /clinic-portal is shown near the top for searches naming a medicine it never mentions.
+- 2026-12-15 working session, not the schedule: the paid language gate (TypeSafe) was retired at the owner's request after it had blocked every scheduled run since 8 December for want of credits. The daily workflow no longer calls it and no longer writes pages. New and changed copy is reviewed in the session by a separate reviewer against `seo/copy-review.md`.
