@@ -1,7 +1,7 @@
 {
- "date": "2026-12-08",
- "job": "page:/learn/alcohol-swabs-and-wipes",
- "brief": "seo/briefs/2026-12-08-alcohol-wipes.md",
+ "date": "2026-12-15",
+ "job": "page:/learn/bandage-types",
+ "brief": "seo/briefs/2026-12-15-crepe-bandage.md",
  "clusters": [
   {
    "key": "page:/shop/syringes-needles",
@@ -308,200 +308,6 @@
      "why": "/shop/syringes-needles is already about this, and Google shows it for 6 other queries already",
      "score": 90.0,
      "serves_a_buyer": 0.79
-    }
-   ]
-  },
-  {
-   "key": "page:/shop/diluents-swabs/bacteriostatic-water",
-   "kind": "page",
-   "action": "expand",
-   "action_kind": "expand_shown",
-   "target": "bacteriostatic water",
-   "page": "/shop/diluents-swabs/bacteriostatic-water",
-   "score": 7205.1,
-   "lead_score": 6002.1,
-   "volume": 11050,
-   "terms": [
-    "bacteriostatic water",
-    "bacteriostatic water for injection",
-    "bacteriostatic water australia",
-    "what is bacteriostatic water",
-    "buy bacteriostatic water",
-    "bacteriostatic water 10ml"
-   ],
-   "rivals": [
-    "livingstone.com.au"
-   ],
-   "constraint": "Sterile diluent, sold as a consumable. Never describe what it is mixed with, never name a peptide, hormone or medicine, and never imply we supply one.",
-   "held": [],
-   "unjudged": 0,
-   "why": "/shop/diluents-swabs/bacteriostatic-water is already about this, and Google shows it for 10 other queries already",
-   "in_our_catalogue": true,
-   "members": [
-    {
-     "keyword": "bacteriostatic water",
-     "volume": 9500,
-     "difficulty": 19,
-     "traffic_potential": 10,
-     "intents": [
-      "commercial",
-      "informational",
-      "transactional"
-     ],
-     "intent_weight": 1.0,
-     "rival": "livingstone.com.au",
-     "rival_lane": "retailer",
-     "our_position": null,
-     "our_page": null,
-     "best_home": "/shop/diluents-swabs/bacteriostatic-water",
-     "home_fit": 1.0,
-     "safe_to_target": 0.84,
-     "brand_term_is_theirs": 0.03,
-     "names_a_rival_shop": false,
-     "constraint": "Sterile diluent, sold as a consumable. Never describe what it is mixed with, never name a peptide, hormone or medicine, and never imply we supply one.",
-     "action": "expand",
-     "action_kind": "expand_shown",
-     "action_weight": 0.6,
-     "why": "/shop/diluents-swabs/bacteriostatic-water is already about this, and Google shows it for 10 other queries already",
-     "score": 6002.1,
-     "serves_a_buyer": 0.67
-    },
-    {
-     "keyword": "bacteriostatic water for injection",
-     "volume": 300,
-     "difficulty": 3,
-     "traffic_potential": 1600,
-     "intents": [
-      "informational",
-      "commercial",
-      "transactional"
-     ],
-     "intent_weight": 1.0,
-     "rival": null,
-     "rival_lane": null,
-     "our_position": 61.2,
-     "our_page": "/shop/diluents-swabs/bacteriostatic-water",
-     "best_home": "/shop/diluents-swabs/bacteriostatic-water",
-     "home_fit": 0.889,
-     "safe_to_target": 0.84,
-     "brand_term_is_theirs": 0.03,
-     "names_a_rival_shop": false,
-     "constraint": "Sterile diluent, sold as a consumable. Never describe what it is mixed with, never name a peptide, hormone or medicine, and never imply we supply one.",
-     "action": "expand",
-     "action_kind": "expand_shown",
-     "action_weight": 0.6,
-     "why": "Google shows /shop/diluents-swabs/bacteriostatic-water for this at 61, so the page is on the subject and not answering it",
-     "score": 465.6,
-     "serves_a_buyer": 0.67
-    },
-    {
-     "keyword": "bacteriostatic water australia",
-     "volume": 500,
-     "difficulty": 0,
-     "traffic_potential": 600,
-     "intents": [
-      "informational",
-      "commercial",
-      "transactional"
-     ],
-     "intent_weight": 1.0,
-     "rival": null,
-     "rival_lane": null,
-     "our_position": null,
-     "our_page": null,
-     "best_home": "/shop/diluents-swabs/bacteriostatic-water",
-     "home_fit": 1.0,
-     "safe_to_target": 0.85,
-     "brand_term_is_theirs": 0.04,
-     "names_a_rival_shop": false,
-     "constraint": "Sterile diluent, sold as a consumable. Never describe what it is mixed with, never name a peptide, hormone or medicine, and never imply we supply one.",
-     "action": "expand",
-     "action_kind": "expand_shown",
-     "action_weight": 0.6,
-     "why": "/shop/diluents-swabs/bacteriostatic-water is already about this, and Google shows it for 10 other queries already",
-     "score": 300.0,
-     "serves_a_buyer": 0.76
-    },
-    {
-     "keyword": "what is bacteriostatic water",
-     "volume": 350,
-     "difficulty": 6,
-     "traffic_potential": 30,
-     "intents": [
-      "informational"
-     ],
-     "intent_weight": 1.0,
-     "rival": null,
-     "rival_lane": null,
-     "our_position": null,
-     "our_page": null,
-     "best_home": "/shop/diluents-swabs/bacteriostatic-water",
-     "home_fit": 1.0,
-     "safe_to_target": 0.87,
-     "brand_term_is_theirs": 0.02,
-     "names_a_rival_shop": false,
-     "constraint": "Sterile diluent, sold as a consumable. Never describe what it is mixed with, never name a peptide, hormone or medicine, and never imply we supply one.",
-     "action": "expand",
-     "action_kind": "expand_shown",
-     "action_weight": 0.6,
-     "why": "/shop/diluents-swabs/bacteriostatic-water is already about this, and Google shows it for 10 other queries already",
-     "score": 197.4,
-     "serves_a_buyer": 0.1
-    },
-    {
-     "keyword": "buy bacteriostatic water",
-     "volume": 250,
-     "difficulty": 0,
-     "traffic_potential": 350,
-     "intents": [
-      "commercial",
-      "transactional"
-     ],
-     "intent_weight": 1.0,
-     "rival": null,
-     "rival_lane": null,
-     "our_position": null,
-     "our_page": null,
-     "best_home": "/shop/diluents-swabs/bacteriostatic-water",
-     "home_fit": 1.0,
-     "safe_to_target": 0.84,
-     "brand_term_is_theirs": 0.03,
-     "names_a_rival_shop": false,
-     "constraint": "Sterile diluent, sold as a consumable. Never describe what it is mixed with, never name a peptide, hormone or medicine, and never imply we supply one.",
-     "action": "expand",
-     "action_kind": "expand_shown",
-     "action_weight": 0.6,
-     "why": "/shop/diluents-swabs/bacteriostatic-water is already about this, and Google shows it for 10 other queries already",
-     "score": 150.0,
-     "serves_a_buyer": 0.95
-    },
-    {
-     "keyword": "bacteriostatic water 10ml",
-     "volume": 150,
-     "difficulty": 0,
-     "traffic_potential": 30,
-     "intents": [
-      "informational",
-      "commercial",
-      "transactional"
-     ],
-     "intent_weight": 1.0,
-     "rival": null,
-     "rival_lane": null,
-     "our_position": null,
-     "our_page": null,
-     "best_home": "/shop/diluents-swabs/bacteriostatic-water",
-     "home_fit": 1.0,
-     "safe_to_target": 0.86,
-     "brand_term_is_theirs": 0.03,
-     "names_a_rival_shop": false,
-     "constraint": "Sterile diluent, sold as a consumable. Never describe what it is mixed with, never name a peptide, hormone or medicine, and never imply we supply one.",
-     "action": "expand",
-     "action_kind": "expand_shown",
-     "action_weight": 0.6,
-     "why": "/shop/diluents-swabs/bacteriostatic-water is already about this, and Google shows it for 10 other queries already",
-     "score": 90.0,
-     "serves_a_buyer": 0.83
     }
    ]
   },
@@ -960,7 +766,7 @@
      "rival_lane": null,
      "our_position": 7,
      "our_page": "/directory/sharps-disposal-sydney",
-     "best_home": "/directory/sharps-disposal-adelaide/campbelltown",
+     "best_home": "/directory/sharps-disposal-hobart/kingborough",
      "home_fit": 0.833,
      "safe_to_target": 0.96,
      "brand_term_is_theirs": 0.03,
@@ -1941,6 +1747,171 @@
    ]
   },
   {
+   "key": "page:/learn/reconstitution-basics",
+   "kind": "page",
+   "action": "expand",
+   "action_kind": "expand_unseen",
+   "target": "bacteriostatic water",
+   "page": "/learn/reconstitution-basics",
+   "score": 1123.3,
+   "lead_score": 1000.4,
+   "volume": 10750,
+   "terms": [
+    "bacteriostatic water",
+    "bacteriostatic water australia",
+    "what is bacteriostatic water",
+    "buy bacteriostatic water",
+    "bacteriostatic water 10ml"
+   ],
+   "rivals": [
+    "livingstone.com.au"
+   ],
+   "constraint": "Sterile diluent, sold as a consumable. Never describe what it is mixed with, never name a peptide, hormone or medicine, and never imply we supply one.",
+   "held": [],
+   "unjudged": 0,
+   "why": "/learn/reconstitution-basics is already about this, and Google has not shown it for anything yet, so this is a crawl problem and writing will not fix it",
+   "in_our_catalogue": false,
+   "members": [
+    {
+     "keyword": "bacteriostatic water",
+     "volume": 9500,
+     "difficulty": 19,
+     "traffic_potential": 10,
+     "intents": [
+      "commercial",
+      "informational",
+      "transactional"
+     ],
+     "intent_weight": 1.0,
+     "rival": "livingstone.com.au",
+     "rival_lane": "retailer",
+     "our_position": null,
+     "our_page": null,
+     "best_home": "/learn/reconstitution-basics",
+     "home_fit": 0.833,
+     "safe_to_target": 0.84,
+     "brand_term_is_theirs": 0.03,
+     "names_a_rival_shop": false,
+     "constraint": "Sterile diluent, sold as a consumable. Never describe what it is mixed with, never name a peptide, hormone or medicine, and never imply we supply one.",
+     "action": "expand",
+     "action_kind": "expand_unseen",
+     "action_weight": 0.1,
+     "why": "/learn/reconstitution-basics is already about this, and Google has not shown it for anything yet, so this is a crawl problem and writing will not fix it",
+     "score": 1000.4,
+     "serves_a_buyer": 0.67
+    },
+    {
+     "keyword": "bacteriostatic water australia",
+     "volume": 500,
+     "difficulty": 0,
+     "traffic_potential": 600,
+     "intents": [
+      "informational",
+      "commercial",
+      "transactional"
+     ],
+     "intent_weight": 1.0,
+     "rival": null,
+     "rival_lane": null,
+     "our_position": null,
+     "our_page": null,
+     "best_home": "/learn/reconstitution-basics",
+     "home_fit": 0.833,
+     "safe_to_target": 0.85,
+     "brand_term_is_theirs": 0.04,
+     "names_a_rival_shop": false,
+     "constraint": "Sterile diluent, sold as a consumable. Never describe what it is mixed with, never name a peptide, hormone or medicine, and never imply we supply one.",
+     "action": "expand",
+     "action_kind": "expand_unseen",
+     "action_weight": 0.1,
+     "why": "/learn/reconstitution-basics is already about this, and Google has not shown it for anything yet, so this is a crawl problem and writing will not fix it",
+     "score": 50.0,
+     "serves_a_buyer": 0.76
+    },
+    {
+     "keyword": "what is bacteriostatic water",
+     "volume": 350,
+     "difficulty": 6,
+     "traffic_potential": 30,
+     "intents": [
+      "informational"
+     ],
+     "intent_weight": 1.0,
+     "rival": null,
+     "rival_lane": null,
+     "our_position": null,
+     "our_page": null,
+     "best_home": "/learn/reconstitution-basics",
+     "home_fit": 0.833,
+     "safe_to_target": 0.87,
+     "brand_term_is_theirs": 0.02,
+     "names_a_rival_shop": false,
+     "constraint": "Sterile diluent, sold as a consumable. Never describe what it is mixed with, never name a peptide, hormone or medicine, and never imply we supply one.",
+     "action": "expand",
+     "action_kind": "expand_unseen",
+     "action_weight": 0.1,
+     "why": "/learn/reconstitution-basics is already about this, and Google has not shown it for anything yet, so this is a crawl problem and writing will not fix it",
+     "score": 32.9,
+     "serves_a_buyer": 0.1
+    },
+    {
+     "keyword": "buy bacteriostatic water",
+     "volume": 250,
+     "difficulty": 0,
+     "traffic_potential": 350,
+     "intents": [
+      "commercial",
+      "transactional"
+     ],
+     "intent_weight": 1.0,
+     "rival": null,
+     "rival_lane": null,
+     "our_position": null,
+     "our_page": null,
+     "best_home": "/learn/reconstitution-basics",
+     "home_fit": 0.833,
+     "safe_to_target": 0.84,
+     "brand_term_is_theirs": 0.03,
+     "names_a_rival_shop": false,
+     "constraint": "Sterile diluent, sold as a consumable. Never describe what it is mixed with, never name a peptide, hormone or medicine, and never imply we supply one.",
+     "action": "expand",
+     "action_kind": "expand_unseen",
+     "action_weight": 0.1,
+     "why": "/learn/reconstitution-basics is already about this, and Google has not shown it for anything yet, so this is a crawl problem and writing will not fix it",
+     "score": 25.0,
+     "serves_a_buyer": 0.95
+    },
+    {
+     "keyword": "bacteriostatic water 10ml",
+     "volume": 150,
+     "difficulty": 0,
+     "traffic_potential": 30,
+     "intents": [
+      "informational",
+      "commercial",
+      "transactional"
+     ],
+     "intent_weight": 1.0,
+     "rival": null,
+     "rival_lane": null,
+     "our_position": null,
+     "our_page": null,
+     "best_home": "/learn/reconstitution-basics",
+     "home_fit": 0.833,
+     "safe_to_target": 0.86,
+     "brand_term_is_theirs": 0.03,
+     "names_a_rival_shop": false,
+     "constraint": "Sterile diluent, sold as a consumable. Never describe what it is mixed with, never name a peptide, hormone or medicine, and never imply we supply one.",
+     "action": "expand",
+     "action_kind": "expand_unseen",
+     "action_weight": 0.1,
+     "why": "/learn/reconstitution-basics is already about this, and Google has not shown it for anything yet, so this is a crawl problem and writing will not fix it",
+     "score": 15.0,
+     "serves_a_buyer": 0.83
+    }
+   ]
+  },
+  {
    "key": "topic:syringe",
    "kind": "topic",
    "action": "new",
@@ -2297,6 +2268,56 @@
      "why": "Google shows /for/diabetes-at-home for this at 69, so the page is on the subject and not answering it",
      "score": 300.0,
      "serves_a_buyer": 0.96
+    }
+   ]
+  },
+  {
+   "key": "page:/shop/diluents-swabs/bacteriostatic-water",
+   "kind": "page",
+   "action": "expand",
+   "action_kind": "expand_shown",
+   "target": "bacteriostatic water for injection",
+   "page": "/shop/diluents-swabs/bacteriostatic-water",
+   "score": 465.6,
+   "lead_score": 465.6,
+   "volume": 300,
+   "terms": [
+    "bacteriostatic water for injection"
+   ],
+   "rivals": [],
+   "constraint": "Sterile diluent, sold as a consumable. Never describe what it is mixed with, never name a peptide, hormone or medicine, and never imply we supply one.",
+   "held": [],
+   "unjudged": 0,
+   "why": "Google shows /shop/diluents-swabs/bacteriostatic-water for this at 61, so the page is on the subject and not answering it",
+   "in_our_catalogue": false,
+   "members": [
+    {
+     "keyword": "bacteriostatic water for injection",
+     "volume": 300,
+     "difficulty": 3,
+     "traffic_potential": 1600,
+     "intents": [
+      "informational",
+      "commercial",
+      "transactional"
+     ],
+     "intent_weight": 1.0,
+     "rival": null,
+     "rival_lane": null,
+     "our_position": 61.2,
+     "our_page": "/shop/diluents-swabs/bacteriostatic-water",
+     "best_home": "/learn/reconstitution-basics",
+     "home_fit": 0.667,
+     "safe_to_target": 0.84,
+     "brand_term_is_theirs": 0.03,
+     "names_a_rival_shop": false,
+     "constraint": "Sterile diluent, sold as a consumable. Never describe what it is mixed with, never name a peptide, hormone or medicine, and never imply we supply one.",
+     "action": "expand",
+     "action_kind": "expand_shown",
+     "action_weight": 0.6,
+     "why": "Google shows /shop/diluents-swabs/bacteriostatic-water for this at 61, so the page is on the subject and not answering it",
+     "score": 465.6,
+     "serves_a_buyer": 0.67
     }
    ]
   },
@@ -3938,7 +3959,7 @@
    "action": "new",
    "action_kind": "new",
    "target": "glove size chart",
-   "page": "/",
+   "page": "/for/clinic-fit-out",
    "score": 147.0,
    "lead_score": 147.0,
    "volume": 150,
@@ -3966,8 +3987,8 @@
      "rival_lane": null,
      "our_position": null,
      "our_page": null,
-     "best_home": "/",
-     "home_fit": 0.3,
+     "best_home": "/for/clinic-fit-out",
+     "home_fit": 0.25,
      "safe_to_target": 0.98,
      "brand_term_is_theirs": 0.03,
      "names_a_rival_shop": false,
@@ -4963,12 +4984,12 @@
    ]
   },
   {
-   "key": "page:/directory/needle-and-syringe-programs",
+   "key": "page:/directory/needle-and-syringe-programs-vic",
    "kind": "page",
    "action": "expand",
    "action_kind": "expand_unseen",
    "target": "dental syringe",
-   "page": "/directory/needle-and-syringe-programs",
+   "page": "/directory/needle-and-syringe-programs-vic",
    "score": 30.0,
    "lead_score": 30.0,
    "volume": 300,
@@ -4979,7 +5000,7 @@
    "constraint": "",
    "held": [],
    "unjudged": 0,
-   "why": "/directory/needle-and-syringe-programs is already about this, and Google has not shown it for anything yet, so this is a crawl problem and writing will not fix it",
+   "why": "/directory/needle-and-syringe-programs-vic is already about this, and Google has not shown it for anything yet, so this is a crawl problem and writing will not fix it",
    "in_our_catalogue": false,
    "members": [
     {
@@ -4997,8 +5018,8 @@
      "rival_lane": null,
      "our_position": null,
      "our_page": null,
-     "best_home": "/directory/needle-and-syringe-programs",
-     "home_fit": 0.667,
+     "best_home": "/directory/needle-and-syringe-programs-vic",
+     "home_fit": 0.5,
      "safe_to_target": 0.93,
      "brand_term_is_theirs": 0.03,
      "names_a_rival_shop": false,
@@ -5006,7 +5027,7 @@
      "action": "expand",
      "action_kind": "expand_unseen",
      "action_weight": 0.1,
-     "why": "/directory/needle-and-syringe-programs is already about this, and Google has not shown it for anything yet, so this is a crawl problem and writing will not fix it",
+     "why": "/directory/needle-and-syringe-programs-vic is already about this, and Google has not shown it for anything yet, so this is a crawl problem and writing will not fix it",
      "score": 30.0,
      "serves_a_buyer": 0.65
     }
@@ -5241,12 +5262,12 @@
    ]
   },
   {
-   "key": "page:/directory/sharps-disposal-adelaide/campbelltown",
+   "key": "page:/directory/sharps-disposal-hobart/kingborough",
    "kind": "page",
    "action": "expand",
    "action_kind": "expand_unseen",
    "target": "needle disposal near me",
-   "page": "/directory/sharps-disposal-adelaide/campbelltown",
+   "page": "/directory/sharps-disposal-hobart/kingborough",
    "score": 16.7,
    "lead_score": 16.7,
    "volume": 150,
@@ -5257,7 +5278,7 @@
    "constraint": "Same as sharps: the method and the authority to ask, never a list of locations.",
    "held": [],
    "unjudged": 0,
-   "why": "/directory/sharps-disposal-adelaide/campbelltown is already about this, and Google has not shown it for anything yet, so this is a crawl problem and writing will not fix it",
+   "why": "/directory/sharps-disposal-hobart/kingborough is already about this, and Google has not shown it for anything yet, so this is a crawl problem and writing will not fix it",
    "in_our_catalogue": true,
    "members": [
     {
@@ -5275,7 +5296,7 @@
      "rival_lane": null,
      "our_position": null,
      "our_page": null,
-     "best_home": "/directory/sharps-disposal-adelaide/campbelltown",
+     "best_home": "/directory/sharps-disposal-hobart/kingborough",
      "home_fit": 0.833,
      "safe_to_target": 0.95,
      "brand_term_is_theirs": 0.03,
@@ -5284,7 +5305,7 @@
      "action": "expand",
      "action_kind": "expand_unseen",
      "action_weight": 0.1,
-     "why": "/directory/sharps-disposal-adelaide/campbelltown is already about this, and Google has not shown it for anything yet, so this is a crawl problem and writing will not fix it",
+     "why": "/directory/sharps-disposal-hobart/kingborough is already about this, and Google has not shown it for anything yet, so this is a crawl problem and writing will not fix it",
      "score": 16.7,
      "serves_a_buyer": 0.2
     }
@@ -5340,12 +5361,12 @@
    ]
   },
   {
-   "key": "page:/directory/sharps-rules-by-state",
+   "key": "page:/directory/sharps-disposal-canberra",
    "kind": "page",
    "action": "expand",
    "action_kind": "expand_unseen",
    "target": "sharps disposal canberra",
-   "page": "/directory/sharps-rules-by-state",
+   "page": "/directory/sharps-disposal-canberra",
    "score": 7.5,
    "lead_score": 7.5,
    "volume": 80,
@@ -5356,7 +5377,7 @@
    "constraint": "Describe how to find a drop-off point and who to ask. Never publish specific addresses, opening hours or council contact details. They go stale and a stale address sends somebody with used needles to a locked door.",
    "held": [],
    "unjudged": 0,
-   "why": "/directory/sharps-rules-by-state is already about this, and Google has not shown it for anything yet, so this is a crawl problem and writing will not fix it",
+   "why": "/directory/sharps-disposal-canberra is already about this, and Google has not shown it for anything yet, so this is a crawl problem and writing will not fix it",
    "in_our_catalogue": true,
    "members": [
     {
@@ -5373,8 +5394,8 @@
      "rival_lane": null,
      "our_position": null,
      "our_page": null,
-     "best_home": "/directory/sharps-rules-by-state",
-     "home_fit": 0.556,
+     "best_home": "/directory/sharps-disposal-canberra",
+     "home_fit": 1.0,
      "safe_to_target": 0.96,
      "brand_term_is_theirs": 0.05,
      "names_a_rival_shop": false,
@@ -5382,7 +5403,7 @@
      "action": "expand",
      "action_kind": "expand_unseen",
      "action_weight": 0.1,
-     "why": "/directory/sharps-rules-by-state is already about this, and Google has not shown it for anything yet, so this is a crawl problem and writing will not fix it",
+     "why": "/directory/sharps-disposal-canberra is already about this, and Google has not shown it for anything yet, so this is a crawl problem and writing will not fix it",
      "score": 7.5,
      "serves_a_buyer": 0.51
     }
@@ -5540,7 +5561,6 @@
   }
  ],
  "actionable": [
-  "page:/learn/alcohol-swabs-and-wipes",
   "page:/learn/bandage-types",
   "page:/learn/wound-dressing-types"
  ]

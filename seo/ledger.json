@@ -1,6 +1,17 @@
 {
  "entries": [
   {
+   "date": "2026-12-15",
+   "cluster": "page:/learn/bandage-types",
+   "target": "crepe bandage",
+   "action": "expand",
+   "page": "/learn/bandage-types",
+   "brief": "seo/briefs/2026-12-15-crepe-bandage.md",
+   "page_hash": "abb525fe622d6227",
+   "prose_hash": "fb7fc4d768387925",
+   "score_when_chosen": 2969.1
+  },
+  {
    "date": "2026-12-08",
    "cluster": "page:/learn/alcohol-swabs-and-wipes",
    "target": "alcohol wipes",
