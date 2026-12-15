@@ -92,7 +92,6 @@ PACK_SIZE = {
     'surgical-masks-level-2': 'Box of 50',
     'isolation-gowns': 'Pack of 10',
     'aprons-on-a-roll': 'Roll of 200',
-    'alcohol-hand-rub': 'Each',
 
     'alcohol-swabs': 'Box of 100',
     'sodium-chloride-sachets': 'Box of 50',

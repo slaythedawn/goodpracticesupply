@@ -11,8 +11,8 @@ EYE_L = ('<span style="display:inline-block;%s;font-size:12px;letter-spacing:.16
          'color:#1C4034;border:1px solid rgba(28,64,52,.3);border-radius:1000px;padding:7px 13px;margin-bottom:20px">%%s</span>'%MONO)
 
 CDN='https://d8j0ntlcm91z4.cloudfront.net/user_302vtY04kC9nbtUjJJAhLoDVMFw/'
-SHOT_VIAL=CDN+'hf_20260912_014655_c87ec5d7-96f6-4729-b6ef-fc062184ab3f.png'
-SHOT_NEEDLES=CDN+'hf_20260914_222009_74578d27-0f2f-4e67-bddc-bd5e151ef2fe.png'
+SHOT_VIAL=CDN+'hf_20260912_014655_90258385-316a-41e3-ad9d-cb1d75f7eda4.png'
+SHOT_NEEDLES=CDN+'hf_20261215_062239_8640134d-1dbf-47c8-9efd-3c1401535759.png'
 
 def head_grid_open():
     return ('        <div data-gp-pagehead-grid style="display:grid;grid-template-columns:'
@@ -419,7 +419,7 @@ def gauge_chart():
     a('        <div style="max-width:54ch">\n          %s\n'%(EYE_L%'Reference'))
     a('          <h1 style="%s">Needle gauge chart</h1>\n'%H1)
     a('          <p style="%s">Every gauge from 10G to 34G, its outer and inner diameter in millimetres, the ISO hub colour and what it is for. The scale runs backwards: the higher the number, the thinner the needle.</p>\n        </div>\n'%LEAD)
-    a(head_shot(SHOT_NEEDLES, 'Seven capped needles laid side by side, largest to smallest'))
+    a(head_shot(SHOT_NEEDLES, 'Six needles in a row with hub colours from pink to grey'))
     a('      </div>\n    </section>\n\n')
     a('    <section id="chart" style="border-bottom:1px solid #E3E3E1">\n      <div style="max-width:1440px;margin:0 auto;padding:clamp(28px,4vw,44px) clamp(20px,5vw,72px) clamp(48px,7vw,96px)">\n')
     a('        <div style="display:flex;gap:8px;flex-wrap:wrap;margin-bottom:24px">\n')

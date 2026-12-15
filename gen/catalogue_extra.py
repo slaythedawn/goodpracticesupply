@@ -17,7 +17,7 @@ EXTRA_PRODUCTS = {
 'syringes-needles': [
  P('Luer-slip syringes','luer-slip-syringes','luer','Slip tip, three part, sterile',
    'The same barrel as a luer-lock without the thread, for when the needle pushes on rather than screws on. Cheaper per unit and quicker to change, but it will not hold against pressure, so anything you are pushing hard belongs on a lock.',
-   'syringe',
+   'luer',
    [('1mL','Small doses'),('3mL','The common one'),('5mL','Draw and transfer'),('10mL','Irrigation and fill')],
    [('Box of 100',1570),('Carton of 500',7010),('Carton of 1000',13280)],
    extra=[('Tip','Luer slip'),('Construction','Three part, siliconised'),('Sterilisation','Ethylene oxide'),('Single use','Yes')]),
@@ -26,7 +26,7 @@ EXTRA_PRODUCTS = {
 'diluents-swabs': [
  P('Cotton wool balls','cotton-wool-balls','cotton','100% cotton, non-sterile, bulk',
    'Plain cotton wool, in a bag rather than a jar, for pressure after a needle and for prep where a swab is more than you need. Bulk is the only sensible way to buy these.',
-   'cotton',
+   'cottonballs',
    [('Balls, medium','The usual'),('Balls, large','More absorbent'),('Tipped applicators','For detail work')],
    [('Bag of 500',890),('Bag of 1000',1540),('Carton of 5000',6900)],
    extra=[('Material','100% bleached cotton'),('Sterility','Non-sterile'),('Use','Prep and pressure')]),
@@ -49,14 +49,14 @@ EXTRA_PRODUCTS = {
 
  P('Cohesive bandage','cohesive-bandage','bandages','Self adherent, 5cm x 4.5m, latex free',
    'Sticks to itself and to nothing else, so it holds without tape and comes off without taking hair with it. The one to reach for over a dressing on an awkward shape.',
-   'bandage',
+   'cohesive',
    [('2.5cm','Fingers'),('5cm','The common one'),('7.5cm','Limbs')],
    [('Box of 12',2280),('Box of 24',4180),('Carton of 96',15600)],
    extra=[('Material','Latex free cohesive'),('Length','4.5m stretched'),('Fixation','Self adherent, no tape')]),
 
  P('Hydrocolloid and foam dressings','hydrocolloid-foam-dressings','dressings','Sterile, 10 x 10cm',
    'The dressings that manage moisture rather than just cover. Hydrocolloid for shallow wounds with light exudate, foam where there is more to absorb and the area needs cushioning.',
-   'wound',
+   'dressing',
    [('Hydrocolloid, 10 x 10cm','Shallow, light exudate'),('Foam, 10 x 10cm','More absorbent'),('Foam adhesive border','Stays without tape')],
    [('Box of 5',2450),('Box of 10',4590),('Carton of 50',20900)],
    extra=[('Sterility','Sterile, individually pouched'),('Size','10 x 10cm'),('Wear time','Up to 7 days, per instructions')]),
@@ -93,7 +93,7 @@ EXTRA_PRODUCTS = {
 
  P('Blood glucose meter','blood-glucose-meter','meters','Meter, lancing device and case',
    'The meter that matches the strips. Meters and strips are a closed pair, so a meter from one maker will not read another maker’s strip, whatever the box says.',
-   'diag',
+   'glucose',
    [('Meter only','You have strips'),('Starter kit','Meter, device, 10 strips')],
    [('Each',3490),('Box of 5',15900),('Carton of 20',58000)],
    extra=[('Sample','Capillary blood'),('Strips','Matched strips only'),('Memory','Last 500 readings')]),
@@ -149,7 +149,7 @@ EXTRA_CATEGORIES = [
 
   P('Cotton wool rolls','cotton-wool-rolls','cotton','100% cotton, zig-zag roll',
     'A zig-zag roll you tear from rather than pre-formed balls, for when the piece you want is a different size every time.',
-    'cotton',
+    'cottonroll',
     [('375g roll','The standard'),('500g roll','Larger')],
     [('Each',1090),('Box of 6',5900),('Carton of 12',10900)],
     extra=[('Material','100% bleached cotton'),('Format','Zig-zag roll'),('Sterility','Non-sterile')]),

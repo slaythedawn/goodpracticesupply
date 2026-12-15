@@ -39,18 +39,18 @@ PRODUCTS = {
                       'syringe_box',
                       'Graduated in units rather than millilitres, which is the whole reason '
                       'they exist as a separate thing.'),
- 'pen-needles': ('Pen needles, 32G 4mm', '/shop/syringes-needles/pen-needles', 'blister',
+ 'pen-needles': ('Pen needles, 32G 4mm', '/shop/syringes-needles/pen-needles', 'pen_needles',
                  'The short, fine end of the range, for a pen rather than a syringe.'),
  'hypodermic-needles': ('Injecting needles, 25G 25mm', '/shop/syringes-needles/hypodermic-needles',
-                        'needle_macro',
+                        'needles_row',
                         'Separate needle and syringe, so the gauge and the length are '
                         'chosen rather than inherited.'),
  'drawing-up-needles': ('Drawing-up needles, 21G 38mm',
-                        '/shop/syringes-needles/drawing-up-needles', 'lengths',
+                        '/shop/syringes-needles/drawing-up-needles', 'needle_macro',
                         'Thicker and longer, for getting liquid out of a vial rather than '
                         'for injecting.'),
  'luer-lock-syringes': ('Luer-lock syringes, 3mL', '/shop/syringes-needles/luer-lock-syringes',
-                        'syringes',
+                        'luer_syringes',
                         'Graduated in millilitres, with a needle that screws on rather '
                         'than pushes on.'),
  'alcohol-swabs': ('Alcohol swabs, 70% isopropyl', '/shop/diluents-swabs/alcohol-swabs',
@@ -65,27 +65,30 @@ PRODUCTS = {
                            'sharps',
                            'The clinic size, for a room where more than one person is '
                            'filling it.'),
+ 'surgical-masks': ('Surgical masks, three ply', '/shop/gloves-ppe/surgical-masks-level-2',
+                    'masks',
+                    'The three layer mask with ear loops in the range being sourced.'),
  'nitrile-gloves': ('Nitrile gloves, powder free', '/shop/gloves-ppe/nitrile-examination-gloves',
                     'gloves',
                     'Powder free nitrile, which is what most clinics moved to and stayed on.'),
  'non-adherent-dressings': ('Non-adherent dressings, 7.5 x 10cm',
-                            '/shop/wound-care/non-adherent-dressings', 'dressings',
+                            '/shop/wound-care/non-adherent-dressings', 'dressings_set',
                             'A contact layer the tissue does not stick to, so it lifts off '
                             'rather than pulling.'),
  'gauze-swabs': ('Gauze swabs, sterile, 7.5cm', '/shop/wound-care/sterile-gauze-swabs',
-                 'dressings',
+                 'gauze',
                  'Sterile, individually wrapped, and the thing most dressing changes '
                  'actually run out of.'),
  'saline-sachets': ('Saline sachets, 30mL', '/shop/diluents-swabs/sodium-chloride-sachets',
                     'vial_swabs',
                     'Single use sodium chloride, so a sachet is opened for the job and '
                     'then finished with.'),
- 'fixation-tape': ('Fixation tape, 2.5cm', '/shop/wound-care/fixation-tape', 'dressings',
+ 'fixation-tape': ('Fixation tape, 2.5cm', '/shop/wound-care/fixation-tape', 'paper_tape',
                    'Non woven and hypoallergenic, and it tears across by hand.'),
  'crepe-bandages': ('Crepe bandages, 7.5cm', '/shop/wound-care/crepe-bandages', 'crepe',
                     'Cotton crepe in four widths, for holding a dressing and for '
                     'light support.'),
- 'safety-lancets': ('Safety lancets, 28G', '/shop/diagnostics/safety-lancets', 'diagnostic',
+ 'safety-lancets': ('Safety lancets, 28G', '/shop/diagnostics/safety-lancets', 'lancets',
                     'The needle retracts once it has fired, so the used end is never '
                     'exposed.'),
 }
@@ -118,6 +121,7 @@ FEATURED = {
  '/learn/alcohol-swabs-and-wipes': 'product:alcohol-swabs',
  '/learn/medical-tape-types': 'product:fixation-tape',
  '/learn/bandage-types': 'product:crepe-bandages',
+ '/learn/surgical-mask-levels': 'product:surgical-masks',
 }
 
 

@@ -93,22 +93,27 @@ two CloudFront domains appear in the markup.
 The human brief above does not cover the catalogue shots, which are the other
 half of the site's imagery and follow their own short brief:
 
-- One product, on a pale cool-grey seamless surface, nothing else in frame.
-- Cool neutral daylight raking from the left. The same light as the portraits,
-  so the two sit together on a category page.
-- Muted, desaturated, plain and unbranded. No packaging, no wrappers, no
+- One product, flat lay, on a pale cool lavender-grey seamless surface, nothing
+  else in frame. The reference is the vial and sachets shot on the
+  reconstitution calculator card, which is the style the owner chose on
+  15 December 2026.
+- Soft diffused cool daylight from the left, soft short shadows.
+- Muted, desaturated, plain and unbranded. No packaging print, no wrappers, no
   printed labels, and nothing that invites the model to draw a logo.
 - Crisp and sharp, clean digital, no film grain.
-- Close, but not so close that the product stops being recognisable.
+- Generous empty space around the objects, so the product stays recognisable
+  at card size.
 
-Every product in the launch range has its own photograph. That matters more
-than it sounds: a page selling cotton wool illustrated with a picture of a vial
-is not a product page, it is a placeholder with a price on it. Where a shot is
-shared, it is shared between two products of the same thing in the same
-category (crepe and cohesive bandage, cotton wool balls and cotton wool rolls),
-never across categories.
+Every product has its own photograph. That matters more than it sounds: a page
+selling cotton wool illustrated with a picture of a vial is not a product page,
+it is a placeholder with a price on it. A shot is shared only between products
+that are the same thing (the two sharps containers, the two needle types, the
+glucose meter and its strips), never across different things.
 
-The older families still carry four views each, because those shots were made
-as a set. The launch range carries one view each, and the product page drops
-its thumbnail strip when there is only one image, rather than showing a single
-thumbnail of the picture already on screen.
+The whole catalogue was reshot to this brief on 15 December 2026, after an
+audit found a picture of a yellow pot standing in for pen needles, glove cuffs
+and a sharps aperture, and a darker grey-green set that did not match the
+rest. Each new frame was looked at before it was wired in, for the right
+subject and for generated lettering. `SHOTS` in `gen/catalogue.py` lists what
+each product page shows, and the product page drops its thumbnail strip when
+there is only one image.

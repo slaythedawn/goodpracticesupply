@@ -1426,6 +1426,124 @@ GUIDES = [
  'related': ['wound-dressing-types', 'medical-tape-types', 'storing-supplies'],
 },
 
+{
+ 'slug': 'surgical-mask-levels',
+ 'title': 'Surgical mask levels 1, 2 and 3: what they mean',
+ 'meta': 'Guide · 5 min',
+ 'blurb': 'What the three barrier levels measure, the figures behind each, and why a mask is not a respirator.',
+ 'desc': ('Surgical mask Level 1, 2 and 3 under AS 4381:2015: the three tests, '
+          'the figures for each level, the uses Queensland Health gives for '
+          'each, and why none is a respirator.'),
+ 'answer': ('The Australian standard for single use face masks in health care, '
+            'AS 4381:2015, grades them Level 1, 2 or 3. The level is a barrier '
+            'rating set by three tests: '
+            'bacterial filtration efficiency, differential pressure and fluid '
+            'resistance. '
+            'The main difference is fluid resistance, which is 80, 120 and 160 mmHg '
+            'for Levels 1, 2 and 3.'),
+ 'body': [
+  ('Where the levels come from', [
+   'The levels belong to an Australian Standard, AS 4381:2015, Single use face '
+   'masks for use in health care. It sorts masks into three barrier levels, and '
+   'a mask earns its level by passing three tests at the figures set for that '
+   'level.',
+   'The figures on this page come from Queensland Health\'s guidance on '
+   'protective equipment for health care, which adapts them from the standard. '
+   'That guidance is dated October 2020 and is marked as under review, so check '
+   'the standard itself before relying on a figure.',
+  ]),
+  ('The three tests', [
+   'Queensland Health\'s table sets out three tests and the figure each level '
+   'has to meet.',
+   'Bacterial filtration efficiency: Level 1 has to reach at least 95 per cent, '
+   'and Levels 2 and 3 at least 98 per cent.',
+   'Differential pressure: Level 1 has to come in below 4.0 mm of water per '
+   'square centimetre, and Levels 2 and 3 below 5.0.',
+   'Fluid resistance is the pressure at which the mask still stops synthetic '
+   'blood getting through: 80 mmHg for Level 1, 120 for Level 2 and 160 for '
+   'Level 3. Queensland Health calls this the characteristic that matters most '
+   'when a level is being chosen. All three levels are fluid resistant, and the '
+   'resistance rises with each one.',
+  ]),
+  ('What each level is for, according to Queensland Health', [
+   'Queensland Health\'s table, adapted from the standard, gives a use for each '
+   'level.',
+   'Level 1 is for general purpose medical procedures where the wearer is not '
+   'at risk of blood or body fluid splash.',
+   'Level 2 is for emergency departments, dentistry, and changing dressings on '
+   'small or healing wounds, where minimal blood droplet exposure may occur.',
+   'Level 3 is for all surgical procedures, major trauma first aid, and any '
+   'area where the health care worker is at risk of blood or body fluid splash.',
+   'Which level a task calls for is not something a supplier\'s page can '
+   'decide. The '
+   '[surgical mask in our range](/shop/gloves-ppe/surgical-masks-level-2) is '
+   'being sourced as a Level 2 mask, and its page says the specification is not '
+   'final until supply is confirmed. It sits with the rest of the '
+   '[gloves and PPE](/shop/gloves-ppe).',
+  ]),
+  ('A surgical mask is not a respirator', [
+   'Queensland Health describes a surgical mask as loose fitting: a physical '
+   'barrier between the wearer\'s mouth and nose and the immediate environment, '
+   'used for blocking splashes and large particle droplets, that does not '
+   'achieve a close seal to the face. The same guidance says surgical masks are '
+   'not suitable for protecting the wearer from airborne infectious agents.',
+   'A P2 or N95 respirator is a different product. The guidance describes '
+   'respirators as designed to form a very close seal around the nose and '
+   'mouth, and tested to remove a minimum of 95 per cent of solid and liquid '
+   'aerosols that do not contain oil. The '
+   'standard it names for P2 respirators is AS/NZS 1716:2012, not the mask '
+   'standard. A Level 3 mask is not a step towards a respirator, and the two '
+   'are not interchangeable.',
+  ]),
+  ('Ratings from other standards', [
+   'AS 4381:2015 is not the only standard. The Therapeutic Goods '
+   'Administration lists EN 14683:2019, ASTM F2100-20 and YY 0469-2011 beside '
+   'it as standards for surgical and medical face masks.',
+   'The TGA says that, because of their lack of '
+   'resistance to fluid penetration, masks designed to Type I or Type II of '
+   'EN 14683:2019 may not be suitable for use in medical or surgical settings.',
+  ]),
+  ('When a mask is a medical device', [
+   'According to the TGA, a face mask is a medical device when it is presented '
+   'as preventing the transmission of disease between people, or as suitable '
+   'for surgical, clinical or medical use. A mask sold on those terms has to be '
+   'in the Australian Register of Therapeutic Goods. A mask sold to the general '
+   'public for non-medical purposes is not a medical device and is not '
+   'regulated by the TGA.',
+   '[ARTG search](/learn/artg-explained) covers how to look a product up and '
+   'what the entry does and does not tell you.',
+  ]),
+ ],
+ 'table': ('The three levels side by side. Figures from Queensland Health, adapted from AS 4381:2015',
+           ['Test', 'Level 1', 'Level 2', 'Level 3'],
+           [['Bacterial filtration efficiency', 'At least 95%', 'At least 98%',
+             'At least 98%'],
+            ['Differential pressure, mm H2O per cm2', 'Below 4.0', 'Below 5.0',
+             'Below 5.0'],
+            ['Fluid resistance, minimum pressure', '80 mmHg', '120 mmHg',
+             '160 mmHg']]),
+ 'faq': [
+  ('What is the difference between Level 1, 2 and 3 surgical masks?',
+   'Mostly fluid resistance: 80, 120 and 160 mmHg in the figures Queensland '
+   'Health gives from AS 4381:2015. Level 1 '
+   'also has a lower filtration figure, at least 95 per cent against at least '
+   '98 per cent for Levels 2 and 3.'),
+  ('Is a Level 3 mask the same as a P2 or N95?',
+   'No. Every surgical mask is loose fitting and does not seal to the face. A '
+   'P2 or N95 is a respirator, which Queensland Health describes as designed '
+   'to form a very close seal around the nose and mouth.'),
+  ('Which level of mask do I need?',
+   'This page cannot decide that for you. Queensland Health\'s table gives a '
+   'use for each level, and this page lists them. Ask whoever is responsible '
+   'for infection control where you work.'),
+  ('Can a surgical mask be reused?',
+   'No. The standard is for single use masks. Queensland Health\'s guidance '
+   'says a mask is changed when it becomes soiled or wet and is never put back '
+   'on after it has been removed.'),
+ ],
+ 'related': ['artg-explained', 'storing-supplies', 'bandage-types'],
+},
+
 ]
 
 BY_SLUG = {g['slug']: g for g in GUIDES}

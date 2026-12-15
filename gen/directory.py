@@ -73,7 +73,7 @@ def head(path, title, desc, trail, kind='Article'):
 from catalogue import I as PHOTOS
 
 HEAD_PHOTOS = [(('needle', 'syringe'), 'syringe_box', 'A plain box of syringes with three laid in front of it'),
-               (('sharps',), 'sharps', 'A yellow sharps container beside a paper roll'),
+               (('sharps',), 'sharps', 'A yellow sharps container with a white lid'),
                (('wound',), 'dressings', 'Gauze squares, tape and dressing pouches'),
                (('waste',), 'gloves', 'A box of blue disposable gloves'),
                (('stoma', 'support', 'organisation'), 'crepe', 'Rolled crepe bandages'),
@@ -86,7 +86,7 @@ def head_photo(text):
     for words, key, alt in HEAD_PHOTOS:
         if any(w in low for w in words):
             return PHOTOS[key], alt
-    return PHOTOS['sharps'], 'A yellow sharps container beside a paper roll'
+    return PHOTOS['sharps'], 'A yellow sharps container with a white lid'
 
 
 def first_sentence(text):

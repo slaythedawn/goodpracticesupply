@@ -167,8 +167,8 @@ PAGES = [
    "Syringes, pen needles, lancets and strips are the parts you get through fastest and think about least, right up until the box is empty on a Sunday.",
    "Order what you need in whatever quantity you need, see the price before you buy, and set it to arrive before you run out. [29G, 30G or 31G](/learn/gauge-comparison) covers which pen needle to pick, and [what ARTG listing actually means](/learn/artg-explained) explains the approval wording you will see on a carton."
  ],
- "img": IMG + "hf_20260912_014655_b20c505c-894a-4948-a4ec-b6811facc908.png",
- "alt": "Test strips, safety lancets and a monitoring device",
+ "img": IMG + "hf_20261215_062507_db4dbbb3-06c8-48c0-95af-9cd73df09ae0.png",
+ "alt": "A blood glucose meter, a pot of test strips and loose strips",
  "supplies": "Syringes, pen needles, lancets, swabs and sharps containers.",
  "pharmacy": "Insulin itself, which is a prescription medicine from your pharmacy. Some consumables are also subsidised through the National Diabetes Services Scheme, and it is worth checking what you are entitled to there first.",
  "sel_title": "How many injections a day?",

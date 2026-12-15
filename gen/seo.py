@@ -759,22 +759,21 @@ PRODUCT_SEO = {
 ),
 
 'surgical-masks-level-2': dict(
- title='Surgical masks, Level 2, Type IIR, box of 50',
- desc='Level 2 (Type IIR) three ply surgical masks with earloops and a fluid resistant outer. Box of 50, priced on the page, no account needed.',
+ title='Surgical masks, three ply with ear loops, box of 50',
+ desc='Three ply surgical masks with ear loops, box of 50, being sourced as a Level 2 mask under AS 4381:2015. The specification is not final until supply is confirmed.',
  body=[
-  ('What Level 2 means', [
-   'Mask levels describe fluid resistance and filtration, not fit. Level 1 is for short procedures with little fluid. Level 2, equivalent to Type IIR, adds a fluid resistant outer layer and is the general purpose clinical mask. Level 3 is for heavy fluid exposure.',
-   'Three ply: a filter layer between an outer that resists fluid and an inner that sits against the face. The nose wire is what makes the difference between a mask that works and a mask that fogs your glasses.',
+  ('What the levels mean', [
+   'Mask levels describe fluid resistance and filtration, not fit. In the figures Queensland Health gives from the Australian standard, AS 4381:2015, a Level 2 mask resists synthetic blood at 120 mmHg, between Level 1 at 80 and Level 3 at 160. The guide to surgical mask levels has the rest. This mask is being sourced as a Level 2, and the specification is not final until supply is confirmed.',
   ]),
   ('A mask is not a respirator', [
-   'A surgical mask is a barrier against droplets and splash. It is not a fitted respirator and it does not seal to the face, so it does not do the job of a P2 or N95. The two are not substitutes for one another.',
+   'A surgical mask is a barrier against droplets and splash. It does not seal to the face, so it does not do the job of a P2 or N95 respirator.',
   ]),
  ],
  faq=[
   ('What is the difference between Level 1, 2 and 3 masks?',
-   'Fluid resistance and filtration. Level 2, also called Type IIR, is the general purpose clinical mask and has a fluid resistant outer layer.'),
-  ('Is a Level 2 surgical mask the same as a P2 or N95?',
-   'No. A surgical mask is a splash and droplet barrier that does not seal to the face. A P2 or N95 is a fitted respirator. They are not interchangeable.'),
+   'Mostly fluid resistance: 80, 120 and 160 mmHg for Levels 1, 2 and 3 in the figures Queensland Health gives from AS 4381:2015. Level 1 also has a lower filtration figure.'),
+  ('Is a surgical mask the same as a P2 or N95?',
+   'No. A surgical mask is a splash and droplet barrier that does not seal to the face. A P2 or N95 is a respirator, which Queensland Health describes as designed to form a very close seal around the nose and mouth. They are not interchangeable.'),
  ],
 ),
 
@@ -977,69 +976,19 @@ CATEGORY_SEO = {
 
 'gloves-ppe': dict(
  title='Gloves & PPE',
- desc='Powder-free nitrile and latex examination gloves, Level 2 surgical masks, isolation gowns, aprons on a roll and alcohol hand rub.',
+ desc='Powder free nitrile and latex examination gloves, three ply surgical masks, isolation gowns and aprons on a roll.',
  guide=[
-  ('Nitrile or latex', [
-   'Nitrile is synthetic and contains no latex protein, which removes the allergy question for wearer and patient both. It is the sensible default. Latex has better tactile feel and more stretch, and is worth stocking alongside rather than instead.',
-   'Most people take a smaller size in nitrile than they expect, because it has less give. A glove that is too big snags and one that is too small splits at the web of the thumb.',
+  ('The two gloves', [
+   'The latex gloves are made from natural rubber latex, so they are not for anyone with a latex sensitivity. Both examination gloves listed here are powder free.',
+   '[Nitrile examination gloves](/shop/gloves-ppe/nitrile-examination-gloves) are listed in small through extra large.',
   ]),
-  ('Thickness, and what heavy duty actually means', [
-   'Glove thickness is quoted in mils, a thousandth of an inch, measured at the '
-   'fingertip where it matters. An examination glove is usually around 3 to 4 '
-   'mil. Anything sold as heavy duty is 6 mil or more, and the difference you '
-   'feel is not strength so much as the loss of fine touch.',
-   'Thicker is not better, it is a trade. For handling a vial or a dressing you '
-   'want to feel what you are doing, and 3 to 4 mil is where almost all clinical '
-   'work sits. Heavy duty earns its keep on cleaning, decanting and anything with '
-   'a sharp edge, where a tear costs more than a little dexterity.',
-   '[Nitrile examination gloves](/shop/gloves-ppe/nitrile-examination-gloves) are '
-   'the standard weight. Sizing runs small through extra large and the fit is '
-   'worth getting right: a glove too big bunches at the fingertip and a glove too '
-   'tight tires your hand and splits at the thumb web.',
-  ]),
- ('Why they come in blue and black', [
-   'Blue is the clinical default, and the reason is visibility. Against blue, a '
-   'puncture or a split shows up immediately, and so does anything on the glove '
-   'that should not be there.',
-   'Black came from tattooing and from automotive work, where the point is the '
-   'opposite: it does not show marks. It has carried across into clinics that '
-   'prefer how it looks. There is no difference in the material and no difference '
-   'in protection. Nitrile is nitrile and the colour is a pigment.',
-   'If you are choosing for a treatment room, choose blue and choose it for the '
-   'reason above rather than habit.',
-  ]),
- ('Powder free, and why powdered went away', [
-   'Every nitrile glove listed here is powder free. Cornstarch powder used to be '
-   'standard as a donning aid, and it stopped being standard because the powder '
-   'carries glove protein into the air and onto whatever the glove touches.',
-   'Powdered surgical gloves were banned outright in the United States in 2017 '
-   'and the rest of the world has largely followed. If anybody is still offering '
-   'you powdered examination gloves, that is the question to ask about, not the '
-   'price.',
-  ]),
- ('Mask levels are about fluid, not fit', [
-   'Level 1 for short procedures with little fluid, Level 2 (Type IIR) as the general purpose clinical mask with a fluid resistant outer, Level 3 for heavy exposure. None of them seal to the face, so none of them do the job of a fitted P2 or N95.',
+  ('Mask levels are about fluid, not fit', [
+   'The three levels differ mostly in how much fluid pressure the mask resists: 80, 120 and 160 mmHg for Levels 1, 2 and 3 in the figures Queensland Health gives from AS 4381:2015. None of them seal to the face, so none of them do the job of a P2 or N95 respirator.',
   ]),
  ],
  faq=[
-  ('Are nitrile gloves latex free?',
-   'Yes. Nitrile is a synthetic rubber with no natural rubber latex protein in it.'),
   ('What does Level 2 mean on a surgical mask?',
-   'Fluid resistance and filtration, equivalent to Type IIR. It is the general purpose clinical mask.'),
-  ('What thickness of nitrile glove do I need?',
-   'Three to four mil for almost anything clinical, which is what an examination '
-   'glove is. Six mil or more is sold as heavy duty and is worth it for cleaning '
-   'and decanting, where you care more about a tear than about fine touch.'),
-  ('Is there any difference between black and blue nitrile gloves?',
-   'Only the pigment. Blue is the clinical default because a split or a puncture '
-   'shows against it. Black came from tattooing and automotive work, where not '
-   'showing marks is the point.'),
-  ('Are these the same as the ones in a supermarket?',
-   'The material is the same. What differs is that the grade, the thickness and '
-   'the pack size are printed here, and a supermarket box usually tells you none '
-   'of the three.'),
-  ('Do you sell gloves by the carton?',
-   'Yes, and the carton price is on the page. No account needed to see it.'),
+   'The middle of three barrier levels in AS 4381:2015. In the figures Queensland Health gives from the standard, a Level 2 mask resists synthetic blood at 120 mmHg and filters at least 98 per cent in the bacterial filtration test.'),
  ],
 ),
 

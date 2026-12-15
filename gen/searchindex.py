@@ -36,7 +36,7 @@ SYNONYMS = {
     'u-100-insulin-syringes':   'insulin syringe units subcutaneous sub q slin pin',
     'luer-lock-syringes':       'syringe barrel 1ml 3ml 5ml',
     'luer-slip-syringes':       'syringe barrel slip tip',
-    'pen-needles':              'pen tips injector pen ozempic mounjaro saxenda',
+    'pen-needles':              'pen tips injector pen',
     'drawing-up-needles':       'blunt fill needle draw up reconstitution',
     'vial-access-devices':      'vial adapter spike needle free',
     'sharps-container-bench':   'sharps bin needle disposal yellow bin',
@@ -79,7 +79,7 @@ PAGES = [
     ('Contact', 'Delivery, returns and how to reach a person',
      '/contact', 'Company', 'contact support delivery returns shipping refund phone email help'),
     ('GLP-1 injections', 'What to have on hand for a weekly injection',
-     '/for/glp-1-injections', 'Guides', 'ozempic wegovy mounjaro saxenda semaglutide tirzepatide weekly'),
+     '/for/glp-1-injections', 'Guides', 'glp-1 glp1 weekly injection pen'),
     ('TRT injections', 'Needles, barrels and swabs for testosterone therapy',
      '/for/trt-injections', 'Guides', 'testosterone trt intramuscular oil im'),
     ('Peptide reconstitution', 'Mixing, storing and drawing up',
@@ -115,6 +115,7 @@ GUIDE_SYNONYMS = {
     'alcohol-swabs-and-wipes':  'alcohol wipes prep pads isopropyl 70 swab',
     'medical-tape-types':       'micropore paper tape zinc oxide strapping kinesiology kt eab fixation',
     'bandage-types':            'crepe conforming cohesive triangular gauze bandage sling',
+    'surgical-mask-levels':     'face mask level 1 2 3 as 4381 fluid resistant bfe type iir p2 n95 difference',
 }
 
 
