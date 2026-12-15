@@ -2,6 +2,17 @@
  "entries": [
   {
    "date": "2026-12-15",
+   "cluster": "page:/learn/wound-dressing-types",
+   "target": "wound dressing types",
+   "action": "expand",
+   "page": "/learn/wound-dressing-types",
+   "brief": "seo/briefs/2026-12-15-wound-dressing-types.md",
+   "page_hash": "b60763e08585b943",
+   "prose_hash": "23978872a1452523",
+   "score_when_chosen": 216.9
+  },
+  {
+   "date": "2026-12-15",
    "cluster": "page:/learn/bandage-types",
    "target": "crepe bandage",
    "action": "expand",
