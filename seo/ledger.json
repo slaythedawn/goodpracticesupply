@@ -1,6 +1,17 @@
 {
  "entries": [
   {
+   "date": "2026-12-16",
+   "cluster": "topic:glove",
+   "target": "glove size chart",
+   "action": "new",
+   "page": "/for/clinic-fit-out",
+   "brief": "seo/briefs/2026-12-16-glove-size-chart.md",
+   "page_hash": "694304f5ee829216",
+   "prose_hash": "73c43124f3d03a89",
+   "score_when_chosen": 147.0
+  },
+  {
    "date": "2026-12-15",
    "cluster": "page:/learn/wound-dressing-types",
    "target": "wound dressing types",

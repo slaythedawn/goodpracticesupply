@@ -1,7 +1,7 @@
 {
- "date": "2026-12-15",
- "job": "page:/learn/wound-dressing-types",
- "brief": "seo/briefs/2026-12-15-wound-dressing-types.md",
+ "date": "2026-12-16",
+ "job": "topic:glove",
+ "brief": "seo/briefs/2026-12-16-glove-size-chart.md",
  "clusters": [
   {
    "key": "page:/shop/syringes-needles",
@@ -5582,6 +5582,6 @@
   }
  ],
  "actionable": [
-  "page:/learn/wound-dressing-types"
+  "topic:glove"
  ]
 }
