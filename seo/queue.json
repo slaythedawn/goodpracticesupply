@@ -1,7 +1,7 @@
 {
- "date": "2026-12-16",
- "job": "topic:glove",
- "brief": "seo/briefs/2026-12-16-glove-size-chart.md",
+ "date": "2026-12-17",
+ "job": "page:/learn/sharps-disposal-australia",
+ "brief": "seo/briefs/2026-12-17-sharps-bin.md",
  "clusters": [
   {
    "key": "page:/shop/syringes-needles",
@@ -5582,6 +5582,6 @@
   }
  ],
  "actionable": [
-  "topic:glove"
+  "page:/learn/sharps-disposal-australia"
  ]
 }
