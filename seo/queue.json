@@ -1,7 +1,5 @@
 {
  "date": "2026-12-17",
- "job": "page:/learn/sharps-disposal-australia",
- "brief": "seo/briefs/2026-12-17-sharps-bin.md",
  "clusters": [
   {
    "key": "page:/shop/syringes-needles",
@@ -5581,7 +5579,5 @@
    ]
   }
  ],
- "actionable": [
-  "page:/learn/sharps-disposal-australia"
- ]
+ "actionable": []
 }
