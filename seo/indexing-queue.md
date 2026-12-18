@@ -57,6 +57,22 @@ again, queues whatever is still not indexed, and says how many are left.
 - https://goodpracticesupply.com.au/shop/diagnostics
 - https://goodpracticesupply.com.au/shop/hygiene-cleaning
 
+## Guides, 18 December 2026
+
+Inspected on 18 December by the scheduled publishing run. The first two have
+never been fetched. Google's copy of the other four is older than the page, so
+the edits made since have not been read and nothing more should be written on
+them until they have. These go ahead of everything below. Google last
+downloaded the sitemap on 13 December, when it held 244 addresses; it holds 272
+now.
+
+- https://goodpracticesupply.com.au/learn/surgical-mask-levels (unknown to Google, published 15 December)
+- https://goodpracticesupply.com.au/learn/medical-tape-types (discovered and never fetched, in Batch 1 on 7 December)
+- https://goodpracticesupply.com.au/learn/needle-gauge-chart (last fetched 1 December, extended 7 and 14 December, in Batch 1)
+- https://goodpracticesupply.com.au/learn/sharps-disposal-australia (last fetched 13 November, rewritten 4 December, in Batch 3)
+- https://goodpracticesupply.com.au/learn/artg-explained (last fetched 22 September, expanded 8 December)
+- https://goodpracticesupply.com.au/learn/alcohol-swabs-and-wipes (last fetched 1 December, reworded 14 December)
+
 ## New pages, 14 December 2026
 
 Published 12 to 14 December and inspected on 14 December: every one tested was "URL is unknown to Google", so these go ahead of Batch 4. The NSW needle exchange page, which had been "Crawled, currently not indexed", is now indexed and needs nothing. These batches are run from a session on the owner's computer, through his own signed-in browser, because the button has no API. Bing was told about all 276 pages on 14 December through IndexNow, which the failing daily job had been skipping.
