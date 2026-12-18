@@ -1,6 +1,1856 @@
 {
  "snapshots": [
   {
+   "date": "2026-12-18",
+   "start": "2026-11-18",
+   "end": "2026-12-15",
+   "queries": 1018,
+   "impressions": 2068,
+   "clicks": 5,
+   "pages": {
+    "/": {
+     "impressions": 46,
+     "clicks": 0,
+     "queries": 15,
+     "best_position": 5,
+     "striking": [
+      "gp products",
+      "clinical supply",
+      "cheap medical consumables",
+      "hospital pharmacy supplies australia",
+      "good practice"
+     ],
+     "cluster": {
+      "words": [
+       "supplies",
+       "medical",
+       "gp"
+      ],
+      "queries": [
+       "goodpractice",
+       "precise medical supplies",
+       "gp supplies",
+       "quality medical supplies",
+       "venipuncture supplies",
+       "prescriber bag supplies",
+       "medical supplies on line",
+       "surgical supplies sydney",
+       "gp clinic supplies australia",
+       "precision medical supplies"
+      ],
+      "count": 10,
+      "median_position": 39
+     },
+     "action": "optimise",
+     "because": "5 queries already between 4 and 20, best at 5"
+    },
+    "/about": {
+     "impressions": 30,
+     "clicks": 1,
+     "queries": 9,
+     "best_position": 7.5,
+     "striking": [
+      "where can i compare initial's sharps disposal offerings with those of other major providers in australia",
+      "gp supply"
+     ],
+     "cluster": {
+      "words": [
+       "supplies",
+       "clinic",
+       "clinical",
+       "australia",
+       "gp",
+       "medical"
+      ],
+      "queries": [
+       "clinical supplies wholesale",
+       "clinical supplies australia",
+       "medical centre consumable supplies",
+       "precision medical supplies",
+       "gp supplies",
+       "gp clinic supplies australia",
+       "clinic medicine supply"
+      ],
+      "count": 7,
+      "median_position": 70.5
+     },
+     "action": "optimise",
+     "because": "2 queries already between 4 and 20, best at 8"
+    },
+    "/clinic-portal": {
+     "impressions": 14,
+     "clicks": 0,
+     "queries": 7,
+     "best_position": 2.8,
+     "striking": [
+      "fit pack needles",
+      "retatrutide pen australia buy",
+      "retatrutide pre filled pen australia"
+     ],
+     "cluster": null,
+     "action": "optimise",
+     "because": "3 queries already between 4 and 20, best at 6"
+    },
+    "/contact": {
+     "impressions": 9,
+     "clicks": 0,
+     "queries": 3,
+     "best_position": 67.9,
+     "striking": [],
+     "cluster": null,
+     "action": "watch",
+     "because": "9 impressions, nothing within reach yet"
+    },
+    "/directory": {
+     "impressions": 1,
+     "clicks": 0,
+     "queries": 1,
+     "best_position": 8,
+     "striking": [
+      "where can individuals locate public sharps disposal facilities or community collection programs in major australian cities"
+     ],
+     "cluster": null,
+     "action": "optimise",
+     "because": "1 query already between 4 and 20, best at 8"
+    },
+    "/directory/clinical-waste-collectors": {
+     "impressions": 22,
+     "clicks": 0,
+     "queries": 11,
+     "best_position": 3,
+     "striking": [
+      "i am looking for a directory of licensed sharps waste collectors in victoria",
+      "i'm looking to procure sharps disposal services for a new medical practice, what should i look for",
+      "dental medical waste disposal",
+      "suggest reputable sharps disposal services suitable for a small allied health practice in regional new south wales",
+      "clinical waste collection near me"
+     ],
+     "cluster": {
+      "words": [
+       "clinical",
+       "waste",
+       "disposal",
+       "services"
+      ],
+      "queries": [
+       "clinical waste disposal qld",
+       "clinical waste company",
+       "clinical waste services",
+       "clinical waste disposal brisbane",
+       "clinical waste removal services"
+      ],
+      "count": 5,
+      "median_position": 47
+     },
+     "action": "optimise",
+     "because": "5 queries already between 4 and 20, best at 4"
+    },
+    "/directory/needle-and-syringe-programs": {
+     "impressions": 67,
+     "clicks": 0,
+     "queries": 13,
+     "best_position": 3,
+     "striking": [],
+     "cluster": {
+      "words": [
+       "needle",
+       "exchange",
+       "syringe",
+       "program"
+      ],
+      "queries": [
+       "needle exchange hobart",
+       "needle exchange gold coast",
+       "blacktown needle syringe program",
+       "needle exchange perth",
+       "needle exchanges",
+       "safe needle exchange",
+       "needle exchange program",
+       "needle and syringe exchange",
+       "needle and syringe program",
+       "needle syringe program"
+      ],
+      "count": 12,
+      "median_position": 65.1
+     },
+     "action": "expand",
+     "because": "12 deep queries circling needle, exchange, syringe, median position 65"
+    },
+    "/directory/needle-and-syringe-programs-act": {
+     "impressions": 11,
+     "clicks": 0,
+     "queries": 7,
+     "best_position": 10.6,
+     "striking": [
+      "needle dispensing machines near me",
+      "where to get needles from",
+      "needle exchange canberra"
+     ],
+     "cluster": {
+      "words": [
+       "needle",
+       "syringe"
+      ],
+      "queries": [
+       "syringe vending machine near me",
+       "injection supplies near me",
+       "needle and syringe program near me",
+       "24 hour needle exchange near me"
+      ],
+      "count": 4,
+      "median_position": 53
+     },
+     "action": "optimise",
+     "because": "3 queries already between 4 and 20, best at 11"
+    },
+    "/directory/needle-and-syringe-programs-nt": {
+     "impressions": 15,
+     "clicks": 0,
+     "queries": 9,
+     "best_position": 5,
+     "striking": [
+      "sharps container disposal qld",
+      "palmerston needle exchange",
+      "sharps disposal near me",
+      "needle exchange darwin",
+      "24 hour needle vending machine near me",
+      "needle disposal near me",
+      "needle exchange palmerston"
+     ],
+     "cluster": null,
+     "action": "optimise",
+     "because": "7 queries already between 4 and 20, best at 5"
+    },
+    "/directory/needle-and-syringe-programs-qld": {
+     "impressions": 27,
+     "clicks": 0,
+     "queries": 13,
+     "best_position": 5,
+     "striking": [
+      "needle exchange",
+      "needle dispensing machines near me open now",
+      "needle dispensing machines near me",
+      "needle exchange redcliffe",
+      "free steroid needle pack",
+      "southport needle exchange",
+      "needle exchange southport",
+      "needle exchange near me",
+      "needle exchange townsville",
+      "needle exchange brisbane"
+     ],
+     "cluster": null,
+     "action": "optimise",
+     "because": "10 queries already between 4 and 20, best at 5"
+    },
+    "/directory/needle-and-syringe-programs-sa": {
+     "impressions": 30,
+     "clicks": 0,
+     "queries": 16,
+     "best_position": 6.7,
+     "striking": [
+      "needle exchange vending machine near me",
+      "clinical waste disposal adelaide",
+      "needle exchange port adelaide",
+      "needle exchange adelaide",
+      "needle drop off near me",
+      "free needles near me",
+      "needle exchange",
+      "needle program near me",
+      "clean needle exchange near me",
+      "clean needles near me"
+     ],
+     "cluster": {
+      "words": [
+       "needle",
+       "program",
+       "syringe"
+      ],
+      "queries": [
+       "clean needle program adelaide",
+       "needle and syringe program near me",
+       "needle syringe program",
+       "needle and syringe programs"
+      ],
+      "count": 4,
+      "median_position": 54.5
+     },
+     "action": "optimise",
+     "because": "12 queries already between 4 and 20, best at 7"
+    },
+    "/directory/needle-and-syringe-programs-tas": {
+     "impressions": 21,
+     "clicks": 0,
+     "queries": 14,
+     "best_position": 6,
+     "striking": [
+      "needle program near me",
+      "needle exchange near me",
+      "syringe drop off near me",
+      "needle exchange locations",
+      "needle exchange hobart",
+      "free sharp",
+      "needle exchange",
+      "needle exchange program",
+      "sharps disposal hobart",
+      "sharps disposal near me"
+     ],
+     "cluster": null,
+     "action": "optimise",
+     "because": "11 queries already between 4 and 20, best at 6"
+    },
+    "/directory/needle-and-syringe-programs-vic": {
+     "impressions": 53,
+     "clicks": 0,
+     "queries": 34,
+     "best_position": 1,
+     "striking": [
+      "pickup machine",
+      "needle dispensing machines near me open now",
+      "foot patrol needle exchange melbourne",
+      "needle exchange finder",
+      "needle exchange pharmacy near me",
+      "drysdale",
+      "free needles near me",
+      "needle depository near me",
+      "needle dispensing machines near me",
+      "needle exchange near me open now"
+     ],
+     "cluster": {
+      "words": [
+       "needle",
+       "exchange",
+       "melbourne",
+       "hour",
+       "vending",
+       "machine"
+      ],
+      "queries": [
+       "needle exchange melbourne",
+       "sharps disposal melbourne",
+       "24 hour needle vending machine melbourne",
+       "needle exchange program",
+       "syringe vending machine near me",
+       "needle exchanges",
+       "24 hour needle exchange near me",
+       "sharps disposal victoria",
+       "needle and syringe program near me"
+      ],
+      "count": 9,
+      "median_position": 49
+     },
+     "action": "optimise",
+     "because": "23 queries already between 4 and 20, best at 4"
+    },
+    "/directory/needle-and-syringe-programs-wa": {
+     "impressions": 179,
+     "clicks": 1,
+     "queries": 35,
+     "best_position": 1,
+     "striking": [
+      "mciver",
+      "needle exchange albany",
+      "suggest some local community initiatives for safe needle disposal points in western australia",
+      "needle dispensing machines near me open now",
+      "needle exchange program near me",
+      "fit exchange near me",
+      "fit packs near me",
+      "needle disposal near me",
+      "needle exhange",
+      "needle exchange van locations"
+     ],
+     "cluster": {
+      "words": [
+       "needle",
+       "program",
+       "exchange",
+       "syringe",
+       "perth"
+      ],
+      "queries": [
+       "needle exchange",
+       "needle exchange perth",
+       "sharps disposal perth",
+       "needle exchange program",
+       "needle and syringe program",
+       "needle and syringe program near me"
+      ],
+      "count": 6,
+      "median_position": 26.9
+     },
+     "action": "optimise",
+     "because": "27 queries already between 4 and 20, best at 4"
+    },
+    "/directory/sharps-disposal-adelaide": {
+     "impressions": 27,
+     "clicks": 0,
+     "queries": 23,
+     "best_position": 5,
+     "striking": [
+      "needle disposal near me",
+      "where to dispose of sharps bin",
+      "sharps disposal near me",
+      "where can individuals locate public sharps disposal facilities or community collection programs in major australian cities",
+      "sharps disposal adelaide",
+      "sharps disposal pharmacy near me",
+      "sharps waste disposal",
+      "where can i locate public sharps disposal bins that are accessible in my local australian community",
+      "medical sharps disposal",
+      "can used sharps be sterilised and recycled, or are they exclusively disposed of through incineration or secure landfill"
+     ],
+     "cluster": {
+      "words": [
+       "sharps",
+       "containers",
+       "disposal",
+       "dispose",
+       "service",
+       "collection"
+      ],
+      "queries": [
+       "sharps bin collection",
+       "sharp containers disposal",
+       "vaccination clinic sharps collection",
+       "sharps collector disposal",
+       "medical sharps disposal service",
+       "free sharps containers australia",
+       "where to dispose of sharps containers",
+       "sharps removal service",
+       "where can i dispose of sharps containers",
+       "where do i dispose of sharps containers"
+      ],
+      "count": 11,
+      "median_position": 55
+     },
+     "action": "optimise",
+     "because": "12 queries already between 4 and 20, best at 5"
+    },
+    "/directory/sharps-disposal-adelaide/adelaide": {
+     "impressions": 13,
+     "clicks": 0,
+     "queries": 8,
+     "best_position": 6,
+     "striking": [
+      "sharps",
+      "sharps bin service cost",
+      "where can i find a service provider to supply and service biohazard bins for my medical practice",
+      "sharps disposal near me"
+     ],
+     "cluster": {
+      "words": [
+       "sharps",
+       "disposal"
+      ],
+      "queries": [
+       "sharps container disposal",
+       "medical waste collection",
+       "council sharps disposal housing",
+       "disposal of sharps containers"
+      ],
+      "count": 4,
+      "median_position": 56
+     },
+     "action": "optimise",
+     "because": "4 queries already between 4 and 20, best at 6"
+    },
+    "/directory/sharps-disposal-adelaide/campbelltown": {
+     "impressions": 2,
+     "clicks": 0,
+     "queries": 2,
+     "best_position": 15,
+     "striking": [
+      "sharps disposal near me"
+     ],
+     "cluster": null,
+     "action": "optimise",
+     "because": "1 query already between 4 and 20, best at 15"
+    },
+    "/directory/sharps-disposal-adelaide/charles-sturt": {
+     "impressions": 3,
+     "clicks": 0,
+     "queries": 2,
+     "best_position": 10,
+     "striking": [
+      "sharps disposal near me",
+      "sharps collection service"
+     ],
+     "cluster": null,
+     "action": "optimise",
+     "because": "2 queries already between 4 and 20, best at 10"
+    },
+    "/directory/sharps-disposal-adelaide/port-adelaide-enfield": {
+     "impressions": 7,
+     "clicks": 0,
+     "queries": 6,
+     "best_position": 1,
+     "striking": [
+      "sharps disposal near me",
+      "sharps disposal pharmacy near me",
+      "sharp container disposal near me",
+      "sharps container return near me",
+      "where to drop off full sharps containers"
+     ],
+     "cluster": null,
+     "action": "optimise",
+     "because": "5 queries already between 4 and 20, best at 8"
+    },
+    "/directory/sharps-disposal-adelaide/prospect": {
+     "impressions": 9,
+     "clicks": 0,
+     "queries": 7,
+     "best_position": 4,
+     "striking": [
+      "how much does it typically cost to dispose of sharps containers per collection in australia",
+      "sharps collection service",
+      "sharps bin service cost",
+      "clinical waste collection",
+      "sharps container disposal"
+     ],
+     "cluster": null,
+     "action": "optimise",
+     "because": "5 queries already between 4 and 20, best at 4"
+    },
+    "/directory/sharps-disposal-adelaide/walkerville": {
+     "impressions": 4,
+     "clicks": 0,
+     "queries": 3,
+     "best_position": 10,
+     "striking": [
+      "sharps disposal near me",
+      "sharps collection service"
+     ],
+     "cluster": null,
+     "action": "optimise",
+     "because": "2 queries already between 4 and 20, best at 10"
+    },
+    "/directory/sharps-disposal-brisbane/brisbane": {
+     "impressions": 28,
+     "clicks": 0,
+     "queries": 22,
+     "best_position": 1,
+     "striking": [
+      "how much does it typically cost to dispose of sharps containers per collection in australia",
+      "sharps bin service cost",
+      "how can i sign up for a reliable clinical waste collection service for a dental clinic in brisbane, including sharps disposal",
+      "sharps bin near me",
+      "sharps disposal brisbane city council",
+      "sharps disposal near me"
+     ],
+     "cluster": {
+      "words": [
+       "sharps",
+       "disposal",
+       "collection",
+       "brisbane",
+       "waste",
+       "clinical"
+      ],
+      "queries": [
+       "dispose of sharps bin",
+       "clinical waste disposal brisbane",
+       "yellow needle box collection",
+       "safe disposal brisbane",
+       "clinical waste collection brisbane",
+       "sharps container removal service",
+       "sharps collection brisbane",
+       "commercial sharps disposal",
+       "council sharps disposal housing",
+       "sharps box disposal"
+      ],
+      "count": 15,
+      "median_position": 71
+     },
+     "action": "optimise",
+     "because": "6 queries already between 4 and 20, best at 7"
+    },
+    "/directory/sharps-disposal-brisbane/noosa": {
+     "impressions": 4,
+     "clicks": 0,
+     "queries": 3,
+     "best_position": 7,
+     "striking": [
+      "where to dispose of full sharps containers near me",
+      "sharps collection brisbane",
+      "sharps disposal brisbane"
+     ],
+     "cluster": null,
+     "action": "optimise",
+     "because": "3 queries already between 4 and 20, best at 7"
+    },
+    "/directory/sharps-disposal-brisbane/scenic-rim": {
+     "impressions": 5,
+     "clicks": 0,
+     "queries": 3,
+     "best_position": 35,
+     "striking": [],
+     "cluster": null,
+     "action": "watch",
+     "because": "5 impressions, nothing within reach yet"
+    },
+    "/directory/sharps-disposal-melbourne/greater-dandenong": {
+     "impressions": 3,
+     "clicks": 0,
+     "queries": 3,
+     "best_position": 5,
+     "striking": [
+      "sharps collection service",
+      "sharp disposal near me",
+      "sharps containers near me"
+     ],
+     "cluster": null,
+     "action": "optimise",
+     "because": "3 queries already between 4 and 20, best at 5"
+    },
+    "/directory/sharps-disposal-melbourne/maribyrnong": {
+     "impressions": 1,
+     "clicks": 0,
+     "queries": 1,
+     "best_position": 11,
+     "striking": [
+      "where can i locate public sharps disposal bins that are accessible in my local australian community"
+     ],
+     "cluster": null,
+     "action": "optimise",
+     "because": "1 query already between 4 and 20, best at 11"
+    },
+    "/directory/sharps-disposal-melbourne/mornington-peninsula": {
+     "impressions": 1,
+     "clicks": 0,
+     "queries": 1,
+     "best_position": 10,
+     "striking": [
+      "sharps disposal pharmacy near me"
+     ],
+     "cluster": null,
+     "action": "optimise",
+     "because": "1 query already between 4 and 20, best at 10"
+    },
+    "/directory/sharps-disposal-melbourne/wyndham": {
+     "impressions": 1,
+     "clicks": 0,
+     "queries": 1,
+     "best_position": 8,
+     "striking": [
+      "where can i locate public sharps disposal bins that are accessible in my local australian community"
+     ],
+     "cluster": null,
+     "action": "optimise",
+     "because": "1 query already between 4 and 20, best at 8"
+    },
+    "/directory/sharps-disposal-perth/armadale": {
+     "impressions": 2,
+     "clicks": 0,
+     "queries": 2,
+     "best_position": 12,
+     "striking": [
+      "who provides reliable and cost-effective sharps collection for pharmacies that administer vaccinations"
+     ],
+     "cluster": null,
+     "action": "optimise",
+     "because": "1 query already between 4 and 20, best at 12"
+    },
+    "/directory/sharps-disposal-perth/bassendean": {
+     "impressions": 2,
+     "clicks": 0,
+     "queries": 2,
+     "best_position": 5,
+     "striking": [
+      "sharps disposal perth",
+      "i have a question about the manifest for my last sharps waste collection, who can help"
+     ],
+     "cluster": null,
+     "action": "optimise",
+     "because": "2 queries already between 4 and 20, best at 5"
+    },
+    "/directory/sharps-disposal-perth/canning": {
+     "impressions": 3,
+     "clicks": 0,
+     "queries": 3,
+     "best_position": 6,
+     "striking": [
+      "sharps bin service cost",
+      "where to dispose of needles and syringes near me"
+     ],
+     "cluster": null,
+     "action": "optimise",
+     "because": "2 queries already between 4 and 20, best at 6"
+    },
+    "/directory/sharps-disposal-perth/cottesloe": {
+     "impressions": 3,
+     "clicks": 0,
+     "queries": 1,
+     "best_position": 5,
+     "striking": [
+      "yellow needle box collection"
+     ],
+     "cluster": null,
+     "action": "optimise",
+     "because": "1 query already between 4 and 20, best at 5"
+    },
+    "/directory/sharps-disposal-perth/east-fremantle": {
+     "impressions": 6,
+     "clicks": 0,
+     "queries": 5,
+     "best_position": 3,
+     "striking": [
+      "household sharps disposal near me",
+      "sharps disposal near me",
+      "where can you get rid of sharps",
+      "needle exchange fremantle"
+     ],
+     "cluster": null,
+     "action": "optimise",
+     "because": "4 queries already between 4 and 20, best at 5"
+    },
+    "/directory/sharps-disposal-perth/joondalup": {
+     "impressions": 12,
+     "clicks": 1,
+     "queries": 9,
+     "best_position": 1,
+     "striking": [
+      "sharps disposal pharmacy near me",
+      "where to take used needles",
+      "medical sharp disposal near me",
+      "sharps container disposal",
+      "sharps disposal near me",
+      "needle exchange joondalup",
+      "sharps disposal perth"
+     ],
+     "cluster": null,
+     "action": "optimise",
+     "because": "7 queries already between 4 and 20, best at 6"
+    },
+    "/directory/sharps-disposal-perth/kalamunda": {
+     "impressions": 6,
+     "clicks": 0,
+     "queries": 3,
+     "best_position": 5,
+     "striking": [
+      "where can i dispose of sharps containers",
+      "sharps disposal perth",
+      "sharps disposal near me"
+     ],
+     "cluster": null,
+     "action": "optimise",
+     "because": "3 queries already between 4 and 20, best at 5"
+    },
+    "/directory/sharps-disposal-perth/kwinana": {
+     "impressions": 9,
+     "clicks": 0,
+     "queries": 4,
+     "best_position": 6,
+     "striking": [
+      "pharmacy sharps disposal near me",
+      "sharps disposal near me",
+      "sharps disposal perth",
+      "sharps collection service"
+     ],
+     "cluster": null,
+     "action": "optimise",
+     "because": "4 queries already between 4 and 20, best at 6"
+    },
+    "/directory/sharps-disposal-perth/mandurah": {
+     "impressions": 8,
+     "clicks": 0,
+     "queries": 5,
+     "best_position": 5,
+     "striking": [
+      "sharps bin service cost",
+      "dispose of sharps",
+      "sharps disposal perth",
+      "sharps collection service",
+      "sharps disposal near me"
+     ],
+     "cluster": null,
+     "action": "optimise",
+     "because": "5 queries already between 4 and 20, best at 5"
+    },
+    "/directory/sharps-disposal-perth/melville": {
+     "impressions": 20,
+     "clicks": 0,
+     "queries": 8,
+     "best_position": 6,
+     "striking": [
+      "needle disposal near me",
+      "sharps disposal perth",
+      "sharps disposal near me",
+      "who provides reliable and cost-effective sharps collection for pharmacies that administer vaccinations",
+      "sharps collection service",
+      "medical sharps disposal service"
+     ],
+     "cluster": null,
+     "action": "optimise",
+     "because": "6 queries already between 4 and 20, best at 6"
+    },
+    "/directory/sharps-disposal-perth/mosman-park": {
+     "impressions": 12,
+     "clicks": 0,
+     "queries": 5,
+     "best_position": 11,
+     "striking": [
+      "sharps container drop off near me",
+      "sharps disposal perth",
+      "sharps disposal near me",
+      "sharps collection service"
+     ],
+     "cluster": null,
+     "action": "optimise",
+     "because": "4 queries already between 4 and 20, best at 11"
+    },
+    "/directory/sharps-disposal-perth/peppermint-grove": {
+     "impressions": 1,
+     "clicks": 0,
+     "queries": 1,
+     "best_position": 10,
+     "striking": [
+      "suggest some local community initiatives for safe needle disposal points in western australia"
+     ],
+     "cluster": null,
+     "action": "optimise",
+     "because": "1 query already between 4 and 20, best at 10"
+    },
+    "/directory/sharps-disposal-perth/perth": {
+     "impressions": 40,
+     "clicks": 0,
+     "queries": 28,
+     "best_position": 3.5,
+     "striking": [
+      "council sharps disposal",
+      "can i get a one-off sharps waste collection for a specific event or project",
+      "dispose of sharps bin",
+      "who provides reliable and cost-effective sharps collection for pharmacies that administer vaccinations",
+      "sharps disposal near me",
+      "what are the necessary steps to easily sign up for a regular sharps waste pickup service for a professional practice",
+      "where to dispose of wegovy pens near me",
+      "where can individuals locate public sharps disposal facilities or community collection programs in major australian cities",
+      "which sharps disposal companies offer flexible collection schedules for small businesses",
+      "sharps bin service cost"
+     ],
+     "cluster": {
+      "words": [
+       "sharps",
+       "disposal",
+       "collection",
+       "waste",
+       "medical",
+       "container"
+      ],
+      "queries": [
+       "sharps container disposal",
+       "dental clinic waste collection",
+       "medical sharps waste disposal",
+       "sharps box disposal",
+       "sharps container removal service",
+       "medical waste collection",
+       "yellow needle box collection",
+       "how to discard syringes",
+       "sharps container collection",
+       "sharps bin disposal"
+      ],
+      "count": 15,
+      "median_position": 56
+     },
+     "action": "optimise",
+     "because": "12 queries already between 4 and 20, best at 5"
+    },
+    "/directory/sharps-disposal-perth/rockingham": {
+     "impressions": 6,
+     "clicks": 0,
+     "queries": 6,
+     "best_position": 1,
+     "striking": [
+      "where to dispose insulin needles",
+      "can i get a one-off sharps waste collection for a specific event or project",
+      "sharp bins",
+      "sharps disposal pharmacy near me",
+      "who provides reliable and cost-effective sharps collection for pharmacies that administer vaccinations"
+     ],
+     "cluster": null,
+     "action": "optimise",
+     "because": "5 queries already between 4 and 20, best at 9"
+    },
+    "/directory/sharps-disposal-perth/south-perth": {
+     "impressions": 3,
+     "clicks": 0,
+     "queries": 3,
+     "best_position": 6,
+     "striking": [
+      "dispose of sharps container",
+      "needles disposal near me"
+     ],
+     "cluster": null,
+     "action": "optimise",
+     "because": "2 queries already between 4 and 20, best at 6"
+    },
+    "/directory/sharps-disposal-perth/swan": {
+     "impressions": 6,
+     "clicks": 0,
+     "queries": 5,
+     "best_position": 1,
+     "striking": [
+      "sharps disposal perth",
+      "sharps disposal near me"
+     ],
+     "cluster": null,
+     "action": "optimise",
+     "because": "2 queries already between 4 and 20, best at 8"
+    },
+    "/directory/sharps-disposal-perth/victoria-park": {
+     "impressions": 4,
+     "clicks": 0,
+     "queries": 3,
+     "best_position": 1,
+     "striking": [
+      "syringe vending machine near me",
+      "clinical waste collection"
+     ],
+     "cluster": null,
+     "action": "optimise",
+     "because": "2 queries already between 4 and 20, best at 9"
+    },
+    "/directory/sharps-disposal-perth/vincent": {
+     "impressions": 1,
+     "clicks": 0,
+     "queries": 1,
+     "best_position": 55,
+     "striking": [],
+     "cluster": null,
+     "action": "watch",
+     "because": "1 impressions, nothing within reach yet"
+    },
+    "/directory/sharps-disposal-perth/wanneroo": {
+     "impressions": 10,
+     "clicks": 0,
+     "queries": 5,
+     "best_position": 4,
+     "striking": [
+      "where to dispose of sharps near me",
+      "sharps container disposal",
+      "sharps disposal",
+      "sharps disposal perth",
+      "sharps disposal near me"
+     ],
+     "cluster": null,
+     "action": "optimise",
+     "because": "5 queries already between 4 and 20, best at 4"
+    },
+    "/directory/sharps-disposal-sydney": {
+     "impressions": 137,
+     "clicks": 0,
+     "queries": 77,
+     "best_position": 1,
+     "striking": [
+      "needle disposal near me",
+      "sharps kit near me",
+      "free sharps containers nsw",
+      "i require a one-off sharps disposal collection for an unexpected amount of waste; how do i book that service",
+      "sharps container free",
+      "used needles disposal near me",
+      "i am looking for comprehensive sharps disposal solutions tailored for a busy dental practice; what are my options",
+      "where to dispose of sharps",
+      "recycle sharps containers",
+      "sharps disposal sydney"
+     ],
+     "cluster": {
+      "words": [
+       "sharps",
+       "disposal",
+       "container",
+       "dispose",
+       "needles",
+       "waste"
+      ],
+      "queries": [
+       "medical needle disposal",
+       "sharps disposal services nsw",
+       "clinical waste collection",
+       "community sharps disposal bins",
+       "sharps disposal",
+       "safe sharps disposal",
+       "sharps waste collection",
+       "where to drop off sharps containers",
+       "sharps container disposal",
+       "sharps disposal service"
+      ],
+      "count": 20,
+      "median_position": 32
+     },
+     "action": "optimise",
+     "because": "50 queries already between 4 and 20, best at 5"
+    },
+    "/directory/sharps-disposal-sydney/bayside": {
+     "impressions": 1,
+     "clicks": 0,
+     "queries": 1,
+     "best_position": 92,
+     "striking": [],
+     "cluster": null,
+     "action": "watch",
+     "because": "1 impressions, nothing within reach yet"
+    },
+    "/directory/sharps-disposal-sydney/blue-mountains": {
+     "impressions": 5,
+     "clicks": 0,
+     "queries": 3,
+     "best_position": 6,
+     "striking": [
+      "where to dispose of a full sharps container"
+     ],
+     "cluster": null,
+     "action": "optimise",
+     "because": "1 query already between 4 and 20, best at 6"
+    },
+    "/directory/sharps-disposal-sydney/camden": {
+     "impressions": 13,
+     "clicks": 0,
+     "queries": 9,
+     "best_position": 4,
+     "striking": [
+      "suggest reputable sharps disposal services suitable for a small allied health practice in regional new south wales",
+      "safety needle disposal",
+      "where can i locate public sharps disposal bins that are accessible in my local australian community",
+      "sharps disposal program near me",
+      "where dispose of sharps container",
+      "sharps disposal sydney",
+      "sharps collection service",
+      "sharps disposal near me",
+      "sharps waste disposal"
+     ],
+     "cluster": null,
+     "action": "optimise",
+     "because": "9 queries already between 4 and 20, best at 4"
+    },
+    "/directory/sharps-disposal-sydney/campbelltown": {
+     "impressions": 20,
+     "clicks": 0,
+     "queries": 8,
+     "best_position": 5,
+     "striking": [
+      "sharps container disposal near me",
+      "sharps disposal program near me",
+      "sharps disposal pharmacy near me",
+      "how much does it typically cost for a commercial sharps waste collection service for a dental practice in sydney",
+      "needle exchange campbelltown",
+      "sharps disposal near me",
+      "where can individuals locate public sharps disposal facilities or community collection programs in major australian cities"
+     ],
+     "cluster": null,
+     "action": "optimise",
+     "because": "7 queries already between 4 and 20, best at 5"
+    },
+    "/directory/sharps-disposal-sydney/canada-bay": {
+     "impressions": 3,
+     "clicks": 0,
+     "queries": 2,
+     "best_position": 6,
+     "striking": [
+      "sharps bin disposal near me",
+      "rhodes"
+     ],
+     "cluster": null,
+     "action": "optimise",
+     "because": "2 queries already between 4 and 20, best at 6"
+    },
+    "/directory/sharps-disposal-sydney/canterbury-bankstown": {
+     "impressions": 1,
+     "clicks": 0,
+     "queries": 1,
+     "best_position": 9,
+     "striking": [
+      "canterbury needle exchange"
+     ],
+     "cluster": null,
+     "action": "optimise",
+     "because": "1 query already between 4 and 20, best at 9"
+    },
+    "/directory/sharps-disposal-sydney/city-of-sydney": {
+     "impressions": 14,
+     "clicks": 0,
+     "queries": 10,
+     "best_position": 7,
+     "striking": [
+      "free sharps disposal near me",
+      "sharps container disposal near me",
+      "sharps disposal",
+      "i'm looking to procure sharps disposal services for a new medical practice, what should i look for",
+      "sharps bin service cost",
+      "sharps bins near me"
+     ],
+     "cluster": {
+      "words": [
+       "sharps",
+       "disposal"
+      ],
+      "queries": [
+       "dispose of sharps bin",
+       "yellow needle box collection",
+       "sharps disposal services nsw",
+       "council sharps disposal housing"
+      ],
+      "count": 4,
+      "median_position": 83
+     },
+     "action": "optimise",
+     "because": "6 queries already between 4 and 20, best at 7"
+    },
+    "/directory/sharps-disposal-sydney/cumberland": {
+     "impressions": 3,
+     "clicks": 0,
+     "queries": 3,
+     "best_position": 12,
+     "striking": [
+      "where to return sharps containers near me",
+      "sharps bin service sydney"
+     ],
+     "cluster": null,
+     "action": "optimise",
+     "because": "2 queries already between 4 and 20, best at 12"
+    },
+    "/directory/sharps-disposal-sydney/fairfield": {
+     "impressions": 9,
+     "clicks": 0,
+     "queries": 7,
+     "best_position": 6.7,
+     "striking": [
+      "sharps disposal near me",
+      "syringe disposal",
+      "where to get rid of sharps containers near me",
+      "i am looking for comprehensive sharps disposal solutions tailored for a busy dental practice; what are my options",
+      "suggest reputable sharps disposal services suitable for a small allied health practice in regional new south wales",
+      "clinical waste collection sydney"
+     ],
+     "cluster": null,
+     "action": "optimise",
+     "because": "6 queries already between 4 and 20, best at 7"
+    },
+    "/directory/sharps-disposal-sydney/georges-river": {
+     "impressions": 2,
+     "clicks": 0,
+     "queries": 2,
+     "best_position": 5,
+     "striking": [
+      "sharps disposal near me"
+     ],
+     "cluster": null,
+     "action": "optimise",
+     "because": "1 query already between 4 and 20, best at 5"
+    },
+    "/directory/sharps-disposal-sydney/inner-west": {
+     "impressions": 12,
+     "clicks": 0,
+     "queries": 5,
+     "best_position": 6,
+     "striking": [
+      "sharps disposal near me",
+      "sharps bins near me",
+      "yellow needle box collection",
+      "sharps collection service"
+     ],
+     "cluster": null,
+     "action": "optimise",
+     "because": "4 queries already between 4 and 20, best at 6"
+    },
+    "/directory/sharps-disposal-sydney/ku-ring-gai": {
+     "impressions": 1,
+     "clicks": 0,
+     "queries": 1,
+     "best_position": 10,
+     "striking": [
+      "suggest reputable sharps disposal services suitable for a small allied health practice in regional new south wales"
+     ],
+     "cluster": null,
+     "action": "optimise",
+     "because": "1 query already between 4 and 20, best at 10"
+    },
+    "/directory/sharps-disposal-sydney/liverpool": {
+     "impressions": 6,
+     "clicks": 0,
+     "queries": 6,
+     "best_position": 6,
+     "striking": [
+      "where to dispose of sharps container",
+      "free sharps bin collection near me",
+      "sharps disposal sydney",
+      "how do i arrange a sharps container collection with initial in sydney"
+     ],
+     "cluster": null,
+     "action": "optimise",
+     "because": "4 queries already between 4 and 20, best at 6"
+    },
+    "/directory/sharps-disposal-sydney/mosman": {
+     "impressions": 1,
+     "clicks": 0,
+     "queries": 1,
+     "best_position": 89,
+     "striking": [],
+     "cluster": null,
+     "action": "watch",
+     "because": "1 impressions, nothing within reach yet"
+    },
+    "/directory/sharps-disposal-sydney/north-sydney": {
+     "impressions": 32,
+     "clicks": 0,
+     "queries": 16,
+     "best_position": 10,
+     "striking": [
+      "needle disposal near me",
+      "where to dispose of sharps near me",
+      "where to drop sharps container near me",
+      "medical waste collection sydney",
+      "i have a question about the manifest for my last sharps waste collection, who can help",
+      "sharps disposal sydney",
+      "sharps waste disposal near me",
+      "sharps disposal",
+      "sharps disposal pharmacy near me",
+      "medical sharps disposal service"
+     ],
+     "cluster": null,
+     "action": "optimise",
+     "because": "14 queries already between 4 and 20, best at 10"
+    },
+    "/directory/sharps-disposal-sydney/northern-beaches": {
+     "impressions": 3,
+     "clicks": 0,
+     "queries": 3,
+     "best_position": 11,
+     "striking": [
+      "sharps disposal sydney",
+      "sharps disposal near me",
+      "sharps collection service"
+     ],
+     "cluster": null,
+     "action": "optimise",
+     "because": "3 queries already between 4 and 20, best at 11"
+    },
+    "/directory/sharps-disposal-sydney/penrith": {
+     "impressions": 6,
+     "clicks": 0,
+     "queries": 4,
+     "best_position": 4,
+     "striking": [
+      "sharps disposal near me",
+      "sharps containers free",
+      "syringe disposal near me",
+      "where do you dispose of a sharps container"
+     ],
+     "cluster": null,
+     "action": "optimise",
+     "because": "4 queries already between 4 and 20, best at 4"
+    },
+    "/directory/sharps-disposal-sydney/randwick": {
+     "impressions": 7,
+     "clicks": 0,
+     "queries": 6,
+     "best_position": 5,
+     "striking": [
+      "sharps collection",
+      "sharps collection service",
+      "where can i dispose of a sharps container",
+      "sharps disposal near me",
+      "sharps bin service sydney",
+      "sharps disposal services nsw"
+     ],
+     "cluster": null,
+     "action": "optimise",
+     "because": "6 queries already between 4 and 20, best at 5"
+    },
+    "/directory/sharps-disposal-sydney/ryde": {
+     "impressions": 1,
+     "clicks": 0,
+     "queries": 1,
+     "best_position": 8,
+     "striking": [
+      "suggest reputable sharps disposal services suitable for a small allied health practice in regional new south wales"
+     ],
+     "cluster": null,
+     "action": "optimise",
+     "because": "1 query already between 4 and 20, best at 8"
+    },
+    "/directory/sharps-disposal-sydney/strathfield": {
+     "impressions": 2,
+     "clicks": 0,
+     "queries": 2,
+     "best_position": 8,
+     "striking": [
+      "sharps drop off near me"
+     ],
+     "cluster": null,
+     "action": "optimise",
+     "because": "1 query already between 4 and 20, best at 8"
+    },
+    "/directory/sharps-disposal-sydney/sutherland-shire": {
+     "impressions": 3,
+     "clicks": 0,
+     "queries": 3,
+     "best_position": 6,
+     "striking": [
+      "syringe drop off near me"
+     ],
+     "cluster": null,
+     "action": "optimise",
+     "because": "1 query already between 4 and 20, best at 6"
+    },
+    "/directory/sharps-disposal-sydney/the-hills-shire": {
+     "impressions": 3,
+     "clicks": 0,
+     "queries": 2,
+     "best_position": 54,
+     "striking": [],
+     "cluster": null,
+     "action": "watch",
+     "because": "3 impressions, nothing within reach yet"
+    },
+    "/directory/sharps-disposal-sydney/waverley": {
+     "impressions": 12,
+     "clicks": 0,
+     "queries": 5,
+     "best_position": 10.8,
+     "striking": [
+      "sharps disposal sydney",
+      "sharps disposal near me",
+      "which sharps disposal companies offer the best customer service in australia",
+      "sharps collection service"
+     ],
+     "cluster": null,
+     "action": "optimise",
+     "because": "4 queries already between 4 and 20, best at 11"
+    },
+    "/directory/sharps-disposal-sydney/willoughby": {
+     "impressions": 8,
+     "clicks": 0,
+     "queries": 7,
+     "best_position": 8,
+     "striking": [
+      "sharps bin disposal",
+      "how do i arrange a sharps container collection with initial in sydney",
+      "where can individuals locate public sharps disposal facilities or community collection programs in major australian cities",
+      "suggest reputable sharps disposal services suitable for a small allied health practice in regional new south wales",
+      "sharps collection service",
+      "sharps container near me"
+     ],
+     "cluster": null,
+     "action": "optimise",
+     "because": "6 queries already between 4 and 20, best at 8"
+    },
+    "/directory/support-organisations": {
+     "impressions": 3,
+     "clicks": 0,
+     "queries": 1,
+     "best_position": 5,
+     "striking": [
+      "stoma supplies"
+     ],
+     "cluster": null,
+     "action": "optimise",
+     "because": "1 query already between 4 and 20, best at 5"
+    },
+    "/for/diabetes-at-home": {
+     "impressions": 18,
+     "clicks": 0,
+     "queries": 15,
+     "best_position": 33,
+     "striking": [],
+     "cluster": {
+      "words": [
+       "insulin",
+       "needles",
+       "pen",
+       "diabetic",
+       "needle",
+       "diabetes"
+      ],
+      "queries": [
+       "needles for diabetics",
+       "diabetic needles",
+       "diabetes needles",
+       "pen needles for diabetes",
+       "diabetic syringes",
+       "buy insulin pen",
+       "diabetic pen needles",
+       "insulin needle tip",
+       "pen diabetes",
+       "insulin needle tips"
+      ],
+      "count": 15,
+      "median_position": 55
+     },
+     "action": "expand",
+     "because": "15 deep queries circling insulin, needles, pen, median position 55"
+    },
+    "/for/glp-1-injections": {
+     "impressions": 2,
+     "clicks": 0,
+     "queries": 1,
+     "best_position": 81.5,
+     "striking": [],
+     "cluster": null,
+     "action": "watch",
+     "because": "2 impressions, nothing within reach yet"
+    },
+    "/for/peptide-reconstitution": {
+     "impressions": 12,
+     "clicks": 0,
+     "queries": 6,
+     "best_position": 14,
+     "striking": [
+      "reconstitution syringes"
+     ],
+     "cluster": {
+      "words": [
+       "reconstitution",
+       "syringe"
+      ],
+      "queries": [
+       "3ml syringe for reconstitution",
+       "reconstitute needle",
+       "reconstitution syringe",
+       "bacteriostatic water for reconstituting peptides",
+       "reconstitution solution"
+      ],
+      "count": 5,
+      "median_position": 44
+     },
+     "action": "optimise",
+     "because": "1 query already between 4 and 20, best at 14"
+    },
+    "/for/trt-injections": {
+     "impressions": 105,
+     "clicks": 2,
+     "queries": 31,
+     "best_position": 7,
+     "striking": [
+      "answer",
+      "trt equipment",
+      "testosterone needle kit",
+      "trt supplies",
+      "trt injection kit",
+      "trt kit",
+      "trt injection kit australia",
+      "trt kits",
+      "trt kit needles",
+      "testosterone injection kit"
+     ],
+     "cluster": {
+      "words": [
+       "testosterone",
+       "needles",
+       "needle",
+       "injection",
+       "trt",
+       "syringes"
+      ],
+      "queries": [
+       "trt syringe kit",
+       "trt syringes",
+       "testosterone injection supplies",
+       "drawing needles for testosterone",
+       "syringes for testosterone",
+       "trt needle kit chemist warehouse",
+       "where to buy steroid injection needles",
+       "what size needle for testosterone injection",
+       "needles for injecting testosterone",
+       "injecting test"
+      ],
+      "count": 20,
+      "median_position": 52
+     },
+     "action": "optimise",
+     "because": "11 queries already between 4 and 20, best at 7"
+    },
+    "/for/wound-care-at-home": {
+     "impressions": 29,
+     "clicks": 0,
+     "queries": 18,
+     "best_position": 2,
+     "striking": [
+      "materials",
+      "what to buy from chemist",
+      "dressing over stitches"
+     ],
+     "cluster": {
+      "words": [
+       "dressing",
+       "wound",
+       "dressings",
+       "home",
+       "care",
+       "dry"
+      ],
+      "queries": [
+       "dressing supplies for wound care",
+       "dressing material list at home",
+       "wound dressing sterile",
+       "packed dressing",
+       "dry dressings for wounds",
+       "wound care at home",
+       "packing dressing",
+       "wound packing dressing",
+       "sterile wound dressing",
+       "medium wound dressing"
+      ],
+      "count": 14,
+      "median_position": 70
+     },
+     "action": "optimise",
+     "because": "3 queries already between 4 and 20, best at 5"
+    },
+    "/gauge-finder": {
+     "impressions": 11,
+     "clicks": 0,
+     "queries": 10,
+     "best_position": 7,
+     "striking": [
+      "what needles are used for weight loss injections?",
+      "needle gauges australia"
+     ],
+     "cluster": {
+      "words": [
+       "needle",
+       "gauge",
+       "site",
+       "vercel.app"
+      ],
+      "queries": [
+       "gauge sizes needle",
+       "gauge of needle",
+       "subq needle size",
+       "gauge in needle",
+       "site:vercel.app site",
+       "needle gauges",
+       "needle gauge",
+       "site:vercel.app"
+      ],
+      "count": 8,
+      "median_position": 73
+     },
+     "action": "optimise",
+     "because": "2 queries already between 4 and 20, best at 7"
+    },
+    "/learn": {
+     "impressions": 6,
+     "clicks": 0,
+     "queries": 3,
+     "best_position": 72.2,
+     "striking": [],
+     "cluster": null,
+     "action": "watch",
+     "because": "6 impressions, nothing within reach yet"
+    },
+    "/learn/alcohol-swabs-and-wipes": {
+     "impressions": 34,
+     "clicks": 0,
+     "queries": 20,
+     "best_position": 4,
+     "striking": [
+      "alcohol wipes cvs",
+      "is alcohol prep pads the same as rubbing alcohol",
+      "do alcohol wipes expire",
+      "alchol swabs",
+      "do alcohol swabs expire",
+      "alcohol swab meaning",
+      "do alcohol swabs expire if unopened",
+      "does alcohol wipes expire",
+      "alcohol swabs",
+      "alcohol prep wipe"
+     ],
+     "cluster": {
+      "words": [
+       "alcohol",
+       "wipes",
+       "are",
+       "uses",
+       "swabs",
+       "antiseptic"
+      ],
+      "queries": [
+       "alcohol swab",
+       "alcohol pad uses",
+       "what are alcohol swabs",
+       "alcohol swabs uses",
+       "what are alcohol prep pads used for",
+       "what are alcohol wipes used for",
+       "are antiseptic wipes the same as alcohol wipes",
+       "antiseptic wipes vs alcohol wipes"
+      ],
+      "count": 8,
+      "median_position": 67
+     },
+     "action": "optimise",
+     "because": "12 queries already between 4 and 20, best at 4"
+    },
+    "/learn/bandage-types": {
+     "impressions": 46,
+     "clicks": 0,
+     "queries": 27,
+     "best_position": 3,
+     "striking": [
+      "hand and arm",
+      "is conforming bandage the same as gauze",
+      "bandage wrap name",
+      "non conforming bandage",
+      "conforming bandage vs gauze",
+      "crepe bandage other name",
+      "roller bandage vs crepe bandage",
+      "conforming bandage vs compression bandage"
+     ],
+     "cluster": {
+      "words": [
+       "bandage",
+       "types",
+       "bandages",
+       "type",
+       "conforming",
+       "different"
+      ],
+      "queries": [
+       "is a conforming bandage the same as a crepe bandage",
+       "bandage types",
+       "types of cravat",
+       "bandage and bandaging",
+       "kinds of bandages",
+       "types of bandage",
+       "types of bandaids",
+       "bandages types",
+       "small bandage name",
+       "type of bandages"
+      ],
+      "count": 18,
+      "median_position": 73
+     },
+     "action": "optimise",
+     "because": "8 queries already between 4 and 20, best at 4"
+    },
+    "/learn/needle-gauge-chart": {
+     "impressions": 582,
+     "clicks": 0,
+     "queries": 261,
+     "best_position": 1,
+     "striking": [
+      "18g needle",
+      "insulin needle size",
+      "it\u2019s pink",
+      "what barrel size",
+      "which needle is bigger 23g or 25g",
+      "white needle gauge",
+      "finest needle gauge",
+      "29 gauge needle in mm",
+      "black needle size",
+      "is 21 gauge bigger than 23"
+     ],
+     "cluster": {
+      "words": [
+       "needle",
+       "gauge",
+       "size",
+       "chart",
+       "sizes",
+       "gauges"
+      ],
+      "queries": [
+       "25 gauge needle in mm",
+       "1 g needle",
+       "big gauge needle",
+       "needles gauge chart",
+       "18 gauge needle in mm",
+       "black needle gauge",
+       "18 gauge needle size comparison",
+       "needle gauge colours",
+       "needle gauge bigger number",
+       "18g needle colour"
+      ],
+      "count": 126,
+      "median_position": 64
+     },
+     "action": "optimise",
+     "because": "124 queries already between 4 and 20, best at 4"
+    },
+    "/learn/sharps-disposal-australia": {
+     "impressions": 24,
+     "clicks": 0,
+     "queries": 4,
+     "best_position": 40,
+     "striking": [],
+     "cluster": {
+      "words": [
+       "sharps"
+      ],
+      "queries": [
+       "sharps bin service cost",
+       "where can i find information about initial medical's sharps bins",
+       "council sharps disposal housing",
+       "sharps sweeping"
+      ],
+      "count": 4,
+      "median_position": 67.8
+     },
+     "action": "expand",
+     "because": "4 deep queries circling sharps, median position 68"
+    },
+    "/learn/wound-dressing-types": {
+     "impressions": 21,
+     "clicks": 0,
+     "queries": 14,
+     "best_position": 25,
+     "striking": [],
+     "cluster": {
+      "words": [
+       "dressing",
+       "wound",
+       "types",
+       "dressings",
+       "type",
+       "care"
+      ],
+      "queries": [
+       "medical dressing names",
+       "hydrocolloid dressing examples",
+       "wound care types of dressings",
+       "adherent dressings",
+       "dressing type",
+       "wound dressing items",
+       "dressing types",
+       "wound dressing material list",
+       "wound dressing selection chart",
+       "wound dressing types"
+      ],
+      "count": 14,
+      "median_position": 77
+     },
+     "action": "expand",
+     "because": "14 deep queries circling dressing, wound, types, median position 77"
+    },
+    "/shop": {
+     "impressions": 23,
+     "clicks": 0,
+     "queries": 10,
+     "best_position": 7,
+     "striking": [
+      "injection shop",
+      "injection supplies australia"
+     ],
+     "cluster": {
+      "words": [
+       "supplies",
+       "medical"
+      ],
+      "queries": [
+       "buy steroid needles",
+       "precise medical supplies",
+       "injection pads",
+       "gpz medical supplies",
+       "prescriber bag supplies",
+       "venipuncture supplies",
+       "gp supplies",
+       "needle guides"
+      ],
+      "count": 8,
+      "median_position": 60
+     },
+     "action": "optimise",
+     "because": "2 queries already between 4 and 20, best at 7"
+    },
+    "/shop/clinic-disposal": {
+     "impressions": 15,
+     "clicks": 0,
+     "queries": 11,
+     "best_position": 5.5,
+     "striking": [
+      "what are the various types of sharps waste commonly generated by healthcare facilities in australia",
+      "clinical waste bins"
+     ],
+     "cluster": {
+      "words": [
+       "sharps",
+       "waste",
+       "clinical",
+       "bin",
+       "medical"
+      ],
+      "queries": [
+       "vaccination clinic sharps collection",
+       "clinical waste bin",
+       "clinical waste bin bunnings",
+       "how to discard syringes",
+       "sharps counting box",
+       "needle bins",
+       "medical sharps container",
+       "medical waste disposal containers",
+       "sharps kit"
+      ],
+      "count": 9,
+      "median_position": 76.5
+     },
+     "action": "optimise",
+     "because": "2 queries already between 4 and 20, best at 6"
+    },
+    "/shop/diluents-swabs/bacteriostatic-water": {
+     "impressions": 17,
+     "clicks": 0,
+     "queries": 11,
+     "best_position": 38,
+     "striking": [],
+     "cluster": {
+      "words": [
+       "bacteriostatic",
+       "water",
+       "30ml",
+       "injection"
+      ],
+      "queries": [
+       "bacteriostatic sodium chloride",
+       "30ml bacteriostatic water for injection",
+       "bacteriostatic saline",
+       "bacteriostatic water 30ml",
+       "bacteriostatic water for injection",
+       "bac water perth",
+       "bacteriostatic",
+       "bacteriostatic water purchase",
+       "bacterialistic water",
+       "backwater for injections"
+      ],
+      "count": 11,
+      "median_position": 62
+     },
+     "action": "expand",
+     "because": "11 deep queries circling bacteriostatic, water, 30ml, median position 62"
+    },
+    "/shop/syringes-needles": {
+     "impressions": 28,
+     "clicks": 0,
+     "queries": 19,
+     "best_position": 7,
+     "striking": [
+      "wide bore syringe"
+     ],
+     "cluster": {
+      "words": [
+       "needle",
+       "syringe",
+       "insulin",
+       "needles",
+       "gauge",
+       "luer"
+      ],
+      "queries": [
+       "29g luer lock needle",
+       "needles for reconstitution",
+       "needles and gauges",
+       "luer lock insulin syringe",
+       "10 units on insulin syringe",
+       "drawing needle",
+       "intramuscular syringes",
+       "injectable needle",
+       "injection syringe",
+       "mixing syringe"
+      ],
+      "count": 18,
+      "median_position": 62
+     },
+     "action": "optimise",
+     "because": "1 query already between 4 and 20, best at 7"
+    }
+   }
+  },
+  {
    "date": "2026-12-08",
    "start": "2026-11-08",
    "end": "2026-12-05",

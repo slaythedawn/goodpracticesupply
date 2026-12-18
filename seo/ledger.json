@@ -1,6 +1,17 @@
 {
  "entries": [
   {
+   "date": "2026-12-18",
+   "cluster": "page:/directory/sharps-disposal-sydney/campbelltown",
+   "target": "sharps bin",
+   "action": "expand",
+   "page": "/directory/sharps-disposal-sydney/campbelltown",
+   "brief": "seo/briefs/2026-12-18-sharps-bin.md",
+   "page_hash": "063913970a144578",
+   "prose_hash": "6e8e8c68bd508232",
+   "score_when_chosen": 727.8
+  },
+  {
    "date": "2026-12-17",
    "cluster": "page:/learn/sharps-disposal-australia",
    "target": "sharps bin",
