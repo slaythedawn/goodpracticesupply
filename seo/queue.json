@@ -1,7 +1,7 @@
 {
- "date": "2026-12-18",
- "job": "page:/directory/sharps-disposal-sydney/campbelltown",
- "brief": "seo/briefs/2026-12-18-sharps-bin.md",
+ "date": "2026-12-19",
+ "job": "page:/learn/needle-gauge-chart",
+ "brief": "seo/briefs/2026-12-19-25-gauge-needle.md",
  "clusters": [
   {
    "key": "page:/shop/syringes-needles",
@@ -5790,7 +5790,7 @@
   }
  ],
  "actionable": [
-  "page:/directory/sharps-disposal-sydney/campbelltown",
+  "page:/learn/needle-gauge-chart",
   "page:/directory/needle-and-syringe-programs-vic",
   "page:/directory/sharps-disposal-perth/perth",
   "page:/shop/clinic-disposal",

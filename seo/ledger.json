@@ -1,6 +1,17 @@
 {
  "entries": [
   {
+   "date": "2026-12-19",
+   "cluster": "page:/learn/needle-gauge-chart",
+   "target": "25 gauge needle",
+   "action": "expand",
+   "page": "/learn/needle-gauge-chart",
+   "brief": "seo/briefs/2026-12-19-25-gauge-needle.md",
+   "page_hash": "f6f36979d2618d32",
+   "prose_hash": "ac99fd41f1c97011",
+   "score_when_chosen": 1153.0
+  },
+  {
    "date": "2026-12-18",
    "cluster": "page:/directory/sharps-disposal-sydney/campbelltown",
    "target": "sharps bin",
