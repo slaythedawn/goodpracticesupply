@@ -18,6 +18,7 @@ const all = walk('docs').filter(SITE);
 const ALWAYS = ['/index.html','/about.html','/contact.html','/learn.html',
                 '/gauge-finder.html','/always-stocked.html','/clinic-portal.html',
                 '/shop.html','/for/glp-1-injections.html',
+                '/learn/gauze-swabs-explained.html',
                 '/learn/needle-gauge-chart.html','/shop/syringes-needles/u-100-insulin-syringes.html',
                 '/directory.html','/directory/sharps-disposal-sydney.html',
                 '/directory/sharps-disposal-sydney/ryde.html',

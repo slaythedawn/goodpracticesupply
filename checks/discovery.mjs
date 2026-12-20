@@ -19,6 +19,19 @@ export async function mobilePaths(page, path) {
     await aboveFold(query);
     await page.locator(query).first().fill('2112');
     await page.locator('[data-finder] a[href="/directory/sharps-disposal-sydney/ryde"]').first().waitFor();
+  } else if (path === '/learn/gauze-swabs-explained.html') {
+    const items = page.getByRole('textbox', {name: 'Swabs per pack'});
+    const packs = page.getByRole('textbox', {name: 'Packs per box'});
+    const total = page.getByRole('status', {name: 'Swabs per box'});
+    assert.equal(await items.inputValue(), '5');
+    assert.equal(await packs.inputValue(), '100');
+    await items.fill('3');
+    assert.equal(await total.innerText(), '300');
+    await packs.fill('0');
+    assert.match(await total.innerText(), /whole numbers/);
+    await packs.fill('24');
+    assert.equal(await total.innerText(), '72');
+    assert.equal(await items.inputValue(), '3');
   } else if (path === '/learn/needle-gauge-chart.html') {
     await aboveFold('#gc-search');
     const rows = page.locator('#gc-results tr:visible');

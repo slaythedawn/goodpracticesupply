@@ -8,6 +8,7 @@ test('gauze guide has a readable static example, cross links and product alert',
   const product = readFileSync('docs/shop/wound-care/sterile-gauze-swabs.html','utf8');
   for (const term of ['25 cm²', '56.25 cm²', '100 cm²', 'href="#pack-count"', '>500</output>',
     'src="/pack-count.js"', 'href="/shop/wound-care/sterile-gauze-swabs"']) assert.ok(page.includes(term), term);
+  assert.doesNotMatch(page, /id="pack-(?:items|box)"[^>]* value=/);
   assert.match(product, /href="\/learn\/gauze-swabs-explained"/);
   assert.match(product, /id="product-alert"/);
 });

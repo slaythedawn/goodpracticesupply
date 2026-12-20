@@ -308,8 +308,12 @@ def main():
     out = DOCS + '/learn'
     if not os.path.isdir(out):
         os.makedirs(out)
-    script = SCRIPT % (SCRIPT_OPEN, REVEAL, HEADER_VALS, LEARNCOLS, MENUCOLS)
     for g in GUIDES:
+        mount = REVEAL
+        if g['slug'] == 'gauze-swabs-explained':
+            from gauze import MOUNT
+            mount = mount.replace('  componentDidMount() {', '  componentDidMount() {\n' + MOUNT)
+        script = SCRIPT % (SCRIPT_OPEN, mount, HEADER_VALS, LEARNCOLS, MENUCOLS)
         doc = page(g['title'], build_main(g), script, head_extra(g), path_of(g))
         io.open('%s/%s.html' % (out, g['slug']), 'w', encoding='utf-8').write(doc)
         print('%-28s %6d bytes' % (g['slug'], len(doc)))

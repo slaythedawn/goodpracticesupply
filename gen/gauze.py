@@ -68,8 +68,8 @@ def calculator():
         <h2 id="pack-title">Gauze swab pack calculator</h2>
         <p class="pack-intro">Enter the two counts from your label. For individually wrapped swabs, use 1 swab per pack.</p>
         <div class="pack-inputs">
-          <label>Swabs per pack<input id="pack-items" type="text" value="5" inputmode="numeric" autocomplete="off"></label>
-          <label>Packs per box<input id="pack-box" type="text" value="100" inputmode="numeric" autocomplete="off"></label>
+          <label>Swabs per pack<input id="pack-items" type="text" data-initial="5" inputmode="numeric" autocomplete="off"></label>
+          <label>Packs per box<input id="pack-box" type="text" data-initial="100" inputmode="numeric" autocomplete="off"></label>
           <div><span id="pack-label">Swabs per box</span>
             <output aria-labelledby="pack-label" for="pack-items pack-box" aria-live="polite">500</output></div>
         </div>
@@ -77,3 +77,11 @@ def calculator():
       </div>
     </section>
 """
+
+
+# The renderer treats a literal value as controlled and would reset it
+# to the example after each keystroke. Initialise these inputs only once.
+MOUNT = '''    document.querySelectorAll('#pack-count input').forEach(input => {
+      input.defaultValue = input.dataset.initial;
+    });
+'''
