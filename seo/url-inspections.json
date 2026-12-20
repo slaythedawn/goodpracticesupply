@@ -4,7 +4,9 @@
   "pages": {
     "/directory/sharps-disposal-sydney": "2026-12-04",
     "/learn/needle-gauge-chart": "2026-12-02",
-    "/shop/clinic-disposal/sharps-container-bench": "2026-11-02",
-    "/shop/syringes-needles/u-100-insulin-syringes": null
+    "/shop/clinic-disposal/sharps-container-bench": "2026-12-20",
+    "/shop/syringes-needles/u-100-insulin-syringes": "2026-12-20",
+    "/shop/syringes-needles": "2026-12-02",
+    "/shop/clinic-disposal": "2026-12-10"
   }
 }

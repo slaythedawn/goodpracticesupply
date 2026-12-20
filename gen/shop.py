@@ -121,6 +121,8 @@ def faq_block(title, pairs, bg='background:#F2F2F1;'):
     a('    <section style="%sborder-bottom:1px solid #E3E3E1">\n      <div style="%s">\n'%(bg,WRAP))
     a('        <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(min(320px,100%),1fr));gap:clamp(28px,4vw,64px);align-items:start">\n')
     a('          <div>\n            <h2 style="%s">%s</h2>\n'%(H2,E(title)))
+    if not SEO.PURCHASABLE and 'Ordering is closed' not in title and any('prescription' in q for q, _ in pairs):
+        a('            <p style="%s">Ordering is closed. These answers describe the proposed range.</p>\n' % LEAD)
     a('            <p style="%s">If yours is not here, the contact form routes to the person who can answer it.</p>\n          </div>\n'%LEAD.replace('0 0 16px','0'))
     a('          <div style="border-top:1px solid #E3E3E1">\n')
     for q,ans in pairs:

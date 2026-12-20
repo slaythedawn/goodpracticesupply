@@ -83,63 +83,55 @@ GUIDES = [
 
 {
  'slug': 'gauge-comparison',
- 'title': '29G, 30G or 31G: which should I buy?',
- 'meta': 'Guide · 5 min',
- 'blurb': 'The trade between comfort and how long you spend drawing up.',
- 'desc': ('The practical difference between 29G, 30G and 31G needles: comfort, '
-          'how long drawing up takes, and when the thicker one is the better '
-          'choice anyway.'),
- 'answer': ('All three work. 31G is the most comfortable and the slowest to draw '
-            'through, 29G is the quickest to fill and the easiest to feel, and 30G '
-            'sits between them. If the liquid is thick or oily, go thicker.'),
+ 'title': '29G, 30G and 31G needle sizes compared',
+ 'meta': 'Guide · 2 min',
+ 'blurb': 'Compare the gauge, length and other markings on a needle pack.',
+ 'desc': ('Compare 29G, 30G and 31G needle diameters in millimetres. See how to '
+          'distinguish gauge, needle length and syringe capacity on a pack.'),
+ 'answer': ('31G is the thinnest of these three needles, 29G is the widest and '
+            '30G sits between them. The gauge describes the outside width. The '
+            'length appears separately, so two needles of different gauges can '
+            'be the same length.'),
  'body': [
-  ('What actually changes between them', [
-   'Very little, and that is worth saying plainly. All three are fine needles in '
-   'the same family, and the difference between them is a fraction of a '
-   'millimetre of outer diameter. Nobody is going to get a different result from '
-   'their medicine because they chose 30G over 31G.',
-   'What does change is comfort and draw time. A 31G needle is the most '
-   'comfortable of the three and the slowest to pull liquid through. A 29G fills '
-   'noticeably faster and you will feel it more. Whether that trade is worth it '
-   'depends on how much you are drawing and how often.',
+  ('How wide is each needle?', [
+   'The higher the gauge number, the smaller the outer diameter. The '
+   '[needle gauge chart](/learn/needle-gauge-chart) gives the approximate '
+   'diameters as 0.34 mm for 29G, 0.31 mm for 30G and 0.26 mm for 31G.',
+   'These rounded figures use the Birmingham gauge scale. The width of the '
+   'opening inside the needle also depends on the thickness of its wall. '
+   'Check the manufacturer’s specifications for the exact dimensions.',
   ]),
-  ('When to go thicker on purpose', [
-   'Viscosity is the main reason. A thin watery solution moves through a 31G '
-   'without complaint. An oil moves very slowly, sometimes slowly enough that '
-   'you give up and squeeze, which is how a plunger gets forced and a dose gets '
-   'lost.',
-   'The usual answer for anything viscous is to draw up with a wider needle and '
-   'swap to a finer one to inject. A drawing-up needle is blunt and wide, which '
-   'fills a barrel in seconds rather than a minute, and it cannot be injected '
-   'with by accident. It is a second needle per dose and it is worth it.',
-   'The other reason is dexterity. Very fine needles bend if they meet '
-   'resistance and are fiddly to handle. If you find that frustrating, a 29G is '
-   'not a worse choice, it is a different one.',
+  ('What the numbers on a pack tell you', [
+   'On a label that reads 30G × 8 mm, the 30G describes the width and 8 mm '
+   'describes the length. A 31G × 8 mm needle has the same length and a '
+   'smaller outer diameter.',
+   'A syringe pack may also show a value in mL. This describes the capacity '
+   'of the barrel. The guide to [reading a syringe](/learn/reading-a-syringe) '
+   'explains how capacity differs from the markings along the barrel.',
   ]),
-  ('Length matters more than gauge', [
-   'If you are trying to decide between these three, you are optimising the '
-   'thing that matters least. Length decides which layer of tissue the tip '
-   'reaches, and that is a genuine clinical question rather than a comfort '
-   'preference.',
-   'Australian and international guidance has moved towards shorter needles for '
-   'injections under the skin over the last decade, which is why 4mm pen needles '
-   'are now standard. Which length suits you is a question for your prescriber.',
-   'Once you know the pair you want, the '
-   '[syringes and needles](/shop/syringes-needles) range lists every gauge and '
-   'length in the range.',
+  ('When two packs look similar', [
+   'The Australian BD SafetyGlide range guide lists 29G × 13 mm needles on '
+   'syringes with several barrel capacities. It also lists both 30G and 31G '
+   'needles at 8 mm. These examples show why a gauge number alone cannot '
+   'identify a specific product.',
+   'If the markings on a pack differ from your instructions, check the '
+   'product code and full description with your pharmacist or prescriber.',
   ]),
  ],
+ 'table': ('Needle size examples from the Australian BD SafetyGlide guide',
+           ['Gauge', 'Length', 'Barrel capacity in this example'],
+           [['29G', '13 mm', '0.3 mL'],
+            ['30G', '8 mm', '0.5 mL'],
+            ['31G', '8 mm', '0.3 mL']]),
  'faq': [
-  ('Is 31G always the best choice?',
-   'No. It is the most comfortable and the slowest to draw through. If you are '
-   'pulling anything viscous, a wider needle to draw up will save you more '
-   'frustration than the finer needle saves you discomfort.'),
-  ('Will a finer needle change how the medicine works?',
-   'No. The needle delivers the liquid; it does not change it.'),
-  ('Can I reuse a needle to save money?',
-   'No. They are single use. A used needle is blunter, which hurts more, and '
-   'reusing one is how an infection starts. Buying in bulk is the way to make '
-   'this cheap.'),
+  ('Is 31G thinner than 30G?',
+   'Yes. The approximate outer diameters are 0.26 mm for 31G and 0.31 mm for 30G.'),
+  ('Is a 29G needle longer than a 31G needle?',
+   'Gauge alone cannot tell you the length. Look for the separate length in '
+   'millimetres or inches on each pack.'),
+  ('Does a matching gauge mean the products are interchangeable?',
+   'A matching gauge tells you only about the outside width. Check the '
+   'full product details with your pharmacist or prescriber.'),
  ],
  'related': ['needle-numbers-explained', 'subcutaneous-technique', 'sharps-disposal-australia'],
 },
@@ -147,122 +139,63 @@ GUIDES = [
 {
  'slug': 'reading-a-syringe',
  'title': 'Reading a syringe',
- 'meta': 'Guide · 8 min',
+ 'meta': 'Guide · 2 min',
  'blurb': 'Units, millilitres, where each mark falls, and making sure the two are not confused.',
- 'desc': ('Where each mark falls on a syringe barrel. What 0.4mL and 0.5mL look like '
-          'on a 1mL syringe, what U-100 means, and how to read the plunger rather '
-          'than the tip.'),
- 'answer': ('On a 1mL syringe the barrel is usually marked every 0.01mL, with a numbered '
-            'line every 0.1mL, so 0.5mL is the halfway mark and 0.4mL is the one below '
-            'it. On a U-100 insulin syringe the same barrel is marked in units instead, '
-            'where 100 units is 1mL, so 0.4mL reads as 40 units. Read at the flat top of '
-            'the rubber stopper, not its pointed tip.'),
+ 'desc': ('Learn what the numbers on a syringe mean. Compare barrel capacity, '
+          'graduation marks and scale intervals, and distinguish millilitres from units.'),
+ 'answer': ('The capacity tells you the size of the syringe. The scale tells you '
+            'what the lines on the barrel measure. Look for “mL” or “units” '
+            'beside the numbers. The gap between neighbouring marks is one scale interval.'),
  'body': [
-  ('Find out which scale you are holding', [
-   'Look at the barrel. If the numbers run 10, 20, 30 up to 50 or 100 and the word '
-   'units appears, it is an insulin syringe. If they run 0.2, 0.4, 0.6 and so on, or '
-   '1, 2, 3, it is marked in millilitres.',
-   'The two are not interchangeable and there is no conversion you can do in your head '
-   'reliably, because it depends on the concentration of what is in the vial. Read the '
-   'vial first, then match the syringe to what it says.',
+  ('What the markings mean', [
+   'A graduation is a line on the barrel. Some lines carry numbers and others '
+   'sit between the numbered lines. The value of each interval depends on the '
+   'scale printed on that particular model.',
+   'Capacity and graduation are separate specifications. A pack marked 1 mL '
+   'gives the syringe capacity. That number alone does not tell you how far '
+   'apart the graduations are.',
   ]),
-  ('Where the marks fall on a 1mL barrel', [
-   'A 1mL syringe is the one most of these questions are about, and on almost every '
-   'one the smallest line is 0.01mL. The lines are grouped in tens, with a longer '
-   'numbered line every 0.1mL, which gives you ten numbered steps from empty to full.',
-   'So the halfway mark is 0.5mL. The one below it is 0.4mL, four numbered lines up '
-   'from the tip. Anything ending in five, like 0.25mL or 0.45mL, sits on the fifth '
-   'small line past a numbered one, which is the slightly longer line midway between '
-   'two numbers on most barrels.',
-   'Count the lines on the syringe in your hand before you rely on any of that. Most '
-   'makers follow the same pattern and not all of them do, and the barrel is the thing '
-   'telling the truth, not a web page.',
+  ('The difference between mL and units', [
+   'The letters mL stand for millilitres, a measure of volume. An insulin '
+   'syringe may show its capacity in mL on the box and a scale in units on '
+   'the barrel.',
+   'A marking such as U-100 identifies the concentration the unit scale is '
+   'designed for. The number on a unit scale cannot be read as a number of '
+   'millilitres. If the markings are unclear, check the exact model and '
+   'instructions with a pharmacist or prescriber.',
   ]),
-  ('The same barrel in units, on a U-100 syringe', [
-   'U-100 describes the concentration the scale assumes: one hundred units per '
-   'millilitre. On a 1mL U-100 syringe the 100 mark and the 1mL mark are the same '
-   'place, which makes the arithmetic easy. One unit is 0.01mL, ten units is 0.1mL, '
-   'and fifty units is half the barrel.',
-   'That is why an insulin syringe exists as a separate thing. At these volumes a '
-   'millilitre scale is hard to read and a unit scale is not.',
-   'U-40 syringes exist for products at forty units per millilitre, which in Australia '
-   'is mostly veterinary. The same mark on a U-40 barrel is a different amount of '
-   'liquid, so the two are not interchangeable either. Read the vial before you choose '
-   'the syringe.',
+  ('How the spacing differs between syringes', [
+   'For example, B. Braun lists graduations of 0.1 mL for one 3 mL Omnifix '
+   'model and 0.2 mL for one 5 mL model. On a scale with 0.2 mL intervals, '
+   'two intervals span 0.4 mL. On a scale with 0.1 mL intervals, the same '
+   'span covers four intervals.',
+   'Those examples refer to the models named in the manufacturer’s table. '
+   'Use the product instructions for the scale and plunger markings on your '
+   'own syringe.',
   ]),
-  ('Reading the plunger, not the tip', [
-   'The measurement is taken at the flat top of the rubber stopper inside the barrel, '
-   'the face nearest the needle, not at the pointed tip in front of it. The stopper is '
-   'a cone and the two ends can be two or three small lines apart, which at these '
-   'volumes is a real difference rather than a rounding one.',
-   'Hold the syringe upright at eye level rather than looking down at it. Reading a '
-   'scale from above shifts where the line appears to sit, and on a 0.01mL graduation '
-   'that shift is larger than the amount you are trying to measure.',
-   'Half unit syringes exist if you need finer resolution than a whole unit. Whether '
-   'you need one is a question for your prescriber, not a preference.',
-  ]),
-  ('Bigger barrels, and why 6mL is a question about the wrong syringe', [
-   'Past 1mL the barrels get coarser, because they have to. A 3mL syringe is usually '
-   'marked every 0.1mL, a 5mL every 0.2mL, and a 10mL every 0.2mL with numbers every '
-   'millilitre or two. The [needle gauge chart](/learn/needle-gauge-chart) covers the '
-   'needle end of the same decision.',
-   'This is why looking for 6mL on a syringe and not finding it usually means the '
-   'barrel is wrong rather than the number. Six millilitres does not exist on a 1mL or '
-   'a 3mL syringe at all. It is a little over halfway up a 10mL barrel.',
-   'The same logic places the other volumes people go looking for and cannot find. One '
-   'and a half millilitres is halfway up a 3mL barrel, on the numbered line between the '
-   '1 and the 2, and a 1mL syringe does not reach it. Two millilitres is two thirds of '
-   'the way up that same 3mL barrel, and a little under halfway up a 5mL one. Three '
-   'millilitres fills a 3mL syringe to the top, which is the one case where the easiest '
-   'mark on the barrel to read is the end of it.',
-   'Choose the smallest barrel that holds what you need. Measuring 0.4mL in a 10mL '
-   'syringe means reading a volume smaller than two of its smallest lines, and the same '
-   '0.4mL in a 1mL syringe sits on a numbered mark. The barrel decides how precisely '
-   'you can read it, which is the whole reason there is more than one size.',
+  ('Recognising needle dimensions on the same pack', [
+   'A number followed by G describes needle gauge. A length such as 8 mm '
+   'describes the needle length. The [needle size comparison](/learn/gauge-comparison) '
+   'shows where those two numbers appear alongside the barrel capacity.',
   ]),
  ],
- 'table': ('A 1mL barrel, both ways',
-           ['Millilitres', 'Units on a U-100 syringe', 'Where it sits on the barrel'],
-           [['0.05mL', '5 units', 'halfway to the first numbered line'],
-            ['0.1mL', '10 units', 'the first numbered line'],
-            ['0.2mL', '20 units', 'the second numbered line'],
-            ['0.25mL', '25 units', 'midway between the second and third'],
-            ['0.3mL', '30 units', 'the third numbered line'],
-            ['0.4mL', '40 units', 'the fourth numbered line'],
-            ['0.5mL', '50 units', 'halfway up the barrel'],
-            ['0.6mL', '60 units', 'the sixth numbered line'],
-            ['0.75mL', '75 units', 'midway between the seventh and eighth'],
-            ['0.8mL', '80 units', 'the eighth numbered line'],
-            ['1mL', '100 units', 'the last line, a full barrel']]),
+ 'table': ('Terms on a syringe pack',
+           ['Marking', 'Meaning'],
+           [['mL', 'Millilitres of volume'],
+            ['Units', 'An amount on a scale for a specified concentration'],
+            ['Graduation', 'A line on the barrel'],
+            ['Interval', 'The difference in value between adjacent marks'],
+            ['G', 'Needle gauge']]),
  'faq': [
-  ('How many units are in a millilitre?',
-   'On a U-100 syringe, one hundred. That is what the U-100 means. On a U-40 syringe it '
-   'is forty, so the same mark is a different amount of liquid.'),
-  ('What is 0.4mL on a syringe?',
-   'On a 1mL barrel it is the fourth numbered line up from the tip, a little under half '
-   'the barrel. On a U-100 insulin syringe the same place reads 40 units.'),
-  ('Where is 0.5mL on a 1mL syringe?',
-   'Exactly halfway. It is the easiest mark on the barrel to find, which is why it is '
-   'worth using as the landmark you count from.'),
-  ('Where is 2mL on a syringe?',
-   'It depends which barrel you are holding. On a 3mL syringe it is two thirds of the '
-   'way up, on the second numbered line. On a 5mL syringe it sits a little under '
-   'halfway. It is not a mark on a 1mL syringe at all.'),
-  ('What does 1.5mL look like on a syringe?',
-   'Halfway up a 3mL barrel, on the line between the 1 and the 2. A 1mL syringe does '
-   'not reach it, so if you cannot find the mark you are almost certainly holding a '
-   'barrel that is too small for it.'),
-  ('Why can I not find 6mL on my syringe?',
-   'Because the barrel is almost certainly too small for it. Six millilitres is not a '
-   'mark on a 1mL or a 3mL syringe. You want a 10mL barrel, where it sits a little over '
-   'halfway.'),
-  ('Why do insulin syringes have a fixed needle?',
-   'Because a detachable needle holds a small amount of liquid in its hub, and at unit '
-   'volumes that dead space is a meaningful share of what you drew up. A fixed needle '
-   'has almost none.'),
-  ('Where exactly do I read the measurement?',
-   'At the flat top of the rubber stopper, the face closest to the needle. Not the '
-   'pointed tip in front of it, and not from an angle.'),
+  ('Is 0.5 mL half of 1 mL?',
+   'Yes. It is half the volume. The position and numbering of printed marks '
+   'depend on the model.'),
+  ('Does every line on a syringe have a number?',
+   'A scale can include shorter unnumbered lines between numbered marks. '
+   'The manufacturer’s graduation specification gives the interval.'),
+  ('What does a U-100 marking tell me?',
+   'It identifies the concentration associated with the unit scale on that '
+   'syringe. The barrel capacity is a separate specification.'),
  ],
  'related': ['needle-numbers-explained', 'reconstitution-basics', 'gauge-comparison'],
 },
@@ -1061,8 +994,9 @@ GUIDES = [
    '[private wound care services](/directory/wound-care-services).',
    'Check the pouch, expiry date and storage directions on the pack. '
    '[Storing supplies correctly](/learn/storing-supplies) covers what to look for.',
-   'If you have an ARTG number, the [ARTG search guide](/learn/artg-explained) '
-   'shows how to look up the entry and read it.',
+   'A sterile dressing is a medical device, and the Australian company behind '
+   'it is on a public register. [ARTG search](/learn/artg-explained) shows how '
+   'to look one up and what the entry says.',
   ]),
  ],
  'table': ('The common types side by side',
@@ -1121,6 +1055,11 @@ GUIDES = [
    'A tub of wipes has a shared lid. Individually wrapped swabs have a separate '
    'seal around each pad. Check whether the directions refer to opening a tub, '
    'a resealable pack or a single sachet.',
+   'The claim on the label matters as well. In Australia a product sold to '
+   'clean skin, one sold as a skin antiseptic and one sold to disinfect surfaces '
+   'sit under different rules, and the label is where the manufacturer says '
+   'which it is. [How to look a product up on the ARTG](/learn/artg-explained) '
+   'shows how to check a claim.',
   ]),
   ('Where to find the expiry date', [
    'Look for an expiry date or “EXP” on the box and individual wrapper. '

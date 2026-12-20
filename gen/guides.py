@@ -50,6 +50,17 @@ def path_of(g):
 # Named references for specific educational examples. Keep source links out
 # of the escaped body copy and FAQ schema.
 GUIDE_SOURCES = {
+    'gauge-comparison': [
+        ('Embecta Australia, BD SafetyGlide syringe sizes (PDF)',
+         'https://www.embecta.com/content/dam/embecta/docs/anz/AU_SafetyGlide_guide.pdf#page=2'),
+        ('Needle gauge chart and diameter sources', '/learn/needle-gauge-chart#chart-sources'),
+    ],
+    'reading-a-syringe': [
+        ('B. Braun, Omnifix syringe sizes and graduations (PDF)',
+         'https://www.bbraun.com/content/dam/b-braun/global/website/products-and-therapies/oem/brochures/Omnifix_colored_plunger_ENGLISH_22.01.2014.pdf#page=4'),
+        ('B. Braun, Omnifix 100 Solo unit scale', 'https://catalogs.bbraun.com/en-01/p/PRID00000666'),
+        ('ISO 8537:2016, scope of the insulin syringe standard', 'https://www.iso.org/standard/60510.html'),
+    ],
     'needle-numbers-explained': [
         ('ISO 6009:2016, hypodermic needle colour coding', 'https://www.iso.org/standard/63277.html'),
         ('Needle gauge chart and diameter sources', '/learn/needle-gauge-chart#chart-sources'),
@@ -209,6 +220,16 @@ def build_main(g):
 
     # Where to go next, which is also what stops these being ten orphans.
     rel = [BY_SLUG[s] for s in g['related']]
+    # Keep copy on the four clinical technique guides at its last published
+    # version until those pages (including their related links) are reviewed.
+    if g['slug'] in {'first-injection','reconstitution-basics','intramuscular-technique','subcutaneous-technique'}:
+        published = {
+            'reading-a-syringe': {'meta': 'Guide · 8 min'},
+            'gauge-comparison': {'meta': 'Guide · 5 min',
+                                 'title': '29G, 30G or 31G: which should I buy?',
+                                 'blurb': 'The trade between comfort and how long you spend drawing up.'},
+        }
+        rel = [dict(r, **published.get(r['slug'], {})) for r in rel]
     a('    <section style="border-bottom:1px solid #E3E3E1">\n      <div style="%s">\n' % WRAP)
     a('        <h2 style="%s">Read next</h2>\n' % H2)
     a('        <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(min(280px,100%),1fr));'

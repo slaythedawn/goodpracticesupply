@@ -218,6 +218,9 @@ def build_main(p):
     if p.get('compare'):
         faq_intro = ('Browse the planned range and register interest on a product page. Ordering is not open yet.'
                      if not SEO.PURCHASABLE else 'Compare the options on each product page.')
+    if p['slug'] == 'clinic-fit-out' and not SEO.PURCHASABLE:
+        faq_intro = ('Ordering is not open yet. The trade account and automatic delivery services '
+                     'described below are planned and are not available today.')
     a('            <p style="%s">%s</p>\n          </div>\n'%(LEAD.replace('0 0 16px','0'), E(faq_intro)))
     a('          <div style="border-top:1px solid #E3E3E1">\n')
     for q,ans in p['faq']:

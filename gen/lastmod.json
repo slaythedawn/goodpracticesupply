@@ -925,9 +925,9 @@
   "hash": "e370f72556502865"
  },
  "/for/clinic-fit-out": {
-  "content_hash": "6c79624393f733fd",
+  "content_hash": "beb0ba6eccae13dd",
   "date": "2026-12-20",
-  "hash": "6c79624393f733fd"
+  "hash": "beb0ba6eccae13dd"
  },
  "/for/diabetes-at-home": {
   "content_hash": "25be9dcb40254853",
@@ -950,9 +950,9 @@
   "hash": "12670a21b07aee96"
  },
  "/for/wound-care-at-home": {
-  "content_hash": "f6641c616a8c67ab",
+  "content_hash": "6b529ab88bf7282c",
   "date": "2026-12-20",
-  "hash": "f6641c616a8c67ab"
+  "hash": "6b529ab88bf7282c"
  },
  "/gauge-finder": {
   "content_hash": "3ec25369884e5aa5",
@@ -960,14 +960,14 @@
   "hash": "1f6b0c049b78b662"
  },
  "/learn": {
-  "content_hash": "b935926ce6be3f32",
+  "content_hash": "cf91936d00101880",
   "date": "2026-12-20",
-  "hash": "b935926ce6be3f32"
+  "hash": "cf91936d00101880"
  },
  "/learn/alcohol-swabs-and-wipes": {
-  "content_hash": "88a9848164a6df25",
+  "content_hash": "d1d97287ffb76025",
   "date": "2026-12-20",
-  "hash": "88a9848164a6df25"
+  "hash": "d1d97287ffb76025"
  },
  "/learn/artg-explained": {
   "content_hash": "735764c368d80b3c",
@@ -985,9 +985,9 @@
   "hash": "d279ec6388376abf"
  },
  "/learn/gauge-comparison": {
-  "content_hash": "c8b2ab58f1925ddf",
-  "date": "2026-12-15",
-  "hash": "4280c82acf32b7d1"
+  "content_hash": "db0164be8ab4bcc0",
+  "date": "2026-12-20",
+  "hash": "db0164be8ab4bcc0"
  },
  "/learn/intramuscular-technique": {
   "content_hash": "cfb8cbbeb8a3b5bd",
@@ -1005,14 +1005,14 @@
   "hash": "c09e66b63e06593f"
  },
  "/learn/needle-numbers-explained": {
-  "content_hash": "6cb1b84d8e202dd4",
+  "content_hash": "1932a92b767056ad",
   "date": "2026-12-20",
-  "hash": "6cb1b84d8e202dd4"
+  "hash": "1932a92b767056ad"
  },
  "/learn/reading-a-syringe": {
-  "content_hash": "eb8ba60f304d67cb",
-  "date": "2026-12-15",
-  "hash": "9d968de2eb117160"
+  "content_hash": "c4fb2f438f37df1d",
+  "date": "2026-12-20",
+  "hash": "c4fb2f438f37df1d"
  },
  "/learn/reconstitution-basics": {
   "content_hash": "82075ae1230c98a2",
@@ -1040,9 +1040,9 @@
   "hash": "34cf912ac0709212"
  },
  "/learn/wound-dressing-types": {
-  "content_hash": "810acccbf4d6c545",
+  "content_hash": "203557be626c45b6",
   "date": "2026-12-20",
-  "hash": "810acccbf4d6c545"
+  "hash": "203557be626c45b6"
  },
  "/privacy": {
   "content_hash": "81b491309d4cac6e",
@@ -1150,9 +1150,9 @@
   "hash": "8015e489a9f537ff"
  },
  "/shop/diluents-swabs": {
-  "content_hash": "e956e79358bc12cd",
+  "content_hash": "e4b5a6d3a091a245",
   "date": "2026-12-20",
-  "hash": "e956e79358bc12cd"
+  "hash": "e4b5a6d3a091a245"
  },
  "/shop/diluents-swabs/alcohol-swabs": {
   "content_hash": "fbc8eb506e0974ce",
@@ -1190,9 +1190,9 @@
   "hash": "026e6dfc069ffbb9"
  },
  "/shop/gloves-ppe/nitrile-examination-gloves": {
-  "content_hash": "9664dcefef65a22d",
+  "content_hash": "44645e9d7996dae7",
   "date": "2026-12-20",
-  "hash": "9664dcefef65a22d"
+  "hash": "44645e9d7996dae7"
  },
  "/shop/gloves-ppe/surgical-masks-level-2": {
   "content_hash": "651bfb8e62f5f3fa",
@@ -1225,9 +1225,9 @@
   "hash": "564b47a4627b11f0"
  },
  "/shop/syringes-needles": {
-  "content_hash": "fa77b3c68d78106c",
+  "content_hash": "9539f860d8e0026d",
   "date": "2026-12-20",
-  "hash": "fa77b3c68d78106c"
+  "hash": "9539f860d8e0026d"
  },
  "/shop/syringes-needles/drawing-up-needles": {
   "content_hash": "8d6d8024657c4dba",
@@ -1235,9 +1235,9 @@
   "hash": "8d6d8024657c4dba"
  },
  "/shop/syringes-needles/hypodermic-needles": {
-  "content_hash": "9b4e6ce602003799",
+  "content_hash": "50f273861c6fafe4",
   "date": "2026-12-20",
-  "hash": "9b4e6ce602003799"
+  "hash": "50f273861c6fafe4"
  },
  "/shop/syringes-needles/luer-lock-syringes": {
   "content_hash": "7821f242a3642574",
@@ -1255,9 +1255,9 @@
   "hash": "f19cbf9046ee3a4f"
  },
  "/shop/syringes-needles/u-100-insulin-syringes": {
-  "content_hash": "5005b5729bb41fd7",
+  "content_hash": "fb82af8483d57de9",
   "date": "2026-12-20",
-  "hash": "5005b5729bb41fd7"
+  "hash": "fb82af8483d57de9"
  },
  "/shop/syringes-needles/vial-access-devices": {
   "content_hash": "94850b09fbef3307",

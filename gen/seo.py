@@ -567,6 +567,8 @@ PRODUCT_SEO = {
   ]),
  ],
  faq=[
+  ('Do I need a prescription to buy insulin syringes in Australia?',
+   'No. Syringes and needles are consumables and you can buy them here without an account or a script. The medicine you are injecting is a different matter and comes from your pharmacy.'),
   ('Which U-100 syringe packs are planned?',
    'We are sourcing boxes of 100 or 200 syringes and a carton of 500. Final pack counts may change.'),
   ('Can I request a particular needle size?',
@@ -629,6 +631,8 @@ PRODUCT_SEO = {
   ]),
  ],
  faq=[
+  ('Can I buy needles without a prescription in Australia?',
+   'Yes. Needles are consumables and there is no script and no account required to buy them here.'),
   ('Which lengths are listed for 23G?',
    'We are sourcing a 1 inch option and a 1.5 inch option.'),
   ('How many needles are in a box?',
@@ -722,6 +726,8 @@ PRODUCT_SEO = {
   ]),
  ],
  faq=[
+  ('Do I need an account to buy gloves by the carton?',
+   'No. Carton pricing is on the page like everything else. A Clinic Portal account adds trade rates on top of it, but it is not a gate.'),
   ('Does the box count refer to pairs?',
    'The proposed box contains 100 individual gloves. A carton would contain 10 boxes.'),
   ('Is extra large included in this range?',
@@ -864,6 +870,11 @@ CATEGORY_SEO = {
   ]),
  ],
  faq=[
+  ('Can I buy syringes and needles without a prescription in Australia?',
+   'Yes. Syringes, needles, swabs and sharps containers are consumables. You can buy them here without an account and without a script.'),
+  ('Do I need a prescription for insulin needles in Australia?',
+   'No. Syringes and needles are consumables and are sold without one. The medicine '
+   'that goes in them is a separate matter and is not something we supply.'),
   ('Which needle sizes are listed for the U-100 syringes?',
    'The four proposed combinations are 27G × 13mm, 29G × 13mm, 30G × 8mm and 31G × 6mm.'),
   ('Where are the blunt fill needles?',
@@ -885,6 +896,8 @@ CATEGORY_SEO = {
   ]),
  ],
  faq=[
+  ('Do you sell water for injection or skin antiseptics?',
+   'No. Water for injection, chlorhexidine and povidone iodine are on the Australian register as medicines, so they are not part of a consumables range. They come from a pharmacy.'),
   ('Where can I find alcohol prep pads?',
    'Look for Alcohol swabs. We use both names for the proposed foil wrapped pads.'),
   ('How many saline sachets are in a box?',
