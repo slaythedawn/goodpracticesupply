@@ -19,6 +19,54 @@ export async function mobilePaths(page, path) {
     await aboveFold(query);
     await page.locator(query).first().fill('2112');
     await page.locator('[data-finder] a[href="/directory/sharps-disposal-sydney/ryde"]').first().waitFor();
+  } else if (path === '/shop/taping-supports.html') {
+    await page.locator('#ts-target').fill('65');
+    await page.locator('#ts-have').fill('8');
+    const output = page.locator('[data-tape-output]');
+    assert.equal(await output.first().innerText(), '57 rolls needed');
+    assert.match(await output.nth(1).innerText(), /1 carton of 48, 1 box of 8 and 1 single roll/);
+    await page.locator('#ts-type').selectOption('kinesiology-tape');
+    assert.equal(await page.locator('[data-tape-product]').getAttribute('href'),
+      '/shop/taping-supports/kinesiology-tape#buy');
+    assert.match(await output.nth(1).innerText(), /9 boxes of 6/);
+  } else if (path === '/tools/first-aid-kit-checklist.html' || path === '/for/clinic-fit-out.html') {
+    const row = page.locator('#restock .rs-line').first();
+    const count = Number(await row.getAttribute('data-size'));
+    await row.locator('input').first().fill(String(count + 3));
+    await row.locator('input').last().fill('2');
+    assert.match(await row.locator('output').innerText(), /2 boxes/);
+    await page.locator('[data-rs-clear]').click();
+    assert.equal(await row.locator('input').first().inputValue(),'');
+  } else if (path === '/tools/supply-list.html') {
+    await page.locator('[data-sl-item="Nitrile gloves"]').check();
+    await page.locator('#supply-list summary').filter({hasText:'Sports clubs'}).click();
+    await page.locator('[data-sl-item="Compression socks"]').check();
+    assert.match(await page.locator('#sl-message').inputValue(), /Nitrile gloves/);
+    assert.match(await page.locator('#sl-message').inputValue(), /Compression socks/);
+    await page.locator('[data-sl-clear]').click();
+    assert.equal(await page.locator('#sl-message').inputValue(), '');
+  } else if (path === '/shop/syringes-needles.html') {
+    assert.equal(await page.locator('#syringe-packs svg').count(),3);
+    await page.locator('a[href="#syringe-packs"]').first().click();
+    assert.ok(page.url().endsWith('#syringe-packs'));
+  } else if (path === '/shop/taping-supports/rigid-strapping-tape.html') {
+    // Only a local mock can receive this form. No real submission or analytics.
+    const posts=[];
+    await page.route('**/api/subscribe', async route => {
+      posts.push(route.request().postDataJSON());
+      await route.fulfill({json:{ok:true}});
+    });
+    await page.evaluate(() => {window.gpTrack = name => (window.testEvents ||= []).push(name)});
+    await page.locator('[data-gp-choice="variants"]').last().click();
+    await page.locator('[data-gp-choice="packs"]').last().click();
+    const form = page.locator('#product-alert form');
+    await form.locator('[name=email]').fill('check@example.invalid');
+    await form.locator('button').click();
+    await page.waitForFunction(() => window.testEvents?.includes('product_interest'));
+    assert.equal(posts.length,1);
+    assert.equal(posts[0].pack, 'Carton of 48');
+    assert.equal(posts[0].option, '50mm');
+    assert.equal(await page.evaluate(() => window.testEvents.filter(n=>n==='product_interest').length),1);
   } else if (path === '/learn/gauze-swabs-explained.html') {
     const items = page.getByRole('textbox', {name: 'Swabs per pack'});
     const packs = page.getByRole('textbox', {name: 'Packs per box'});
@@ -34,6 +82,8 @@ export async function mobilePaths(page, path) {
     assert.equal(await items.inputValue(), '3');
   } else if (path === '/learn/needle-gauge-chart.html') {
     await aboveFold('#gc-search');
+    await page.locator('#pair-first').selectOption('25G');
+    assert.match(await page.locator('#pair-difference').innerText(), /Both outer diameters/);
     const rows = page.locator('#gc-results tr:visible');
     assert.equal(await rows.count(),25);
     await page.locator('button[data-colour="Orange"]').click();

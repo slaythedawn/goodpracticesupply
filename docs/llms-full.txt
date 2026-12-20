@@ -98,6 +98,8 @@ A graduation is a line on the barrel. Some lines carry numbers and others sit be
 
 Capacity and graduation are separate specifications. A pack marked 1 mL gives the syringe capacity. That number alone does not tell you how far apart the graduations are.
 
+Two barrels can also share a capacity and have different tips. Compare [Luer lock syringes](https://goodpracticesupply.com.au/shop/syringes-needles/luer-lock-syringes) with [Luer slip syringes](https://goodpracticesupply.com.au/shop/syringes-needles/luer-slip-syringes) in the same size.
+
 ## The difference between mL and units
 
 The letters mL stand for millilitres, a measure of volume. An insulin syringe may show its capacity in mL on the box and a scale in units on the barrel.
@@ -599,7 +601,7 @@ A non-adherent pad has a contact layer designed to reduce sticking. Some have a 
 
 ## Island dressings
 
-An island dressing has a pad in the middle of an adhesive sheet. The border holds the pad in place. A product may have a fabric or film backing.
+An [island dressing](https://goodpracticesupply.com.au/shop/wound-care/island-dressings) has a pad in the middle of an adhesive sheet. The border holds the pad in place. A product may have a fabric or film backing.
 
 Check whether the dimensions printed on the pack describe the central pad or the whole dressing including the border.
 
@@ -687,119 +689,78 @@ Follow the storage directions on the packaging. If you cannot read the date, che
 
 ---
 
-# Medical tape types: paper, zinc oxide, kinesiology
+# Medical tape types and roll sizes compared
 
 Source: https://goodpracticesupply.com.au/learn/medical-tape-types
 
-**The short answer.** Medical tapes split into two families. Dressing tapes, such as paper tape and non-woven fixation tape, are gentle and made to hold a dressing on skin. Strapping tapes, such as rigid zinc oxide tape and elastic adhesive bandage, are strong and made to support a joint. Kinesiology tape is a third thing: elastic, light and worn for days.
+**The short answer.** A 50 mm roll and a 5 cm roll are the same width. In the proposed range, that width appears on four different kinds of medical tape. Check the material and stretch first, then match the length and number of rolls to the pack you want to replace.
 
-## Tape for holding a dressing
+## What the label tells you
 
-Paper tape is the light, white, slightly papery roll found in every first aid kit. The backing is a porous non-woven fabric and the adhesive is a gentle acrylic. It breathes, it tears by hand, and it comes off without much argument, which is why it is used on thin or fragile skin. Many people ask for it as Micropore, which is one manufacturer’s brand name for it.
+If a cupboard list just says “zinc oxide tape”, check the old roll. Both [rigid strapping tape](https://goodpracticesupply.com.au/shop/taping-supports/rigid-strapping-tape) and [elastic adhesive bandage](https://goodpracticesupply.com.au/shop/taping-supports/elastic-adhesive-bandage) list zinc oxide. The rigid roll has no stretch. The elastic adhesive bandage, often labelled EAB, stretches lengthwise.
 
-Non-woven [fixation tape](https://goodpracticesupply.com.au/shop/wound-care/fixation-tape) is the next step up. It is softer and gives a little across its width, so it follows a body part that moves instead of lifting at the edges. It comes in narrow rolls for securing an edge and in wide rolls that cover a whole dressing.
+For [kinesiology tape](https://goodpracticesupply.com.au/shop/taping-supports/kinesiology-tape), look for the cotton elastic backing and the acrylic adhesive in a wave pattern. Check whether the pack contains a continuous roll or strips that have already been cut.
 
-Both are judged on two things that pull against each other: how well they hold and how kindly they come off. A tape that holds like strapping tape is the wrong tape for skin that tears easily.
+The [fixation tape](https://goodpracticesupply.com.au/shop/wound-care/fixation-tape) listing specifies a nonwoven backing. The adhesive is still to be confirmed. If you need a particular paper tape, record the brand and product code from the old box before making an enquiry.
 
-## Tape for strapping a joint
+## Compare the same quantity
 
-[Rigid strapping tape](https://goodpracticesupply.com.au/shop/taping-supports/rigid-strapping-tape) is a woven cotton or rayon tape with a strong zinc oxide adhesive. It does not stretch at all, and that is the point of it: it limits how far a joint can move. It tears straight across by hand. Sports trainers and physiotherapists get through it by the carton.
+A box of eight 13.7 m rigid rolls gives 109.6 m of tape. Six 5 m kinesiology rolls give 30 m. Write the type and the roll length beside the box count so the next person can repeat the order.
 
-Elastic adhesive bandage, usually shortened to EAB, has the same sort of adhesive on a backing that stretches lengthwise. It goes over rigid tape to lock it down, or on its own where some give is wanted. It is cut with scissors rather than torn.
+The 4.5 m on the EAB label is the stretched length. Keep that detail on your list and compare it with another stretched measurement.
 
-Strapping adhesive is aggressive by design. An underwrap or a layer of hypoallergenic fixation tape often goes on first, so the strong tape sticks to that and not to skin.
+## Medical tape in the proposed range
 
-## Kinesiology tape
-
-Kinesiology tape is a thin cotton elastic tape with an acrylic adhesive laid down in a wave pattern. It stretches along its length, breathes, survives a shower and is made to be worn for several days. Unlike rigid tape it does not hold a joint still.
-
-It is sold in rolls to cut to length and in pre-cut strips. How it is applied, and what it is meant to achieve, is a question for a physiotherapist. This page is only about what the tape is.
-
-## Widths, and looking after the roll
-
-Dressing tapes run from 1.25cm to 10cm or more. Narrow suits fingers, 2.5cm is the general purpose roll, and wide rolls cover a whole dressing. Strapping tape is usually 25mm for fingers and thumbs, 38mm for most jobs and 50mm for larger joints.
-
-Adhesive is the most heat sensitive thing in a supply cupboard. A roll that has sat in a hot car goes gummy or stops sticking, and it does not recover. [Storing supplies correctly](https://goodpracticesupply.com.au/learn/storing-supplies) covers where to keep it.
-
-## The common tapes side by side
-
-| Tape | Backing | Stretch | Tears by hand | Made for |
-| --- | --- | --- | --- | --- |
-| Paper tape | Porous non-woven | None | Yes | Light dressings, fragile skin |
-| Fixation tape | Soft non-woven | A little, across the width | Yes | Dressings on areas that move |
-| Rigid strapping tape | Woven cotton or rayon | None | Yes | Limiting joint movement |
-| Elastic adhesive bandage | Woven elastic cotton | Lengthwise | No | Over rigid tape, or flexible support |
-| Kinesiology tape | Thin cotton elastic | Lengthwise | No | Days of wear without restricting a joint |
+| Type | Widths | Length per roll | Rolls per box |
+| --- | --- | --- | --- |
+| Fixation | 25, 50 or 75 mm | Check the pack | 12 |
+| Rigid strapping | 25, 38 or 50 mm | 13.7 m | 8 |
+| Elastic adhesive bandage | 50 or 75 mm | 4.5 m stretched | 6 |
+| Kinesiology | 50 mm | 5 m standard roll | 6 |
 
 ## Questions
 
-**What is Micropore tape?** A brand name for paper tape: a light, breathable, hypoallergenic tape that tears by hand and holds light dressings. Other manufacturers make equivalent paper tapes.
+**Are a 3.8 cm roll and a 38 mm roll the same width?** Yes. There are 10 mm in a centimetre, so 3.8 cm is 38 mm. Check the length separately.
 
-**What is zinc oxide tape used for?** Rigid strapping. It is a non-stretch tape with a strong zinc oxide adhesive, used to limit joint movement, mostly in sport and physiotherapy.
+**How many boxes cover ten rolls of rigid strapping tape?** With eight rolls per box, one box and two singles gives ten rolls. Two full boxes would leave six spare. The proposed listing includes singles and boxes.
 
-**Is kinesiology tape the same as strapping tape?** No. Strapping tape is rigid and restricts movement. Kinesiology tape is elastic and does not. They are different products for different jobs.
-
-**Which tape is gentlest on skin?** Of the common ones, paper tape. Skin that is very fragile or reacts to adhesive is worth raising with a nurse or pharmacist before choosing.
+**What should I copy from a medical tape box?** Record the product code, material, adhesive, stretch, width, length and rolls per box. A photo of the label can help you check the details later.
 
 ---
 
-# Bandage types: crepe, conforming and cohesive
+# Bandage types compared by width and pack size
 
 Source: https://goodpracticesupply.com.au/learn/bandage-types
 
-**The short answer.** A bandage holds a dressing, gives support, or both. Conforming bandages are light and only hold a dressing. Crepe bandages hold and give light support. Cohesive bandages stick to themselves and need no fastening. Triangular bandages are cloth, used mostly as slings.
+**The short answer.** Crepe, conforming and cohesive bandages all come in 5 cm and 7.5 cm widths in the proposed range. A width on its own leaves three possible matches. Copy the bandage name, material, size and pack count from the wrapper before you put it on a refill list.
 
-## A bandage is not a dressing
+## How to tell the rolls apart
 
-The dressing is the layer against the wound. The bandage is what goes around it. Most confusion about which bandage to buy clears up once those are kept separate: the [dressing](https://goodpracticesupply.com.au/learn/wound-dressing-types) is chosen for the wound, and the bandage is chosen for the body part and for how much support is wanted.
+The [crepe bandages](https://goodpracticesupply.com.au/shop/wound-care/crepe-bandages) listing specifies cotton crepe with stretch in one direction. The proposed rolls are nonsterile. The 15 cm width appears only in the crepe row of the comparison below.
 
-## Conforming and gauze bandages
+Both the [conforming bandages](https://goodpracticesupply.com.au/shop/wound-care/conforming-bandages) and the [cohesive bandage](https://goodpracticesupply.com.au/shop/wound-care/cohesive-bandage) in this range are described as self adherent. If those are the only words on your list, check the original product code. A 7.5 cm cohesive roll can come in a box of 12 or 24.
 
-A conforming bandage is a light, open weave roll that stretches and moulds to whatever it is wrapped around. It is the modern version of the plain gauze bandage and is often still called one. It holds a dressing in place and gives almost no support.
+## Turn a cupboard count into a refill list
 
-Most need a strip of tape or a clip at the end. Some are made lightly cohesive, so the layers grip each other and the end stays down by itself.
+Suppose your clinic keeps 24 rolls of 10 cm conforming bandage and you count nine. You are 15 rolls short. One pack of 12 leaves a gap of three rolls. Two packs give you nine spare.
 
-## Crepe bandages
+Keep each width on its own line. If a box has been opened, count the remaining rolls separately. Two sealed packs of 12 plus four loose rolls gives a stock count of 28.
 
-[Crepe](https://goodpracticesupply.com.au/shop/wound-care/crepe-bandages) is cotton, or a cotton blend, woven with crimped threads so that it stretches along its length. It holds a dressing down and gives light support and gentle pressure, which makes it the general purpose roll in a first aid kit.
+## Bandage packs in the proposed range
 
-Cotton crepe relaxes as it warms and as it is worn, so a wrap that felt firm in the morning is looser by the afternoon. It can be washed, and it loses some stretch each time.
-
-Elasticised bandages are a different thing. They have elastic threads running through them and keep their pressure, where crepe lets go of it. Australian first aid guidance for pressure immobilisation after a snake bite asks for a broad elasticised bandage in preference to crepe, and a first aid course is the place to learn how one is put on.
-
-## Cohesive bandages
-
-A cohesive bandage sticks to itself and to nothing else. It needs no tape or clip, it does not pull hair or skin when it comes off, and it tears by hand. It suits awkward shapes such as fingers, elbows and heels, and it is often what holds the cotton wool on after a blood test.
-
-It does not relax the way crepe does. The tension it goes on with is the tension it keeps, which is why it is unrolled first and laid on rather than pulled tight off the roll. Latex free versions are the norm now, and the box says so.
-
-## Triangular bandages, and widths
-
-A triangular bandage is a large triangle of cotton or non-woven cloth, roughly a metre along each short side. Open, it is a sling. Folded, it is a broad or narrow bandage, or a pad. It is on the contents list of nearly every workplace first aid kit.
-
-Roll bandages are sold by width. As a rough guide, 2.5 to 5cm fits fingers and hands, 7.5cm fits wrists, forearms and ankles, 10cm fits knees and lower legs, and 15cm fits thighs and the trunk.
-
-Compression bandaging for a diagnosed condition is a separate matter. It is prescribed, measured and applied by a clinician, and it is not something to improvise from a first aid kit.
-
-## The common bandages side by side
-
-| Bandage | Made of | How it stays on | Support |
+| Bandage | Widths in cm | Pack options | Rolls per carton |
 | --- | --- | --- | --- |
-| Conforming or gauze | Light open weave that stretches | Tape or clip, some grip themselves | Very little |
-| Crepe | Cotton crepe weave | Clip, tape or a tucked end | Light |
-| Cohesive | Elastic fabric that grips itself | Sticks to itself | Light to moderate |
-| Elasticised | Fabric with elastic threads | Clip or tape | Firm, and it holds its pressure |
-| Triangular | Cotton or non-woven cloth | Tied or pinned | As a sling |
+| Crepe | 5, 7.5, 10 or 15 | Single or box of 12 | 72 |
+| Conforming | 5, 7.5 or 10 | Pack of 12 | 72 in six packs |
+| Cohesive | 2.5, 5 or 7.5 | Box of 12 or 24 | 96 |
 
 ## Questions
 
-**What is a crepe bandage used for?** Holding a dressing in place and giving light support. It stretches along its length and loosens as it is worn, so it needs checking and rewrapping rather than being left.
+**Does a 75 mm bandage match a 7.5 cm bandage?** The widths match. The material, stretch and length can still differ, so check those fields on both packs.
 
-**What is the difference between a crepe and a conforming bandage?** A conforming bandage is lighter and only holds a dressing on. A crepe bandage is heavier and gives light support as well.
+**What does 4.5 m stretched mean on a cohesive bandage?** The label gives the length with the bandage stretched. To compare two rolls, check that both lengths are measured the same way.
 
-**Do cohesive bandages stick to skin?** No. They grip their own layers and nothing else, which is why they come off without pulling hair.
-
-**What size is a triangular bandage?** Sizes vary by maker. Most are around 110cm along the two short sides and about 155cm along the long one.
+**How many boxes make a carton of cohesive bandages?** For a carton of 96 rolls, four boxes of 24 or eight boxes of 12 give the same total. Confirm the inner pack count when making an enquiry.
 
 ---
 

@@ -15,7 +15,7 @@ sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import pagemeta as META
 import seo as SEO
 from content import PAGES
-from guidecontent import GUIDES, A_NOTE
+from guidecontent import PUBLISHED_GUIDES as GUIDES, A_NOTE
 from catalogue import CATEGORIES
 from inline import EXTERNAL
 import directory as DIRECTORY
@@ -40,7 +40,7 @@ https://goodpracticesupply.com.au/llms-full.txt
 
 SECTIONS = [
  ('Start here', ['/']),
- ('Tools', ['/gauge-finder', '/tools/reconstitution-calculator']),
+ ('Tools', ['/gauge-finder', '/tools/first-aid-kit-checklist', '/tools/supply-list', '/tools/reconstitution-calculator']),
  ('Guides', ['/learn/needle-gauge-chart', '/for/glp-1-injections',
              '/for/trt-injections', '/for/peptide-reconstitution',
              '/for/diabetes-at-home', '/for/wound-care-at-home',

@@ -11,7 +11,7 @@ import os, sys
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import seo as SEO
 from content import PAGES
-from guidecontent import GUIDES
+from guidecontent import PUBLISHED_GUIDES as GUIDES
 
 HERO = ('https://d8j0ntlcm91z4.cloudfront.net/user_302vtY04kC9nbtUjJJAhLoDVMFw/'
         'hf_20260914_230224_9a313bac-1e72-4681-ae86-93b0d6fd46f8.png')
@@ -66,6 +66,16 @@ FIXED = {
          'Compare outer and inner diameters in mm and see which colours repeat.'),
    kind='Article'),
 
+ '/tools/first-aid-kit-checklist': dict(
+   title='First aid kit checklist and refill calculator',
+   desc='Print a first aid kit checklist or enter the supplies you have and the counts on your kit list. Calculate refill packs for gauze, bandages and plasters.',
+   kind='WebApplication'),
+
+ '/tools/supply-list': dict(
+   title='Medical supplies enquiry list',
+   desc='Build a medical supplies list for a clinic or sports club. Compare the planned range with items you want to ask about, then copy your product enquiry.',
+   kind='WebApplication'),
+
  '/tools/reconstitution-calculator': dict(
    title='Peptide reconstitution calculator',
    desc=('Enter the vial strength and the water you added, and read the dose off the '
@@ -85,6 +95,9 @@ CRUMBS = {
  '/clinic-portal': [('Home', '/'), ('Clinic Portal', '/clinic-portal')],
  '/learn/needle-gauge-chart': [('Home', '/'), ('Guides', '/learn'),
                                ('Needle gauge chart', '/learn/needle-gauge-chart')],
+ '/tools/first-aid-kit-checklist': [('Home', '/'), ('Guides', '/learn'),
+                                    ('First aid kit checklist', '/tools/first-aid-kit-checklist')],
+ '/tools/supply-list': [('Home', '/'), ('Guides', '/learn'), ('Medical supplies enquiry list', '/tools/supply-list')],
  '/tools/reconstitution-calculator': [('Home', '/'), ('Guides', '/learn'),
                                       ('Reconstitution calculator',
                                        '/tools/reconstitution-calculator')],

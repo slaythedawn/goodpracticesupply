@@ -15,7 +15,7 @@ import capture
 import feature
 import images
 from catalogue import I
-from guidecontent import GUIDES, BY_SLUG, A_NOTE
+from guidecontent import PUBLISHED_GUIDES as GUIDES, BY_SLUG, A_NOTE
 
 DOCS = str(pathlib.Path(__file__).resolve().parent.parent / 'docs')
 
@@ -191,6 +191,7 @@ def table(spec):
 
 
 def build_main(g):
+    import stockroutes, dressingpacks
     m = ['<main>\n']
     a = m.append
     a('    <section style="border-bottom:1px solid #E3E3E1">\n')
@@ -213,6 +214,7 @@ def build_main(g):
     a('          <p style="margin:18px 0 0;font-size:14.5px;line-height:1.6;color:#59595A">%s</p>\n'
       % E(A_NOTE))
     a(guide_action(g['slug']))
+    a(stockroutes.jump(path_of(g)))
     a('        </div>\n      </div>\n    </section>\n\n')
 
     if g['slug'] == 'gauze-swabs-explained':
@@ -223,6 +225,7 @@ def build_main(g):
     else:
         a(hero(g))
         a(prose(g['body']))
+    a(dressingpacks.block(path_of(g)))
     a(guide_sources(g['slug']))
     if g.get('table'):
         a(table(g['table']))

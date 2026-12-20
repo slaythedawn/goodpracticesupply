@@ -143,5 +143,10 @@
   "source": "/for/clinic-fit-out.html",
   "target": "/shop/clinic-disposal/sharps-container-wall-mount.html",
   "anchor": "sharps container"
+ },
+ {
+  "source": "/learn/bandage-types.html",
+  "target": "/shop/wound-care/cohesive-bandage.html",
+  "anchor": "Cohesive bandage"
  }
 ]

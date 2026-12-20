@@ -3,6 +3,7 @@ sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import seo as SEO
 import capture
 import feature
+import stockroutes, restock
 
 # What the kit panel is allowed to say, which depends on what the site can
 # actually do. It used to say "Order total" and "Shop the whole kit" in every
@@ -178,6 +179,7 @@ def build_main(p):
     a('              <div style="%s;font-size:11px;letter-spacing:.16em;text-transform:uppercase;color:#1C4034;margin-bottom:8px">The short answer</div>\n'%MONO)
     a('              <p style="margin:0;font-size:16px;line-height:1.5;color:#0E0E0E">%s</p>\n'%E(p['answer']))
     a('            </div>\n')
+    a(stockroutes.jump('/for/' + p['slug']))
     a('          </div>\n')
     a('          <div style="border-radius:28px;overflow:hidden;background:#EDEDEB;aspect-ratio:4/3">\n')
     a('            <img src="%s" alt="%s" fetchpriority="high" decoding="async" style="width:100%%;height:100%%;object-fit:cover">\n'%(p['img'],E(p['alt'])))
@@ -194,6 +196,8 @@ def build_main(p):
     a(comparison_panel(p) if p.get('compare') else kit_panel(p))
     a('        <div style="%s;font-size:11.5px;color:#59595A;margin-top:28px;line-height:1.7;max-width:78ch">Quantities are a starting point, not a prescription. Your prescriber sets your dose, your route and your schedule. Where those differ from anything here, follow them.</div>\n'%MONO)
     a('      </div>\n    </section>\n\n')
+    if p['slug'] == 'clinic-fit-out':
+        a(restock.block('clinic'))
     # A wide photograph between the kit and the reasoning. These pages ran four
     # card rows deep off a single product shot, which read as a different site
     # to the homepage.

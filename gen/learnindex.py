@@ -14,7 +14,7 @@
 
 import io, os, pathlib, sys
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
-from guidecontent import GUIDES
+from guidecontent import PUBLISHED_GUIDES as GUIDES
 
 DOCS = str(pathlib.Path(__file__).resolve().parent.parent / 'docs')
 OPEN, CLOSE = '/* gen:learncards */', '/* /gen:learncards */'
@@ -82,7 +82,8 @@ def build_html():
     that exist in the HTML itself are the cheapest thing we control.
     """
     by_slug = {g['slug']: g for g in GUIDES}
-    o = [HOPEN + '\n']
+    from stockroutes import toolbox
+    o = [HOPEN + '\n', toolbox()]
     for title, slugs in SECTIONS:
         n = len(slugs)
         o.append('          <div style="margin-bottom:clamp(36px,5vw,56px)">\n'
@@ -122,6 +123,10 @@ def place_html(s):
 
 
 def main():
+    # The chart and shop have now been generated. Add the buying tools
+    # before assembling their links and before the final metadata passes.
+    from buyerpages import extend_pages
+    extend_pages(pathlib.Path(DOCS))
     path = DOCS + '/learn.html'
     s = io.open(path, encoding='utf-8').read()
     block = build()

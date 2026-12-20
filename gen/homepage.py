@@ -4,6 +4,7 @@ from pathlib import Path
 import re
 
 from catalogue import CATEGORIES, TOTAL
+import stockroutes
 
 START, END = '<!-- gen:home-products -->', '<!-- /gen:home-products -->'
 SHORTCUTS = (
@@ -45,6 +46,7 @@ def products():
         <div class="home-shortcuts">
 {links}
         </div>
+        {stockroutes.toolbox()}
       </div>
     </section>"""
 

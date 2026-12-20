@@ -28,6 +28,8 @@ STATIC = [
     ('/', '1.0', 'weekly'),
     ('/shop', '0.9', 'weekly'),
     ('/gauge-finder', '0.8', 'monthly'),
+    ('/tools/first-aid-kit-checklist', '0.8', 'monthly'),
+    ('/tools/supply-list', '0.8', 'monthly'),
     ('/tools/reconstitution-calculator', '0.8', 'monthly'),
     ('/learn/needle-gauge-chart', '0.8', 'monthly'),
 ] + [

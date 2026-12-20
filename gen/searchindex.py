@@ -10,7 +10,7 @@
 import io, json, os, pathlib, sys
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from catalogue import CATEGORIES
-from guidecontent import GUIDES
+from guidecontent import PUBLISHED_GUIDES as GUIDES
 import directory as DIRECTORY
 import seo as SEO
 
@@ -27,7 +27,7 @@ SYNONYMS = {
     'elastic-adhesive-bandage': 'eab strapping sports tape ankle',
     'rigid-strapping-tape':     'zinc oxide strapping sports tape ankle taping rigid',
     'kinesiology-tape':         'kt tape k tape rocktape physio tape',
-    'compression-stockings':    'ted stockings flight socks varicose travel',
+    'compression-stockings':    'compression socks stockings size comparison',
     'alcohol-swabs':            'alcohol wipes prep pads isopropyl sterets',
     'nitrile-examination-gloves': 'disposable gloves exam gloves blue gloves',
     'latex-examination-gloves': 'disposable gloves exam gloves',
@@ -35,8 +35,8 @@ SYNONYMS = {
     'hypodermic-needles':       'needle needles injection drawing up im intramuscular',
     'u-100-insulin-syringes':   'insulin syringe units subcutaneous sub q slin pin',
     'luer-lock-syringes':       'syringe barrel 1ml 3ml 5ml',
-    'luer-slip-syringes':       'syringe barrel slip tip',
-    'pen-needles':              'pen tips injector pen',
+    'luer-slip-syringes':       'syringe barrel slip tip 1ml 3ml 5ml 10ml',
+    'pen-needles':              'pen tips injector pen insulin needles',
     'drawing-up-needles':       'blunt fill needle draw up reconstitution',
     'vial-access-devices':      'vial adapter spike needle free',
     'sharps-container-bench':   'sharps bin needle disposal yellow bin',
@@ -62,6 +62,14 @@ SYNONYMS = {
 }
 
 PAGES = [
+    ('First aid kit checklist', 'Print a refill sheet and calculate full packs',
+     '/tools/first-aid-kit-checklist', 'Tools', 'first aid kit refills stocktake checklist dressings bandages'),
+    ('Medical supplies enquiry list', 'Prepare a list for a clinic or club',
+     '/tools/supply-list', 'Tools', 'product enquiry equipment list clinic club hand sanitiser instant ice packs knee support ankle support'),
+    ('Sports tape calculator', 'Count rolls, boxes and cartons for a club',
+     '/shop/taping-supports#sports-tape-calculator', 'Tools', 'sports tape bulk strapping tape kinesiology tape calculator'),
+    ('Clinic stocktake', 'Count the packs needed in a treatment room',
+     '/for/clinic-fit-out#restock', 'Tools', 'clinic stock check refill calculator medical consumables'),
     ('Gauge Finder', 'Explore needle gauges and lengths in three questions',
      '/gauge-finder', 'Tools', 'needle gauge which needle size picker help choose'),
     ('Peptide reconstitution calculator', 'Work out the dose on the barrel from the vial and the water',
@@ -114,8 +122,8 @@ GUIDE_SYNONYMS = {
     'gauze-swabs-explained':    'gauze squares woven non woven sterile non sterile sizes ply pack calculator',
     'wound-dressing-types':     'hydrocolloid foam island non adherent gauze dressing kinds',
     'alcohol-swabs-and-wipes':  'alcohol wipes prep pads isopropyl 70 swab',
-    'medical-tape-types':       'micropore paper tape zinc oxide strapping kinesiology kt eab fixation',
-    'bandage-types':            'crepe conforming cohesive triangular gauze bandage sling',
+    'medical-tape-types':       'paper tape zinc oxide strapping kinesiology eab fixation',
+    'bandage-types':            'crepe conforming cohesive bandage width roll count',
     'surgical-mask-levels':     'face mask level 1 2 3 as 4381 fluid resistant bfe type iir p2 n95 difference',
 }
 

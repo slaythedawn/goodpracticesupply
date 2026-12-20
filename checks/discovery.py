@@ -19,7 +19,11 @@ class Discovery(unittest.TestCase):
         for slug,label in SHORTCUTS:
             self.assertRegex(unescape(s),f'"/shop/[^/]+/{slug}" data-chip>{re.escape(label)}</a>')
         for url in re.findall('href="(/shop[^"]*)"',s):
-            self.assertTrue((root / ('docs'+url+'.html')).exists(),url)
+            path, _, anchor = url.partition('#')
+            target = root / ('docs'+path+'.html')
+            self.assertTrue(target.exists(), url)
+            if anchor:
+                self.assertIn(f'id="{anchor}"', target.read_text(), url)
 
     def test_skip_only_pure_report_changes(self):
         with tempfile.TemporaryDirectory() as tmp:

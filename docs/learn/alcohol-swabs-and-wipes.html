@@ -282,6 +282,63 @@
       </div>
     </section>
 
+<style>
+.gp-pack {max-width:1440px;margin:auto;padding:clamp(28px,4.5vw,64px) clamp(20px,5vw,72px);
+  color:#143026;scroll-margin-top:var(--gp-header-h,132px);overflow-wrap:anywhere}
+.gp-pack h2 {margin:0 0 14px;font:600 clamp(26px,3vw,40px)/1.12 Archivo,sans-serif;letter-spacing:-.04em}
+.gp-pack p {max-width:72ch;margin:0;font-size:17px;line-height:1.55;color:#364d41}
+.gp-pack .gp-pair {display:grid;grid-template-columns:repeat(var(--cols,2),minmax(0,1fr));
+  gap:14px;margin:24px 0 18px}
+.gp-pack figure,.gp-pack .gp-option {margin:0;border-radius:20px;background:#e8f1eb;
+  padding:clamp(17px,2.2vw,32px);display:flex;flex-direction:column;gap:8px}
+.gp-pack figure {align-items:center;text-align:center}
+.gp-pack figure strong,.gp-pack .gp-option b {font:600 clamp(19px,2vw,24px)/1.2 Archivo,sans-serif;letter-spacing:-.025em}
+.gp-pack figcaption,.gp-pack .gp-option span {line-height:1.5;font-size:15px}
+.gp-pack .gp-code {font:500 13px/1.4 'IBM Plex Mono',monospace;letter-spacing:.04em;color:#335447}
+.gp-pack .gp-art {width:100%;height:146px;display:grid;place-items:center;margin:4px auto 10px}
+.gp-pack .gp-sheet {display:grid;place-items:center;border-radius:8px;box-sizing:content-box;
+  background:#fff;outline:1px solid #81a28f;box-shadow:0 5px 5px #1430260f}
+.gp-pack .gp-pad {display:block;border-radius:3px;background-color:#245641;
+  background-image:radial-gradient(#ffffff36 .8px,transparent 1px);background-size:5px 5px}
+.gp-pack .gp-hydro {background:#f8dfaf;outline-color:#a08352}
+.gp-pack .gp-ruler {width:100%;display:block;border-bottom:1px solid #87a595;
+  background:linear-gradient(90deg,#87a595 1px,transparent 1px) left bottom /25% 10px repeat-x;
+  padding-bottom:18px;margin:20px 0 10px}
+.gp-pack .gp-strip {display:block;background:repeating-linear-gradient(90deg,#265c47 0 3px,#396b56 3px 5px);
+  height:35px;border-radius:3px}
+.gp-pack .gp-bundle {display:grid;grid-template-columns:repeat(4,1fr);gap:4px;width:100%;max-width:174px}
+.gp-pack .gp-bundle i {display:block;height:52px;border-radius:5px;border:1px solid #20513b;
+  background:repeating-linear-gradient(#fff 0 4px,#80ae95 4px 6px);background-size:100% 12px}
+.gp-pack .gp-sources,.gp-pack .gp-next {display:flex;flex-wrap:wrap;align-items:center;gap:8px 20px;margin-top:16px}
+.gp-pack a {text-decoration:underline;text-underline-offset:4px;color:#164635;line-height:1.5;
+  min-height:44px;display:inline-flex;align-items:center;font-size:16px;font-weight:600}
+.gp-pack a:focus-visible {outline:3px solid #267453;outline-offset:4px}
+.gp-pack .gp-option {align-items:flex-start;justify-content:center;background:#f0f3ef;gap:5px;
+  text-decoration:none;color:#143026;font-weight:400}
+.gp-pack .gp-option:hover {background:#e0efe3}
+.gp-pack .gp-option b {text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:4px}
+.gp-pack .gp-sources a {min-height:28px;font-size:14px;font-weight:400}
+.gp-pack .gp-primary {color:#fff;background:#1c4034;border-radius:999px;padding:12px 22px;
+  text-decoration:none;text-align:center;justify-content:center;gap:12px}
+.gp-pack .gp-primary:hover {background:#102c22}
+@media(max-width:710px){
+  .gp-pack .gp-pair {grid-template-columns:1fr;gap:10px}
+  .gp-pack .gp-ruler {max-width:270px}
+  .gp-pack .gp-next {align-items:flex-start;flex-direction:column}
+  .gp-pack .gp-primary {align-self:stretch}
+}
+</style>
+    <section class="gp-pack" id="pack-comparison" aria-labelledby="gp-pack-title">
+      <h2 id="gp-pack-title">Compare two alcohol swab labels</h2>
+      <p>Both examples list 70% isopropyl alcohol and 200 swabs. Convert centimetres to millimetres and line up the longer sides to see the difference in pad size.</p>
+      <div class="gp-pair" style="--cols:2"><figure><span class="gp-code">Bodichek · Sentry Medical</span><div class="gp-art" aria-hidden="true"><span class="gp-sheet " style="width:156px;height:78px"><i class="gp-pad" style="width:156px;height:78px"></i></span></div><strong>60 × 30 mm</strong><figcaption>Listed as 3 × 6 cm. Pack of 200.</figcaption></figure><figure><span class="gp-code">Good Practice Supply · Proposed</span><div class="gp-art" aria-hidden="true"><span class="gp-sheet " style="width:169px;height:78px"><i class="gp-pad" style="width:169px;height:78px"></i></span></div><strong>65 × 30 mm</strong><figcaption>Proposed box of 200.</figcaption></figure></div>
+      <p>The proposed pad is 5 mm longer. These drawings compare the pads inside the sachets. The size of an alcohol wipe and its stated use are separate details to check on the label.</p>
+      <div class="gp-sources"><a href="https://www.sentrymedical.com.au/products/alcohol-swab-3cm-x-6cm/" rel="noopener">Sentry Medical · Bodichek alcohol swabs</a></div>
+      <div class="gp-next">
+        <a class="gp-primary" href="/shop/diluents-swabs/alcohol-swabs">Compare swab boxes and cartons <span aria-hidden="true">&rarr;</span></a>
+        <a href="/shop/clinic-disposal/surface-wipes-clinical">See the separate surface wipe listing</a>
+      </div>
+    </section>
     <section style="max-width:1440px;margin:auto;padding:26px clamp(20px,5vw,72px)"><h2 style="font-size:20px;margin:0 0 10px">Sources</h2><ul style="margin:0;padding-left:20px;line-height:1.7"><li><a style="color:#1C4034;text-decoration:underline;text-underline-offset:3px" href="https://dailymed.nlm.nih.gov/dailymed/getFile.cfm?setid=22babe01-af92-9e7e-e063-6394a90a7b9f&amp;type=pdf#page=2">DailyMed, example US alcohol prep pad label with batch and expiry details (PDF)</a></li>
 </ul></section>
     <section style="background:#F2F2F1;border-bottom:1px solid #E3E3E1">
