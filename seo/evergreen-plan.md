@@ -116,7 +116,7 @@ Volumes are Australian monthly searches from Ahrefs, pulled 1 December 2026.
 | done | Sharps disposal near you, state by state. Expand the existing guide, do not write a second one | `sharps-disposal-australia` | sharps disposal near me 450 (potential 1,400), sharps container disposal 450, sharps bin disposal 200 |
 | done | How to look a product up on the ARTG. Expand the existing guide with the steps for the public search | `artg-explained` | artg search 300 (potential 1,800, difficulty 25) |
 | done | Surgical mask levels 1, 2 and 3 under the Australian standard | `surgical-mask-levels` | surgical mask 900 |
-| | Gauze swabs: sterile and non-sterile, woven and non-woven, ply and size | `gauze-swabs-explained` | gauze swabs 800, sterile gauze 450 |
+| done | Gauze swabs: sterile and non-sterile, woven and non-woven, ply and size | `gauze-swabs-explained` | gauze swabs 800, sterile gauze 450 |
 | | Luer lock and luer slip: the difference | `luer-lock-and-luer-slip` | luer lock 300 |
 | | Nitrile, latex and vinyl gloves compared | `glove-types` | nitrile disposable gloves 250, plus the glove terms in `seo/keywords-au.json` |
 | | What a hydrocolloid dressing is. Only if `wound-dressing-types` is indexed and is not already earning this term | `hydrocolloid-dressings` | hydrocolloid dressing 3,000 |
@@ -215,3 +215,18 @@ An optimise run may spend its three-page allowance on the directory instead:
 Independent copy review passed for 228 changed pages, covering 156 directory pages, 61 catalogue pages and 11 other pages including guides and checklists. Each page was checked against all 11 questions after corrections. The underlying range is proposed, as recorded in gen/catalogue.py and gen/catalogue_extra.py. Local contacts, restrictions, publication dates and original sources are recorded in gen/data/sharps-*.json. References for the chart and guides appear beside the content, including ISO 6009:2016 for colour coding and the linked Birmingham gauge table for dimensions. The standing signup commitment is recorded in gen/capture.py. Existing legal and commercial terms remain for the owner’s lawyer. The copy check is separate from that review.
 
 After deployment, record the release and last crawl dates. Compare 28 days of Australian Search Console clicks at similar positions, source and phone actions per directory view, guide to product clicks and confirmed product alerts per product view. Include raw totals. Keep unmatched councils separate from confirmed exclusions and do not treat a lookup as a completed disposal.
+
+## 20 December 2026, gauze guide and search review
+
+Published in a working session. Independent review passed all eleven checks for
+four rendered pages, including the guide, Learn index, wound care category and
+sterile gauze product. The examples use Multigate 11-666 and 47-601P and EDANA's
+definition of non-wovens, linked on the guide. Proposed dimensions, ply, packaging
+and counts come from gen/catalogue.py. Area is side length squared. The worked
+examples multiply the two counts on the label. Search demand uses the saved
+Australian keyword file from 1 December and Google query data through 15 December.
+Neither exact gauze query appeared in those rows. The entries remain subject
+to the same review and crawl checks as the rest of the range.
+
+For subsequent runs, use the private outcome review in seo/README.md before
+selecting a page. Keep raw queries and analytics exports out of this repository.

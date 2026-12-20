@@ -46,15 +46,20 @@ import argparse
 import collections
 import datetime
 import json
+import math
 import os
 import pathlib
 import re
 import sys
+import tempfile
+import time
+from urllib.parse import urlsplit
 
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 HISTORY = ROOT / 'seo' / 'performance.json'
 WEIGHTS = ROOT / 'seo' / 'weights.json'
 SNAPSHOT = ROOT / 'seo' / 'gsc-snapshot.json'
+HANDOFF = 'GPS_GSC_HANDOFF'
 
 PROPERTY = os.getenv('GSC_PROPERTY', 'sc-domain:goodpracticesupply.com.au')
 SCOPE = 'https://www.googleapis.com/auth/webmasters.readonly'
@@ -125,6 +130,81 @@ def load_snapshot(path):
     return data
 
 
+def _validate(snapshot, live=False):
+    """Reject unusable data before it can affect weights or a publishing decision."""
+    if not isinstance(snapshot, dict) or snapshot.get('property') != PROPERTY:
+        raise ValueError('Unexpected Search Console property')
+    start, end, pulled = (datetime.date.fromisoformat(snapshot[k])
+                          for k in ('start', 'end', 'pulled'))
+    today = datetime.date.today()
+    if not start <= end <= pulled <= today:
+        raise ValueError('Invalid Search Console dates')
+    if live and (pulled != today or end != today - datetime.timedelta(days=3)
+                 or start != end - datetime.timedelta(days=27)):
+        raise ValueError('Unexpected live Search Console window')
+    rows = snapshot.get('rows')
+    if not isinstance(rows, list) or not rows:
+        raise ValueError('Missing Search Console rows')
+    host = PROPERTY.removeprefix('sc-domain:') if PROPERTY.startswith('sc-domain:') else urlsplit(PROPERTY).hostname
+    for row in rows:
+        keys = row.get('keys') if isinstance(row, dict) else None
+        if (not isinstance(keys, list) or len(keys) != 2
+                or not all(isinstance(k, str) and k.strip() for k in keys)):
+            raise ValueError('Invalid Search Console dimensions')
+        url = urlsplit(keys[1])
+        if (url.scheme not in ('http', 'https') or not url.hostname or not host
+                or not (url.hostname == host or url.hostname.endswith('.' + host))):
+            raise ValueError('Unexpected Search Console page')
+        clicks, views, position = row['clicks'], row['impressions'], row['position']
+        if (not all(type(n) in (int, float) and math.isfinite(n) for n in (clicks, views, position))
+                or not 0 <= clicks <= views or views <= 0 or position < 1):
+            raise ValueError('Invalid Search Console metrics')
+    return snapshot
+
+
+def _runner():
+    folder = pathlib.Path(os.environ['RUNNER_TEMP']).resolve(strict=True)
+    run = [os.environ[k] for k in ('GITHUB_REPOSITORY', 'GITHUB_RUN_ID',
+                                   'GITHUB_RUN_ATTEMPT', 'GITHUB_JOB')]
+    if not all(run) or not folder.is_dir() or folder.is_relative_to(ROOT.resolve()):
+        raise ValueError('Missing private runner directory or job identity')
+    return folder, run
+
+
+def _stage(snapshot):
+    # Only the measurement step receives credentials. Pass the next step a
+    # random basename through GITHUB_ENV. The runner cleans up its job directory.
+    folder, run = _runner()
+    env = pathlib.Path(os.environ['GITHUB_ENV']).resolve(strict=True)
+    if not env.is_relative_to(folder) or env.is_relative_to(ROOT.resolve()):
+        raise ValueError('Unexpected runner environment file')
+    with tempfile.NamedTemporaryFile(mode='w', encoding='utf-8', dir=folder,
+                                     prefix='gps-gsc-', delete=False) as handle:
+        json.dump({'run': run, 'created': time.time(), 'snapshot': snapshot}, handle)
+    with env.open('a', encoding='utf-8') as output:
+        output.write('%s=%s\n' % (HANDOFF, pathlib.Path(handle.name).name))
+
+
+def decision_snapshot():
+    """Use this job's measurement. Only offline runs may use the committed data."""
+    try:
+        name = os.getenv(HANDOFF)
+        if name is None and not os.getenv('GSC_SERVICE_ACCOUNT_JSON'):
+            return _validate(load_snapshot(SNAPSHOT))
+        folder, run = _runner()
+        if not name or not re.fullmatch(r'gps-gsc-[a-z0-9_]+', name):
+            raise ValueError
+        path = folder / name
+        if path.is_symlink() or not path.is_file() or path.stat().st_mode & 0o077:
+            raise ValueError
+        data = json.loads(path.read_text(encoding='utf-8'))
+        if data['run'] != run or not 0 <= time.time() - data['created'] <= 3600:
+            raise ValueError
+        return _validate(data['snapshot'], live=True)
+    except (KeyError, OSError, TypeError, ValueError, OverflowError):
+        raise ValueError('Missing, stale or invalid Search Console snapshot. Re-run measurement.') from None
+
+
 def tidy(snapshot):
     """Search Console rows into flat records, dropping anything unusable."""
     out = []
@@ -184,9 +264,8 @@ def analyse(records):
                           STRIKING[0], STRIKING[1], striking[0]['position']))
         elif cluster:
             action = 'expand'
-            because = ('%d deep queries circling %s, median position %.0f'
-                       % (cluster['count'], ', '.join(cluster['words'][:3]),
-                          cluster['median_position']))
+            because = ('%d deep queries, median position %.0f'
+                       % (cluster['count'], cluster['median_position']))
         elif impressions:
             action = 'watch'
             because = '%d impressions, nothing within reach yet' % impressions
@@ -322,12 +401,13 @@ def main():
                     help='analyse and print, write nothing')
     args = ap.parse_args()
 
+    live = False
     if args.from_file:
         snapshot = load_snapshot(args.from_file)
     elif SNAPSHOT.exists() and not os.getenv('GSC_SERVICE_ACCOUNT_JSON'):
         print('No credentials set, falling back to the committed snapshot at %s.'
               % SNAPSHOT.relative_to(ROOT))
-        snapshot = load_snapshot(SNAPSHOT)
+        snapshot = decision_snapshot()
     else:
         try:
             from dotenv import load_dotenv
@@ -336,12 +416,36 @@ def main():
             pass
         try:
             snapshot = fetch_live()
-        except ImportError as exc:
-            print('The Google API client is not installed: %s' % exc, file=sys.stderr)
+            snapshot['pulled'] = datetime.date.today().isoformat()
+            _validate(snapshot, live=True)
+            live = True
+        except ImportError:
+            print('The Google API client is not installed.', file=sys.stderr)
             return 4
-        except Exception as exc:                      # noqa: BLE001
-            print('Could not read Search Console: %s' % exc, file=sys.stderr)
+        except Exception:                      # API errors may include response data.
+            print('Could not read a valid Search Console measurement.', file=sys.stderr)
             return 3
+
+    if os.getenv('GITHUB_ACTIONS') == 'true':
+        # The runner pushes the whole working tree and publishes its stdout.
+        # Only derived intent weights may persist. Keep all query and page
+        # metrics in the runner's temporary directory.
+        if live and not args.dry_run:
+            _stage(snapshot)
+            records = tidy(snapshot)
+            state = load_weights()
+            import hashlib
+            mark = hashlib.sha256(fingerprint(snapshot, records).encode()).hexdigest()
+            if state.get('learned_from') not in (mark, fingerprint(snapshot, records)):
+                learn(state, analyse(records), keyword_index(), datetime.date.today().isoformat(), mark)
+                # Keep the existing public history unchanged.
+                saved = load_weights()
+                for key in ('intent', 'runs', 'updated', 'learned_from'):
+                    saved[key] = state[key]
+                WEIGHTS.write_text(json.dumps(saved, indent=1) + '\n', encoding='utf-8')
+        print('Search Console %s window ending %s. Review metrics privately.' %
+              ('live' if live else 'saved', snapshot['end']))
+        return 0
 
     records = tidy(snapshot)
     pages = analyse(records)
@@ -365,18 +469,6 @@ def main():
               % (path[:40], page['action'], page['impressions'], page['queries'],
                  ('%.0f' % page['best_position']) if page['best_position'] else '-',
                  page['because']))
-
-    todo = [(p, v) for p, v in pages.items() if v['action'] in ('optimise', 'expand')]
-    if todo:
-        print('\n== What to do, in order ==\n')
-        for path, page in sorted(todo, key=lambda kv: order[kv[1]['action']]):
-            print('%s  %s' % (page['action'].upper(), path))
-            if page['striking']:
-                print('    within reach: %s' % ', '.join(page['striking'][:5]))
-            if page['cluster']:
-                print('    the page is being shown for these and answering none of them:')
-                for q in page['cluster']['queries'][:6]:
-                    print('      %s' % q)
 
     weights = load_weights()
     notes = learn(weights, pages, keywords, today, fingerprint(snapshot, records))
@@ -411,7 +503,10 @@ def main():
         history['snapshots'] = ([{
             'date': today, 'start': snapshot.get('start'), 'end': snapshot.get('end'),
             'queries': len(records), 'impressions': impressions, 'clicks': clicks,
-            'pages': pages,
+            # Query strings and extracted words stay inside this job.
+            'pages': {path: {k: page[k] for k in ('impressions', 'clicks', 'queries',
+                                                 'best_position', 'action', 'because')}
+                      for path, page in pages.items()},
         }] + past)[:90]
         HISTORY.write_text(json.dumps(history, indent=1) + '\n', encoding='utf-8')
     WEIGHTS.write_text(json.dumps(weights, indent=1) + '\n', encoding='utf-8')

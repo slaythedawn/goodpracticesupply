@@ -960,9 +960,9 @@
   "hash": "1f6b0c049b78b662"
  },
  "/learn": {
-  "content_hash": "cf91936d00101880",
+  "content_hash": "1e7284e4166008bf",
   "date": "2026-12-20",
-  "hash": "cf91936d00101880"
+  "hash": "1e7284e4166008bf"
  },
  "/learn/alcohol-swabs-and-wipes": {
   "content_hash": "d1d97287ffb76025",
@@ -988,6 +988,11 @@
   "content_hash": "db0164be8ab4bcc0",
   "date": "2026-12-20",
   "hash": "db0164be8ab4bcc0"
+ },
+ "/learn/gauze-swabs-explained": {
+  "content_hash": "17f7ff4cd1dc907b",
+  "date": "2026-12-20",
+  "hash": "17f7ff4cd1dc907b"
  },
  "/learn/intramuscular-technique": {
   "content_hash": "cfb8cbbeb8a3b5bd",
@@ -1290,9 +1295,9 @@
   "hash": "273b09d022a16f4c"
  },
  "/shop/wound-care": {
-  "content_hash": "740a0159985037f9",
+  "content_hash": "9d9a2b4a67ff4865",
   "date": "2026-12-20",
-  "hash": "740a0159985037f9"
+  "hash": "9d9a2b4a67ff4865"
  },
  "/shop/wound-care/adhesive-plasters": {
   "content_hash": "7d693f3d63d7ca91",
@@ -1345,9 +1350,9 @@
   "hash": "a225cb6d027cdbf9"
  },
  "/shop/wound-care/sterile-gauze-swabs": {
-  "content_hash": "52703a00a1eadc0a",
+  "content_hash": "d878eba88f743537",
   "date": "2026-12-20",
-  "hash": "52703a00a1eadc0a"
+  "hash": "d878eba88f743537"
  },
  "/shop/wound-care/sutures": {
   "content_hash": "ac4af64e44ac7e52",

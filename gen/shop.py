@@ -156,6 +156,8 @@ USE_WITH = {
  'taping-supports': [TAPE, ('/learn/bandage-types','Bandage types','Compare crepe, conforming and cohesive bandages.'), DRESSINGS],
 }
 PRODUCT_GUIDE = {
+    'sterile-gauze-swabs': ('/learn/gauze-swabs-explained', 'Gauze swab sizes and ply',
+                            'Compare square sizes and calculate the number of swabs in a box.'),
     'u-100-insulin-syringes': GAUGE, 'hypodermic-needles': GAUGE,
     'sharps-container-bench': SHARPS, 'sharps-container-wall-mount': SHARPS,
     'alcohol-swabs': SWABS, 'hydrocolloid-foam-dressings': DRESSINGS,

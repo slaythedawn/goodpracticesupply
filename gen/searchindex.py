@@ -111,6 +111,7 @@ GUIDE_SYNONYMS = {
     'sharps-disposal-australia': 'sharps bin needle disposal council pharmacy full container',
     'artg-explained':           'tga artg number search lookup look up check register listed registered included aust l aust r sponsor',
     'storing-supplies':         'storage expiry batch lot temperature',
+    'gauze-swabs-explained':    'gauze squares woven non woven sterile non sterile sizes ply pack calculator',
     'wound-dressing-types':     'hydrocolloid foam island non adherent gauze dressing kinds',
     'alcohol-swabs-and-wipes':  'alcohol wipes prep pads isopropyl 70 swab',
     'medical-tape-types':       'micropore paper tape zinc oxide strapping kinesiology kt eab fixation',

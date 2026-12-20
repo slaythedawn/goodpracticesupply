@@ -300,3 +300,43 @@ Keep it that way.
 | `briefs/` | yes | one brief per published day |
 | `backlinks.json` | yes | where the rivals' links come from, which are reachable, and the count this site is on |
 | `indexnow-state.json` | yes | the content hash last submitted per URL, so a page is sent to Bing and Yandex once per real change rather than every morning |
+
+## Daily discovery and the weekly reader review
+
+Run `python3 seo/opportunities.py` for the read only preview. The scheduled
+job uses `--write`. The measurement step hands a validated Google result to
+the decision step privately for the current job. With no credentials, both
+steps use the dated saved data. A failed live handoff stops the decision.
+Competitor evidence over 28 days old receives no bonus. Refreshing rankings
+alone does not renew the assessment.
+
+The discovery list groups untracked query rows by existing public page.
+Positions 4 to 20, at least five impressions and no clicks are prompts for
+investigation. They never clear a term for writing. Check the actual query
+privately, ignore medicine names, verify the current catalogue and record
+a safety judgement before considering it. If the observed page conflicts
+with the reviewed destination, inspect both before changing either.
+A held topic never authorises a new page. Do not publish to fill a quota.
+
+Once a week run `python3 seo/search_review.py` privately. It accepts the
+same optional Search Console environment as performance.py. With read only
+GA4 access through GA4_PROPERTY_ID and GA4_SERVICE_ACCOUNT_JSON it also
+shows organic landing pages in order of product interest, signups, catalogue
+clicks and sessions. These are event counts, not unique buyers. Never put
+credentials, event exports or free text queries in source control or job logs.
+If the feeds are unavailable, review Search Console and Analytics directly
+and flag any missing measures. Do not infer zero interest.
+
+Compare the first complete 28 days after a confirmed recrawl with the 28 days
+before release, at similar positions. Separate untracked queries from known
+demand. Use confirmed product interest and signups as outcomes, with
+catalogue clicks as context. For council pages check successful routes to
+official sources separately. A lookup cannot confirm a disposal. Keep the
+original baseline if there is no new window. If the page is too new or the
+evidence is unclear, wait. When there is a useful improvement, follow the
+independent review in seo/copy-review.md and verify the build twice.
+
+The committed queue is a workflow control file. Only dates, eligible task
+keys, inspection steps and a brief reference belong there. Private search
+metrics, observed queries and the full ranking stay out of the daily output.
+Run the read only preview locally to see the detailed shortlist.

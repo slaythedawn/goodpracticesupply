@@ -33,6 +33,7 @@ import hashlib
 import html as html_mod
 import json
 import pathlib
+import os
 import re
 import sys
 
@@ -40,6 +41,10 @@ ROOT = pathlib.Path(__file__).resolve().parent.parent
 DOCS = ROOT / 'docs'
 sys.path.insert(0, str(ROOT / 'seo'))
 sys.path.insert(0, str(ROOT / 'gen'))
+
+import intent_routes
+import performance
+import search_review
 
 KEYWORDS = ROOT / 'seo' / 'keywords-au.json'
 GAPS = ROOT / 'seo' / 'competitor-gaps.json'
@@ -495,6 +500,7 @@ def score_rows(keywords, gaps, weights, seen, pages):
         mine = seen.get(low)
         home, fit = serving_page(term, pages, page_impressions(seen))
 
+        home, fit, hold = intent_routes.resolve(term, pages, home, fit, mine)
         best_home = as_path(home) if home else None
 
         # The action is decided first, because it weighs the score. `kind` is
@@ -508,7 +514,7 @@ def score_rows(keywords, gaps, weights, seen, pages):
         elif mine:
             action, kind = 'expand', 'expand_shown'
             why = ('Google shows %s for this at %.0f, so the page is on the '
-                   'subject and not answering it' % (mine['path'], mine['position']))
+                   'subject. Check what the searcher needs before editing' % (mine['path'], mine['position']))
         elif fit >= 0.5:
             action = 'expand'
             shown = page_queries.get(best_home, 0)
@@ -517,8 +523,7 @@ def score_rows(keywords, gaps, weights, seen, pages):
                    % (best_home,
                       (', and Google shows it for %d other quer%s already'
                        % (shown, 'y' if shown == 1 else 'ies')) if shown
-                      else ', and Google has not shown it for anything yet, so '
-                           'this is a crawl problem and writing will not fix it'))
+                      else ', with no matching queries in this snapshot'))
         else:
             action, kind = 'new', 'new'
             why = 'nothing on the site covers this'
@@ -533,6 +538,7 @@ def score_rows(keywords, gaps, weights, seen, pages):
             'our_page': mine['path'] if mine else None,
             'best_home': best_home,
             'home_fit': fit,
+            'intent_hold': hold,
             'safe_to_target': None,
             'brand_term_is_theirs': None,
             'names_a_rival_shop': rival_shop,
@@ -582,7 +588,9 @@ def cluster(rows):
     """
     groups = collections.defaultdict(list)
     for row in rows:
-        if row['action'] in ('optimise', 'expand'):
+        if row.get('intent_hold'):
+            key = 'hold:' + row['keyword'].lower()
+        elif row['action'] in ('optimise', 'expand'):
             key = 'page:' + (row['our_page'] or row['best_home'] or '?')
         else:
             ws = words_of(row['keyword'])
@@ -623,6 +631,8 @@ def ready(c, recent=None, open_briefs=None, *, for_inspection=False):
     """A cluster is only publishable when every term in it has been cleared."""
     recent = recent or {}
     open_briefs = open_briefs or {}
+    if c.get('members') and c['members'][0].get('intent_hold'):
+        return False, c['members'][0]['intent_hold']
     outstanding = open_briefs.get(c['key'])
     if outstanding:
         return False, ('briefed on %s and %s has not changed since, so that brief '
@@ -671,7 +681,6 @@ def recrawl_hold(page, stamps, inspections, today):
 
 def prioritise(clusters, recent, open_briefs, stamps, inspections, today, snapshot):
     """Surface inspection work without bypassing safety, cooldown or unseen holds."""
-    import performance
     totals = collections.Counter()
     for row in performance.tidy(snapshot or {}):
         totals[row['path']] += row['impressions']
@@ -714,7 +723,6 @@ def near_misses(page, snapshot, allowed=None):
 
     if not page or not snapshot:
         return []
-    import performance
     records = [r for r in performance.tidy(snapshot) if r['path'] == page
                and (allowed is None or r['query'].casefold() in allowed)]
     deep = [r for r in records if r['position'] > performance.STRIKING[1]]
@@ -758,6 +766,7 @@ def brief(c, today, snapshot=None, ages=None):
     a('')
     cleared = {m['keyword'].casefold() for m in c['members']
                if (m.get('safe_to_target') or 0) >= SAFE_ENOUGH}
+    spelling = {m['keyword'].casefold(): m['keyword'] for m in c['members']}
     misses = near_misses(page, snapshot, cleared)
     if misses:
         a('## Queries for this page in Search Console')
@@ -768,23 +777,32 @@ def brief(c, today, snapshot=None, ages=None):
         a('| search | position | impressions | clicks |')
         a('| --- | --- | --- | --- |')
         for m in misses:
-            a('| %s | %.1f | %d | %d |' % (m['query'], m['position'], m['impressions'], m['clicks']))
+            a('| %s | %.1f | %d | %d |' % (spelling[m['query'].casefold()], m['position'], m['impressions'], m['clicks']))
         a('')
 
     a('## The market terms this cluster covers')
     a('')
-    a('| term | volume | difficulty | our position |')
-    a('| --- | --- | --- | --- |')
+    a('| term | volume | difficulty |')
+    a('| --- | --- | --- |')
     for m in c['members']:
-        a('| %s | %s | %s | %s |'
-          % (m['keyword'], m['volume'] or '-', m['difficulty'],
-             ('%.0f' % m['our_position']) if m['our_position'] else 'not ranking'))
+        a('| %s | %s | %s |' % (m['keyword'], m['volume'] or '-', m['difficulty']))
     a('')
     if c['constraint']:
         a('## The constraint on this subject')
         a('')
         a(c['constraint'])
         a('')
+    audience, review = search_review.audience(page or '/learn/')
+    a('## Reader and outcome')
+    a('')
+    a(audience + '. ' + review)
+    a('Answer the main question first. Where a comparison helps, show the differences '
+      'in one table or worked example. Link to a useful next step while the reader is comparing.')
+    a('Record the release and confirmed recrawl. Review the next complete 28 days against '
+      'the preceding baseline at similar positions. Compare organic sessions, catalogue '
+      'clicks, successful product interest events and signups separately. Keep conversion '
+      'data private. No recorded data means unknown.')
+    a('')
     a('## What the page must carry')
     a('')
     a('- **A photograph**, eager loaded, served through the Vercel optimiser. '
@@ -831,18 +849,35 @@ def main():
     gaps = read(GAPS)
     weights = read(WEIGHTS)
     triage = read(TRIAGE)
-    snapshot = read(SNAPSHOT)
+    snapshot = performance.decision_snapshot()
     stamps = read(LASTMOD, {}) or {}
     inspections = read(INSPECTIONS, {}) or {}
 
     import internal_links
     pages = internal_links.load()
 
+    today = datetime.date.today().isoformat()
+    discovery = search_review.discovery(snapshot, keywords, stamps, inspections, today, recrawl_hold)
+    public = os.getenv('GITHUB_ACTIONS') == 'true'
+    if public:
+        print('Private discovery review available via seo/search_review.py.')
+    else:
+        search_review.print_review(discovery)
+    # The gaps file has its own vintage. The weekly SERP refresh is not
+    # proof that these competitor assessments have been regenerated.
+    try:
+        gap_age = datetime.date.today() - datetime.date.fromisoformat((gaps or {})['pulled'])
+        current_gaps = gaps if 0 <= gap_age.days <= 28 else None
+    except (KeyError, ValueError, TypeError):
+        current_gaps = None
+    if not current_gaps:
+        print('Competitor assessments missing or older than 28 days. No ranking bonus.')
+    print('Using %s Search Console data.' %
+          ('this run’s' if os.getenv(performance.HANDOFF) else 'saved'))
     seen = measured(snapshot)
-    rows = score_rows(keywords, gaps, weights, seen, pages)
+    rows = score_rows(keywords, current_gaps, weights, seen, pages)
     apply_triage(rows, triage)   # may rescore, so cluster afterwards
     clusters = cluster(rows)
-    today = datetime.date.today().isoformat()
 
     print('%d keywords, %d clusters. Inputs present: %s\n'
           % (len(rows), len(clusters),
@@ -860,9 +895,12 @@ def main():
     open_briefs = still_open(led)
     actionable, blocked, checks = prioritise(
         clusters, recent, open_briefs, stamps, inspections, today, snapshot)
-    queue = {'date': today, 'evidence': ages, 'inspections_needed': checks,
-             'clusters': clusters, 'actionable': [c['key'] for c in actionable]}
-    for c in clusters[:args.top]:
+    # This control file is committed by Actions. Never serialise the full
+    # ranking, analytics, observed queries, private report or page metrics.
+    queue = {'date': today, 'evidence': ages,
+             'inspections_needed': [dict(page=i['page'], reason=i['reason']) for i in checks],
+             'actionable': [c['key'] for c in actionable]}
+    for c in ([] if public else clusters[:args.top]):
         ok = c in actionable
         print('%-9s %8.1f %7d %-34s %s%s'
               % (c['action'], c['score'], c['volume'], c['target'][:34],
@@ -872,7 +910,7 @@ def main():
         print('\nInspect these URLs in Search Console before considering edits. '
               'Record the last crawl in seo/url-inspections.json.')
         for item in checks[:args.top]:
-            print('  %(impressions)5d impressions  %(page)s  %(reason)s' % item)
+            print('  %(page)s  %(reason)s' % item)
 
     if open_briefs:
         print('\n%d brief%s outstanding, written and never carried out:'
@@ -886,7 +924,7 @@ def main():
               % (len(blocked), '' if len(blocked) == 1 else 's',
                  (', %d of them resting after a recent brief' % len(resting))
                  if resting else ''))
-        for c, reason in blocked[:8]:
+        for c, reason in ([] if public else blocked[:8]):
             print('  %-34s %s' % (c['target'][:34], reason))
 
     if not actionable:
@@ -895,7 +933,9 @@ def main():
         # every day it mattered. Count the reasons instead and name the largest.
         kinds = {}
         for c, reason in blocked:
-            if 'still outstanding' in reason:
+            if c['key'].startswith('hold:'):
+                k = 'an unavailable variant or a destination needing review'
+            elif 'still outstanding' in reason:
                 k = 'a brief already written and never carried out'
             elif 'URL inspection needed' in reason:
                 k = 'a page awaiting inspection or a confirmed recrawl'
@@ -920,7 +960,8 @@ def main():
     job = actionable[0]
     print('\n== Today\'s job ==\n')
     print('%s: %s' % (job['action'].upper(), job['target']))
-    print('%s' % job['why'])
+    if not public:
+        print('%s' % job['why'])
     if job['constraint']:
         print('\nConstraint: %s' % job['constraint'])
 
@@ -928,7 +969,8 @@ def main():
         BRIEFS.mkdir(exist_ok=True)
         slug = re.sub(r'[^a-z0-9]+', '-', job['target'].lower()).strip('-')
         out = BRIEFS / ('%s-%s.md' % (today, slug))
-        out.write_text(brief(job, today, snapshot, ages), encoding='utf-8')
+        public_job = dict(job, why='Eligible after catalogue, safety, availability and overlap checks.')
+        out.write_text(brief(public_job, today, None, ages), encoding='utf-8')
         queue.update({'job': job['key'], 'brief': str(out.relative_to(ROOT))})
         QUEUE.write_text(json.dumps(queue, indent=1) + '\n', encoding='utf-8')
         led['entries'] = ([{'date': today, 'cluster': job['key'],

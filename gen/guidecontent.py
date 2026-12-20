@@ -1392,6 +1392,42 @@ GUIDES = [
  'related': ['artg-explained', 'storing-supplies', 'bandage-types'],
 },
 
+{
+ 'slug': 'gauze-swabs-explained',
+ 'title': 'Gauze swabs explained by size, ply and pack count',
+ 'meta': 'Guide · 3 min',
+ 'blurb': 'Read a gauze label, compare three square sizes and work out how many swabs are in a box.',
+ 'desc': 'Compare woven and non-woven swabs, check sterile and non-sterile labels and use the pack calculator to count gauze swabs per box.',
+ 'answer': ('On a gauze pack marked 7.5 × 7.5 cm, 8 ply, pack of 5, each square measures '
+            '7.5 cm on each side. Each swab has eight layers. You get five swabs. '
+            'Look separately for the word “sterile” or “non-sterile”.'),
+ 'body': [
+  ('What does 8 ply mean?', [
+   'Ply counts the layers in one swab. If you are matching a box you already have, read the size and ply together. A square can have the same side length as another swab and a different number of layers.',
+  ]),
+  ('Woven or non-woven?', [
+   'Woven gauze has threads that cross over and under one another. In a non-woven swab, fibres are held together without weaving. These words describe how the fabric is made. Check the material separately if your list specifies cotton.',
+  ]),
+  ('Sterile or non-sterile?', [
+   'Two packs can have the same dimensions and ply but different labels. Multigate lists a sterile 7.5 cm square gauze swab in packs of five and a non-sterile version in packs of 100. It also lists a sterile non-woven swab in packs of five.',
+   'Check the label against your care plan. Your clinician can tell you which type a wound needs.',
+  ]),
+  ('How many swabs are in the box?', [
+   'First check whether the box counts packs or individual swabs. A box marked “100 swabs” already gives the total. If it says “100 packs of 5”, multiply 100 by 5 to get 500 swabs.',
+   'The [sterile gauze swabs](/shop/wound-care/sterile-gauze-swabs) in our proposed range are individually sealed. We are looking at boxes of 100 swabs and cartons of ten boxes. That would give 1,000 swabs per carton.',
+  ]),
+ ],
+ 'faq': [
+  ('Does sterile mean individually wrapped?',
+   'A sterile pack can contain several swabs. Check the number of swabs per sealed pack as well as the number of packs in the box.'),
+  ('Is a 10 cm square twice the size of a 5 cm square?',
+   'Each side is twice as long. The area is four times as large, from 25 square centimetres to 100 square centimetres.'),
+  ('What should I copy from the label for a repeat order?',
+   'Note the product code, the dimensions, the ply, whether the swab is woven or non-woven, the sterile or non-sterile label and the number in each pack. Check whether the supplier counts packs, boxes or cartons.'),
+ ],
+ 'related': ['wound-dressing-types', 'bandage-types', 'medical-tape-types'],
+},
+
 ]
 
 BY_SLUG = {g['slug']: g for g in GUIDES}

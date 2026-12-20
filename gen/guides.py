@@ -25,6 +25,7 @@ DOCS = str(pathlib.Path(__file__).resolve().parent.parent / 'docs')
 # photograph, not the guide: somebody using a screen reader wants to know what
 # is in the picture.
 PHOTO = {
+ 'gauze-swabs-explained': ('gauze', 'Gauze squares in a stack beside sealed pouches'),
  'needle-numbers-explained': ('barrel', 'Syringes of three lengths laid side by side'),
  'gauge-comparison': ('needle_macro', 'A close view of a needle bevel'),
  'reading-a-syringe': ('syringes', 'Three insulin syringes out of the box'),
@@ -50,6 +51,14 @@ def path_of(g):
 # Named references for specific educational examples. Keep source links out
 # of the escaped body copy and FAQ schema.
 GUIDE_SOURCES = {
+    'gauze-swabs-explained': [
+        ('Multigate, 8 ply gauze swabs and pack sizes',
+         'https://www.multigate.com.au/sponges-swabs-gauze/11-666/'),
+        ('Multigate, non-woven swabs',
+         'https://www.multigate.com.au/sponges-swabs-gauze/47-601p/'),
+        ('EDANA, how non-woven fabrics are made',
+         'https://www.edana.org/nw-related-industry/what-are-nonwovens'),
+    ],
     'gauge-comparison': [
         ('Embecta Australia, BD SafetyGlide syringe sizes (PDF)',
          'https://www.embecta.com/content/dam/embecta/docs/anz/AU_SafetyGlide_guide.pdf#page=2'),
@@ -99,6 +108,7 @@ def guide_action(slug):
     """Give the most useful next step a permanent link above the photograph."""
     swabs = '/shop/diluents-swabs/alcohol-swabs'
     actions = {
+        'gauze-swabs-explained': ('#pack-count', 'Calculate swabs per box'),
         'sharps-disposal-australia': ('/directory#find-your-council',
                                       'Find your council by suburb or postcode'),
         'alcohol-swabs-and-wipes': (swabs + '#product-alert', 'Get an alert when alcohol swabs are available')
@@ -205,8 +215,14 @@ def build_main(g):
     a(guide_action(g['slug']))
     a('        </div>\n      </div>\n    </section>\n\n')
 
-    a(hero(g))
-    a(prose(g['body']))
+    if g['slug'] == 'gauze-swabs-explained':
+        from gauze import comparison, calculator
+        a(comparison(I[PHOTO[g['slug']][0]], PHOTO[g['slug']][1]))
+        a(prose(g['body']))
+        a(calculator())
+    else:
+        a(hero(g))
+        a(prose(g['body']))
     a(guide_sources(g['slug']))
     if g.get('table'):
         a(table(g['table']))
@@ -269,7 +285,12 @@ class Component extends DCLogic {
 
 def head_extra(g):
     path = path_of(g)
+    additions = []
+    if g['slug'] == 'gauze-swabs-explained':
+        from gauze import STYLES
+        additions = [STYLES, '<script defer src="/pack-count.js"></script>']
     return '\n'.join([
+        *additions,
         SEO.head_tags(path=path, title=g['title'], description=g['desc'], kind='article',
                       image=I[PHOTO[g['slug']][0]]),
         SEO.jsonld(SEO.article(path=path, headline=g['title'], description=g['desc'])),

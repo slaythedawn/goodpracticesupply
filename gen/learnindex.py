@@ -29,7 +29,7 @@ SECTIONS = [
                    'reconstitution-basics']),
     ('Standards and disposal', ['sharps-disposal-australia', 'artg-explained',
                                 'surgical-mask-levels', 'storing-supplies']),
-    ('Dressings, tape and prep', ['wound-dressing-types', 'bandage-types',
+    ('Dressings, tape and prep', ['wound-dressing-types', 'gauze-swabs-explained', 'bandage-types',
                                   'medical-tape-types',
                                   'alcohol-swabs-and-wipes']),
 ]

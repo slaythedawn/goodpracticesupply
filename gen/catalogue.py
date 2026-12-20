@@ -247,7 +247,7 @@ CATEGORIES = [
 {
  'slug':'wound-care', 'name':'Wound care', 'count':34, 'img':I['dressings'],
  'alt':'Surgical tape, gauze squares and sterile pouches',
- 'intro':'Compare [hydrocolloid and foam dressings](/shop/wound-care/hydrocolloid-foam-dressings), gauze, plasters, tape and bandages. The [dressing guide](/learn/wound-dressing-types) explains the names on the pack.',
+ 'intro':'Compare [hydrocolloid and foam dressings](/shop/wound-care/hydrocolloid-foam-dressings), [gauze](/learn/gauze-swabs-explained), plasters, tape and bandages. The [dressing guide](/learn/wound-dressing-types) explains the names on the pack.',
  'filters':[('all','Everything'),('dressings','Dressings'),('gauze','Gauze'),('tape','Tapes & bandages'),('firstaid','First aid')],
  'products':[
   P('Non-adherent dressings','non-adherent-dressings','dressings','Low adherent contact layer','Compare three sizes of individually sealed dressings with a low adherent contact layer. The proposed boxes contain 50 or 100 dressings.','dressing',

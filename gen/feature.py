@@ -78,10 +78,8 @@ PRODUCTS = {
                             '/shop/wound-care/non-adherent-dressings', 'dressings_set',
                             'A contact layer the tissue does not stick to, so it lifts off '
                             'rather than pulling.'),
- 'gauze-swabs': ('Gauze swabs, sterile, 7.5cm', '/shop/wound-care/sterile-gauze-swabs',
-                 'gauze',
-                 'Sterile, individually wrapped, and the thing most dressing changes '
-                 'actually run out of.'),
+ 'gauze-swabs': ('Sterile gauze swabs', '/shop/wound-care/sterile-gauze-swabs',
+                 'gauze', 'Compare the proposed 8 ply squares and register your interest.'),
  'saline-sachets': ('Saline sachets, 30mL', '/shop/diluents-swabs/sodium-chloride-sachets',
                     'vial_swabs',
                     'Single use sodium chloride, so a sachet is opened for the job and '
@@ -119,6 +117,7 @@ FEATURED = {
  '/learn/sharps-disposal-australia': 'product:sharps-container-bench',
  '/learn/artg-explained': 'product:nitrile-gloves',
  '/learn/storing-supplies': 'product:sharps-container-wall',
+ '/learn/gauze-swabs-explained': 'product:gauze-swabs',
  '/learn/wound-dressing-types': 'product:non-adherent-dressings',
  '/learn/alcohol-swabs-and-wipes': 'product:alcohol-swab-packs',
  '/learn/medical-tape-types': 'product:fixation-tape',
