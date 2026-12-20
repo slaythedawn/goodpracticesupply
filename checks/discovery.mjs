@@ -20,6 +20,13 @@ export async function mobilePaths(page, path) {
     await page.locator(query).first().fill('2112');
     await page.locator('[data-finder] a[href="/directory/sharps-disposal-sydney/ryde"]').first().waitFor();
   } else if (path === '/shop/taping-supports.html') {
+    // Test an inbound search link before interacting with the calculator.
+    await page.goto(new URL(path + '#sports-tape-calculator',page.url()).href);
+    await page.reload({waitUntil:'domcontentloaded'});
+    await page.waitForFunction(() => {
+      const h = document.querySelector('#dc-root #sports-tape-calculator h2');
+      return h && h.getBoundingClientRect().top >= 90 && h.getBoundingClientRect().bottom < 844;
+    },null,{timeout:5000});
     await page.locator('#ts-target').fill('65');
     await page.locator('#ts-have').fill('8');
     const output = page.locator('[data-tape-output]');
@@ -38,7 +45,11 @@ export async function mobilePaths(page, path) {
     await page.locator('[data-rs-clear]').click();
     assert.equal(await row.locator('input').first().inputValue(),'');
   } else if (path === '/tools/supply-list.html') {
-    await page.locator('[data-sl-item="Nitrile gloves"]').check();
+    const gloves = page.locator('[data-sl-item="Nitrile gloves"]');
+    if (!await gloves.isVisible()) {
+      await page.locator('#supply-list summary').filter({hasText:'Clinic cleaning'}).click();
+    }
+    await gloves.check();
     await page.locator('#supply-list summary').filter({hasText:'Sports clubs'}).click();
     await page.locator('[data-sl-item="Compression socks"]').check();
     assert.match(await page.locator('#sl-message').inputValue(), /Nitrile gloves/);

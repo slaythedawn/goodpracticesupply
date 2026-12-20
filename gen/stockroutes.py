@@ -60,7 +60,12 @@ JUMPS = {
 
 
 def jump(path):
-    return links([JUMPS[path]]) if path in JUMPS else ''
+    if path not in JUMPS:
+        return ''
+    label, destination = JUMPS[path]
+    if destination.startswith(path + '#'):
+        destination = destination[len(path):]
+    return links([(label, destination)])
 
 
 def product(slug):

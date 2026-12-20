@@ -1,3 +1,35 @@
+// Tool and pack links can open before the destination has mounted.
+// Only handle the initial visit to a named shopping section. Native
+// navigation handles subsequent links and the chart handles its own rows.
+(function () {
+  'use strict';
+  var supported = ['#sports-tape-calculator', '#syringe-packs', '#restock',
+                   '#compare-gauges', '#buy', '#product-alert'];
+  var interrupted = false;
+  var attempts = 0;
+  function stop() { interrupted = true; }
+  function showSection() {
+    var hash = window.location.hash;
+    if (interrupted || !supported.includes(hash)) return;
+    var target = document.getElementById(hash.slice(1));
+    if (target && target.closest('#dc-root') && target.offsetHeight) {
+      var top = target.getBoundingClientRect().top;
+      if (top < 80 || top > 180) target.scrollIntoView({block: 'start'});
+      if (attempts >= 3) return;
+    }
+    if (++attempts < 35) window.setTimeout(showSection, 90);
+  }
+  function start() {
+    if (!supported.includes(window.location.hash)) return;
+    ['pointerdown', 'keydown', 'wheel', 'touchstart'].forEach(function (event) {
+      window.addEventListener(event, stop, {once: true, passive: true});
+    });
+    window.setTimeout(showSection, 0);
+  }
+  if (document.readyState === 'complete') start();
+  else window.addEventListener('load', start, {once: true});
+})();
+
 // Header search. Plain DOM, deliberately outside the page components: every
 // page on this site is a hydrated component, and an overlay that lives in the
 // React tree would have to be added to all eighty-one of them. This attaches
