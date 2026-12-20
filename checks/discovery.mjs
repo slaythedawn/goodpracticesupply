@@ -78,6 +78,25 @@ export async function mobilePaths(page, path) {
     assert.equal(posts[0].pack, 'Carton of 48');
     assert.equal(posts[0].option, '50mm');
     assert.equal(await page.evaluate(() => window.testEvents.filter(n=>n==='product_interest').length),1);
+  } else if (path === '/shop/wound-care/sterile-gauze-swabs.html') {
+    await aboveFold('[data-gp-jump]');
+    const sizes = page.locator('[data-gp-choice="variants"]');
+    const packs = page.locator('[data-gp-choice="packs"]');
+    assert.equal(await sizes.locator('svg').count(), 3);
+    assert.equal(await packs.last().locator('svg rect').count(), 10);
+    const box = await packs.last().boundingBox();
+    assert.ok(box && box.y > 0 && box.y + box.height <= 844);
+    await sizes.nth(1).click();
+    await packs.last().click();
+    await page.locator('[data-gp-jump]').click();
+    const form = page.locator('#product-alert form');
+    assert.equal(await form.getAttribute('data-gp-option'), '7.5 × 7.5cm');
+    assert.equal(await form.getAttribute('data-gp-pack'), 'Carton of 10 boxes');
+    assert.ok(page.url().endsWith('#product-alert'));
+    await page.locator('#product-alert a[href="#buy"]').click();
+    await packs.first().click();
+    assert.equal(await form.getAttribute('data-gp-pack'), 'Box of 100');
+    assert.equal(await form.getAttribute('data-gp-option'), '7.5 × 7.5cm');
   } else if (path === '/learn/gauze-swabs-explained.html') {
     const items = page.getByRole('textbox', {name: 'Swabs per pack'});
     const packs = page.getByRole('textbox', {name: 'Packs per box'});
