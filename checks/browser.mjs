@@ -27,3 +27,32 @@ export async function chromium() {
   }
   throw new Error('no Playwright available. Tried:\n  ' + tried.join('\n  '));
 }
+
+// support.js replaces <x-dc> before React renders into #dc-root. A read at
+// DOMContentLoaded can catch an empty document, or the previous URL after a
+// failed navigation. Retry an incomplete render once, never a failed assertion.
+export async function openRendered(page, path) {
+  const url = 'http://127.0.0.1:8777' + path;
+  for (let attempt = 0; attempt < 2; attempt++) {
+    try {
+      const response = await page.goto(url, { waitUntil: 'domcontentloaded', timeout: 20000 });
+      if (!response?.ok() || response.url() !== url)
+        throw Error('unexpected response ' + (response?.status() ?? 'none') + ' for ' + path);
+      await page.waitForFunction(() => {
+        const heading = document.querySelector('#dc-root main h1');
+        return !!heading?.innerText.trim() && heading.getClientRects().length > 0;
+      }, null, { timeout: 4000 });
+      return;
+    } catch (err) {
+      if (attempt) throw Error(path + ' failed twice: ' + err.message);
+      console.warn('Retrying incomplete render:', path, err.message.split('\n')[0]);
+    }
+  }
+}
+
+// Check the document on disk separately so a script cannot mask a missing
+// source heading. Count only live markup, not examples in comments or scripts.
+export function sourceHeadingCount(html) {
+  const markup = html.replace(/<!--[\s\S]*?-->|<(script|style)\b[^>]*>[\s\S]*?<\/\1>/gi, '');
+  return (markup.match(/<h1(?=[\s>])/gi) || []).length;
+}

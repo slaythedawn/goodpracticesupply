@@ -1,4 +1,4 @@
-"""The analytics tag: on every page, or on none.
+"""Analytics for public non-legal pages.
 
 Google Analytics 4, switched by one value, SEO.GA_ID. While that is empty this
 writes nothing and takes out anything an earlier run wrote, so the site carries
@@ -11,16 +11,9 @@ It is called from footer.py, which already runs late in every build, so there is
 no new step to remember in the build order. It is fenced and idempotent like the
 other passes that write into pages they do not own.
 
-The tag also defines window.gpTrack(name, params). The pages call it at four
-moments, and only if it exists, so with the tag off those calls do nothing:
-
-    sign_up                 an email sign-up succeeded (page and interest tag)
-    product_interest        the same, from a product page (page and product)
-    council_lookup          the suburb or postcode finder returned a council
-    gauge_finder_complete   the third Gauge Finder question was answered
-
-None of them carries an email address, a suburb, a postcode or a Gauge Finder
-answer. Counting that something happened does not need what was typed.
+The shared script only starts on the production hostname. Its conversion
+parameters are an allowlist of coarse labels. Run its isolated collector with
+node --test checks/analytics.test.mjs. No test requests reach Google or Resend.
 """
 
 import glob
@@ -48,13 +41,8 @@ def snippet(ga_id):
     host = SEO.ORIGIN.split('//', 1)[1].split('/', 1)[0]
     return (
         '%s\n'
-        "<script>(function(){if(location.hostname!=='%s')return;"
-        "var s=document.createElement('script');s.async=true;"
-        "s.src='https://www.googletagmanager.com/gtag/js?id=%s';document.head.appendChild(s);"
-        'window.dataLayer=window.dataLayer||[];window.gtag=function(){dataLayer.push(arguments);};'
-        "gtag('js',new Date());gtag('config','%s');"
-        "window.gpTrack=function(n,p){gtag('event',n,p||{});};})();</script>\n"
-        '%s\n' % (OPEN, host, ga_id, ga_id, CLOSE))
+        '<script defer src="/gp-analytics.js" data-host="%s" data-measurement="%s"></script>\n'
+        '%s\n' % (OPEN, host, ga_id, CLOSE))
 
 
 def apply(html, ga_id):
@@ -69,9 +57,13 @@ def apply(html, ga_id):
 def main(ga_id=None):
     ga_id = SEO.GA_ID if ga_id is None else ga_id
     changed = total = 0
+    # Legal pages keep their existing, separately approved markup.
+    protected = {DOCS + '/' + slug + '.html' for slug, *_ in SEO.LEGAL_PAGES}
+    # Enquiry and trade registration pages keep their existing tracking too.
+    protected.update({DOCS + '/contact.html', DOCS + '/clinic-portal.html'})
     for f in sorted(glob.glob(DOCS + '/**/*.html', recursive=True)):
         # The photo review sheet is ours, not a visitor's.
-        if '/internal/' in f:
+        if '/internal/' in f or f in protected:
             continue
         s = io.open(f, encoding='utf-8').read()
         s2 = apply(s, ga_id)

@@ -91,23 +91,34 @@
    "quote": null,
    "phone": "(02) 4780 5000",
    "updated": null,
-   "note": "The council has an A to Z waste guide, but we could not read a sharps entry in it."
+   "note": "The council has an A to Z waste guide, but we could not read a sharps entry in it.",
+   "secondary": {
+    "url": "https://www.health.nsw.gov.au/community-sharps/Pages/default.aspx",
+    "label": "See NSW Health’s disposal options",
+    "note": "NSW Health says some pharmacies, medical centres and hospitals can help if a full container does not fit a public sharps bin. Call first to confirm."
+   }
   },
   {
    "council": "Burwood",
    "slug": "burwood",
-   "url": "https://www.burwood.nsw.gov.au/For-Residents/Bins-and-Waste",
-   "page_title": "Bins and Waste",
-   "status": "none",
-   "routes": [],
-   "listed": null,
+   "url": "https://www.burwood.nsw.gov.au/For-Residents/Bins-and-Waste/Community-Sharps-Collection-Program",
+   "page_title": "Community Sharps Collection Program",
+   "status": "found",
+   "routes": [
+    "Participating pharmacies",
+    "A sharps machine at Croydon Health Centre"
+   ],
+   "listed": "two pharmacies and one machine",
    "container": null,
-   "cost": null,
-   "who": null,
+   "cost": "One pharmacy accepts sealed, approved containers free of charge. The other only accepts approved containers purchased there",
+   "who": "Community members. Businesses need prior agreement.",
    "quote": null,
    "phone": "(02) 9911 9911",
    "updated": null,
-   "note": "We found no household sharps information on the council’s website."
+   "note": "Both pharmacies require a fully sealed, approved sharps container. The machine outside Croydon Health Centre operates 24 hours a day. Check that it can take your container before travelling.",
+   "page_label": "See the sites and conditions",
+   "checked": "20 December 2026",
+   "bin": false
   },
   {
    "council": "Camden",
@@ -280,7 +291,13 @@
    "quote": null,
    "phone": "(02) 4560 4444",
    "updated": null,
-   "note": "We found no household sharps information on the council’s website. It has a searchable waste guide we could not read."
+   "note": "We could not confirm a collection point for full sharps containers from the council’s waste page or its separate searchable guide.",
+   "secondary": {
+    "url": "https://www.health.nsw.gov.au/community-sharps/Pages/default.aspx",
+    "label": "See NSW Health’s disposal options",
+    "note": "NSW Health says some pharmacies, medical centres and hospitals can help if a full container does not fit a public sharps bin. Call first to confirm."
+   },
+   "checked": "20 December 2026"
   },
   {
    "council": "Hornsby",
@@ -342,7 +359,13 @@
    "quote": null,
    "phone": "(02) 9879 9400",
    "updated": null,
-   "note": "The council’s recycling guide gives no instruction of its own. It refers residents to the Safe Sharps website, which we could not load on the day we checked."
+   "note": "The council’s recycling guide refers residents to Safe Sharps. It does not name a local service that accepts full containers.",
+   "secondary": {
+    "url": "https://www.health.nsw.gov.au/community-sharps/Pages/default.aspx",
+    "label": "See NSW Health’s disposal options",
+    "note": "NSW Health says some pharmacies, medical centres and hospitals can help if a full container does not fit a public sharps bin. Call first to confirm."
+   },
+   "checked": "20 December 2026"
   },
   {
    "council": "Inner West",
@@ -402,8 +425,8 @@
   {
    "council": "Lane Cove",
    "slug": "lane-cove",
-   "url": "https://www.lanecove.nsw.gov.au/Services/Waste-and-Recycling/Recycle-Right/A-Z-of-Recycling",
-   "page_title": "A-Z of Recycling",
+   "url": "https://www.lanecove.nsw.gov.au/Services/Waste-and-Recycling/Recycle-Right/A-Z-of-Recycling/Sharps-Needles",
+   "page_title": "Sharps / Needles",
    "status": "none",
    "routes": [],
    "listed": null,
@@ -413,7 +436,13 @@
    "quote": null,
    "phone": "02 9911 3555",
    "updated": null,
-   "note": "We found no household sharps information on the council’s website."
+   "note": "Lane Cove Council refers residents to Safe Sharps. Its page gives no local collection point or container requirements.",
+   "secondary": {
+    "url": "https://www.health.nsw.gov.au/community-sharps/Pages/default.aspx",
+    "label": "See NSW Health’s disposal options",
+    "note": "NSW Health says some pharmacies, medical centres and hospitals can help if a full container does not fit a public sharps bin. Call first to confirm."
+   },
+   "checked": "20 December 2026"
   },
   {
    "council": "Liverpool",
@@ -450,23 +479,27 @@
    "quote": "Syringes are suitable for general waste (red lid). Syringes should be contained within a sharps container before disposal.",
    "phone": "02 9978 4000",
    "updated": "13 February 2026",
-   "note": "This differs from most councils, which say sharps never go in a household bin."
+   "note": "These conditions apply to Mosman. Check your own council’s instructions if you live elsewhere."
   },
   {
    "council": "North Sydney",
    "slug": "north-sydney",
-   "url": "https://www.northsydney.nsw.gov.au/homepage/64/az-waste-and-recycling",
+   "url": "https://www.northsydney.nsw.gov.au/AZ",
    "page_title": "A-Z Waste and Recycling",
-   "status": "none",
-   "routes": [],
-   "listed": null,
+   "status": "found",
+   "routes": [
+    "Participating pharmacies"
+   ],
+   "listed": "six pharmacies",
    "container": null,
-   "cost": null,
+   "cost": "Free",
    "who": null,
    "quote": null,
    "phone": "(02) 9936 8100",
    "updated": null,
-   "note": "The council has an A to Z waste guide with a medical sharps entry, but we could not read it."
+   "note": "Look under “Needles/sharps” in the council’s guide. It specifies an enclosed container and lists participating pharmacies in Cammeray, Cremorne, Neutral Bay and North Sydney.",
+   "checked": "20 December 2026",
+   "bin": false
   },
   {
    "council": "Northern Beaches",
@@ -662,7 +695,8 @@
    "quote": "Council provides a free sharps waste disposal service for residents who need a safe way to dispose of syringes, sharps and dialysis tubing. Residents can drop off their sharps waste at any of the participating pharmacies or chemists listed below.",
    "phone": "(02) 9952 8222",
    "updated": null,
-   "note": null
+   "note": null,
+   "checked": "20 December 2026"
   },
   {
    "council": "Strathfield",

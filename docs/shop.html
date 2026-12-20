@@ -43,9 +43,27 @@
   queue();
 })();
 </script>
-<!-- gen:analytics -->
-<script>(function(){if(location.hostname!=='goodpracticesupply.com.au')return;var s=document.createElement('script');s.async=true;s.src='https://www.googletagmanager.com/gtag/js?id=G-FLMMYRVDJK';document.head.appendChild(s);window.dataLayer=window.dataLayer||[];window.gtag=function(){dataLayer.push(arguments);};gtag('js',new Date());gtag('config','G-FLMMYRVDJK');window.gpTrack=function(n,p){gtag('event',n,p||{});};})();</script>
-<!-- /gen:analytics -->
+<style>
+  #product-alert, #buy {scroll-margin-top:var(--gp-header-h,132px)}
+  [data-gp-choice] {cursor:pointer;text-align:left;font:500 15px 'Archivo',sans-serif;border:1px solid #C4C4C2;background:#FAFAFA;color:#0E0E0E;border-radius:14px;padding:13px 16px}
+  [data-gp-choice][aria-pressed="true"] {background:#143026;border-color:#143026;color:#FAFAFA}
+  [data-gp-choice]:focus-visible {outline:3px solid #39725B;outline-offset:3px}
+  [data-gp-choice="packs"] {display:flex;align-items:center;justify-content:space-between;gap:16px;width:100%}
+  [data-gp-jump] {display:inline-flex;align-items:center;min-height:44px;color:#1C4034;text-decoration:underline;text-underline-offset:4px;font-weight:600}
+  @media(max-width:760px) {
+    [data-gp-thumbs] {max-width:260px}
+    [data-gp-gallery] {width:100%;max-width:420px;margin:auto}
+    #buy [data-gp-choice] {font-size:14px;padding:13px 12px}
+  }
+</style>
+<noscript><style>
+  x-dc {display:block}
+  sc-if, sc-for, [data-gp-header] button, [data-gp-search], [data-gp-thumbs],
+  [data-gp-gallery] img + img, [data-gp-filters], [data-gp-subscribe],
+  [data-gp-jump], #product-alert > div {display:none!important}
+  [data-gp-choice] {cursor:default;opacity:1}
+  [data-reveal] {opacity:1!important;transform:none!important}
+</style></noscript>
 <meta name="description" content="The range we are building: 52 medical consumables across 8 categories, from insulin syringes to sharps containers. Not open for orders yet. Sydney based.">
 <link rel="canonical" href="https://goodpracticesupply.com.au/shop">
 <meta property="og:type" content="website">
@@ -63,6 +81,9 @@
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://goodpracticesupply.com.au/"},{"@type":"ListItem","position":2,"name":"Shop","item":"https://goodpracticesupply.com.au/shop"}]}</script>
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"ItemList","itemListElement":[{"@type":"ListItem","position":1,"name":"Syringes & needles","url":"https://goodpracticesupply.com.au/shop/syringes-needles"},{"@type":"ListItem","position":2,"name":"Gloves & PPE","url":"https://goodpracticesupply.com.au/shop/gloves-ppe"},{"@type":"ListItem","position":3,"name":"Swabs & saline","url":"https://goodpracticesupply.com.au/shop/diluents-swabs"},{"@type":"ListItem","position":4,"name":"Wound care","url":"https://goodpracticesupply.com.au/shop/wound-care"},{"@type":"ListItem","position":5,"name":"Diagnostics","url":"https://goodpracticesupply.com.au/shop/diagnostics"},{"@type":"ListItem","position":6,"name":"Clinic & disposal","url":"https://goodpracticesupply.com.au/shop/clinic-disposal"},{"@type":"ListItem","position":7,"name":"Hygiene & cleaning","url":"https://goodpracticesupply.com.au/shop/hygiene-cleaning"},{"@type":"ListItem","position":8,"name":"Taping & supports","url":"https://goodpracticesupply.com.au/shop/taping-supports"}]}</script>
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Will I need an account to see a price?","acceptedAnswer":{"@type":"Answer","text":"No. No prices are shown yet, because none is final. When ordering opens, every price will be on the page without an account. A Clinic Portal account is for trade pricing and standing orders, and it will never be a gate on prices."}},{"@type":"Question","name":"Will there be a minimum order?","acceptedAnswer":{"@type":"Answer","text":"No. One box is fine."}},{"@type":"Question","name":"Do I need a prescription for any of this?","acceptedAnswer":{"@type":"Answer","text":"No. Everything here is a consumable. We do not stock peptides, hormones or any prescription medicine, and anything that needs a script comes from your pharmacy."}},{"@type":"Question","name":"Where will orders ship from?","acceptedAnswer":{"@type":"Answer","text":"Picking and dispatch is from Sydney, and delivery is free over $99 Australia wide. It goes in a plain unmarked box."}}]}</script>
+<!-- gen:analytics -->
+<script defer src="/gp-analytics.js" data-host="goodpracticesupply.com.au" data-measurement="G-FLMMYRVDJK"></script>
+<!-- /gen:analytics -->
 </head>
 <body>
 <x-dc>
@@ -239,8 +260,8 @@
         <div data-gp-pagehead-grid style="display:grid;grid-template-columns:repeat(auto-fit,minmax(min(340px,100%),1fr));gap:clamp(28px,4vw,64px);align-items:center">
           <div>
             <span style="display:inline-block;font-family:'IBM Plex Mono',monospace;font-weight:500;font-size:12px;letter-spacing:.16em;text-transform:uppercase;color:#1C4034;border:1px solid rgba(28,64,52,.3);border-radius:1000px;padding:7px 13px;margin-bottom:20px">52 products</span>
-            <h1 style="font-family:'Archivo',sans-serif;font-weight:600;font-size:clamp(32px,3.8vw,52px);letter-spacing:-.035em;line-height:1.02;margin:0 0 16px">The whole range, on the page, without an account.</h1>
-            <p style="margin:0;font-size:17.5px;line-height:1.55;color:#3A3A38;max-width:52ch">Eight categories covering what a treatment room and a bathroom cupboard both need. Nothing can be ordered yet and no prices are shown. When ordering opens, every price will be visible to anyone, with no account.</p>
+            <h1 style="font-family:'Archivo',sans-serif;font-weight:600;font-size:clamp(32px,3.8vw,52px);letter-spacing:-.035em;line-height:1.02;margin:0 0 16px">Medical supplies for home and clinic</h1>
+            <p style="margin:0;font-size:17.5px;line-height:1.55;color:#3A3A38;max-width:52ch">Browse the planned range by category or go straight to a product. Orders are closed while we confirm supply. You can register interest on each product page.</p>
           </div>
           <div style="border-radius:28px;overflow:hidden;background:#EDEDEB;aspect-ratio:4/3">
             <img src="/_vercel/image?url=https%3A%2F%2Fd8j0ntlcm91z4.cloudfront.net%2Fuser_302vtY04kC9nbtUjJJAhLoDVMFw%2Fhf_20260912_014655_c87ec5d7-96f6-4729-b6ef-fc062184ab3f.png&w=1080&q=75" alt="A box of insulin syringes with three laid in front" fetchpriority="high" decoding="async" style="width:100%;height:100%;object-fit:cover" srcset="/_vercel/image?url=https%3A%2F%2Fd8j0ntlcm91z4.cloudfront.net%2Fuser_302vtY04kC9nbtUjJJAhLoDVMFw%2Fhf_20260912_014655_c87ec5d7-96f6-4729-b6ef-fc062184ab3f.png&w=480&q=75 480w, /_vercel/image?url=https%3A%2F%2Fd8j0ntlcm91z4.cloudfront.net%2Fuser_302vtY04kC9nbtUjJJAhLoDVMFw%2Fhf_20260912_014655_c87ec5d7-96f6-4729-b6ef-fc062184ab3f.png&w=828&q=75 828w, /_vercel/image?url=https%3A%2F%2Fd8j0ntlcm91z4.cloudfront.net%2Fuser_302vtY04kC9nbtUjJJAhLoDVMFw%2Fhf_20260912_014655_c87ec5d7-96f6-4729-b6ef-fc062184ab3f.png&w=1440&q=75 1440w" sizes="(max-width: 900px) 100vw, 50vw">
@@ -249,6 +270,12 @@
       </div>
     </section>
 
+    <nav aria-label="Featured products" style="display:flex;flex-wrap:wrap;gap:10px;max-width:1440px;margin:0 auto;padding:24px clamp(20px,5vw,72px) 0">
+      <a href="/shop/syringes-needles/u-100-insulin-syringes" data-chip style="border:1px solid #A7C7B6;background:#E8F1EB;color:#143026;border-radius:24px;padding:13px 18px;font-weight:600">U-100 insulin syringes <span aria-hidden="true">&rarr;</span></a>
+      <a href="/shop/wound-care/hydrocolloid-foam-dressings" data-chip style="border:1px solid #A7C7B6;background:#E8F1EB;color:#143026;border-radius:24px;padding:13px 18px;font-weight:600">Hydrocolloid and foam dressings <span aria-hidden="true">&rarr;</span></a>
+      <a href="/shop/clinic-disposal/sharps-container-bench" data-chip style="border:1px solid #A7C7B6;background:#E8F1EB;color:#143026;border-radius:24px;padding:13px 18px;font-weight:600">Sharps containers <span aria-hidden="true">&rarr;</span></a>
+      <a href="/shop/diluents-swabs/alcohol-swabs" data-chip style="border:1px solid #A7C7B6;background:#E8F1EB;color:#143026;border-radius:24px;padding:13px 18px;font-weight:600">Alcohol swabs <span aria-hidden="true">&rarr;</span></a>
+    </nav>
     <section style="border-bottom:1px solid #E3E3E1">
       <div style="max-width:1440px;margin:0 auto;padding:clamp(28px,4vw,44px) clamp(20px,5vw,72px) clamp(48px,7vw,96px)">
         <div data-reveal style="display:grid;grid-template-columns:repeat(auto-fit,minmax(min(320px,100%),1fr));gap:14px">
@@ -374,7 +401,7 @@
         </div>
         <div style="max-width:74ch;margin-top:clamp(36px,5vw,60px)">
           <h2 style="font-family:'Archivo',sans-serif;font-weight:600;font-size:clamp(26px,3vw,40px);letter-spacing:-.03em;line-height:1.05;margin:0 0 16px">Pack sizes and what they are for</h2>
-          <p style="margin:0 0 18px;font-size:17px;line-height:1.62;color:#3A3A38">Most lines are planned in three sizes: a box for a household, a larger box for regular use, and a carton for a treatment room. Pack sizes are confirmed with each manufacturer, so some will change before ordering opens.</p>
+          <p style="margin:0 0 18px;font-size:17px;line-height:1.62;color:#3A3A38">Pack sizes vary by product. Each listing shows the proposed counts for individual packs, boxes or cartons. These may change before ordering opens.</p>
           <p style="margin:0 0 18px;font-size:17px;line-height:1.62;color:#3A3A38">There will be no minimum order. One box is a normal thing to want.</p>
         </div>
       </div>
@@ -384,7 +411,7 @@
       <div style="max-width:1440px;margin:0 auto;padding:clamp(48px,7vw,96px) clamp(20px,5vw,72px)">
         <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(min(320px,100%),1fr));gap:clamp(28px,4vw,64px);align-items:start">
           <div>
-            <h2 style="font-family:'Archivo',sans-serif;font-weight:600;font-size:clamp(26px,3vw,40px);letter-spacing:-.03em;line-height:1.05;margin:0 0 16px">Questions about ordering</h2>
+            <h2 style="font-family:'Archivo',sans-serif;font-weight:600;font-size:clamp(26px,3vw,40px);letter-spacing:-.03em;line-height:1.05;margin:0 0 16px">Plans for launch. Ordering is closed.</h2>
             <p style="margin:0;font-size:17.5px;line-height:1.55;color:#3A3A38;max-width:52ch">If yours is not here, the contact form routes to the person who can answer it.</p>
           </div>
           <div style="border-top:1px solid #E3E3E1">
@@ -418,7 +445,7 @@
             <p style="margin:0;font-size:16px;line-height:1.55;color:#3A3A38;max-width:46ch">We are still building the range. Leave an address and we will tell you what has come in, without making a project of it.</p>
           </div>
           <div>
-            <form data-gp-subscribe data-gp-source="/shop" data-gp-interest="general" novalidate style="display:flex;flex-wrap:wrap;gap:10px">
+            <form data-gp-subscribe method="post" action="/api/subscribe" data-gp-source="/shop" data-gp-interest="general" novalidate style="display:flex;flex-wrap:wrap;gap:10px">
               <label for="gp-sub-email" style="position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap">Email address</label>
               <input id="gp-sub-email" name="email" type="email" inputmode="email" autocomplete="email" placeholder="you@example.com.au" style="width:100%;padding:13px 15px;border:1px solid #C4C4C2;border-radius:12px;font-family:'Archivo',sans-serif;font-size:16px;background:#FFF;color:#0E0E0E;flex:1 1 240px">
               <input name="website" type="text" tabindex="-1" autocomplete="off" aria-hidden="true" style="position:absolute;left:-9999px;width:1px;height:1px">
@@ -448,6 +475,7 @@
         ev.preventDefault();
         var status = form.querySelector('[data-gp-status]');
         var button = form.querySelector('button');
+        if (button.disabled) return;
         function say(msg, ok) {
           status.textContent = msg;
           status.style.color = ok ? '#1C4034' : '#8A2B22';
@@ -457,6 +485,11 @@
           say('That does not look like an email address.', false);
           return;
         }
+        if (location.hostname.endsWith('.vercel.app')) {
+          say('Preview only. No address was saved.', false);
+          return;
+        }
+        var trap = form.querySelector('[name=website]').value;
         button.disabled = true;
         say('Just a moment.', true);
         fetch('/api/subscribe', {
@@ -468,21 +501,22 @@
             interest: form.getAttribute('data-gp-interest') || 'general',
             option: form.getAttribute('data-gp-option') || '',
             pack: form.getAttribute('data-gp-pack') || '',
-            website: form.querySelector('[name=website]').value
+            website: trap
           })
         }).then(function (r) {
-          return r.json().catch(function () { return { ok: r.ok }; });
+          return r.json().then(function (d) {
+            if (!r.ok || !d || d.ok !== true) return { ok: false, message: d && d.message };
+            return { ok: true };
+          });
         }).then(function (d) {
           if (d && d.ok) {
             form.querySelector('[name=email]').value = '';
             say(form.getAttribute('data-gp-done') || 'You are on the list. Thanks.', true);
-            // Counted, when analytics is on. The page and the product go with
-            // it and the address never does.
-            if (window.gpTrack) {
-              window.gpTrack(form.hasAttribute('data-gp-product') ? 'product_interest' : 'sign_up', {
-                source: form.getAttribute('data-gp-source') || location.pathname,
-                interest: form.getAttribute('data-gp-interest') || 'general'
-              });
+            // A filled trap gets a friendly response but saves nothing.
+            if (!trap.trim() && window.gpTrack) {
+              try {
+                window.gpTrack(form.hasAttribute('data-gp-product') ? 'product_interest' : 'sign_up');
+              } catch (_) { /* A collector failure must not undo a real success. */ }
             }
           } else {
             say((d && d.message) || 'Something went wrong. Try again in a minute.', false);

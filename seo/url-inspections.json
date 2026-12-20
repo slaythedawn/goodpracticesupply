@@ -1,0 +1,10 @@
+{
+  "source": "Google Search Console URL Inspection. Each path records the last crawl date. Null means no crawl date was returned.",
+  "checked": "2026-12-20",
+  "pages": {
+    "/directory/sharps-disposal-sydney": "2026-12-04",
+    "/learn/needle-gauge-chart": "2026-12-02",
+    "/shop/clinic-disposal/sharps-container-bench": "2026-11-02",
+    "/shop/syringes-needles/u-100-insulin-syringes": null
+  }
+}

@@ -69,13 +69,21 @@
    "quote": null,
    "phone": "(07) 3810 6666",
    "updated": null,
-   "note": "We read the council’s general waste and household hazardous waste pages. Neither mentions needles, syringes or sharps."
+   "note": "We could not confirm current conditions for household sharps on the city’s hazardous waste page. Ask the council where to take your container and which local rules apply.",
+   "secondary": {
+    "url": "https://www.health.qld.gov.au/public-health/topics/mental-health-alcohol-and-other-drugs/for-healthcare-providers/clinical-guidelines-policies-and-resources/cards-also-looking-for/programs-and-services/queensland-needle-and-syringe-program",
+    "label": "Read Queensland Health’s disposal guidance",
+    "note": "Queensland Health says local rules vary. For equipment used at home, see the section on disposal outside the Needle and Syringe Program."
+   },
+   "checked": "20 December 2026",
+   "gap_answer": "Call Ipswich City Council on (07) 3810 6666 to check current arrangements for household sharps. We could not verify a return point for full containers.",
+   "gap_desc": "Check current sharps disposal rules with Ipswich City Council on (07) 3810 6666. Find its waste guide and Queensland Health information. Checked 20 December 2026."
   },
   {
    "council": "Lockyer Valley",
    "slug": "lockyer-valley",
-   "url": "https://www.lockyervalley.qld.gov.au/our-services/waste-management/waste-and-recycling-tricky-items",
-   "page_title": "Waste and Recycling Tricky Items",
+   "url": "https://www.lockyervalley.qld.gov.au/our-services/waste-management/waste-collection-faqs",
+   "page_title": "Waste Collection FAQs",
    "status": "none",
    "routes": [],
    "listed": null,
@@ -85,7 +93,15 @@
    "quote": null,
    "phone": "1300 005 872",
    "updated": null,
-   "note": "The council’s tricky items page and its waste handbook do not mention needles, syringes or sharps."
+   "note": "The council also excludes medical waste, including loose needles and syringes, from the red lid bin. Ask about a full, sealed container specifically.",
+   "secondary": {
+    "url": "https://www.health.qld.gov.au/public-health/topics/mental-health-alcohol-and-other-drugs/for-healthcare-providers/clinical-guidelines-policies-and-resources/cards-also-looking-for/programs-and-services/queensland-needle-and-syringe-program",
+    "label": "Read Queensland Health’s disposal guidance",
+    "note": "Queensland Health says local rules vary. For equipment used at home, see the section on disposal outside the Needle and Syringe Program."
+   },
+   "exclusion": "Lockyer Valley excludes syringes and sharps containers from the recycling bin.",
+   "checked": "20 December 2026",
+   "gap_desc": "Lockyer Valley excludes sharps containers from the recycling bin. Find the council contact and Queensland Health guidance. Checked 20 December 2026."
   },
   {
    "council": "Logan",
@@ -189,8 +205,8 @@
   {
    "council": "Noosa",
    "slug": "noosa",
-   "url": "https://www.noosa.qld.gov.au/files/assets/public/v/2/environment-and-waste/documents/nc_a_z-guide.pdf",
-   "page_title": "Recycling Guide",
+   "url": "https://www.noosa.qld.gov.au/files/assets/public/v/2/environment-and-waste/documents/nc_a_z-guide.pdf#page=5",
+   "page_title": "Recycling guide (PDF, page 5)",
    "status": "none",
    "routes": [],
    "listed": null,
@@ -200,7 +216,15 @@
    "quote": null,
    "phone": "(07) 5329 6500",
    "updated": null,
-   "note": "The council’s recycling guide marks sharps as something that can be taken to a drop-off centre. It does not say which one, and sharps are not on the list of items its resource recovery centres take."
+   "note": "Page 5 marks sharps for special disposal at a collection centre. It does not identify which centre accepts them. Ask the council for a location and any container limits.",
+   "secondary": {
+    "url": "https://www.health.qld.gov.au/public-health/topics/mental-health-alcohol-and-other-drugs/for-healthcare-providers/clinical-guidelines-policies-and-resources/cards-also-looking-for/programs-and-services/queensland-needle-and-syringe-program",
+    "label": "Read Queensland Health’s disposal guidance",
+    "note": "Queensland Health says local rules vary. For equipment used at home, see the section on disposal outside the Needle and Syringe Program."
+   },
+   "exclusion": "Noosa’s recycling guide excludes sharps from the landfill bin.",
+   "checked": "20 December 2026",
+   "gap_desc": "Noosa excludes sharps from the landfill bin. Call (07) 5329 6500 to confirm which collection centre takes full sharps containers. Checked 20 December 2026."
   },
   {
    "council": "Redland",
@@ -281,7 +305,15 @@
    "quote": null,
    "phone": "(07) 5540 5111",
    "updated": null,
-   "note": "The only mention we found says sharps and needles must not go in the yellow-lid recycling bin. It does not say where they do go."
+   "note": "The council lists sharps under items to keep out of recycling. We could not confirm a collection point or a household disposal service.",
+   "secondary": {
+    "url": "https://www.health.qld.gov.au/public-health/topics/mental-health-alcohol-and-other-drugs/for-healthcare-providers/clinical-guidelines-policies-and-resources/cards-also-looking-for/programs-and-services/queensland-needle-and-syringe-program",
+    "label": "Read Queensland Health’s disposal guidance",
+    "note": "Queensland Health says local rules vary. For equipment used at home, see the section on disposal outside the Needle and Syringe Program."
+   },
+   "exclusion": "Scenic Rim excludes sharps and needles from the yellow lid recycling bin.",
+   "checked": "20 December 2026",
+   "gap_desc": "Scenic Rim excludes sharps from the yellow lid bin. Find council contact details and Queensland Health’s disposal guidance. Checked 20 December 2026."
   },
   {
    "council": "Somerset",
@@ -297,7 +329,12 @@
    "quote": null,
    "phone": "(07) 5424 4000",
    "updated": null,
-   "note": "The council’s waste and recycling pages do not mention needles, syringes or sharps. It sends residents to a bin app that we could not read."
+   "note": "The council’s waste and recycling pages do not mention needles, syringes or sharps. It sends residents to a bin app that we could not read.",
+   "secondary": {
+    "url": "https://www.health.qld.gov.au/public-health/topics/mental-health-alcohol-and-other-drugs/for-healthcare-providers/clinical-guidelines-policies-and-resources/cards-also-looking-for/programs-and-services/queensland-needle-and-syringe-program",
+    "label": "Read Queensland Health’s disposal guidance",
+    "note": "Queensland Health says local rules vary. For equipment used at home, see the section on disposal outside the Needle and Syringe Program."
+   }
   },
   {
    "council": "Sunshine Coast",
@@ -313,7 +350,13 @@
    "quote": null,
    "phone": "(07) 5475 7272",
    "updated": null,
-   "note": "The council has an A to Z disposal guide, but we could read only the first part of it and found no sharps entry there."
+   "note": "We could not verify a sharps entry in the council’s online guide. Ask the council which local service accepts full containers.",
+   "secondary": {
+    "url": "https://www.health.qld.gov.au/public-health/topics/mental-health-alcohol-and-other-drugs/for-healthcare-providers/clinical-guidelines-policies-and-resources/cards-also-looking-for/programs-and-services/queensland-needle-and-syringe-program",
+    "label": "Read Queensland Health’s disposal guidance",
+    "note": "Queensland Health says local rules vary. For equipment used at home, see the section on disposal outside the Needle and Syringe Program."
+   },
+   "checked": "20 December 2026"
   },
   {
    "council": "Toowoomba",

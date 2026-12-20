@@ -97,10 +97,10 @@ def first_sentence(text):
     return m.group(1) if m else text
 
 
-def page_head(trail, meta, title, answer, note):
+def page_head(trail, meta, title, answer, note, actions=''):
     image, alt = head_photo(title + ' ' + meta)
     return U.page_head(trail, meta, title, first_sentence(answer), first_sentence(note),
-                       image=image, alt=alt)
+                       image=image, alt=alt, actions=actions)
 
 
 # ------------------------------------------------------------- where to go next
@@ -195,7 +195,7 @@ ROUTE_KINDS = [
     ('Waste facilities', ('waste facilit', 'landfill', 'recycling centre')),
     ('Household bin', ('general waste bin', 'garbage bin')),
 ]
-NO_ANSWER = 'No answer published'
+NO_ANSWER = 'No option confirmed by council'
 ROUTE_PHRASE = {'Pharmacies': 'name pharmacies', 'Public sharps bins': 'name public sharps bins',
                 'Hospitals and health services': 'name a hospital or health service',
                 'Needle and syringe programs': 'name needle and syringe programs',
@@ -213,26 +213,44 @@ def sharps_kinds(r):
     return out
 
 
+def sharps_actions(r, own=None):
+    """Keep the council's list live. Never duplicate a roster of pharmacies here."""
+    label = r.get('page_label', 'View council page')
+    if r.get('listed') and re.fullmatch(r'\w+ pharmacies', r['listed']):
+        label = 'View the %s' % r['listed']
+    return U.actions(r['url'], label, r.get('phone'),
+                     more=('%s in full' % r['council'], own) if own else None,
+                     phone_first=r['status'] != 'found')
+
+
 def sharps_entry(r, checked, gap_advice=GAP_ADVICE, own=None, alone=False):
     """One council. own is the address of its own page, linked from the list.
     alone is the entry on that page, where nothing is folded away."""
+    checked = r.get('checked', checked)
     facets = {'where': sharps_kinds(r), 'cost': ['Free'] if r.get('cost') == 'Free' else []}
     owner_s = r.get('owner_s', 'the council’s')
-    acts = U.actions(r['url'], r.get('page_label', 'Council page'), r.get('phone'),
-                     more=('%s in full' % r['council'], own) if own and not alone else None)
+    # The standalone page puts these same actions directly below the heading.
+    acts = '' if alone else sharps_actions(r, own)
+    secondary = ''
+    if r.get('secondary'):
+        s = r['secondary']
+        secondary = U.para('%s %s' % (E(s['note']), U.xlink(s['url'], s['label'])), raw=True)
     if r['status'] != 'found':
-        more = (U.para(r['note'])
-                + '<p>%s %s.</p>' % (E(r.get('gap_advice', gap_advice)), U.xlink(r['url'], 'here'))
+        more = (U.para(r['note']) + secondary
+                + '<p>%s %s.</p>' % (E(r.get('gap_advice', gap_advice)), U.xlink(r['url'], r['page_title']))
                 + U.fine('Checked %s.' % checked))
-        gap = '<p data-d="gap">%s</p>' % E(r.get('gap_label', 'No instructions found on the council’s website.'))
-        return U.item(r['council'], r['url'], tags=[(NO_ANSWER, 'mute')],
-                      summary=gap + more if alone else gap,
+        gap = '<p data-d="gap">%s</p>' % E(r.get('exclusion') or r.get('gap_label') or
+                                            'We could not confirm a local option on the council’s website.')
+        question = U.para('Ask the council “Where can I take my full household sharps container, '
+                          'and are there any size limits or fees?”')
+        return U.item(r['council'], r['url'], tags=[('Exclusion only' if r.get('exclusion') else NO_ANSWER, 'mute')],
+                      summary=question + more if alone else gap,
                       more='' if alone else more, more_label='What we found', facets=facets,
                       ident=r['slug'], acts=acts, feature=alone, index=not alone)
     where = E('. '.join(r['routes']) + '.')
     if r.get('listed'):
         where += ' <span data-d="k">The page listed %s.</span>' % E(r['listed'])
-    summary = '<p>%s</p>' % where
+    summary = '<p>%s</p>' % where + secondary
     if r.get('places'):
         summary += U.sites(r['places'], 'Drop-off addresses' if len(r['places']) > 1 else 'Drop-off address')
     tags = []
@@ -275,9 +293,8 @@ def _sydney_answer(n, rows):
 
 
 def _melbourne_answer(n, rows):
-    return ('Most Melbourne councils hand out sharps containers at a council service centre '
-            'and take them back full: %d of the %d councils with a published answer do, and '
-            '%d say the service is free. %s say the council takes no sharps and name health '
+    return ('In Melbourne, %d of the %d councils with published information list a '
+            'council service centre and %d describe a free service. %s say the council takes no sharps and name health '
             'services and pharmacies instead. None tells residents to use a household bin. '
             'For %d councils we could find no usable instructions.'
             % (n['centre'], n['found'], n['free'], {2: 'Two'}.get(n['declines'], str(n['declines'])),
@@ -294,12 +311,10 @@ def _seq_answer(n, rows):
 
 
 def _perth_answer(n, rows):
-    return ('Most Greater Perth councils publish no answer. For %d of the %d councils we '
-            'could find no page that says where a resident’s own sharps go, and several of '
-            'those say only where sharps are not accepted. The %d that do answer name '
-            'different routes: a pharmacy, a waste facility, a hospital, the council office, '
-            'or in %d cases the general waste bin in a rigid container.'
-            % (n['gaps'], n['total'], n['found'], n['bin']))
+    return ('We found household sharps disposal options on %d of the %d Greater Perth '
+            'council websites. Some of the other councils only list places that refuse '
+            'sharps. Check with your council before travelling.'
+            % (n['found'], n['total']))
 
 
 COUNCIL_ROUTES = ('A council service centre', 'A sharps bin at a council site',
@@ -334,9 +349,9 @@ def _hobart_answer(n, rows):
 
 def _newcastle_answer(n, rows):
     return ('Around Newcastle and the Central Coast, %s of the %s councils with a published answer '
-            'name participating pharmacies, and every one names a sharps bin at a hospital or a '
-            'public site. %s say the service is free. For %s we could find no instructions.'
-            % (_w(n['pharmacy']), _w(n['found']), _w(n['free'], True), _w(n['gaps'])))
+            'name participating pharmacies. %s councils say the service is free. '
+            'Check each council’s list for public sharps bins and any conditions.'
+            % (_w(n['pharmacy']), _w(n['found']), _w(n['free'], True)))
 
 
 def _geelong_answer(n, rows):
@@ -383,17 +398,17 @@ SHARPS_REGIONS = {
         file='sharps-sydney.json', short='Sydney',
         title='Sharps disposal in Sydney, council by council',
         desc=('Where household sharps go in each of the %d Greater Sydney council areas, '
-              'from each council’s own page, checked %s.'),
+              'from each council’s own page. Full list checked %s.'),
         answer=_sydney_answer,
         how=('Sharps means used needles, syringes, pen needles and lancets. In New South Wales '
              'the arrangements for getting rid of them are made council by council, and there is '
-             'no single list. This page is one: what each Greater Sydney council’s own website '
-             'said on %(checked)s.',
+             'no single list. We reviewed Greater Sydney council websites '
+             'on %(checked)s. Each entry shows its latest check.',
              'We record the kinds of place each council names, what it says about the container '
              'and the cost, and a sentence or two in its own words. We do not copy the lists of '
              'pharmacies. They change, and the council’s page is where the current list is.',
-             'The councils do not agree with each other. Most say sharps never go in a household '
-             'bin, and two say they may in some circumstances. Some accept any puncture proof '
+             'Two councils allow the household bin in specific circumstances. '
+             'Some councils accept any puncture proof '
              'container and others only a medical grade one. Follow your own council. What a '
              'sharps container is, and what goes in it, is covered in '
              '[Sharps disposal, state by state](/learn/sharps-disposal-australia).')),
@@ -401,13 +416,13 @@ SHARPS_REGIONS = {
         file='sharps-melbourne.json', short='Melbourne',
         title='Sharps disposal in Melbourne, council by council',
         desc=('Where household sharps go in each of the %d Greater Melbourne council areas, '
-              'from each council’s own page, checked %s.'),
+              'from each council’s own page. Full list checked %s.'),
         answer=_melbourne_answer,
         gap_advice='Ring the council and ask. The page we read is',
-        how=('Sharps means used needles, syringes, pen needles and lancets. In Victoria most '
-             'councils run their own exchange: a resident collects a sharps container from a '
-             'council service centre and brings it back full. This page sets out what each '
-             'Greater Melbourne council’s own website said on %(checked)s.',
+        how=('Sharps means used needles, syringes, pen needles and lancets. Some Melbourne '
+             'councils let residents collect an empty sharps container at a service centre '
+             'and return it there when full. We reviewed the Greater Melbourne '
+             'council websites on %(checked)s. Each entry shows its latest check.',
              'We record the kinds of place each council names, what it says about the container '
              'and the cost, and a sentence or two in its own words. Lists of pharmacies and '
              'public bins are counted, not copied, because they change.',
@@ -425,16 +440,15 @@ SHARPS_REGIONS = {
         file='sharps-south-east-queensland.json', short='Brisbane and South East Queensland',
         title='Sharps disposal in Brisbane, council by council',
         desc=('Where household sharps go in %d Brisbane and South East Queensland council areas, '
-              'from each council’s own page, checked %s.'),
+              'from each council’s own page. Full list checked %s.'),
         answer=_seq_answer,
         gap_advice='Ring the council and ask. The page we read is',
         state_pages=(_state_page,),
         how=('Sharps means used needles, syringes, pen needles and lancets. Queensland differs '
              'from New South Wales and Victoria. Its health department says that in some council '
              'areas a sealed container of used sharps can legally go in the household rubbish '
-             'bin, and tells people to check with their council first. This page is that check '
-             'for Brisbane and the councils around it: what each one’s own website said on '
-             '%(checked)s.',
+             'bin, and tells people to check with their council first. We reviewed Brisbane and surrounding '
+             'council websites on %(checked)s. Each entry shows its latest check.',
              'We record where each council says sharps go, what it says about the container, and '
              'a sentence or two in its own words. Lists of sites are counted, not copied.',
              'Where a council allows the household bin, it is for a sealed, rigid, puncture '
@@ -452,14 +466,14 @@ SHARPS_REGIONS = {
         file='sharps-perth.json', short='Perth',
         title='Sharps disposal in Perth, council by council',
         desc=('Where household sharps go in each of the %d Greater Perth council areas, '
-              'from each council’s own page, checked %s.'),
+              'from each council’s own page. Full list checked %s.'),
         answer=_perth_answer,
         gap_advice='Ring the council and ask. The page we read is',
         state_pages=(_state_page,),
         how=('Sharps means used needles, syringes, pen needles and lancets. In Western '
              'Australia there is no single list of where they go, and the councils around '
-             'Perth say less about it than the councils in Sydney or Melbourne. This page '
-             'sets out what each Greater Perth council’s own website said on %(checked)s.',
+             'Perth say less about it than the councils in Sydney or Melbourne. We reviewed '
+             'Greater Perth council websites on %(checked)s. Each entry shows its latest check.',
              'We record where each council says sharps go, what it says about the container '
              'and the cost, and a sentence or two in its own words. Lists of sites are '
              'counted, not copied.',
@@ -483,14 +497,14 @@ SHARPS_REGIONS = {
         file='sharps-adelaide.json', short='Adelaide',
         title='Sharps disposal in Adelaide, council by council',
         desc=('Where household sharps go in each of the %d Greater Adelaide council areas, '
-              'from each council’s own page, checked %s.'),
+              'from each council’s own page. Full list checked %s.'),
         answer=_adelaide_answer,
         gap_advice='Ring the council and ask. The page we read is',
         state_pages=(_state_page,),
         how=('Sharps means used needles, syringes, pen needles and lancets. South Australia '
              'is the one state among those we have read where the household bin is ruled out '
-             'by law, in the words quoted below. This page sets out where each Greater '
-             'Adelaide council’s own website said sharps go instead, on %(checked)s.',
+             'by law, in the words quoted below. We reviewed Greater Adelaide council '
+             'websites on %(checked)s. Each entry shows its latest check.',
              'We record the kinds of place each council names, what it says about the '
              'container and the cost, and a sentence or two in its own words. Lists of '
              'pharmacies are counted, not copied, because they change.',
@@ -506,48 +520,47 @@ SHARPS_REGIONS = {
         file='sharps-hobart.json', short='Hobart',
         title='Sharps disposal in Hobart, council by council',
         desc=('Where household sharps go in the %d Greater Hobart council areas, with the 24 hour '
-              'sharps bins the state lists. From each council’s own page, checked %s.'),
+              'sharps bins the state lists. Full list checked %s.'),
         answer=_hobart_answer,
         gap_advice='Ring the council and ask. The page we read is',
         state_pages=(_state_page,),
         how=('Sharps means used needles, syringes, pen needles and lancets. In Tasmania the state '
              'health department says the public can return sharps containers to every local council '
-             'except Tasman, to 24 hour community sharps bins and to a few pharmacies. This page sets '
-             'out what each Greater Hobart council’s own website said on %(checked)s.',
+             'except Tasman, to 24 hour community sharps bins and to a few pharmacies. We reviewed '
+             'Greater Hobart council websites on %(checked)s. Each entry shows its latest check.',
              RECORD,
-             'Half of these councils say nothing we could read. The state says they take containers '
-             'all the same, so ring before you travel. The pharmacies the state lists as taking '
+             'Where the council website has no instructions, call the council to confirm '
+             'a location before you travel. The pharmacies the state lists as taking '
              'containers are all in the Launceston area.',
              BUSINESS)),
     'sharps-disposal-newcastle': dict(
         file='sharps-newcastle.json', short='Newcastle and the Hunter',
         title='Sharps disposal in Newcastle, council by council',
         desc=('Where household sharps go in %d council areas across Newcastle, the Hunter and the '
-              'Central Coast, from each council’s own page, checked %s.'),
+              'Central Coast, from each council’s own page. Full list checked %s.'),
         answer=_newcastle_answer,
         gap_advice='Ring the council and ask. The page we read is',
         state_pages=(_state_page,),
         how=('Sharps means used needles, syringes, pen needles and lancets. In New South Wales the '
-             'arrangements are made council by council, and there is no single list. This page sets '
-             'out what the councils of Newcastle, the Hunter and the Central Coast said on their own '
-             'websites on %(checked)s.',
+             'arrangements are made council by council, and there is no single list. We reviewed '
+             'Newcastle, Hunter and Central Coast council websites on %(checked)s. '
+             'Each entry shows its latest check.',
              RECORD,
-             'Four of these councils say in words that sharps never go in a household bin, and none '
-             'allows it. They differ on the container: some accept any rigid, puncture resistant '
+             'Council rules vary. Some accept any rigid, puncture resistant '
              'plastic container, and some do not say.',
              BUSINESS)),
     'sharps-disposal-geelong': dict(
         file='sharps-geelong.json', short='Geelong',
         title='Sharps disposal in Geelong, council by council',
         desc=('Where household sharps go in %d council areas across Geelong, the Bellarine and the '
-              'Surf Coast, from each council’s own page, checked %s.'),
+              'Surf Coast, from each council’s own page. Full list checked %s.'),
         answer=_geelong_answer,
         gap_advice='Ring the council and ask. The page we read is',
         how=('Sharps means used needles, syringes, pen needles and lancets. In Victoria each council '
-             'makes its own arrangements. This page sets out what the councils of Geelong, the '
-             'Bellarine and the Surf Coast said on their own websites on %(checked)s.',
+             'makes its own arrangements. We reviewed council websites across Geelong, the '
+             'Bellarine and the Surf Coast on %(checked)s. Each entry shows its latest check.',
              RECORD,
-             'The two councils that answer both use drop-off bins that take a sealed container, and '
+             'The two councils that answer both use drop-off bins, and '
              'neither tells residents to use a household bin. The other two list sharps among the '
              'things a kerbside bin will not take, and stop there.',
              BUSINESS)),
@@ -555,15 +568,15 @@ SHARPS_REGIONS = {
         file='sharps-darwin.json', short='Darwin',
         title='Sharps disposal in Darwin, council by council',
         desc=('Where household sharps go in the %d Greater Darwin council areas, Darwin, Palmerston '
-              'and Litchfield, from each council’s own page, checked %s.'),
+              'and Litchfield, from each council’s own page. Full list checked %s.'),
         answer=_darwin_answer,
         gap_advice='Ring the council and ask. The page we read is',
         how=('Sharps means used needles, syringes, pen needles and lancets. The Northern Territory '
              'has no single list of where a resident’s own sharps go. The Territory Government’s '
              'needle and syringe program page says the program’s three primary outlets, in Darwin, '
              'Palmerston and Alice Springs, offer 24 hour disposal. Their addresses are on '
-             '[our Northern Territory list](/directory/needle-and-syringe-programs-nt). This page '
-             'sets out what each Greater Darwin council’s own website said on %(checked)s.',
+             '[our Northern Territory list](/directory/needle-and-syringe-programs-nt). We reviewed '
+             'Greater Darwin council websites on %(checked)s. Each entry shows its latest check.',
              RECORD,
              'None of the three councils has a page about sharps. What each says is an entry in a '
              'recycling guide, or a line in a list of things a transfer station will not take.',
@@ -607,7 +620,7 @@ def sharps_page(slug):
     trail = [('Home', '/'), ('Directory', '/directory'), ('Sharps disposal, ' + copy['short'], None)]
     m = ['<main>\n']
     a = m.append
-    a(page_head(trail, 'Directory · %d councils · checked %s' % (n['total'], data['checked']),
+    a(page_head(trail, 'Directory · %d councils · full list checked %s' % (n['total'], data['checked']),
                 title, answer, SHARPS_NOTE))
 
     kinds = [k for k, _ in ROUTE_KINDS] + [NO_ANSWER]
@@ -625,10 +638,13 @@ def sharps_page(slug):
 
     named = [(k, c) for k, c in where if k != NO_ANSWER and c]
     top = max(named, key=lambda x: x[1]) if named else None
-    figures = [(n['found'], 'of %d councils publish an answer' % n['total'])]
+    figures = [(n['found'], 'of %d councils with a published answer' % n['total'])]
     if top:
-        figures.append((top[1], ROUTE_PHRASE[top[0]]))
-    figures += [(n['free'], 'say the service is free'), (n['gaps'], 'publish no answer we could find')]
+        phrase = ROUTE_PHRASE[top[0]]
+        if top[1] == 1:
+            phrase = phrase.replace('name ', 'names ').replace('allow ', 'allows ')
+        figures.append((top[1], phrase))
+    figures += [(n['free'], 'says the service is free' if n['free'] == 1 else 'say the service is free'), (n['gaps'], 'without a confirmed council answer')]
     how = [para % {'checked': data['checked']} for para in copy['how']]
     how.append('If something here is out of date, [tell us](/contact) and we will correct it.')
     how += [extra(data) for extra in copy.get('state_pages', ())]
@@ -637,7 +653,6 @@ def sharps_page(slug):
     a(U.shell(side, [
         U.stats(figures),
         state_places(data),
-        U.finder('/directory/' + slug),
         '<p data-d="tip">%s</p>\n' % EL(
             'Not sure what counts as a sharps container? '
             '[What one is, and what to look for](/learn/sharps-disposal-australia).'),
@@ -655,7 +670,7 @@ def sharps_page(slug):
             U.fine('Compiled by Good Practice Supply, an Australian supplier of medical '
                    'consumables, from each council’s public website. We are not affiliated '
                    'with any council.')]),
-    ]))
+    ], lead=U.finder(path)))
     a('  </main>')
     return path, title, desc, ''.join(m), head(path, title, desc,
                                                [('Home', '/'), ('Directory', '/directory'), (title, path)])
@@ -710,11 +725,12 @@ def council_heading(r, state):
 
 
 def council_desc(r, state, checked):
-    if r.get('gap_desc'):
+    checked = r.get('checked', checked)
+    if r['status'] != 'found' and r.get('gap_desc') and checked in r['gap_desc']:
         text = r['gap_desc']
     elif r['status'] != 'found':
-        text = ('We found no instructions for household sharps on the %s council website on %s. '
-                'What to do, and what %s says.' % (r['council'], checked, STATE_NAMES[state]))
+        text = ('Household sharps disposal in %s, %s. Check the council’s contact details '
+                'and what we could confirm on %s.' % (r['council'], state, checked))
     else:
         routes = list(r['routes'])
         while True:
@@ -726,7 +742,36 @@ def council_desc(r, state, checked):
         if len(text) > 168:
             text = ('Where household sharps go in the %s council area, %s, taken from the '
                     'council’s own page and checked on %s.' % (r['council'], state, checked))
-    return text
+    return text.replace("in the The Hills Shire", "in The Hills Shire")
+
+
+def ryde_handout(r, checked):
+    """Print the source, not a list of pharmacies that could become stale.
+
+    The static QR asset encodes the canonical Ryde page and has a four module
+    margin. Regenerate it if that URL ever changes.
+    """
+    url = 'https://goodpracticesupply.com.au/directory/sharps-disposal-sydney/ryde'
+    return (
+        '<div data-d="print-action"><button type="button" data-d="print">Print Ryde guide</button>'
+        '<span>One page with a QR link to this guide.</span></div>'
+        '<section data-d="handout">'
+        '<p>Good Practice Supply &nbsp; / &nbsp; Community directory</p>'
+        '<h2>Household sharps disposal in Ryde</h2>'
+        '<p>The City of Ryde lists participating pharmacies for residents. '
+        'Check the council’s current list for an address and phone number.</p>'
+        '<h3>Before you go</h3>'
+        '<p>The council requires a medical grade sharps container. A pharmacy may be full. '
+        'Call ahead to confirm it can take your container.</p>'
+        '<h3>Find the current list</h3>'
+        '<p>Visit the City of Ryde website and search for “Medical Waste”, '
+        'or call the council on %s.</p>'
+        '<p>City of Ryde, %s. Checked %s.</p><p>%s</p>'
+        '<div><img src="/brand/ryde-directory.svg" width="148" height="148" '
+        'alt="QR code for the Good Practice Supply Ryde guide">'
+        '<p>Scan to open the guide and follow the council link.<br>%s</p></div>'
+        '<p>Good Practice Supply is independent of the council.</p></section>'
+        % (E(r['phone']), E(r['page_title']), E(checked), E(r['url']), E(url)))
 
 
 def council_page(slug, r):
@@ -737,23 +782,33 @@ def council_page(slug, r):
     n = sharps_counts(rows)
     path = council_path(slug, r)
     title = council_title(r, state)
-    desc = council_desc(r, state, data['checked'])
+    checked = r.get('checked', data['checked'])
+    desc = council_desc(r, state, checked)
     region = '/directory/' + slug
-    if r['status'] == 'found':
-        answer = ('On %s the council’s own page named these for household sharps: %s. Cost: %s.'
-                  % (data['checked'], '; '.join(r['routes']), r['cost']))
+    ryde = (path == '/directory/sharps-disposal-sydney/ryde' and r['status'] == 'found'
+            and r.get('listed') and r.get('phone'))
+    if ryde:
+        cost = ' for free' if r['cost'] == 'Free' else ''
+        answer = ('The City of Ryde lists %s where residents can drop off household sharps%s.'
+                  % (r['listed'], cost))
+    elif r['status'] == 'found':
+        routes = [route if route.startswith('Diabetes SA') else route[:1].lower() + route[1:]
+                  for route in r['routes']]
+        options = ', '.join(routes[:-1]) + ' or ' + routes[-1] if len(routes) > 1 else routes[0]
+        answer = 'For household sharps, the council lists %s.' % options
+    elif r.get('exclusion'):
+        answer = r['exclusion']
     elif r.get('gap_answer'):
         answer = r['gap_answer']
     else:
-        answer = ('We could not find instructions for household sharps on this council’s website '
-                  'when we read it on %s. That is not the same as no service. The council is the '
-                  'one to ask.' % data['checked'])
+        answer = ('We could not verify a local option on the council’s website, '
+                  'so check directly with the council before you travel.')
     trail = [('Home', '/'), ('Directory', '/directory'),
              ('Sharps disposal, ' + copy['short'], region), (r['council'], None)]
     m = ['<main>\n']
     a = m.append
-    a(page_head(trail, 'Sharps disposal · %s · checked %s' % (data['region'], data['checked']),
-                council_heading(r, state), answer, SHARPS_NOTE))
+    a(page_head(trail, 'Sharps disposal · %s · checked %s' % (data['region'], checked),
+                council_heading(r, state), answer, SHARPS_NOTE, actions=sharps_actions(r)))
 
     nearby = list(RELATED['sharps'])
     code = next((c for c, s in STATE_SHARPS.items() if slug in s), None)
@@ -777,8 +832,9 @@ def council_page(slug, r):
     after_answer = ['Arrangements change, and a council page can be out of date. Check the '
                     'council’s page, or ring, before you travel with a full container.']
     a(U.shell(side, [
-        U.section('What the council’s page says',
-                  [sharps_entry(r, data['checked'], copy.get('gap_advice', GAP_ADVICE), alone=True)],
+        ryde_handout(r, checked) if ryde else '',
+        U.section('What the council’s page says' if r['status'] == 'found' else 'What to ask the council',
+                  [sharps_entry(r, checked, copy.get('gap_advice', GAP_ADVICE), alone=True)],
                   key='answer', feature=True, count=False),
         '<p data-d="tip">%s</p>\n' % EL(
             'Not sure what counts as a sharps container? '
@@ -819,7 +875,8 @@ def canberra_page():
     a(page_head(trail, 'Directory · %d drop-off points · checked %s' % (len(r['places']), data['checked']),
                 'Sharps disposal in Canberra', answer,
                 'General information, not advice. The ACT Government’s own page is the authority '
-                'and is linked below. Arrangements change, so check it before you travel.'))
+                'and is linked below. Arrangements change, so check it before you travel.',
+                actions=sharps_actions(r)))
     nearby = list(RELATED['sharps'])
     if nsp_data():
         nearby.insert(1, '/directory/%s-act' % NSP_BASE)
@@ -2048,24 +2105,30 @@ HUB_ICONS = [('sharps-disposal-', 'container'), ('needle-and-syringe', 'pin'), (
              ('sharps-rules', 'doc')]
 
 
+HUB_TITLE = 'Sharps disposal and health services directory'
+HUB_DESCRIPTION = ('Find household sharps disposal by suburb or postcode in Australia. '
+                   'Search for needle exchanges, wound care services and clinical waste collectors.')
+
+
 def hub_page():
-    path, title = '/directory', 'Directory'
-    desc = ('Plain reference lists for people who manage treatment at home and the clinics '
-            'that supply them: who does what, and where, from each organisation’s own page.')
+    path, title, desc = '/directory', HUB_TITLE, HUB_DESCRIPTION
     trail = [('Home', '/'), ('Directory', None)]
     m = ['<main>\n']
     a = m.append
     rows = listing()
-    a(page_head(trail, 'Directory · %d lists' % len(rows), 'Find it near you',
-                'Needle exchanges, sharps disposal, clinical waste collectors and wound care '
-                'services across Australia, with addresses.',
-                'Every entry comes from the organisation’s own page. Nothing is rated or ranked.'))
-    blocks = ['<div data-d="allbox">\n<label for="dir-all">Search every list at once</label>\n'
+    a(page_head(trail, 'Directory · %d lists' % len(rows), 'Find sharps disposal and health services',
+                'Look up your council or search for needle exchanges, clinical waste collectors '
+                'and wound care services across Australia.',
+                'Every entry links to the organisation’s own page. Nothing is rated or ranked.'))
+    idle = 'Search %d lists by name or place.' % len(rows)
+    blocks = ['<div data-d="searches">\n' + U.finder() +
+              '<div data-d="allbox">\n<label for="dir-all">Search all services</label>\n'
               '<input data-d="allq" id="dir-all" type="search" autocomplete="off" '
-              'placeholder="A council, a service, a suburb, an airline">\n'
-              '<p data-d="allhint" data-idle="%s">%s</p>\n<div data-d="results"></div>\n</div>\n'
-              % ((E('%d lists. Type a name or a place to search all of them.' % len(rows)),) * 2),
-              U.finder()]
+              'aria-controls="dir-all-matches" aria-describedby="dir-all-hint" '
+              'placeholder="Council, service, suburb or airline">\n'
+              '<p id="dir-all-hint" role="status" data-d="allhint" data-idle="%s">%s</p>\n'
+              '<div id="dir-all-matches" data-d="results"></div>\n</div>\n</div>\n'
+              % (E(idle), E(idle))]
     placed = set()
     for name, belongs, lead in HUB_GROUPS:
         mine = [r for r in rows if belongs(r[0])]
@@ -2102,8 +2165,7 @@ def hub_page():
 
 # What the rest of the build needs to know about: sitemap, llms.txt, site search.
 def pages():
-    out = [('/directory', 'Directory',
-            'Plain reference lists: who does what, and where, from each organisation’s own page.')]
+    out = [('/directory', HUB_TITLE, HUB_DESCRIPTION)]
     out += [(href, name, line) for href, name, line, _, _ in listing()]
     if nsp_data():
         out += nsp_page_meta(nsp_data())

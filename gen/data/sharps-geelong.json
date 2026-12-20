@@ -152,15 +152,23 @@
    "cost": null,
    "who": null,
    "quote": null,
-   "phone": null,
+   "phone": "(03) 5258 1377",
    "updated": null,
-   "note": "The council’s Rubbish collection page lists “Syringes and needles” under “What can’t be collected?” for the general waste bin, and names nowhere else to take them. Its waste index and specialist recycling pages do not mention sharps."
+   "note": "The council’s rubbish guide covers items the collection service cannot take. It gives no separate destination for a full container.",
+   "secondary": {
+    "url": "https://www.health.vic.gov.au/aod-treatment-services/needle-and-syringe-program",
+    "label": "See the Victorian Department of Health’s contacts",
+    "note": "Victoria’s disposal information line can help with needle and syringe disposal and local service contacts. Call 1300 365 482."
+   },
+   "exclusion": "Queenscliffe excludes syringes and needles from its general waste collection.",
+   "checked": "20 December 2026",
+   "gap_desc": "Queenscliffe excludes needles and syringes from rubbish collection. Find council details and Victoria’s disposal information line. Checked 20 December 2026."
   },
   {
    "council": "Surf Coast",
    "slug": "surf-coast",
-   "url": "https://www.surfcoast.vic.gov.au/Property/Waste-and-recycling/A-Z-waste-recycling-guide",
-   "page_title": "A-Z waste & recycling guide",
+   "url": "https://www.surfcoast.vic.gov.au/Property/Waste-and-recycling/Kerbside-bins/Recycling-bin",
+   "page_title": "Recycling bin (yellow lid)",
    "status": "none",
    "routes": [],
    "listed": null,
@@ -168,9 +176,17 @@
    "cost": null,
    "who": null,
    "quote": null,
-   "phone": null,
+   "phone": "(03) 5261 0600",
    "updated": null,
-   "note": "Most of the council’s site timed out when we read it on 13 December 2026. The one page that loaded in full, on the yellow recycling bin, lists “Hazardous or medical waste such as sharps, or sharps containers” as not accepted. The A-Z waste and recycling guide did not show its entries to us, so an entry may exist there."
+   "note": "The council’s recycling page lists medical waste among items it cannot collect. Ask the shire where a full household container can go.",
+   "secondary": {
+    "url": "https://www.health.vic.gov.au/aod-treatment-services/needle-and-syringe-program",
+    "label": "See the Victorian Department of Health’s contacts",
+    "note": "Victoria’s disposal information line can help with needle and syringe disposal and local service contacts. Call 1300 365 482."
+   },
+   "exclusion": "Surf Coast excludes sharps and sharps containers from the yellow lid recycling bin.",
+   "checked": "20 December 2026",
+   "gap_desc": "Surf Coast excludes sharps containers from recycling. Find the shire’s number and Victoria’s disposal information line. Checked 20 December 2026."
   }
  ]
 }

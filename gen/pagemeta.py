@@ -20,8 +20,8 @@ HERO = ('https://d8j0ntlcm91z4.cloudfront.net/user_302vtY04kC9nbtUjJJAhLoDVMFw/'
 FIXED = {
  '/': dict(
    title='Medical supplies for GP clinics and home',
-   desc=('Syringes, needles, gloves, dressings and diagnostics, with every price '
-         'on the page and no account needed. Sydney based, Australia wide.'),
+   desc=('Browse medical supplies for Australian clinics and home use. Find local '
+         'sharps disposal information, check the needle gauge chart or register product interest.'),
    kind='home', image=HERO),
 
  '/about': dict(
@@ -62,8 +62,8 @@ FIXED = {
 
  '/learn/needle-gauge-chart': dict(
    title='Needle gauge chart',
-   desc=('Needle gauge colours and sizes in mm: pink is 18G, blue 23G, orange 25G, brown 26G, '
-         'grey 27G. Every gauge with its hub colour, diameter and what it is used for.'),
+   desc=('Look up hypodermic needle gauges from 10G to 34G by hub colour or gauge number. '
+         'Compare outer and inner diameters in mm and see which colours repeat.'),
    kind='Article'),
 
  '/tools/reconstitution-calculator': dict(
@@ -108,11 +108,11 @@ GUIDE_DESC = {
    'Testing and injecting day to day: strips and lancets that match your meter, '
    'U-100 syringes or pen needles, and where the used ones are meant to go.',
  'wound-care-at-home':
-   'Cleaning, dressing and covering a wound at home. Which dressing suits which '
-   'wound, when to change it, and when it is time to see somebody instead.',
+   'Compare wound care supplies for home. Read dressing dimensions, check the '
+   'pad and border, and match pack labels to your clinician’s list.',
  'clinic-fit-out':
-   'The full consumables list for a new treatment room, by category, with the '
-   'quantities a practice actually gets through in the first month.',
+   'Plan a treatment room inventory for your clinic. Compare couch roll, gloves, '
+   'swabs and sharps containers by size, pack count and storage location.',
 }
 
 

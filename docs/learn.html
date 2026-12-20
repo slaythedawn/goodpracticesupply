@@ -61,7 +61,7 @@
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://goodpracticesupply.com.au/"},{"@type":"ListItem","position":2,"name":"Guides","item":"https://goodpracticesupply.com.au/learn"}]}</script>
 <!-- /gen:headmeta -->
 <!-- gen:analytics -->
-<script>(function(){if(location.hostname!=='goodpracticesupply.com.au')return;var s=document.createElement('script');s.async=true;s.src='https://www.googletagmanager.com/gtag/js?id=G-FLMMYRVDJK';document.head.appendChild(s);window.dataLayer=window.dataLayer||[];window.gtag=function(){dataLayer.push(arguments);};gtag('js',new Date());gtag('config','G-FLMMYRVDJK');window.gpTrack=function(n,p){gtag('event',n,p||{});};})();</script>
+<script defer src="/gp-analytics.js" data-host="goodpracticesupply.com.au" data-measurement="G-FLMMYRVDJK"></script>
 <!-- /gen:analytics -->
 </head>
 <body>
@@ -240,7 +240,7 @@
         <div style="max-width:54ch">
           <span style="display:inline-block;font-family:'IBM Plex Mono',monospace;font-weight:500;font-size:12px;letter-spacing:.16em;text-transform:uppercase;color:#1C4034;border:1px solid rgba(28,64,52,.3);border-radius:1000px;padding:7px 13px;margin-bottom:20px">Learn</span>
           <h1 style="font-family:'Archivo',sans-serif;font-weight:600;font-size:clamp(32px,3.8vw,52px);letter-spacing:-.035em;line-height:1.02;margin:0 0 16px">The parts nobody explains.</h1>
-          <p style="margin:0;font-size:17.5px;line-height:1.55;color:#3A3A38">Short, plain guides written by the people who sell the equipment. No jargon and nothing assumed.</p>
+          <p style="margin:0;font-size:17.5px;line-height:1.55;color:#3A3A38">Read a syringe scale, compare dressings or find out where to take a full sharps container.</p>
         </div>
       </div>
     </section>
@@ -393,10 +393,10 @@
                 </span>
               </a>
               <a href="/learn/alcohol-swabs-and-wipes" data-card style="background:#FAFAFA;border:1px solid #E3E3E1;border-radius:22px;padding:26px 24px;display:flex;flex-direction:column;gap:30px" style-hover="border-color:#0E0E0E">
-                <span style="font-family:'IBM Plex Mono',monospace;font-weight:500;font-size:11.5px;color:#59595A">Guide · 4 min</span>
+                <span style="font-family:'IBM Plex Mono',monospace;font-weight:500;font-size:11.5px;color:#59595A">Guide · 2 min</span>
                 <span>
                   <span style="display:block;font-family:'Archivo',sans-serif;font-weight:600;font-size:19px;letter-spacing:-.022em;line-height:1.25;margin-bottom:9px">Alcohol swabs vs alcohol wipes, and do they expire?</span>
-                  <span style="display:block;font-size:15.5px;line-height:1.55;color:#3A3A38">What is in the sachet, why it is 70 per cent, and why a surface wipe is a different product.</span>
+                  <span style="display:block;font-size:15.5px;line-height:1.55;color:#3A3A38">How to compare the label, pad size, packaging and expiry date on alcohol swabs and wipes.</span>
                 </span>
               </a>
             </div>
@@ -409,7 +409,7 @@
       <div style="max-width:1440px;margin:0 auto;padding:clamp(48px,7vw,96px) clamp(20px,5vw,72px);display:flex;justify-content:space-between;align-items:center;gap:24px 40px;flex-wrap:wrap">
         <div>
           <h2 style="font-family:'Archivo',sans-serif;font-weight:600;font-size:clamp(24px,2.8vw,36px);letter-spacing:-.03em;line-height:1.1;margin:0 0 10px;color:#FAFAFA;max-width:24ch">Still not sure what to buy?</h2>
-          <p style="margin:0;font-size:16.5px;line-height:1.5;color:#B7CFC3;max-width:44ch">Ask us. We answer product questions the same business day, and we never ask what it is for.</p>
+          <p style="margin:0;font-size:16.5px;line-height:1.5;color:#B7CFC3;max-width:44ch">Ask us about a product, its packaging or a detail on the label.</p>
         </div>
         <a href="/contact" style="background:#8FBFA6;color:#143026;border-radius:1000px;padding:16px 30px;font-size:16px;font-weight:600;white-space:nowrap">Ask a question</a>
       </div>
@@ -425,7 +425,7 @@
             <p style="margin:0;font-size:16px;line-height:1.55;color:#3A3A38;max-width:46ch">We are still building the range. Leave an address and we will tell you what has come in, without making a project of it.</p>
           </div>
           <div>
-            <form data-gp-subscribe data-gp-source="/learn" data-gp-interest="general" novalidate style="display:flex;flex-wrap:wrap;gap:10px">
+            <form data-gp-subscribe method="post" action="/api/subscribe" data-gp-source="/learn" data-gp-interest="general" novalidate style="display:flex;flex-wrap:wrap;gap:10px">
               <label for="gp-sub-email" style="position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap">Email address</label>
               <input id="gp-sub-email" name="email" type="email" inputmode="email" autocomplete="email" placeholder="you@example.com.au" style="width:100%;padding:13px 15px;border:1px solid #C4C4C2;border-radius:12px;font-family:'Archivo',sans-serif;font-size:16px;background:#FFF;color:#0E0E0E;flex:1 1 240px">
               <input name="website" type="text" tabindex="-1" autocomplete="off" aria-hidden="true" style="position:absolute;left:-9999px;width:1px;height:1px">
@@ -455,6 +455,7 @@
         ev.preventDefault();
         var status = form.querySelector('[data-gp-status]');
         var button = form.querySelector('button');
+        if (button.disabled) return;
         function say(msg, ok) {
           status.textContent = msg;
           status.style.color = ok ? '#1C4034' : '#8A2B22';
@@ -464,6 +465,11 @@
           say('That does not look like an email address.', false);
           return;
         }
+        if (location.hostname.endsWith('.vercel.app')) {
+          say('Preview only. No address was saved.', false);
+          return;
+        }
+        var trap = form.querySelector('[name=website]').value;
         button.disabled = true;
         say('Just a moment.', true);
         fetch('/api/subscribe', {
@@ -475,21 +481,22 @@
             interest: form.getAttribute('data-gp-interest') || 'general',
             option: form.getAttribute('data-gp-option') || '',
             pack: form.getAttribute('data-gp-pack') || '',
-            website: form.querySelector('[name=website]').value
+            website: trap
           })
         }).then(function (r) {
-          return r.json().catch(function () { return { ok: r.ok }; });
+          return r.json().then(function (d) {
+            if (!r.ok || !d || d.ok !== true) return { ok: false, message: d && d.message };
+            return { ok: true };
+          });
         }).then(function (d) {
           if (d && d.ok) {
             form.querySelector('[name=email]').value = '';
             say(form.getAttribute('data-gp-done') || 'You are on the list. Thanks.', true);
-            // Counted, when analytics is on. The page and the product go with
-            // it and the address never does.
-            if (window.gpTrack) {
-              window.gpTrack(form.hasAttribute('data-gp-product') ? 'product_interest' : 'sign_up', {
-                source: form.getAttribute('data-gp-source') || location.pathname,
-                interest: form.getAttribute('data-gp-interest') || 'general'
-              });
+            // A filled trap gets a friendly response but saves nothing.
+            if (!trap.trim() && window.gpTrack) {
+              try {
+                window.gpTrack(form.hasAttribute('data-gp-product') ? 'product_interest' : 'sign_up');
+              } catch (_) { /* A collector failure must not undo a real success. */ }
             }
           } else {
             say((d && d.message) || 'Something went wrong. Try again in a minute.', false);
@@ -654,7 +661,7 @@ class Component extends DCLogic {
           { meta: 'Guide · 5 min', title: 'Wound dressing types, and what each one is', href: '/learn/wound-dressing-types', body: 'Gauze, non-adherent, island, hydrocolloid and foam, by the job each one does.' },
           { meta: 'Guide · 5 min', title: 'Bandage types: crepe, conforming and cohesive', href: '/learn/bandage-types', body: 'What each roll is made of, how it stays on, and which one belongs in a first aid kit.' },
           { meta: 'Guide · 5 min', title: 'Medical tape types: paper, zinc oxide, kinesiology', href: '/learn/medical-tape-types', body: 'Which tape holds a dressing, which straps a joint, and why they are not the same roll.' },
-          { meta: 'Guide · 4 min', title: 'Alcohol swabs vs alcohol wipes, and do they expire?', href: '/learn/alcohol-swabs-and-wipes', body: 'What is in the sachet, why it is 70 per cent, and why a surface wipe is a different product.' }
+          { meta: 'Guide · 2 min', title: 'Alcohol swabs vs alcohol wipes, and do they expire?', href: '/learn/alcohol-swabs-and-wipes', body: 'How to compare the label, pad size, packaging and expiry date on alcohol swabs and wipes.' }
         ] },
       /* /gen:learncards */      ]
     };

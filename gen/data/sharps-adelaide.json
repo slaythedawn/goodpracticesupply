@@ -29,7 +29,15 @@
    "quote": null,
    "phone": "(08) 8203 7203",
    "updated": null,
-   "note": "We read the council’s resident waste pages, including its electronic and hazardous waste page. None mentions sharps, needles or syringes. The site’s own search could not be read, so a page may exist that we did not find. The council also has a “Which bin?” checker that we did not read."
+   "note": "The City of Adelaide’s electronic and hazardous waste page gives no collection point for household sharps. Ask the city about full containers from home.",
+   "secondary": {
+    "url": "https://www.diabetesaustralia.com.au/resources/safe-sharps/",
+    "label": "Read Diabetes Australia’s South Australian guidance",
+    "note": "Diabetes Australia suggests calling the Alcohol and Drug Information Service on 1300 131 340 to ask about a nearby disposal outlet, including for diabetes supplies."
+   },
+   "checked": "20 December 2026",
+   "gap_answer": "For household sharps in the City of Adelaide, call (08) 8203 7203 to confirm a collection point. The city’s hazardous waste guide gives no address for sharps.",
+   "gap_desc": "Ask the City of Adelaide or call 1300 131 340 for help finding a household sharps disposal outlet in South Australia. Checked 20 December 2026."
   },
   {
    "council": "Adelaide Hills",
@@ -159,7 +167,13 @@
    "quote": null,
    "phone": "08 8522 9211",
    "updated": null,
-   "note": "The council’s public health page does not mention sharps, needles or syringes. The council’s own site search returned no pages for “sharps” or “syringes”."
+   "note": "The town’s public health page gives no collection point for household sharps. Ask which local service accepts full containers.",
+   "secondary": {
+    "url": "https://www.diabetesaustralia.com.au/resources/safe-sharps/",
+    "label": "Read Diabetes Australia’s South Australian guidance",
+    "note": "Diabetes Australia suggests calling the Alcohol and Drug Information Service on 1300 131 340 to ask about a nearby disposal outlet, including for diabetes supplies."
+   },
+   "checked": "20 December 2026"
   },
   {
    "council": "Holdfast Bay",
@@ -273,7 +287,13 @@
    "quote": null,
    "phone": "08 8366 4555",
    "updated": null,
-   "note": "The council’s hazardous waste page covers medications and does not mention sharps, needles or syringes. Its page about the Eastern Health Authority does not mention them either. Its waste and recycling guide address leads to the state’s Which Bin list. The site’s own search returned an error, so a page may exist that we did not find."
+   "note": "The city’s hazardous waste guide covers medicines. We could not confirm a service for household sharps from that guide.",
+   "secondary": {
+    "url": "https://www.diabetesaustralia.com.au/resources/safe-sharps/",
+    "label": "Read Diabetes Australia’s South Australian guidance",
+    "note": "Diabetes Australia suggests calling the Alcohol and Drug Information Service on 1300 131 340 to ask about a nearby disposal outlet, including for diabetes supplies."
+   },
+   "checked": "20 December 2026"
   },
   {
    "council": "Onkaparinga",
@@ -423,7 +443,13 @@
    "quote": null,
    "phone": "08 8397 7444",
    "updated": null,
-   "note": "The council’s hazardous waste page does not mention sharps, needles or syringes. The council’s own site search returned no pages for “sharps” or “syringes”."
+   "note": "The city’s hazardous waste guide gives no separate return point for household sharps.",
+   "secondary": {
+    "url": "https://www.diabetesaustralia.com.au/resources/safe-sharps/",
+    "label": "Read Diabetes Australia’s South Australian guidance",
+    "note": "Diabetes Australia suggests calling the Alcohol and Drug Information Service on 1300 131 340 to ask about a nearby disposal outlet, including for diabetes supplies."
+   },
+   "checked": "20 December 2026"
   },
   {
    "council": "Unley",

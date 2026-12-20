@@ -14,7 +14,7 @@
 //
 // Needs a static server on 8777:  cd docs && python3 -m http.server 8777
 //
-import { chromium as loadChromium } from './browser.mjs';
+import { chromium as loadChromium, openRendered } from './browser.mjs';
 const chromium = await loadChromium();
 import { readdirSync, statSync } from 'fs';
 
@@ -39,16 +39,18 @@ const known = new Map(all.map(p => [canon(p), p]));
 const b = await chromium.launch();
 const pg = await b.newPage({ viewport: { width: 1280, height: 900 } });
 const links = new Map();
+const missing = new Map();
 
 for (const p of all) {
-  await pg.goto('http://127.0.0.1:8777' + p, { waitUntil: 'networkidle', timeout: 25000 })
-          .catch(() => {});
+  await openRendered(pg, p);
   const hrefs = await pg.evaluate(() =>
     [...document.querySelectorAll('a[href^="/"]')].map(a => a.getAttribute('href')));
   const out = new Set();
   for (const h of hrefs) {
     const c = canon(h.split('#')[0].split('?')[0].replace(/\/$/, '') || '/');
     if (known.has(c) && known.get(c) !== p) out.add(known.get(c));
+    if (!known.has(c) && !h.startsWith('//') && !/\.[a-z0-9]+$/i.test(c))
+      missing.set(c, p);
   }
   links.set(p, out);
 }
@@ -75,7 +77,8 @@ const deep = all.filter(p => dist.has(p) && dist.get(p) > MAX_DEPTH);
 for (const p of unreachable) console.log('FAIL no path from the home page: ' + p);
 for (const p of deep) console.log(`FAIL ${dist.get(p)} clicks from home: ${p}`);
 
-const bad = unreachable.length + deep.length;
-console.log(bad ? `\n${bad} page${bad === 1 ? '' : 's'} beyond ${MAX_DEPTH} clicks or unreachable`
+for (const [target, from] of missing) console.log('FAIL broken rendered link:', target, 'from', from);
+const bad = unreachable.length + deep.length + missing.size;
+console.log(bad ? `\n${bad} problems with click depth or rendered links`
                 : `\nevery page is within ${MAX_DEPTH} clicks of the home page`);
 process.exit(bad ? 1 : 0);

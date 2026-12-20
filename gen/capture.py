@@ -55,6 +55,7 @@ SCRIPT = """
         ev.preventDefault();
         var status = form.querySelector('[data-gp-status]');
         var button = form.querySelector('button');
+        if (button.disabled) return;
         function say(msg, ok) {
           status.textContent = msg;
           status.style.color = ok ? '#1C4034' : '#8A2B22';
@@ -64,6 +65,11 @@ SCRIPT = """
           say('That does not look like an email address.', false);
           return;
         }
+        if (location.hostname.endsWith('.vercel.app')) {
+          say('Preview only. No address was saved.', false);
+          return;
+        }
+        var trap = form.querySelector('[name=website]').value;
         button.disabled = true;
         say('Just a moment.', true);
         fetch('/api/subscribe', {
@@ -75,21 +81,22 @@ SCRIPT = """
             interest: form.getAttribute('data-gp-interest') || 'general',
             option: form.getAttribute('data-gp-option') || '',
             pack: form.getAttribute('data-gp-pack') || '',
-            website: form.querySelector('[name=website]').value
+            website: trap
           })
         }).then(function (r) {
-          return r.json().catch(function () { return { ok: r.ok }; });
+          return r.json().then(function (d) {
+            if (!r.ok || !d || d.ok !== true) return { ok: false, message: d && d.message };
+            return { ok: true };
+          });
         }).then(function (d) {
           if (d && d.ok) {
             form.querySelector('[name=email]').value = '';
             say(form.getAttribute('data-gp-done') || 'You are on the list. Thanks.', true);
-            // Counted, when analytics is on. The page and the product go with
-            // it and the address never does.
-            if (window.gpTrack) {
-              window.gpTrack(form.hasAttribute('data-gp-product') ? 'product_interest' : 'sign_up', {
-                source: form.getAttribute('data-gp-source') || location.pathname,
-                interest: form.getAttribute('data-gp-interest') || 'general'
-              });
+            // A filled trap gets a friendly response but saves nothing.
+            if (!trap.trim() && window.gpTrack) {
+              try {
+                window.gpTrack(form.hasAttribute('data-gp-product') ? 'product_interest' : 'sign_up');
+              } catch (_) { /* A collector failure must not undo a real success. */ }
             }
           } else {
             say((d && d.message) || 'Something went wrong. Try again in a minute.', false);
@@ -131,7 +138,7 @@ def block(source, interest='general', heading='Know when it lands',
       'max-width:46ch">%s</p>\n' % E(lead))
     a('          </div>\n')
     a('          <div>\n')
-    a('            <form data-gp-subscribe data-gp-source="%s" data-gp-interest="%s" novalidate '
+    a('            <form data-gp-subscribe method="post" action="/api/subscribe" data-gp-source="%s" data-gp-interest="%s" novalidate '
       'style="display:flex;flex-wrap:wrap;gap:10px">\n' % (E(source), E(interest)))
     a('              <label for="gp-sub-email" style="position:absolute;width:1px;height:1px;'
       'overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap">Email address</label>\n')
@@ -186,7 +193,7 @@ def interest(product, path, sourcing):
                 'the things we look at when deciding what to add.')
     o = []
     a = o.append
-    a('            <form data-gp-subscribe data-gp-product data-gp-source="%s" '
+    a('            <form data-gp-subscribe method="post" action="/api/subscribe" data-gp-product data-gp-source="%s" '
       'data-gp-interest="%s" data-gp-option="{{ optLabel }}" '
       'data-gp-pack="{{ packLabel }}" data-gp-done="%s" '
       'novalidate style="display:flex;flex-wrap:wrap;gap:10px">\n'
@@ -226,7 +233,7 @@ def preorder(product, path):
     """
     o = []
     a = o.append
-    a('            <form data-gp-subscribe data-gp-source="%s" data-gp-interest="%s" '
+    a('            <form data-gp-subscribe method="post" action="/api/subscribe" data-gp-source="%s" data-gp-interest="%s" '
       'novalidate style="display:flex;flex-wrap:wrap;gap:10px">\n'
       % (E(path), E(product.lower())))
     a('              <label for="gp-pre-email" style="position:absolute;width:1px;height:1px;'

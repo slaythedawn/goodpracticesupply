@@ -70,36 +70,46 @@ KIT_CAT = {'glp-1-injections':'syringes-needles','trt-injections':'syringes-need
            'peptide-reconstitution':'diluents-swabs','diabetes-at-home':'diagnostics',
            'wound-care-at-home':'wound-care','clinic-fit-out':'clinic-disposal'}
 
-def build_main(p):
+# Pages without a needle choice link to their own guides and range.
+RELATED_GUIDES = {
+    'wound-care-at-home': [
+        ('/learn/wound-dressing-types', 'Guide', 'Wound dressing types', 'Compare materials, sizes and borders.'),
+        ('/learn/medical-tape-types', 'Guide', 'Medical tape types', 'Read the labels on fixation tape and strapping.'),
+        ('/learn/bandage-types', 'Guide', 'Bandage types', 'Compare crepe, conforming and cohesive bandages.'),
+    ],
+    'clinic-fit-out': [
+        ('/learn/artg-explained', 'Guide', 'Understanding the ARTG', 'Read about the Australian Register of Therapeutic Goods.'),
+        ('/directory/clinical-waste-collectors', 'Directory', 'Clinical waste collectors', 'Find a collection service for the practice.'),
+        ('/learn/storing-supplies', 'Guide', 'Storing supplies', 'Check storage information on the pack.'),
+    ],
+}
+RELATED_RANGE = {
+    'wound-care-at-home': ('Compare dressings and bandages', 'Find dressing materials, dimensions and pack counts in the wound care range.', 'Browse wound care'),
+    'clinic-fit-out': ('Compare clinic supplies', 'Find bench and wall mounted sharps containers, couch roll and underpads.', 'Browse clinic supplies'),
+}
+
+def comparison_panel(p):
+    rows = [
+        '    <section id="kit" style="border-bottom:1px solid #E3E3E1"><div style="%s">' % WRAP,
+        eyebrow('Product checklist'),
+        '<h2 style="%s">%s</h2>' % (H2, E(p['compare_title'])),
+        '<div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(min(320px,100%),1fr));gap:14px">',
+    ]
+    for href, label, detail in p['compare']:
+        rows.append(
+            '<a href="%s" data-card style="%s;display:block" style-hover="border-color:#1C4034">'
+            '<span style="%s;display:block;color:#1C4034">%s <span data-arrow>&rarr;</span></span>'
+            '<span style="%s;display:block">%s</span></a>'
+            % (E(href), CARD, CARDT, E(label), CARDB, E(detail)))
+    rows.append('</div>')
+    if not SEO.PURCHASABLE:
+        rows.append('<p style="margin:24px 0 0;%s">%s</p>' % (CARDB, E(KIT_STATE)))
+    return '\n'.join(rows) + '\n'
+
+
+def kit_panel(p):
     o=[]
     a=o.append
-    a('<main>\n')
-    # page head
-    a('    <section style="border-bottom:1px solid #E3E3E1">\n')
-    a('      <div data-gp-pagehead style="max-width:1440px;margin:0 auto;padding:clamp(32px,5vw,64px) clamp(20px,5vw,72px) clamp(48px,7vw,96px)">\n')
-    a('        <div data-gp-pagehead-grid style="display:grid;grid-template-columns:repeat(auto-fit,minmax(min(340px,100%),1fr));gap:clamp(28px,4vw,64px);align-items:center">\n')
-    a('          <div>\n            %s\n'%eyebrow(p['eyebrow']))
-    a('            <h1 style="%s">%s</h1>\n'%(H1,E(p['h1'])))
-    for i,l in enumerate(p['lead']):
-        a('            <p style="%s">%s</p>\n'%(LEAD if i<len(p['lead'])-1 else LEAD.replace('0 0 16px','0'),EL(l)))
-    # The answer, straight after the lead rather than halfway down the page. A
-    # reader skimming and a model looking for something to quote want the same
-    # thing: the sentence that answers the question the headline asks.
-    a('            <div style="margin-top:22px;padding:16px 18px;background:#EDEDEB;border-radius:16px;max-width:46ch">\n')
-    a('              <div style="%s;font-size:11px;letter-spacing:.16em;text-transform:uppercase;color:#1C4034;margin-bottom:8px">The short answer</div>\n'%MONO)
-    a('              <p style="margin:0;font-size:16px;line-height:1.5;color:#0E0E0E">%s</p>\n'%E(p['answer']))
-    a('            </div>\n')
-    a('          </div>\n')
-    a('          <div style="border-radius:28px;overflow:hidden;background:#EDEDEB;aspect-ratio:4/3">\n')
-    a('            <img src="%s" alt="%s" fetchpriority="high" decoding="async" style="width:100%%;height:100%%;object-fit:cover">\n'%(p['img'],E(p['alt'])))
-    a('          </div>\n        </div>\n      </div>\n    </section>\n\n')
-    # what we supply / what we do not
-    a('    <section style="background:#F2F2F1;border-bottom:1px solid #E3E3E1">\n      <div style="%s">\n'%WRAP)
-    a('        <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(min(300px,100%),1fr));gap:14px">\n')
-    a('          <div style="%s">\n            <div style="%s;font-size:11px;letter-spacing:.16em;text-transform:uppercase;color:#1C4034;margin-bottom:16px">What we supply</div>\n'%(CARD,MONO))
-    a('            <div style="%s">%s</div>\n          </div>\n'%(CARDB,E(p['supplies'])))
-    a('          <div style="%s">\n            <div style="%s;font-size:11px;letter-spacing:.16em;text-transform:uppercase;color:#1C4034;margin-bottom:16px">What comes from your pharmacy</div>\n'%(CARD,MONO))
-    a('            <div style="%s">%s</div>\n          </div>\n        </div>\n      </div>\n    </section>\n\n'%(CARDB,E(p['pharmacy'])))
     # the kit
     a('    <section id="kit" style="border-bottom:1px solid #E3E3E1">\n      <div style="%s">\n'%WRAP)
     a('        <div style="max-width:52ch;margin-bottom:clamp(32px,4vw,48px)">\n          %s\n'%eyebrow('The kit'))
@@ -146,6 +156,42 @@ def build_main(p):
           % E(KIT_STATE))
     a('                <a href="/always-stocked" style="%s;font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:#B7CFC3;border-bottom:1px solid #2A5245;padding-bottom:3px">Or set it to repeat</a>\n'%MONO)
     a('              </div>\n            </div>\n          </div>\n        </div>\n')
+    return ''.join(o)
+
+
+def build_main(p):
+    o=[]
+    a=o.append
+    a('<main>\n')
+    # page head
+    a('    <section style="border-bottom:1px solid #E3E3E1">\n')
+    a('      <div data-gp-pagehead style="max-width:1440px;margin:0 auto;padding:clamp(32px,5vw,64px) clamp(20px,5vw,72px) clamp(48px,7vw,96px)">\n')
+    a('        <div data-gp-pagehead-grid style="display:grid;grid-template-columns:repeat(auto-fit,minmax(min(340px,100%),1fr));gap:clamp(28px,4vw,64px);align-items:center">\n')
+    a('          <div>\n            %s\n'%eyebrow(p['eyebrow']))
+    a('            <h1 style="%s">%s</h1>\n'%(H1,E(p['h1'])))
+    for i,l in enumerate(p['lead']):
+        a('            <p style="%s">%s</p>\n'%(LEAD if i<len(p['lead'])-1 else LEAD.replace('0 0 16px','0'),EL(l)))
+    # The answer, straight after the lead rather than halfway down the page. A
+    # reader skimming and a model looking for something to quote want the same
+    # thing: the sentence that answers the question the headline asks.
+    a('            <div style="margin-top:22px;padding:16px 18px;background:#EDEDEB;border-radius:16px;max-width:46ch">\n')
+    a('              <div style="%s;font-size:11px;letter-spacing:.16em;text-transform:uppercase;color:#1C4034;margin-bottom:8px">The short answer</div>\n'%MONO)
+    a('              <p style="margin:0;font-size:16px;line-height:1.5;color:#0E0E0E">%s</p>\n'%E(p['answer']))
+    a('            </div>\n')
+    a('          </div>\n')
+    a('          <div style="border-radius:28px;overflow:hidden;background:#EDEDEB;aspect-ratio:4/3">\n')
+    a('            <img src="%s" alt="%s" fetchpriority="high" decoding="async" style="width:100%%;height:100%%;object-fit:cover">\n'%(p['img'],E(p['alt'])))
+    a('          </div>\n        </div>\n      </div>\n    </section>\n\n')
+    # what we supply / what we do not
+    range_label = 'Planned range' if p.get('compare') and not SEO.PURCHASABLE else 'What we supply'
+    a('    <section style="background:#F2F2F1;border-bottom:1px solid #E3E3E1">\n      <div style="%s">\n'%WRAP)
+    a('        <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(min(300px,100%),1fr));gap:14px">\n')
+    a('          <div style="%s">\n            <div style="%s;font-size:11px;letter-spacing:.16em;text-transform:uppercase;color:#1C4034;margin-bottom:16px">%s</div>\n'%(CARD,MONO,range_label))
+    a('            <div style="%s">%s</div>\n          </div>\n'%(CARDB,E(p['supplies'])))
+    a('          <div style="%s">\n            <div style="%s;font-size:11px;letter-spacing:.16em;text-transform:uppercase;color:#1C4034;margin-bottom:16px">What comes from your pharmacy</div>\n'%(CARD,MONO))
+    a('            <div style="%s">%s</div>\n          </div>\n        </div>\n      </div>\n    </section>\n\n'%(CARDB,E(p['pharmacy'])))
+    # A product comparison needs no assumed usage rates or order calculator.
+    a(comparison_panel(p) if p.get('compare') else kit_panel(p))
     a('        <div style="%s;font-size:11.5px;color:#59595A;margin-top:28px;line-height:1.7;max-width:78ch">Quantities are a starting point, not a prescription. Your prescriber sets your dose, your route and your schedule. Where those differ from anything here, follow them.</div>\n'%MONO)
     a('      </div>\n    </section>\n\n')
     # A wide photograph between the kit and the reasoning. These pages ran four
@@ -168,7 +214,11 @@ def build_main(p):
     a('    <section style="border-bottom:1px solid #E3E3E1">\n      <div style="%s">\n'%WRAP)
     a('        <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(min(320px,100%),1fr));gap:clamp(28px,4vw,64px);align-items:start">\n')
     a('          <div>\n            %s\n            <h2 style="%s">Questions people actually ask.</h2>\n'%(eyebrow('FAQ'),H2))
-    a('            <p style="%s">If yours is not here, the contact form routes straight to the team that can answer it.</p>\n          </div>\n'%LEAD.replace('0 0 16px','0'))
+    faq_intro = 'If yours is not here, the contact form routes straight to the team that can answer it.'
+    if p.get('compare'):
+        faq_intro = ('Browse the planned range and register interest on a product page. Ordering is not open yet.'
+                     if not SEO.PURCHASABLE else 'Compare the options on each product page.')
+    a('            <p style="%s">%s</p>\n          </div>\n'%(LEAD.replace('0 0 16px','0'), E(faq_intro)))
     a('          <div style="border-top:1px solid #E3E3E1">\n')
     for q,ans in p['faq']:
         a('            <div style="padding:22px 0;border-bottom:1px solid #E3E3E1">\n')
@@ -181,20 +231,26 @@ def build_main(p):
     a('          <h3 style="%s">Read the background</h3>\n'%H3)
     a('          <a href="/learn" data-link style="font-size:15px;font-weight:600;border-bottom:1.5px solid #C4C4C2;padding-bottom:3px;white-space:nowrap">All guides <span data-arrow>&rarr;</span></a>\n        </div>\n')
     a('        <div data-reveal style="display:grid;grid-template-columns:repeat(auto-fit,minmax(min(280px,100%),1fr));gap:14px">\n')
-    for meta,t,b in p['learn']:
-        a('          <a href="/learn" data-card style="%s;display:flex;flex-direction:column;gap:34px" style-hover="border-color:#0E0E0E">\n'%CARD)
+    cards=RELATED_GUIDES.get(p['slug']) or [('/learn', *row) for row in p['learn']]
+    for href,meta,t,b in cards:
+        a('          <a href="%s" data-card style="%s;display:flex;flex-direction:column;gap:34px" style-hover="border-color:#0E0E0E">\n'%(href,CARD))
         a('            <span style="%s;font-size:11.5px;color:#59595A">%s</span>\n'%(MONO,E(meta)))
         a('            <span>\n              <span style="display:block;%s;line-height:1.25">%s</span>\n'%(CARDT.replace('font-size:18px','font-size:19px'),E(t)))
         a('              <span style="display:block;%s">%s</span>\n            </span>\n          </a>\n'%(CARDB,E(b)))
     a('        </div>\n      </div>\n    </section>\n\n')
-    # cta band
+    if p['slug'] in RELATED_RANGE:
+        heading,detail,label=RELATED_RANGE[p['slug']]
+        target='/shop/'+KIT_CAT[p['slug']]
+    else:
+        heading,detail,label=FINDER_LINE,'The Gauge Finder asks what you are injecting, where, and how often. We never ask what it is for.','Open the Gauge Finder'
+        target='/gauge-finder'
     a('    <section style="background:#1C4034;color:#FAFAFA">\n      <div style="%s">\n'%WRAP)
     a('        <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(min(320px,100%),1fr));gap:clamp(28px,4vw,64px);align-items:center">\n')
     a('          <div>\n            %s\n'%eyebrow('Not sure yet', dark=True))
-    a('            <h2 style="%s;color:#FAFAFA">%s</h2>\n'%(H2,FINDER_LINE))
-    a('            <p style="margin:0;font-size:17px;line-height:1.55;color:#DCE5E1;max-width:44ch">The Gauge Finder asks what you are injecting, where, and how often. We never ask what it is for.</p>\n          </div>\n')
+    a('            <h2 style="%s;color:#FAFAFA">%s</h2>\n'%(H2,E(heading)))
+    a('            <p style="margin:0;font-size:17px;line-height:1.55;color:#DCE5E1;max-width:44ch">%s</p>\n          </div>\n'%E(detail))
     a('          <div style="display:flex;gap:12px;flex-wrap:wrap">\n')
-    a('            <a href="/gauge-finder" data-cta style="background:#8FBFA6;color:#143026;border-radius:1000px;padding:16px 30px;font-size:16px;font-weight:600">Open the Gauge Finder</a>\n')
+    a('            <a href="%s" data-cta style="background:#8FBFA6;color:#143026;border-radius:1000px;padding:16px 30px;font-size:16px;font-weight:600">%s</a>\n'%(target,E(label)))
     a('            <a href="/shop" data-cta style="border:1px solid rgba(143,191,166,.55);color:#FAFAFA;border-radius:1000px;padding:16px 30px;font-size:16px;font-weight:600">Browse the range</a>\n')
     a('          </div>\n        </div>\n      </div>\n    </section>\n\n')
     # These six are the highest intent pages on the site and had no sign-up at
@@ -227,15 +283,13 @@ def grab(marker, src):
 
 def build_script(p, learn_cols, menu_cols):
     items = [{'name':n, 'spec':sp, 'pack':pk, 'price':pr if SEO.SHOW_PRICES else 0, 'size':sz, 'use':us, 'href':PROD[n]}
-             for n, sp, pk, pr, sz, us in p['kit']]
-    labels = [l for _, l in p['sel']]
+             for n, sp, pk, pr, sz, us in p.get('kit', [])]
+    labels = [l for _, l in p.get('sel', [])]
     notes = {
       'glp-1-injections': 'Most weekly medicines need one injection and two swabs. Step it up and the swabs are what run out first.',
       'trt-injections': 'Two needles per injection, one to draw and one to inject. That is what drives the quantities here.',
       'peptide-reconstitution': 'Each vial takes one adapter or drawing-up needle, and a fresh syringe for every measure.',
       'diabetes-at-home': 'Four or more injections a day gets through a box of 100 in under a month. Buy the bigger box.',
-      'wound-care-at-home': 'Daily changes double the dressings and the saline. The gloves and tape last either way.',
-      'clinic-fit-out': 'Per room, per month, at a normal clinic load. Gloves scale hardest because three sizes means three boxes.',
     }
     return """%s
 class Component extends DCLogic {
@@ -307,9 +361,12 @@ class Component extends DCLogic {
   }
 }
 </script>""" % (SCRIPT_HEAD, json.dumps(labels), json.dumps(items, indent=6).replace('\n', '\n    '),
-                HEADER_VALS.rstrip(), json.dumps(notes[p['slug']]), learn_cols, menu_cols)
+                HEADER_VALS.rstrip(), json.dumps('' if p.get('compare') else notes[p['slug']]), learn_cols, menu_cols)
 
 def main():
+    # Keep the documented combined shop and /for/ build explicit.
+    import shop
+    shop.main()
     src = SEO.strip_headmeta(io.open(DOCS + '/about.html', encoding='utf-8').read())
     learn_cols, menu_cols = grab('learnCols', src), grab('menuCols', src)
     os.makedirs(DOCS + '/for', exist_ok=True)
@@ -326,4 +383,6 @@ def main():
         io.open(out, 'w', encoding='utf-8').write(doc)
         print('%-26s %6d bytes' % (p['slug'], len(doc)))
 
-main()
+
+if __name__ == "__main__":
+    main()

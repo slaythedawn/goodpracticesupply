@@ -13,9 +13,9 @@ the fifty-eight pages come out of these scripts, so a change made by hand in
 | `catalogue_extra.py` | nothing | the launch range from the sourcing shortlist, merged into `catalogue.py` |
 | `content.py` | nothing | the six protocol pages: copy, kit tuples, imagery |
 | `prodmap.py` | nothing | kit item name to product URL |
-| `shop.py` | 43 shop pages | also exports the shared head, header and footer, which it reads out of `docs/about.html` |
-| `build.py` | 6 `for/*` pages | imports `shop.py`, so importing it rebuilds the shop too |
-| `tools.py` | calculator, gauge chart | imports `shop.py`, same |
+| `shop.py` | Shop index, category and product pages | also exports the shared head, header and footer, which it reads out of `docs/about.html` |
+| `build.py` | Shop and 6 `for/*` pages | calls `shop.main()` once before writing the protocol pages |
+| `tools.py` | calculator, gauge chart | imports shared page helpers from `shop.py` |
 | `launchstate.py` | any page with a marked button | flips launch-state CTAs with `PURCHASABLE`, so launching is a switch rather than a copy edit |
 | `footer.py` | all 81 | applies the sitewide footer |
 | `autolink.py` | any page with an approved suggestion | applies the internal links `seo/internal_links.py` suggested, into built HTML rather than into source strings, idempotent |
@@ -38,9 +38,9 @@ the fifty-eight pages come out of these scripts, so a change made by hand in
 | `analytics.py` | the Google Analytics tag in every page's head, or nothing | called from `footer.py`, so it is not a separate build step. Writes nothing while `SEO.GA_ID` is empty, and removes what an earlier run wrote |
 | `photoreview.py` | `docs/internal/photo-review.html` | on demand only, not part of a build |
 
-`shop.py` runs its `main()` on import, so `python3 gen/build.py` rebuilds 72
-pages, not 6. That is intended. Run from anywhere: the output path is resolved
-from the script's own location.
+Run `python3 gen/build.py` to generate the shop and protocol pages together.
+Run `python3 gen/shop.py` for the shop alone. Importing these modules leaves
+the generated files untouched.
 
 ## Going live in search
 
@@ -190,7 +190,7 @@ browser and fatal in a search console.
 
 ## Build order
 
-    python3 gen/build.py        # shop + /for/, imports shop.py
+    python3 gen/build.py        # shop + /for/
     python3 gen/tools.py        # calculator, gauge chart
     python3 gen/guides.py       # the /learn/ guides     
     python3 gen/directory.py    # /directory, from gen/data/*.json

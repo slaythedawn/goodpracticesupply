@@ -13,8 +13,8 @@ have.add('/');
 const targets = new Map();
 for (const p of pages) {
   const html = readFileSync('docs'+p,'utf8');
-  for (const m of html.matchAll(/href="(\/[^"#?]*)"/g)) {
-    const h = m[1];
+  for (const m of html.matchAll(/\bhref\s*=\s*(["'])(\/(?!\/)[^"']*)\1/gi)) {
+    const h = m[2].split(/[?#]/)[0].replace(/\.html$/, '').replace(/\/index$/, '/');
     if (/\.(png|jpg|svg|ico|xml|txt|js|css|webmanifest)$/.test(h)) continue;
     if (!targets.has(h)) targets.set(h, new Set());
     targets.get(h).add(p);
@@ -22,12 +22,15 @@ for (const p of pages) {
 }
 let broken = 0;
 for (const [h, from] of [...targets].sort()) {
-  const ok = have.has(h) || have.has(h.replace(/\/$/,'')) || existsSync('docs'+h) || existsSync('docs'+h+'.html');
+  const file = 'docs'+h;
+  const ok = have.has(h) || have.has(h.replace(/\/$/,''))
+    || (existsSync(file) && statSync(file).isFile());
   if (!ok) { broken++; console.log('BROKEN', h, '<- e.g.', [...from][0], `(${from.size} pages)`); }
 }
 console.log(`\n${pages.length} pages, ${targets.size} distinct internal link targets, ${broken} broken`);
 // inbound link counts, to spot orphans
 const inbound = new Map(pages.map(p=>[p.replace(/\.html$/,''),0]));
-for (const [h, from] of targets) { const k=h.replace(/\/$/,''); if (inbound.has(k)) inbound.set(k, from.size); }
+for (const [h, from] of targets) { const k=h.replace(/\/$/,''); if (inbound.has(k)) inbound.set(k, [...from].filter(p => p !== k+'.html').length); }
 const orphans=[...inbound].filter(([k,v])=>v===0 && k!=='/index');
 console.log('orphan pages (no inbound internal links):', orphans.length ? orphans.map(o=>o[0]).join(', ') : 'none');
+if (broken || orphans.length || !pages.length) process.exitCode = 1;

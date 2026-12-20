@@ -1,10 +1,11 @@
-// Layout sweep: every page at four widths, looking for horizontal overflow,
+// Layout sweep: high traffic pages and a sample of each build at four widths, looking for horizontal overflow,
 // unfilled component holes, JavaScript errors, and a header that has both the
 // desktop nav and the burger showing (or neither).
 //
 // Needs a static server on 8777:  cd docs && python3 -m http.server 8777
 //
-import { chromium as loadChromium } from './browser.mjs';
+import { chromium as loadChromium, openRendered } from './browser.mjs';
+import { mobilePaths } from './discovery.mjs';
 const chromium = await loadChromium();
 import { readdirSync, statSync } from 'fs';
 const SITE = p => !p.startsWith('/internal/');
@@ -16,7 +17,11 @@ const all = walk('docs').filter(SITE);
 // broken template.
 const ALWAYS = ['/index.html','/about.html','/contact.html','/learn.html',
                 '/gauge-finder.html','/always-stocked.html','/clinic-portal.html',
-                '/shop.html','/for/glp-1-injections.html'];
+                '/shop.html','/for/glp-1-injections.html',
+                '/learn/needle-gauge-chart.html','/shop/syringes-needles/u-100-insulin-syringes.html',
+                '/directory.html','/directory/sharps-disposal-sydney.html',
+                '/directory/sharps-disposal-sydney/ryde.html',
+                '/directory/sharps-disposal-perth/rockingham.html'];
 const pages = all.filter((_,i)=> i%6===0).concat(ALWAYS);
 const b=await chromium.launch(); let fails=0, n=0;
 for (const [w,h] of [[390,844],[950,700],[1024,800],[1440,900]]) {
@@ -29,8 +34,11 @@ for (const [w,h] of [[390,844],[950,700],[1024,800],[1440,900]]) {
       if (/net::ERR_|Failed to load resource/.test(t)) return;   // blocked CDN, not our bug
       errs.push('console: ' + t.slice(0,110));
     });
-    await pg.goto('http://127.0.0.1:8777'+p,{waitUntil:'networkidle',timeout:30000}).catch(()=>errs.push('nav'));
-    await pg.waitForTimeout(250);
+    await openRendered(pg, p);
+    // Layout depends on fonts. Late network traffic from an external image
+    // host is not evidence that the application has finished rendering.
+    await pg.evaluate(() => document.fonts.ready.then(() => new Promise(resolve =>
+      requestAnimationFrame(() => requestAnimationFrame(() => resolve())))));
     const r=await pg.evaluate(()=>({sw:document.documentElement.scrollWidth,cw:document.documentElement.clientWidth,
       raw:(document.body.innerText.match(/\{\{[^}]*\}\}/g)||[]).length,
       // Links that go nowhere, counted in the rendered DOM. Several are filled
@@ -46,8 +54,13 @@ for (const [w,h] of [[390,844],[950,700],[1024,800],[1440,900]]) {
     n++;
     const bad = r.sw>r.cw+1 || r.raw || errs.length || (r.burger===r.nav) || r.stubs.length;
     if (bad) { fails++; console.log('FAIL', w, p, JSON.stringify(r), errs.join('|')); }
+    if (w === 390) {
+      try { await mobilePaths(pg, p); }
+      catch (err) { fails++; console.log('FAIL mobile journey', p, err.message); }
+    }
     await pg.close();
   }
 }
 console.log('checked', n, 'page/viewport combinations,', fails, 'failures');
 await b.close();
+if (fails || !n) process.exitCode = 1;

@@ -63,7 +63,7 @@ def phone_of(text):
     return m.group(0) if m else None
 
 
-def actions(url, site='Website', phone=None, place=None, more=None):
+def actions(url, site='Website', phone=None, place=None, more=None, phone_first=False):
     """The row of things to do with an entry.
 
     place is a name and suburb to hand to a map search. It is a search, and the
@@ -72,7 +72,8 @@ def actions(url, site='Website', phone=None, place=None, more=None):
     o = ['<a data-d="act" href="%s" target="_blank" rel="noopener">%s</a>' % (E(url), E(site))]
     number = phone_of(phone)
     if number:
-        o.append('<a data-d="act" href="tel:%s">Call %s</a>' % (re.sub(r'[^0-9]', '', number), E(number)))
+        o.insert(0 if phone_first else 1,
+                 '<a data-d="act" href="tel:%s">Call %s</a>' % (re.sub(r'[^0-9]', '', number), E(number)))
     if place:
         o.append('<a data-d="act" href="https://www.google.com/maps/search/?api=1&amp;query=%s" '
                  'target="_blank" rel="noopener">'
@@ -323,16 +324,18 @@ def finder(region=''):
     """
     councils = len(json.load(io.open(os.path.join(os.path.dirname(os.path.abspath(__file__)), 'data',
                                                   'suburbs.json'), encoding='utf-8'))['councils'])
-    idle = 'Type a suburb or a postcode. It covers the %d councils in these lists.' % councils
+    idle = 'Search by suburb or postcode across %d council areas.' % councils
     return ('<div data-d="allbox" data-finder id="find-your-council" style="scroll-margin-top:136px">\n'
-            '<label for="dir-sub">Not sure which council you are in?</label>\n'
+            '<label for="dir-sub">Find your council for sharps disposal</label>\n'
             '<input data-d="subq" id="dir-sub" type="search" autocomplete="off" '
-            'data-region="%s" placeholder="Suburb or postcode">\n'
-            '<p data-d="allhint" data-sub data-idle="%s">%s</p>\n'
-            '<div data-d="results" data-sub></div>\n'
-            '<p data-d="subnote">Council areas are from the Australian Bureau of Statistics. '
+            'data-region="%s" placeholder="Suburb or postcode" aria-controls="dir-matches" '
+            'aria-describedby="dir-hint">\n'
+            '<p id="dir-hint" role="status" data-d="allhint" data-sub data-idle="%s">%s</p>\n'
+            '<div id="dir-matches" data-d="results" data-sub></div>\n'
+            '<details data-d="subnote"><summary>How the search works</summary>'
+            '<p>Council areas are from the Australian Bureau of Statistics. '
             'A suburb that sits across a boundary is shown under each council it touches. '
-            'Your rates notice names your council.</p>\n</div>\n'
+            'Your rates notice names your council.</p></details>\n</div>\n'
             % (E(region), E(idle), E(idle)))
 
 
@@ -342,7 +345,7 @@ def photo(url, alt, width=828, lazy=True):
             % (E(IMG.optimised(url, width)), IMG.srcset(url), E(alt), ' loading="lazy"' if lazy else ''))
 
 
-def page_head(trail, meta, title, answer, note, image=None, alt=''):
+def page_head(trail, meta, title, answer, note, image=None, alt='', actions=''):
     """The top of a directory page. With an image it is a dark band with the
     photograph beside the heading, and the answer is one plain line under it."""
     if image:
@@ -354,6 +357,8 @@ def page_head(trail, meta, title, answer, note, image=None, alt=''):
              '            <h1 data-d="h1">%s</h1>\n' % E(title)]
         if answer:
             o.append('            <p data-d="band-lead">%s</p>\n' % E(answer))
+        if actions:
+            o.append(actions)
         if note:
             o.append('            <p data-d="note">%s</p>\n' % EL(note))
         o.append('          </div>\n          <div data-d="head-pic">%s</div>\n' % photo(image, alt, lazy=False))
@@ -365,14 +370,16 @@ def page_head(trail, meta, title, answer, note, image=None, alt=''):
          '            <h1 data-d="h1">%s</h1>\n          </div>\n          <div>\n' % E(title)]
     if answer:
         o.append('            <div data-d="answer"><b>The short answer</b>%s</div>\n' % E(answer))
+    if actions:
+        o.append(actions)
     o.append('            <p data-d="note">%s</p>\n' % EL(note))
     o.append('          </div>\n        </div>\n      </div>\n    </section>\n\n')
     return ''.join(o)
 
 
-def shell(side, blocks):
-    return ('    <div data-d="shell">\n%s<div data-d="main">\n%s</div>\n    </div>\n\n'
-            % (side, ''.join(b for b in blocks if b)))
+def shell(side, blocks, lead=''):
+    return ('    <div data-d="shell">\n%s%s<div data-d="main">\n%s</div>\n    </div>\n\n'
+            % (lead, side, ''.join(b for b in blocks if b)))
 
 
 def number(body):

@@ -43,9 +43,27 @@
   queue();
 })();
 </script>
-<!-- gen:analytics -->
-<script>(function(){if(location.hostname!=='goodpracticesupply.com.au')return;var s=document.createElement('script');s.async=true;s.src='https://www.googletagmanager.com/gtag/js?id=G-FLMMYRVDJK';document.head.appendChild(s);window.dataLayer=window.dataLayer||[];window.gtag=function(){dataLayer.push(arguments);};gtag('js',new Date());gtag('config','G-FLMMYRVDJK');window.gpTrack=function(n,p){gtag('event',n,p||{});};})();</script>
-<!-- /gen:analytics -->
+<style>
+  #product-alert, #buy {scroll-margin-top:var(--gp-header-h,132px)}
+  [data-gp-choice] {cursor:pointer;text-align:left;font:500 15px 'Archivo',sans-serif;border:1px solid #C4C4C2;background:#FAFAFA;color:#0E0E0E;border-radius:14px;padding:13px 16px}
+  [data-gp-choice][aria-pressed="true"] {background:#143026;border-color:#143026;color:#FAFAFA}
+  [data-gp-choice]:focus-visible {outline:3px solid #39725B;outline-offset:3px}
+  [data-gp-choice="packs"] {display:flex;align-items:center;justify-content:space-between;gap:16px;width:100%}
+  [data-gp-jump] {display:inline-flex;align-items:center;min-height:44px;color:#1C4034;text-decoration:underline;text-underline-offset:4px;font-weight:600}
+  @media(max-width:760px) {
+    [data-gp-thumbs] {max-width:260px}
+    [data-gp-gallery] {width:100%;max-width:420px;margin:auto}
+    #buy [data-gp-choice] {font-size:14px;padding:13px 12px}
+  }
+</style>
+<noscript><style>
+  x-dc {display:block}
+  sc-if, sc-for, [data-gp-header] button, [data-gp-search], [data-gp-thumbs],
+  [data-gp-gallery] img + img, [data-gp-filters], [data-gp-subscribe],
+  [data-gp-jump], #product-alert > div {display:none!important}
+  [data-gp-choice] {cursor:default;opacity:1}
+  [data-reveal] {opacity:1!important;transform:none!important}
+</style></noscript>
 <meta name="description" content="Powder free nitrile and latex examination gloves, three ply surgical masks, isolation gowns and aprons on a roll.">
 <link rel="canonical" href="https://goodpracticesupply.com.au/shop/gloves-ppe">
 <meta property="og:type" content="website">
@@ -63,6 +81,9 @@
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://goodpracticesupply.com.au/"},{"@type":"ListItem","position":2,"name":"Shop","item":"https://goodpracticesupply.com.au/shop"},{"@type":"ListItem","position":3,"name":"Gloves & PPE","item":"https://goodpracticesupply.com.au/shop/gloves-ppe"}]}</script>
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"ItemList","itemListElement":[{"@type":"ListItem","position":1,"name":"Nitrile examination gloves","url":"https://goodpracticesupply.com.au/shop/gloves-ppe/nitrile-examination-gloves"},{"@type":"ListItem","position":2,"name":"Latex examination gloves","url":"https://goodpracticesupply.com.au/shop/gloves-ppe/latex-examination-gloves"},{"@type":"ListItem","position":3,"name":"Surgical masks, three ply","url":"https://goodpracticesupply.com.au/shop/gloves-ppe/surgical-masks-level-2"},{"@type":"ListItem","position":4,"name":"Isolation gowns","url":"https://goodpracticesupply.com.au/shop/gloves-ppe/isolation-gowns"},{"@type":"ListItem","position":5,"name":"Aprons on a roll","url":"https://goodpracticesupply.com.au/shop/gloves-ppe/aprons-on-a-roll"}]}</script>
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"What does Level 2 mean on a surgical mask?","acceptedAnswer":{"@type":"Answer","text":"The middle of three barrier levels in AS 4381:2015. In the figures Queensland Health gives from the standard, a Level 2 mask resists synthetic blood at 120 mmHg and filters at least 98 per cent in the bacterial filtration test."}}]}</script>
+<!-- gen:analytics -->
+<script defer src="/gp-analytics.js" data-host="goodpracticesupply.com.au" data-measurement="G-FLMMYRVDJK"></script>
+<!-- /gen:analytics -->
 </head>
 <body>
 <x-dc>
@@ -251,7 +272,7 @@
 
     <section id="grid" style="border-bottom:1px solid #E3E3E1">
       <div style="max-width:1440px;margin:0 auto;padding:clamp(28px,4vw,44px) clamp(20px,5vw,72px) clamp(48px,7vw,96px)">
-        <div style="display:flex;justify-content:space-between;align-items:center;gap:20px;flex-wrap:wrap;margin-bottom:24px">
+        <div data-gp-filters style="display:flex;justify-content:space-between;align-items:center;gap:20px;flex-wrap:wrap;margin-bottom:24px">
           <div style="display:flex;gap:8px;flex-wrap:wrap">
             <sc-for list="{{ filters }}" as="fl" hint-placeholder-count="4">
               <button type="button" onClick="{{ fl.pick }}" aria-pressed="{{ fl.on }}" data-chip style="cursor:pointer;font-family:'Archivo',sans-serif;font-size:15px;font-weight:500;border:1px solid {{ fl.border }};background:{{ fl.bg }};color:{{ fl.fg }};border-radius:1000px;padding:10px 18px">{{ fl.label }}</button>
@@ -276,7 +297,7 @@
               <img src="/_vercel/image?url=https%3A%2F%2Fd8j0ntlcm91z4.cloudfront.net%2Fuser_302vtY04kC9nbtUjJJAhLoDVMFw%2Fhf_20260912_014655_ce0a72ce-81b1-4e0f-9b65-5b02b25a2093.png&w=1080&q=75" alt="The dispenser box" loading="lazy" decoding="async" style="width:100%;height:100%;object-fit:cover" srcset="/_vercel/image?url=https%3A%2F%2Fd8j0ntlcm91z4.cloudfront.net%2Fuser_302vtY04kC9nbtUjJJAhLoDVMFw%2Fhf_20260912_014655_ce0a72ce-81b1-4e0f-9b65-5b02b25a2093.png&w=480&q=75 480w, /_vercel/image?url=https%3A%2F%2Fd8j0ntlcm91z4.cloudfront.net%2Fuser_302vtY04kC9nbtUjJJAhLoDVMFw%2Fhf_20260912_014655_ce0a72ce-81b1-4e0f-9b65-5b02b25a2093.png&w=828&q=75 828w, /_vercel/image?url=https%3A%2F%2Fd8j0ntlcm91z4.cloudfront.net%2Fuser_302vtY04kC9nbtUjJJAhLoDVMFw%2Fhf_20260912_014655_ce0a72ce-81b1-4e0f-9b65-5b02b25a2093.png&w=1440&q=75 1440w" sizes="(max-width: 700px) 100vw, (max-width: 1200px) 50vw, 33vw">
             </span>
             <span style="padding:18px 20px 20px;display:flex;flex-direction:column;gap:7px">
-              <span style="font-family:'IBM Plex Mono',monospace;font-weight:500;font-size:11.5px;letter-spacing:.1em;text-transform:uppercase;color:#59595A">Powder free, high tactility</span>
+              <span style="font-family:'IBM Plex Mono',monospace;font-weight:500;font-size:11.5px;letter-spacing:.1em;text-transform:uppercase;color:#59595A">Natural rubber latex, powder free</span>
               <span style="font-family:'Archivo',sans-serif;font-weight:600;font-size:17px;letter-spacing:-.02em">Latex examination gloves</span>
               <span style="font-family:'IBM Plex Mono',monospace;font-weight:500;font-size:12px;color:#59595A;margin-top:4px">Not in our first range</span>
             </span>
@@ -296,7 +317,7 @@
               <img src="/_vercel/image?url=https%3A%2F%2Fd8j0ntlcm91z4.cloudfront.net%2Fuser_302vtY04kC9nbtUjJJAhLoDVMFw%2Fhf_20261215_062455_ff0f64eb-b753-4073-bb7a-3158c36c2d9a.png&w=1080&q=75" alt="An isolation gown, folded, with knitted cuffs" loading="lazy" decoding="async" style="width:100%;height:100%;object-fit:cover" srcset="/_vercel/image?url=https%3A%2F%2Fd8j0ntlcm91z4.cloudfront.net%2Fuser_302vtY04kC9nbtUjJJAhLoDVMFw%2Fhf_20261215_062455_ff0f64eb-b753-4073-bb7a-3158c36c2d9a.png&w=480&q=75 480w, /_vercel/image?url=https%3A%2F%2Fd8j0ntlcm91z4.cloudfront.net%2Fuser_302vtY04kC9nbtUjJJAhLoDVMFw%2Fhf_20261215_062455_ff0f64eb-b753-4073-bb7a-3158c36c2d9a.png&w=828&q=75 828w, /_vercel/image?url=https%3A%2F%2Fd8j0ntlcm91z4.cloudfront.net%2Fuser_302vtY04kC9nbtUjJJAhLoDVMFw%2Fhf_20261215_062455_ff0f64eb-b753-4073-bb7a-3158c36c2d9a.png&w=1440&q=75 1440w" sizes="(max-width: 700px) 100vw, (max-width: 1200px) 50vw, 33vw">
             </span>
             <span style="padding:18px 20px 20px;display:flex;flex-direction:column;gap:7px">
-              <span style="font-family:'IBM Plex Mono',monospace;font-weight:500;font-size:11.5px;letter-spacing:.1em;text-transform:uppercase;color:#59595A">Fluid resistant, thumb loop</span>
+              <span style="font-family:'IBM Plex Mono',monospace;font-weight:500;font-size:11.5px;letter-spacing:.1em;text-transform:uppercase;color:#59595A">Single use, thumb loop</span>
               <span style="font-family:'Archivo',sans-serif;font-weight:600;font-size:17px;letter-spacing:-.02em">Isolation gowns</span>
               <span style="font-family:'IBM Plex Mono',monospace;font-weight:500;font-size:12px;color:#1C4034;margin-top:4px">Being sourced</span>
             </span>
@@ -306,7 +327,7 @@
               <img src="/_vercel/image?url=https%3A%2F%2Fd8j0ntlcm91z4.cloudfront.net%2Fuser_302vtY04kC9nbtUjJJAhLoDVMFw%2Fhf_20261215_062501_eaab639a-2a11-4828-9ba4-68bf098455c9.png&w=1080&q=75" alt="An apron laid flat beside the roll" loading="lazy" decoding="async" style="width:100%;height:100%;object-fit:cover" srcset="/_vercel/image?url=https%3A%2F%2Fd8j0ntlcm91z4.cloudfront.net%2Fuser_302vtY04kC9nbtUjJJAhLoDVMFw%2Fhf_20261215_062501_eaab639a-2a11-4828-9ba4-68bf098455c9.png&w=480&q=75 480w, /_vercel/image?url=https%3A%2F%2Fd8j0ntlcm91z4.cloudfront.net%2Fuser_302vtY04kC9nbtUjJJAhLoDVMFw%2Fhf_20261215_062501_eaab639a-2a11-4828-9ba4-68bf098455c9.png&w=828&q=75 828w, /_vercel/image?url=https%3A%2F%2Fd8j0ntlcm91z4.cloudfront.net%2Fuser_302vtY04kC9nbtUjJJAhLoDVMFw%2Fhf_20261215_062501_eaab639a-2a11-4828-9ba4-68bf098455c9.png&w=1440&q=75 1440w" sizes="(max-width: 700px) 100vw, (max-width: 1200px) 50vw, 33vw">
             </span>
             <span style="padding:18px 20px 20px;display:flex;flex-direction:column;gap:7px">
-              <span style="font-family:'IBM Plex Mono',monospace;font-weight:500;font-size:11.5px;letter-spacing:.1em;text-transform:uppercase;color:#59595A">Perforated, wall dispensable</span>
+              <span style="font-family:'IBM Plex Mono',monospace;font-weight:500;font-size:11.5px;letter-spacing:.1em;text-transform:uppercase;color:#59595A">Perforated roll of 200</span>
               <span style="font-family:'Archivo',sans-serif;font-weight:600;font-size:17px;letter-spacing:-.02em">Aprons on a roll</span>
               <span style="font-family:'IBM Plex Mono',monospace;font-weight:500;font-size:12px;color:#59595A;margin-top:4px">Not in our first range</span>
             </span>
@@ -316,12 +337,12 @@
     </section>
 
     <section style="background:#1C4034;color:#FAFAFA">
-      <div style="max-width:1440px;margin:0 auto;padding:clamp(48px,7vw,96px) clamp(20px,5vw,72px);display:flex;justify-content:space-between;gap:32px;flex-wrap:wrap;align-items:center">
+      <div style="max-width:1440px;margin:0 auto;padding:clamp(48px,7vw,96px) clamp(20px,5vw,72px);display:flex;justify-content:space-between;gap:24px;flex-wrap:wrap;align-items:center">
         <div>
-          <h2 style="font-family:'Archivo',sans-serif;font-weight:600;font-size:clamp(26px,3vw,40px);letter-spacing:-.03em;line-height:1.05;margin:0 0 16px;color:#FAFAFA">Not sure which one you need?</h2>
-          <p style="margin:0;font-size:16.5px;line-height:1.5;color:#B7CFC3;max-width:46ch">Three plain questions and the Gauge Finder tells you the thickness, the length and how many.</p>
+          <h2 style="font-family:'Archivo',sans-serif;font-weight:600;font-size:clamp(26px,3vw,40px);letter-spacing:-.03em;line-height:1.05;margin:0 0 16px;color:#FAFAFA">Surgical mask levels</h2>
+          <p style="margin:0;font-size:16.5px;line-height:1.5;color:#DDEEE5;max-width:46ch">Compare Level 1, 2 and 3 mask labels.</p>
         </div>
-        <a href="/gauge-finder" data-cta style="background:#8FBFA6;color:#143026;border-radius:1000px;padding:16px 30px;font-size:16px;font-weight:600;white-space:nowrap">Open the Gauge Finder</a>
+        <a href="/learn/surgical-mask-levels" data-cta style="background:#8FBFA6;color:#143026;border-radius:1000px;padding:16px 26px;font-size:16px;font-weight:600">Surgical mask levels <span aria-hidden="true">&rarr;</span></a>
       </div>
     </section>
 
@@ -341,19 +362,15 @@
 
     <section style="border-bottom:1px solid #E3E3E1">
       <div style="max-width:1440px;margin:0 auto;padding:clamp(48px,7vw,96px) clamp(20px,5vw,72px)">
-        <h2 style="font-family:'Archivo',sans-serif;font-weight:600;font-size:clamp(22px,2.4vw,30px);letter-spacing:-.025em;margin:0 0 22px">Work out what you need</h2>
+        <h2 style="font-family:'Archivo',sans-serif;font-weight:600;font-size:clamp(22px,2.4vw,30px);letter-spacing:-.025em;margin:0 0 22px">Related guides</h2>
         <div data-reveal style="display:grid;grid-template-columns:repeat(auto-fit,minmax(min(280px,100%),1fr));gap:14px">
           <a href="/for/clinic-fit-out" data-card style="background:#FAFAFA;border:1px solid #E3E3E1;border-radius:22px;padding:26px 24px;display:block" style-hover="border-color:#0E0E0E">
-            <span style="display:block;font-family:'Archivo',sans-serif;font-weight:600;font-size:17px;letter-spacing:-.02em;margin-bottom:8px">For a clinic fit-out</span>
-            <span style="display:block;font-size:15px;line-height:1.5;color:#3A3A38">The consumables list, room by room.</span>
+            <span style="display:block;font-family:'Archivo',sans-serif;font-weight:600;font-size:17px;letter-spacing:-.02em;margin-bottom:8px">Clinic fit-out</span>
+            <span style="display:block;font-size:15px;line-height:1.5;color:#3A3A38">Browse supplies for each room in a practice.</span>
           </a>
-          <a href="/always-stocked" data-card style="background:#FAFAFA;border:1px solid #E3E3E1;border-radius:22px;padding:26px 24px;display:block" style-hover="border-color:#0E0E0E">
-            <span style="display:block;font-family:'Archivo',sans-serif;font-weight:600;font-size:17px;letter-spacing:-.02em;margin-bottom:8px">Always Stocked</span>
-            <span style="display:block;font-size:15px;line-height:1.5;color:#3A3A38">Set the list once and the room looks after itself.</span>
-          </a>
-          <a href="/clinic-portal" data-card style="background:#FAFAFA;border:1px solid #E3E3E1;border-radius:22px;padding:26px 24px;display:block" style-hover="border-color:#0E0E0E">
-            <span style="display:block;font-family:'Archivo',sans-serif;font-weight:600;font-size:17px;letter-spacing:-.02em;margin-bottom:8px">Clinic Portal</span>
-            <span style="display:block;font-size:15px;line-height:1.5;color:#3A3A38">Trade pricing and standing orders per site.</span>
+          <a href="/learn/storing-supplies" data-card style="background:#FAFAFA;border:1px solid #E3E3E1;border-radius:22px;padding:26px 24px;display:block" style-hover="border-color:#0E0E0E">
+            <span style="display:block;font-family:'Archivo',sans-serif;font-weight:600;font-size:17px;letter-spacing:-.02em;margin-bottom:8px">Storing supplies</span>
+            <span style="display:block;font-size:15px;line-height:1.5;color:#3A3A38">Read the storage guide for home and clinic supplies.</span>
           </a>
         </div>
       </div>
@@ -385,7 +402,7 @@
             <p style="margin:0;font-size:16px;line-height:1.55;color:#3A3A38;max-width:46ch">We are still building the range. Leave an address and we will tell you what has come in, without making a project of it.</p>
           </div>
           <div>
-            <form data-gp-subscribe data-gp-source="/shop/gloves-ppe" data-gp-interest="gloves ppe" novalidate style="display:flex;flex-wrap:wrap;gap:10px">
+            <form data-gp-subscribe method="post" action="/api/subscribe" data-gp-source="/shop/gloves-ppe" data-gp-interest="gloves ppe" novalidate style="display:flex;flex-wrap:wrap;gap:10px">
               <label for="gp-sub-email" style="position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap">Email address</label>
               <input id="gp-sub-email" name="email" type="email" inputmode="email" autocomplete="email" placeholder="you@example.com.au" style="width:100%;padding:13px 15px;border:1px solid #C4C4C2;border-radius:12px;font-family:'Archivo',sans-serif;font-size:16px;background:#FFF;color:#0E0E0E;flex:1 1 240px">
               <input name="website" type="text" tabindex="-1" autocomplete="off" aria-hidden="true" style="position:absolute;left:-9999px;width:1px;height:1px">
@@ -415,6 +432,7 @@
         ev.preventDefault();
         var status = form.querySelector('[data-gp-status]');
         var button = form.querySelector('button');
+        if (button.disabled) return;
         function say(msg, ok) {
           status.textContent = msg;
           status.style.color = ok ? '#1C4034' : '#8A2B22';
@@ -424,6 +442,11 @@
           say('That does not look like an email address.', false);
           return;
         }
+        if (location.hostname.endsWith('.vercel.app')) {
+          say('Preview only. No address was saved.', false);
+          return;
+        }
+        var trap = form.querySelector('[name=website]').value;
         button.disabled = true;
         say('Just a moment.', true);
         fetch('/api/subscribe', {
@@ -435,21 +458,22 @@
             interest: form.getAttribute('data-gp-interest') || 'general',
             option: form.getAttribute('data-gp-option') || '',
             pack: form.getAttribute('data-gp-pack') || '',
-            website: form.querySelector('[name=website]').value
+            website: trap
           })
         }).then(function (r) {
-          return r.json().catch(function () { return { ok: r.ok }; });
+          return r.json().then(function (d) {
+            if (!r.ok || !d || d.ok !== true) return { ok: false, message: d && d.message };
+            return { ok: true };
+          });
         }).then(function (d) {
           if (d && d.ok) {
             form.querySelector('[name=email]').value = '';
             say(form.getAttribute('data-gp-done') || 'You are on the list. Thanks.', true);
-            // Counted, when analytics is on. The page and the product go with
-            // it and the address never does.
-            if (window.gpTrack) {
-              window.gpTrack(form.hasAttribute('data-gp-product') ? 'product_interest' : 'sign_up', {
-                source: form.getAttribute('data-gp-source') || location.pathname,
-                interest: form.getAttribute('data-gp-interest') || 'general'
-              });
+            // A filled trap gets a friendly response but saves nothing.
+            if (!trap.trim() && window.gpTrack) {
+              try {
+                window.gpTrack(form.hasAttribute('data-gp-product') ? 'product_interest' : 'sign_up');
+              } catch (_) { /* A collector failure must not undo a real success. */ }
             }
           } else {
             say((d && d.message) || 'Something went wrong. Try again in a minute.', false);

@@ -110,10 +110,8 @@ def rewrite_source(tag):
 def rewrite_html(s):
     """Every photograph in a page, pointed at the optimiser. Returns (html, count).
 
-    shop.py calls this on each page as it writes it. The shop is rebuilt
-    whenever another generator imports shop.py, and three of them run after
-    this pass, so from 2 December 2026 every shop and product page shipped raw
-    multi-megabyte PNGs while the build still looked clean.
+    shop.py calls this on each page as it writes it so a standalone shop
+    build also uses optimised images. The sitewide pass skips those URLs.
     """
     if not OPTIMISE:
         return s, 0

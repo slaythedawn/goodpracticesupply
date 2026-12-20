@@ -47,6 +47,65 @@ def path_of(g):
     return '/learn/' + g['slug']
 
 
+# Named references for specific educational examples. Keep source links out
+# of the escaped body copy and FAQ schema.
+GUIDE_SOURCES = {
+    'needle-numbers-explained': [
+        ('ISO 6009:2016, hypodermic needle colour coding', 'https://www.iso.org/standard/63277.html'),
+        ('Needle gauge chart and diameter sources', '/learn/needle-gauge-chart#chart-sources'),
+    ],
+    'sharps-disposal-australia': [
+        ('Healthdirect, needlestick injuries and first aid',
+         'https://www.healthdirect.gov.au/accidents-and-injuries/needlestick-injuries'),
+        ('NSW Health, community sharps guidance (PDF)',
+         'https://www.health.nsw.gov.au/community-sharps/Publications/nsw-community-sharps-guidance.pdf#page=17'),
+    ],
+    'wound-dressing-types': [
+        ('Royal Children’s Hospital Melbourne, types of wound dressings (PDF)',
+         'https://www.rch.org.au/uploadedFiles/Main/Content/rchcpg/Dressing_Choices.pdf'),
+        ('Royal Children’s Hospital Melbourne, wound assessment and management',
+         'https://www.rch.org.au/rchcpg/hospital_clinical_guideline_index/Wound_assessment_and_management/'),
+    ],
+    'alcohol-swabs-and-wipes': [
+        ('DailyMed, example US alcohol prep pad label with batch and expiry details (PDF)',
+         'https://dailymed.nlm.nih.gov/dailymed/getFile.cfm?setid=22babe01-af92-9e7e-e063-6394a90a7b9f&type=pdf#page=2'),
+    ],
+}
+
+
+def guide_sources(slug):
+    if slug not in GUIDE_SOURCES:
+        return ''
+    links = ''.join('<li><a style="color:#1C4034;text-decoration:underline;'
+                    'text-underline-offset:3px" href="%s">%s</a></li>\n' % (E(url), E(label))
+                    for label, url in GUIDE_SOURCES[slug])
+    return ('    <section style="max-width:1440px;margin:auto;padding:26px clamp(20px,5vw,72px)">'
+            '<h2 style="font-size:20px;margin:0 0 10px">Sources</h2>'
+            '<ul style="margin:0;padding-left:20px;line-height:1.7">%s</ul></section>\n' % links)
+
+
+def guide_action(slug):
+    """Give the most useful next step a permanent link above the photograph."""
+    swabs = '/shop/diluents-swabs/alcohol-swabs'
+    actions = {
+        'sharps-disposal-australia': ('/directory#find-your-council',
+                                      'Find your council by suburb or postcode'),
+        'alcohol-swabs-and-wipes': (swabs + '#product-alert', 'Get an alert when alcohol swabs are available')
+                                   if not SEO.SHOW_PRICES and not SEO.PURCHASABLE
+                                   else (swabs, 'View alcohol swabs and pack sizes'),
+        'wound-dressing-types': ('/shop/wound-care/hydrocolloid-foam-dressings',
+                                 'Compare hydrocolloid and foam dressings'),
+    }
+    if slug not in actions:
+        return ''
+    href, label = actions[slug]
+    return ('          <a href="%s" style="display:inline-flex;align-items:center;gap:12px;'
+            'min-height:44px;padding:12px 18px;margin-top:16px;border-radius:22px;'
+            'background:#1C4034;color:#FAFAFA;font-weight:500;line-height:1.35" '
+            'style-hover="background:#143026">%s<span aria-hidden="true">&rarr;</span></a>\n'
+            % (E(href), E(label)))
+
+
 def hero(g):
     """The photograph, full width, under the heading.
 
@@ -132,10 +191,12 @@ def build_main(g):
     a('          </div>\n')
     a('          <p style="margin:18px 0 0;font-size:14.5px;line-height:1.6;color:#59595A">%s</p>\n'
       % E(A_NOTE))
+    a(guide_action(g['slug']))
     a('        </div>\n      </div>\n    </section>\n\n')
 
     a(hero(g))
     a(prose(g['body']))
+    a(guide_sources(g['slug']))
     if g.get('table'):
         a(table(g['table']))
 

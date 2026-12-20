@@ -101,7 +101,13 @@
    "quote": null,
    "phone": "(03) 6216 6800",
    "updated": null,
-   "note": "The council’s Rubbish Collection page lists “Medical waste (sharps)” among the things that must not go in the general waste bin. Its Jackson Street Landfill and Recycling Centre page lists “syringes/medical waste” among the things the centre will not accept. Neither names a place that takes them. The state lists a 24 hour sharps bin at the Glenorchy bus mall, 1 Tolosa Street."
+   "note": "The council’s rubbish guide gives no return point. Tasmania’s separate list identifies a community sharps bin at Glenorchy bus mall, 1 Tolosa Street.",
+   "secondary": {
+    "url": "https://www.health.tas.gov.au/health-topics/alcohol-and-drugs/needle-and-syringe-program",
+    "label": "See Tasmania’s list of community sharps bins",
+    "note": "Check the state list for the latest location and confirm that the opening fits your container."
+   },
+   "exclusion": "Glenorchy excludes medical sharps from the general waste bin."
   },
   {
    "council": "Clarence",
@@ -128,20 +134,20 @@
    "slug": "kingborough",
    "url": "https://www.kingborough.tas.gov.au/services/public-health/needle-and-syringe-disposal/",
    "page_title": "Needle and syringe disposal",
-   "status": "none",
-   "routes": [],
+   "status": "found",
+   "routes": [
+    "The council for approved sharps containers"
+   ],
    "listed": null,
    "container": null,
-   "cost": null,
-   "who": null,
-   "quote": null,
-   "phone": null,
+   "cost": "Free",
+   "who": "Kingborough residents. Businesses need a licensed waste operator.",
+   "quote": "Disposal of full or no longer needed sharps containers can be done for free at Council.",
+   "phone": "(03) 6211 8200",
    "updated": null,
-   "note": "The council has a needle and syringe disposal page. It would not load for us on 13 December 2026, so nothing from it is recorded here.",
-   "gap_label": "The council has a page on this, which would not load for us.",
-   "gap_advice": "Read the council’s page, or ring and ask. Its page is",
-   "gap_answer": "The council has a needle and syringe disposal page, which would not load for us on 13 December 2026. Read it on the council’s site, or ring.",
-   "gap_desc": "Kingborough Council has a needle and syringe disposal page, which we could not load on 13 December 2026. The link, and what Tasmania says."
+   "note": "The council accepts approved sharps containers with the lid securely closed. It excludes overfilled containers. Residents can also buy containers from the council. Call to confirm the return counter before travelling.",
+   "checked": "20 December 2026",
+   "bin": false
   },
   {
    "council": "Brighton",
@@ -155,9 +161,14 @@
    "cost": null,
    "who": null,
    "quote": null,
-   "phone": null,
+   "phone": "(03) 6268 7000",
    "updated": null,
-   "note": "We read the council’s Waste page, which covers the transfer station, kerbside collection and the recycling booth at the council offices. It does not mention sharps, needles or syringes, and the site’s own search finds nothing for either word. The state lists a 24 hour sharps bin at the Bridgewater Community Centre carpark, 6 Bowden Drive."
+   "note": "The council’s waste page gives no return point for household sharps. Tasmania’s separate list identifies a community sharps bin in the Bridgewater Community Centre car park, 6 Bowden Drive.",
+   "secondary": {
+    "url": "https://www.health.tas.gov.au/health-topics/alcohol-and-drugs/needle-and-syringe-program",
+    "label": "See Tasmania’s list of community sharps bins",
+    "note": "Check the state list for the latest location and confirm that the opening fits your container."
+   }
   },
   {
    "council": "Sorell",

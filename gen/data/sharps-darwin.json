@@ -19,10 +19,16 @@
    "quote": null,
    "phone": "(08) 8930 0300",
    "updated": null,
-   "note": "The council’s A-Z Recycling Guide has an entry for “Needles”. Its only instruction is “Contact City of Darwin on 8930 0300”. The guide has no entry for sharps, syringes or lancets, and names no drop-off place or bin.",
-   "gap_label": "The council’s guide says only to ring it, on 8930 0300.",
-   "gap_answer": "The council’s recycling guide says only to ring the council about needles, on 8930 0300. It names no drop-off place. We read it on 13 December 2026.",
-   "gap_desc": "The City of Darwin’s recycling guide says to ring the council about needles and names no drop-off place. What we found on 13 December 2026."
+   "note": "The entry for needles in Darwin’s recycling guide directs residents to the council. Ask which service accepts a full container and whether size limits apply.",
+   "gap_label": "The City of Darwin asks residents to call (08) 8930 0300.",
+   "gap_answer": "Darwin’s recycling guide asks residents to call (08) 8930 0300 about needles. It gives no collection address.",
+   "gap_desc": "For needles, the City of Darwin directs residents to (08) 8930 0300. Find the council guide and Northern Territory program contacts. Checked 20 December 2026.",
+   "secondary": {
+    "url": "https://nt.gov.au/wellbeing/hospitals-health-services/needle-syringe-program",
+    "label": "Check the Northern Territory’s program contacts",
+    "note": "The Northern Territory lists Needle and Syringe Program services. Contact the provider to check whether it can take your particular container."
+   },
+   "checked": "20 December 2026"
   },
   {
    "council": "Palmerston",
@@ -55,7 +61,7 @@
   {
    "council": "Litchfield",
    "slug": "litchfield",
-   "url": "https://litchfield.nt.gov.au/services-projects/waste-and-recycling",
+   "url": "https://www.litchfield.nt.gov.au/services-projects/waste-and-recycling",
    "page_title": "Waste and Recycling",
    "status": "none",
    "routes": [],
@@ -66,7 +72,15 @@
    "quote": null,
    "phone": "(08) 8983 0600",
    "updated": null,
-   "note": "The council’s Waste and Recycling page lists “Medical and clinical waste, including sharps” among the things its three waste transfer stations cannot accept. It names nowhere else to take them, and asks residents who are unsure about an item to contact the council."
+   "note": "The council lists sharps under medical and clinical waste. Its transfer station guidance gives no alternative collection point for household containers.",
+   "secondary": {
+    "url": "https://nt.gov.au/wellbeing/hospitals-health-services/needle-syringe-program",
+    "label": "Check the Northern Territory’s program contacts",
+    "note": "The Northern Territory lists Needle and Syringe Program services. Contact the provider to check whether it can take your particular container."
+   },
+   "exclusion": "Litchfield’s three waste transfer stations do not accept sharps.",
+   "checked": "20 December 2026",
+   "gap_desc": "Litchfield’s transfer stations do not accept sharps. Find the council number and Northern Territory program contacts. Checked 20 December 2026."
   }
  ]
 }

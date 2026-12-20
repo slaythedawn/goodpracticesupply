@@ -43,23 +43,86 @@
   queue();
 })();
 </script>
-<meta name="description" content="Needle gauge colours and sizes in mm: pink is 18G, blue 23G, orange 25G, brown 26G, grey 27G. Every gauge with its hub colour, diameter and what it is used for.">
+<meta name="description" content="Look up hypodermic needle gauges from 10G to 34G by hub colour or gauge number. Compare outer and inner diameters in mm and see which colours repeat.">
 <link rel="canonical" href="https://goodpracticesupply.com.au/learn/needle-gauge-chart">
 <meta property="og:type" content="article">
 <meta property="og:site_name" content="Good Practice Supply">
 <meta property="og:locale" content="en_AU">
 <meta property="og:title" content="Needle gauge chart">
-<meta property="og:description" content="Needle gauge colours and sizes in mm: pink is 18G, blue 23G, orange 25G, brown 26G, grey 27G. Every gauge with its hub colour, diameter and what it is used for.">
+<meta property="og:description" content="Look up hypodermic needle gauges from 10G to 34G by hub colour or gauge number. Compare outer and inner diameters in mm and see which colours repeat.">
 <meta property="og:url" content="https://goodpracticesupply.com.au/learn/needle-gauge-chart">
-<meta property="og:image" content="https://d8j0ntlcm91z4.cloudfront.net/user_302vtY04kC9nbtUjJJAhLoDVMFw/hf_20260912_014655_c87ec5d7-96f6-4729-b6ef-fc062184ab3f.png">
+<meta property="og:image" content="https://d8j0ntlcm91z4.cloudfront.net/user_302vtY04kC9nbtUjJJAhLoDVMFw/hf_20261215_062239_8640134d-1dbf-47c8-9efd-3c1401535759.png">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:image" content="https://d8j0ntlcm91z4.cloudfront.net/user_302vtY04kC9nbtUjJJAhLoDVMFw/hf_20260912_014655_c87ec5d7-96f6-4729-b6ef-fc062184ab3f.png">
+<meta name="twitter:image" content="https://d8j0ntlcm91z4.cloudfront.net/user_302vtY04kC9nbtUjJJAhLoDVMFw/hf_20261215_062239_8640134d-1dbf-47c8-9efd-3c1401535759.png">
 <meta name="twitter:title" content="Needle gauge chart">
-<meta name="twitter:description" content="Needle gauge colours and sizes in mm: pink is 18G, blue 23G, orange 25G, brown 26G, grey 27G. Every gauge with its hub colour, diameter and what it is used for.">
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"Article","url":"https://goodpracticesupply.com.au/learn/needle-gauge-chart","headline":"Needle gauge chart","description":"Needle gauge colours and sizes in mm: pink is 18G, blue 23G, orange 25G, brown 26G, grey 27G. Every gauge with its hub colour, diameter and what it is used for.","inLanguage":"en-AU","isPartOf":{"@id":"https://goodpracticesupply.com.au/#website"},"publisher":{"@id":"https://goodpracticesupply.com.au/#organization"},"author":{"@id":"https://goodpracticesupply.com.au/#organization"}}</script>
+<meta name="twitter:description" content="Look up hypodermic needle gauges from 10G to 34G by hub colour or gauge number. Compare outer and inner diameters in mm and see which colours repeat.">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Article","url":"https://goodpracticesupply.com.au/learn/needle-gauge-chart","headline":"Needle gauge chart","description":"Look up hypodermic needle gauges from 10G to 34G by hub colour or gauge number. Compare outer and inner diameters in mm and see which colours repeat.","inLanguage":"en-AU","isPartOf":{"@id":"https://goodpracticesupply.com.au/#website"},"publisher":{"@id":"https://goodpracticesupply.com.au/#organization"},"author":{"@id":"https://goodpracticesupply.com.au/#organization"},"image":"https://d8j0ntlcm91z4.cloudfront.net/user_302vtY04kC9nbtUjJJAhLoDVMFw/hf_20261215_062239_8640134d-1dbf-47c8-9efd-3c1401535759.png"}</script>
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://goodpracticesupply.com.au/"},{"@type":"ListItem","position":2,"name":"Guides","item":"https://goodpracticesupply.com.au/learn"},{"@type":"ListItem","position":3,"name":"Needle gauge chart","item":"https://goodpracticesupply.com.au/learn/needle-gauge-chart"}]}</script>
+<style>
+  #chart, #chart-sources, #chart tbody tr {scroll-margin-top:calc(var(--gp-header-h,132px) + 12px)}
+  #chart {max-width:1440px;margin:auto;padding:0 clamp(16px,5vw,72px) clamp(40px,6vw,80px)}
+  #chart [hidden] {display:none!important}
+  #chart .gc-lookup {max-width:900px}
+  #chart .gc-controls {visibility:hidden;margin:20px 0 12px}
+  #chart[data-ready] .gc-controls {visibility:visible}
+  #chart .gc-entry {display:flex;align-items:center;gap:14px}
+  #chart input {font:inherit;font-size:16px;min-width:0;flex:1;padding:14px 15px;
+    color:#143026;border:1px solid #788F84;background:white;border-radius:12px}
+  #chart input::placeholder {color:#586C62;opacity:1}
+  #chart button {min-height:44px;border:0;padding:0;background:none;cursor:pointer;
+    color:#143026;font:500 15px 'Archivo',sans-serif}
+  #chart .gc-quick {display:flex;flex-wrap:wrap;gap:6px;margin-top:10px}
+  #chart .gc-quick button {display:inline-flex;align-items:center;justify-content:center;
+    gap:6px;padding:0 10px;border:1px solid #AFBDB6;border-radius:40px;flex:1}
+  #chart .gc-quick button:hover {border-color:#143026}
+  #chart .gc-quick [aria-pressed="true"] {background:#143026;color:#fff;border-color:#143026}
+  #chart .gc-dot {display:inline-block;width:1em;height:1em;border-radius:50%;flex:none;
+    border:1px solid rgba(14,44,30,.3)}
+  #chart .gc-quick [aria-pressed="true"] .gc-dot {border-color:#fff}
+  #chart .gc-status {margin:12px 0 0;min-height:1.2em;font-size:14px;font-weight:500;color:#1C4034}
+  #chart .gc-note {line-height:1.45;color:#3A3A38;font-size:14px;margin:12px 0 16px}
+  #chart .gc-link, #chart tbody a {color:#1C4034;text-decoration:underline;text-underline-offset:3px}
+  #chart .gc-link:hover, #chart tbody a:hover {color:#000}
+  #chart table {width:100%;border-collapse:separate;border-spacing:0;border:1px solid #D3DCD7;
+    border-radius:16px;color:#143026;text-align:left;font-size:clamp(14px,1.65vw,16px)}
+  #chart thead th {font-weight:500;padding:12px clamp(5px,1.5vw,24px);font-size:.93em;
+    line-height:1.3;background:#1C4034;color:#fff}
+  #chart thead th:first-child {border-top-left-radius:15px}
+  #chart thead th:last-child {border-top-right-radius:15px}
+  #chart tbody th, #chart td {padding:0 clamp(5px,1.5vw,24px);border-top:1px solid #DFE6E2;
+    font:500 1em 'IBM Plex Mono',monospace}
+  #chart tbody th a {min-height:46px;min-width:44px;display:inline-flex;align-items:center}
+  #chart th:nth-child(n+3), #chart td:nth-child(n+3) {text-align:right;width:19%}
+  #chart td:nth-child(2) {font:inherit}
+  #chart .gc-name {display:flex;align-items:center;gap:8px;padding:6px 0}
+  #chart tbody tr:hover {background:#EDF3F0}
+  #chart tbody tr:target {background:#D3EBDD;box-shadow:inset 4px 0 #1C4034}
+  #chart-sources {margin-top:24px;padding:20px;background:#EFF3F0;border-radius:20px;
+    color:#3A3A38;font-size:15px;line-height:1.55}
+  #chart-sources h2 {margin:0 0 10px;color:#143026;font-size:21px;letter-spacing:-.02em}
+  #chart-sources p {margin:8px 0 0}
+  #chart-sources img {display:none;width:100%;aspect-ratio:3/2;object-fit:cover;
+    margin-bottom:16px;border-radius:12px}
+  @media (max-width:389px) {
+    #chart .gc-quick button {font-size:14px;padding:0 5px;gap:4px}
+    #chart .gc-quick .gc-dot {width:10px;height:10px}
+    #chart .gc-name {gap:5px}
+    #chart .gc-entry {gap:9px}
+  }
+  @media (min-width:560px) {
+    #chart .gc-quick button {flex:none;padding:0 16px}
+    #chart tbody th a {min-width:52px}
+  }
+  @media (min-width:960px) {
+    #chart {display:grid;grid-template-columns:minmax(0,2.1fr) minmax(270px,1fr);
+      gap:clamp(28px,4vw,68px);align-items:start}
+    #chart-sources {margin:0;padding:clamp(18px,2vw,32px)}
+    #chart-sources img {display:block}
+  }
+</style>
+<noscript><style>#chart .gc-controls {display:none}</style></noscript>
 <!-- gen:analytics -->
-<script>(function(){if(location.hostname!=='goodpracticesupply.com.au')return;var s=document.createElement('script');s.async=true;s.src='https://www.googletagmanager.com/gtag/js?id=G-FLMMYRVDJK';document.head.appendChild(s);window.dataLayer=window.dataLayer||[];window.gtag=function(){dataLayer.push(arguments);};gtag('js',new Date());gtag('config','G-FLMMYRVDJK');window.gpTrack=function(n,p){gtag('event',n,p||{});};})();</script>
+<script defer src="/gp-analytics.js" data-host="goodpracticesupply.com.au" data-measurement="G-FLMMYRVDJK"></script>
 <!-- /gen:analytics -->
 </head>
 <body>
@@ -230,239 +293,197 @@
 
   <main>
     <section style="border-bottom:1px solid #E3E3E1">
-      <div data-gp-pagehead style="max-width:1440px;margin:0 auto;padding:clamp(32px,5vw,64px) clamp(20px,5vw,72px) clamp(40px,5vw,56px)">
+      <div data-gp-pagehead style="max-width:1440px;margin:auto;padding:0 clamp(16px,5vw,72px)">
         <div style="font-family:'IBM Plex Mono',monospace;font-weight:500;font-size:11.5px;letter-spacing:.14em;text-transform:uppercase;color:#59595A;margin-bottom:clamp(20px,3vw,28px)">
           <a href="/" style="color:#59595A">Home</a> / <a href="/learn" style="color:#59595A">Learn</a> / <span style="color:#0E0E0E">Needle gauge chart</span>
         </div>
-        <div data-gp-pagehead-grid style="display:grid;grid-template-columns:repeat(auto-fit,minmax(min(340px,100%),1fr));gap:clamp(28px,4vw,64px);align-items:center">
-        <div style="max-width:54ch">
-          <span style="display:inline-block;font-family:'IBM Plex Mono',monospace;font-weight:500;font-size:12px;letter-spacing:.16em;text-transform:uppercase;color:#1C4034;border:1px solid rgba(28,64,52,.3);border-radius:1000px;padding:7px 13px;margin-bottom:20px">Reference</span>
-          <h1 style="font-family:'Archivo',sans-serif;font-weight:600;font-size:clamp(32px,3.8vw,52px);letter-spacing:-.035em;line-height:1.02;margin:0 0 16px">Needle gauge chart</h1>
-          <p style="margin:0;font-size:17.5px;line-height:1.55;color:#3A3A38;max-width:52ch">Every gauge from 10G to 34G, its outer and inner diameter in millimetres, the ISO hub colour and what it is for. The scale runs backwards: the higher the number, the thinner the needle.</p>
-        </div>
-          <div data-reveal style="border-radius:28px;overflow:hidden;background:#E4E4E2;aspect-ratio:3/2">
-            <img src="/_vercel/image?url=https%3A%2F%2Fd8j0ntlcm91z4.cloudfront.net%2Fuser_302vtY04kC9nbtUjJJAhLoDVMFw%2Fhf_20261215_062239_8640134d-1dbf-47c8-9efd-3c1401535759.png&w=1080&q=75" alt="Six needles in a row with hub colours from pink to grey" loading="lazy" style="width:100%;height:100%;object-fit:cover;display:block" srcset="/_vercel/image?url=https%3A%2F%2Fd8j0ntlcm91z4.cloudfront.net%2Fuser_302vtY04kC9nbtUjJJAhLoDVMFw%2Fhf_20261215_062239_8640134d-1dbf-47c8-9efd-3c1401535759.png&w=480&q=75 480w, /_vercel/image?url=https%3A%2F%2Fd8j0ntlcm91z4.cloudfront.net%2Fuser_302vtY04kC9nbtUjJJAhLoDVMFw%2Fhf_20261215_062239_8640134d-1dbf-47c8-9efd-3c1401535759.png&w=828&q=75 828w, /_vercel/image?url=https%3A%2F%2Fd8j0ntlcm91z4.cloudfront.net%2Fuser_302vtY04kC9nbtUjJJAhLoDVMFw%2Fhf_20261215_062239_8640134d-1dbf-47c8-9efd-3c1401535759.png&w=1440&q=75 1440w" sizes="(max-width: 700px) 100vw, (max-width: 1200px) 50vw, 33vw">
-          </div>
-        </div>
       </div>
-    </section>
-
-    <section id="chart" style="border-bottom:1px solid #E3E3E1">
-      <div style="max-width:1440px;margin:0 auto;padding:clamp(28px,4vw,44px) clamp(20px,5vw,72px) clamp(48px,7vw,96px)">
-        <div style="display:flex;gap:8px;flex-wrap:wrap;margin-bottom:24px">
-          <sc-for list="{{ filters }}" as="fl" hint-placeholder-count="5">
-            <button type="button" onClick="{{ fl.pick }}" aria-pressed="{{ fl.on }}" data-chip style="cursor:pointer;font-family:'Archivo',sans-serif;font-size:15px;font-weight:500;border:1px solid {{ fl.border }};background:{{ fl.bg }};color:{{ fl.fg }};border-radius:1000px;padding:10px 18px">{{ fl.label }}</button>
-          </sc-for>
-        </div>
-        <div style="overflow-x:auto;border:1px solid #E3E3E1;border-radius:22px;background:#FAFAFA">
-          <div style="min-width:740px">
-            <div style="display:grid;grid-template-columns:80px 110px 110px 130px 1fr;gap:0;background:#F2F2F1;border-bottom:1px solid #E3E3E1">
-              <div style="font-family:'IBM Plex Mono',monospace;font-weight:500;font-size:11px;letter-spacing:.16em;text-transform:uppercase;color:#1C4034;padding:16px 18px">Gauge</div>
-              <div style="font-family:'IBM Plex Mono',monospace;font-weight:500;font-size:11px;letter-spacing:.16em;text-transform:uppercase;color:#1C4034;padding:16px 18px">Outer diameter</div>
-              <div style="font-family:'IBM Plex Mono',monospace;font-weight:500;font-size:11px;letter-spacing:.16em;text-transform:uppercase;color:#1C4034;padding:16px 18px">Inner diameter</div>
-              <div style="font-family:'IBM Plex Mono',monospace;font-weight:500;font-size:11px;letter-spacing:.16em;text-transform:uppercase;color:#1C4034;padding:16px 18px">Hub colour</div>
-              <div style="font-family:'IBM Plex Mono',monospace;font-weight:500;font-size:11px;letter-spacing:.16em;text-transform:uppercase;color:#1C4034;padding:16px 18px">Typical use</div>
+      <div id="chart">
+        <div class="gc-lookup">
+          <h1 style="font-family:'Archivo',sans-serif;font-weight:600;font-size:clamp(32px,3.8vw,52px);letter-spacing:-.035em;line-height:1.02;margin:0 0 16px">Needle gauge chart</h1>
+          <p style="margin:0;font-size:17.5px;line-height:1.55;color:#3A3A38;max-width:52ch">Compare 10G to 34G by hub colour and diameter in millimetres. A higher gauge number means a thinner needle.</p>
+          <div class="gc-controls" role="search" aria-label="Needle gauge chart">
+            <label for="gc-search" style="display:block;font-weight:600;margin-bottom:8px">Gauge or hub colour</label>
+            <div class="gc-entry">
+              <input type="search" id="gc-search" placeholder="Try 25G or orange" autocomplete="off" aria-controls="gc-results">
+              <button type="button" class="gc-link" id="gc-reset" aria-controls="gc-results">Show all</button>
             </div>
-            <div data-tag="large" style="display:grid;grid-template-columns:80px 110px 110px 130px 1fr;gap:0;border-bottom:1px solid #E3E3E1;align-items:center">
-              <div style="font-family:'IBM Plex Mono',monospace;font-weight:500;font-size:15px;color:#0E0E0E;padding:16px 18px">10G</div>
-              <div style="font-family:'IBM Plex Mono',monospace;font-weight:500;font-size:14px;color:#3A3A38;padding:16px 18px">3.40mm</div>
-              <div style="font-family:'IBM Plex Mono',monospace;font-weight:500;font-size:14px;color:#3A3A38;padding:16px 18px">2.69mm</div>
-              <div style="font-size:15px;color:#3A3A38;padding:16px 18px">Olive brown</div>
-              <div style="font-size:15px;line-height:1.5;color:#3A3A38;padding:16px 18px">Very large bore. Hospital, laboratory and veterinary use.</div>
+            <div class="gc-quick" role="group" aria-label="Common colours">
+              <button type="button" aria-controls="gc-results" aria-pressed="false" data-colour="Blue"><span class="gc-dot" style="background:#2456AB" aria-hidden="true"></span>Blue</button>
+              <button type="button" aria-controls="gc-results" aria-pressed="false" data-colour="Green"><span class="gc-dot" style="background:#087550" aria-hidden="true"></span>Green</button>
+              <button type="button" aria-controls="gc-results" aria-pressed="false" data-colour="Orange"><span class="gc-dot" style="background:#FA8937" aria-hidden="true"></span>Orange</button>
+              <button type="button" aria-controls="gc-results" aria-pressed="false" data-colour="Pink"><span class="gc-dot" style="background:#F298B9" aria-hidden="true"></span>Pink</button>
             </div>
-            <div data-tag="large" style="display:grid;grid-template-columns:80px 110px 110px 130px 1fr;gap:0;border-bottom:1px solid #E3E3E1;align-items:center">
-              <div style="font-family:'IBM Plex Mono',monospace;font-weight:500;font-size:15px;color:#0E0E0E;padding:16px 18px">11G</div>
-              <div style="font-family:'IBM Plex Mono',monospace;font-weight:500;font-size:14px;color:#3A3A38;padding:16px 18px">3.05mm</div>
-              <div style="font-family:'IBM Plex Mono',monospace;font-weight:500;font-size:14px;color:#3A3A38;padding:16px 18px">2.39mm</div>
-              <div style="font-size:15px;color:#3A3A38;padding:16px 18px">Green-yellow</div>
-              <div style="font-size:15px;line-height:1.5;color:#3A3A38;padding:16px 18px">Very large bore. Hospital, laboratory and veterinary use.</div>
-            </div>
-            <div data-tag="large" style="display:grid;grid-template-columns:80px 110px 110px 130px 1fr;gap:0;border-bottom:1px solid #E3E3E1;align-items:center">
-              <div style="font-family:'IBM Plex Mono',monospace;font-weight:500;font-size:15px;color:#0E0E0E;padding:16px 18px">12G</div>
-              <div style="font-family:'IBM Plex Mono',monospace;font-weight:500;font-size:14px;color:#3A3A38;padding:16px 18px">2.77mm</div>
-              <div style="font-family:'IBM Plex Mono',monospace;font-weight:500;font-size:14px;color:#3A3A38;padding:16px 18px">2.16mm</div>
-              <div style="font-size:15px;color:#3A3A38;padding:16px 18px">Pale blue</div>
-              <div style="font-size:15px;line-height:1.5;color:#3A3A38;padding:16px 18px">Very large bore. Hospital, laboratory and veterinary use.</div>
-            </div>
-            <div data-tag="large" style="display:grid;grid-template-columns:80px 110px 110px 130px 1fr;gap:0;border-bottom:1px solid #E3E3E1;align-items:center">
-              <div style="font-family:'IBM Plex Mono',monospace;font-weight:500;font-size:15px;color:#0E0E0E;padding:16px 18px">13G</div>
-              <div style="font-family:'IBM Plex Mono',monospace;font-weight:500;font-size:14px;color:#3A3A38;padding:16px 18px">2.41mm</div>
-              <div style="font-family:'IBM Plex Mono',monospace;font-weight:500;font-size:14px;color:#3A3A38;padding:16px 18px">1.80mm</div>
-              <div style="font-size:15px;color:#3A3A38;padding:16px 18px">Purple</div>
-              <div style="font-size:15px;line-height:1.5;color:#3A3A38;padding:16px 18px">Very large bore. Hospital, laboratory and veterinary use.</div>
-            </div>
-            <div data-tag="draw" style="display:grid;grid-template-columns:80px 110px 110px 130px 1fr;gap:0;border-bottom:1px solid #E3E3E1;align-items:center">
-              <div style="font-family:'IBM Plex Mono',monospace;font-weight:500;font-size:15px;color:#0E0E0E;padding:16px 18px">14G</div>
-              <div style="font-family:'IBM Plex Mono',monospace;font-weight:500;font-size:14px;color:#3A3A38;padding:16px 18px">2.11mm</div>
-              <div style="font-family:'IBM Plex Mono',monospace;font-weight:500;font-size:14px;color:#3A3A38;padding:16px 18px">1.60mm</div>
-              <div style="font-size:15px;color:#3A3A38;padding:16px 18px">Pale green</div>
-              <div style="font-size:15px;line-height:1.5;color:#3A3A38;padding:16px 18px">Large bore transfer. Rarely used outside a hospital.</div>
-            </div>
-            <div data-tag="large" style="display:grid;grid-template-columns:80px 110px 110px 130px 1fr;gap:0;border-bottom:1px solid #E3E3E1;align-items:center">
-              <div style="font-family:'IBM Plex Mono',monospace;font-weight:500;font-size:15px;color:#0E0E0E;padding:16px 18px">15G</div>
-              <div style="font-family:'IBM Plex Mono',monospace;font-weight:500;font-size:14px;color:#3A3A38;padding:16px 18px">1.83mm</div>
-              <div style="font-family:'IBM Plex Mono',monospace;font-weight:500;font-size:14px;color:#3A3A38;padding:16px 18px">1.37mm</div>
-              <div style="font-size:15px;color:#3A3A38;padding:16px 18px">Blue-grey</div>
-              <div style="font-size:15px;line-height:1.5;color:#3A3A38;padding:16px 18px">Large bore. Hospital use.</div>
-            </div>
-            <div data-tag="draw" style="display:grid;grid-template-columns:80px 110px 110px 130px 1fr;gap:0;border-bottom:1px solid #E3E3E1;align-items:center">
-              <div style="font-family:'IBM Plex Mono',monospace;font-weight:500;font-size:15px;color:#0E0E0E;padding:16px 18px">16G</div>
-              <div style="font-family:'IBM Plex Mono',monospace;font-weight:500;font-size:14px;color:#3A3A38;padding:16px 18px">1.65mm</div>
-              <div style="font-family:'IBM Plex Mono',monospace;font-weight:500;font-size:14px;color:#3A3A38;padding:16px 18px">1.19mm</div>
-              <div style="font-size:15px;color:#3A3A38;padding:16px 18px">White</div>
-              <div style="font-size:15px;line-height:1.5;color:#3A3A38;padding:16px 18px">Transfer and rapid infusion.</div>
-            </div>
-            <div data-tag="large" style="display:grid;grid-template-columns:80px 110px 110px 130px 1fr;gap:0;border-bottom:1px solid #E3E3E1;align-items:center">
-              <div style="font-family:'IBM Plex Mono',monospace;font-weight:500;font-size:15px;color:#0E0E0E;padding:16px 18px">17G</div>
-              <div style="font-family:'IBM Plex Mono',monospace;font-weight:500;font-size:14px;color:#3A3A38;padding:16px 18px">1.47mm</div>
-              <div style="font-family:'IBM Plex Mono',monospace;font-weight:500;font-size:14px;color:#3A3A38;padding:16px 18px">1.07mm</div>
-              <div style="font-size:15px;color:#3A3A38;padding:16px 18px">Red-violet</div>
-              <div style="font-size:15px;line-height:1.5;color:#3A3A38;padding:16px 18px">Large bore. Hospital use.</div>
-            </div>
-            <div data-tag="draw" style="display:grid;grid-template-columns:80px 110px 110px 130px 1fr;gap:0;border-bottom:1px solid #E3E3E1;align-items:center">
-              <div style="font-family:'IBM Plex Mono',monospace;font-weight:500;font-size:15px;color:#0E0E0E;padding:16px 18px">18G</div>
-              <div style="font-family:'IBM Plex Mono',monospace;font-weight:500;font-size:14px;color:#3A3A38;padding:16px 18px">1.27mm</div>
-              <div style="font-family:'IBM Plex Mono',monospace;font-weight:500;font-size:14px;color:#3A3A38;padding:16px 18px">0.84mm</div>
-              <div style="font-size:15px;color:#3A3A38;padding:16px 18px">Pink</div>
-              <div style="font-size:15px;line-height:1.5;color:#3A3A38;padding:16px 18px">Drawing up a thick oil. Too wide to inject with.</div>
-            </div>
-            <div data-tag="draw" style="display:grid;grid-template-columns:80px 110px 110px 130px 1fr;gap:0;border-bottom:1px solid #E3E3E1;align-items:center">
-              <div style="font-family:'IBM Plex Mono',monospace;font-weight:500;font-size:15px;color:#0E0E0E;padding:16px 18px">19G</div>
-              <div style="font-family:'IBM Plex Mono',monospace;font-weight:500;font-size:14px;color:#3A3A38;padding:16px 18px">1.07mm</div>
-              <div style="font-family:'IBM Plex Mono',monospace;font-weight:500;font-size:14px;color:#3A3A38;padding:16px 18px">0.69mm</div>
-              <div style="font-size:15px;color:#3A3A38;padding:16px 18px">Cream</div>
-              <div style="font-size:15px;line-height:1.5;color:#3A3A38;padding:16px 18px">Drawing up. Also blunt fill needles.</div>
-            </div>
-            <div data-tag="draw" style="display:grid;grid-template-columns:80px 110px 110px 130px 1fr;gap:0;border-bottom:1px solid #E3E3E1;align-items:center">
-              <div style="font-family:'IBM Plex Mono',monospace;font-weight:500;font-size:15px;color:#0E0E0E;padding:16px 18px">20G</div>
-              <div style="font-family:'IBM Plex Mono',monospace;font-weight:500;font-size:14px;color:#3A3A38;padding:16px 18px">0.91mm</div>
-              <div style="font-family:'IBM Plex Mono',monospace;font-weight:500;font-size:14px;color:#3A3A38;padding:16px 18px">0.60mm</div>
-              <div style="font-size:15px;color:#3A3A38;padding:16px 18px">Yellow</div>
-              <div style="font-size:15px;line-height:1.5;color:#3A3A38;padding:16px 18px">Drawing up, or intramuscular in a large muscle.</div>
-            </div>
-            <div data-tag="draw" style="display:grid;grid-template-columns:80px 110px 110px 130px 1fr;gap:0;border-bottom:1px solid #E3E3E1;align-items:center">
-              <div style="font-family:'IBM Plex Mono',monospace;font-weight:500;font-size:15px;color:#0E0E0E;padding:16px 18px">21G</div>
-              <div style="font-family:'IBM Plex Mono',monospace;font-weight:500;font-size:14px;color:#3A3A38;padding:16px 18px">0.82mm</div>
-              <div style="font-family:'IBM Plex Mono',monospace;font-weight:500;font-size:14px;color:#3A3A38;padding:16px 18px">0.51mm</div>
-              <div style="font-size:15px;color:#3A3A38;padding:16px 18px">Deep green</div>
-              <div style="font-size:15px;line-height:1.5;color:#3A3A38;padding:16px 18px">The common drawing-up gauge. Also venepuncture.</div>
-            </div>
-            <div data-tag="im" style="display:grid;grid-template-columns:80px 110px 110px 130px 1fr;gap:0;border-bottom:1px solid #E3E3E1;align-items:center">
-              <div style="font-family:'IBM Plex Mono',monospace;font-weight:500;font-size:15px;color:#0E0E0E;padding:16px 18px">22G</div>
-              <div style="font-family:'IBM Plex Mono',monospace;font-weight:500;font-size:14px;color:#3A3A38;padding:16px 18px">0.72mm</div>
-              <div style="font-family:'IBM Plex Mono',monospace;font-weight:500;font-size:14px;color:#3A3A38;padding:16px 18px">0.41mm</div>
-              <div style="font-size:15px;color:#3A3A38;padding:16px 18px">Black</div>
-              <div style="font-size:15px;line-height:1.5;color:#3A3A38;padding:16px 18px">Intramuscular, or drawing a thinner solution.</div>
-            </div>
-            <div data-tag="im" style="display:grid;grid-template-columns:80px 110px 110px 130px 1fr;gap:0;border-bottom:1px solid #E3E3E1;align-items:center">
-              <div style="font-family:'IBM Plex Mono',monospace;font-weight:500;font-size:15px;color:#0E0E0E;padding:16px 18px">23G</div>
-              <div style="font-family:'IBM Plex Mono',monospace;font-weight:500;font-size:14px;color:#3A3A38;padding:16px 18px">0.64mm</div>
-              <div style="font-family:'IBM Plex Mono',monospace;font-weight:500;font-size:14px;color:#3A3A38;padding:16px 18px">0.34mm</div>
-              <div style="font-size:15px;color:#3A3A38;padding:16px 18px">Deep blue</div>
-              <div style="font-size:15px;line-height:1.5;color:#3A3A38;padding:16px 18px">Intramuscular. A frequent choice for the deltoid.</div>
-            </div>
-            <div data-tag="im" style="display:grid;grid-template-columns:80px 110px 110px 130px 1fr;gap:0;border-bottom:1px solid #E3E3E1;align-items:center">
-              <div style="font-family:'IBM Plex Mono',monospace;font-weight:500;font-size:15px;color:#0E0E0E;padding:16px 18px">24G</div>
-              <div style="font-family:'IBM Plex Mono',monospace;font-weight:500;font-size:14px;color:#3A3A38;padding:16px 18px">0.57mm</div>
-              <div style="font-family:'IBM Plex Mono',monospace;font-weight:500;font-size:14px;color:#3A3A38;padding:16px 18px">0.31mm</div>
-              <div style="font-size:15px;color:#3A3A38;padding:16px 18px">Medium purple</div>
-              <div style="font-size:15px;line-height:1.5;color:#3A3A38;padding:16px 18px">Between 23G and 25G. Less common as a hypodermic needle.</div>
-            </div>
-            <div data-tag="im" style="display:grid;grid-template-columns:80px 110px 110px 130px 1fr;gap:0;border-bottom:1px solid #E3E3E1;align-items:center">
-              <div style="font-family:'IBM Plex Mono',monospace;font-weight:500;font-size:15px;color:#0E0E0E;padding:16px 18px">25G</div>
-              <div style="font-family:'IBM Plex Mono',monospace;font-weight:500;font-size:14px;color:#3A3A38;padding:16px 18px">0.51mm</div>
-              <div style="font-family:'IBM Plex Mono',monospace;font-weight:500;font-size:14px;color:#3A3A38;padding:16px 18px">0.26mm</div>
-              <div style="font-size:15px;color:#3A3A38;padding:16px 18px">Orange</div>
-              <div style="font-size:15px;line-height:1.5;color:#3A3A38;padding:16px 18px">Intramuscular in a smaller muscle, or intradermal.</div>
-            </div>
-            <div data-tag="sub" style="display:grid;grid-template-columns:80px 110px 110px 130px 1fr;gap:0;border-bottom:1px solid #E3E3E1;align-items:center">
-              <div style="font-family:'IBM Plex Mono',monospace;font-weight:500;font-size:15px;color:#0E0E0E;padding:16px 18px">26G</div>
-              <div style="font-family:'IBM Plex Mono',monospace;font-weight:500;font-size:14px;color:#3A3A38;padding:16px 18px">0.46mm</div>
-              <div style="font-family:'IBM Plex Mono',monospace;font-weight:500;font-size:14px;color:#3A3A38;padding:16px 18px">0.26mm</div>
-              <div style="font-size:15px;color:#3A3A38;padding:16px 18px">Brown</div>
-              <div style="font-size:15px;line-height:1.5;color:#3A3A38;padding:16px 18px">Fine intramuscular and subcutaneous.</div>
-            </div>
-            <div data-tag="sub" style="display:grid;grid-template-columns:80px 110px 110px 130px 1fr;gap:0;border-bottom:1px solid #E3E3E1;align-items:center">
-              <div style="font-family:'IBM Plex Mono',monospace;font-weight:500;font-size:15px;color:#0E0E0E;padding:16px 18px">27G</div>
-              <div style="font-family:'IBM Plex Mono',monospace;font-weight:500;font-size:14px;color:#3A3A38;padding:16px 18px">0.41mm</div>
-              <div style="font-family:'IBM Plex Mono',monospace;font-weight:500;font-size:14px;color:#3A3A38;padding:16px 18px">0.21mm</div>
-              <div style="font-size:15px;color:#3A3A38;padding:16px 18px">Medium grey</div>
-              <div style="font-size:15px;line-height:1.5;color:#3A3A38;padding:16px 18px">Subcutaneous. Noticeably more comfortable.</div>
-            </div>
-            <div data-tag="insulin" style="display:grid;grid-template-columns:80px 110px 110px 130px 1fr;gap:0;border-bottom:1px solid #E3E3E1;align-items:center">
-              <div style="font-family:'IBM Plex Mono',monospace;font-weight:500;font-size:15px;color:#0E0E0E;padding:16px 18px">28G</div>
-              <div style="font-family:'IBM Plex Mono',monospace;font-weight:500;font-size:14px;color:#3A3A38;padding:16px 18px">0.36mm</div>
-              <div style="font-family:'IBM Plex Mono',monospace;font-weight:500;font-size:14px;color:#3A3A38;padding:16px 18px">0.18mm</div>
-              <div style="font-size:15px;color:#3A3A38;padding:16px 18px">Blue-green</div>
-              <div style="font-size:15px;line-height:1.5;color:#3A3A38;padding:16px 18px">Insulin syringes. Less common than 29G.</div>
-            </div>
-            <div data-tag="insulin" style="display:grid;grid-template-columns:80px 110px 110px 130px 1fr;gap:0;border-bottom:1px solid #E3E3E1;align-items:center">
-              <div style="font-family:'IBM Plex Mono',monospace;font-weight:500;font-size:15px;color:#0E0E0E;padding:16px 18px">29G</div>
-              <div style="font-family:'IBM Plex Mono',monospace;font-weight:500;font-size:14px;color:#3A3A38;padding:16px 18px">0.34mm</div>
-              <div style="font-family:'IBM Plex Mono',monospace;font-weight:500;font-size:14px;color:#3A3A38;padding:16px 18px">0.18mm</div>
-              <div style="font-size:15px;color:#3A3A38;padding:16px 18px">Red</div>
-              <div style="font-size:15px;line-height:1.5;color:#3A3A38;padding:16px 18px">Insulin syringes. Fills fastest of the fine gauges.</div>
-            </div>
-            <div data-tag="insulin" style="display:grid;grid-template-columns:80px 110px 110px 130px 1fr;gap:0;border-bottom:1px solid #E3E3E1;align-items:center">
-              <div style="font-family:'IBM Plex Mono',monospace;font-weight:500;font-size:15px;color:#0E0E0E;padding:16px 18px">30G</div>
-              <div style="font-family:'IBM Plex Mono',monospace;font-weight:500;font-size:14px;color:#3A3A38;padding:16px 18px">0.31mm</div>
-              <div style="font-family:'IBM Plex Mono',monospace;font-weight:500;font-size:14px;color:#3A3A38;padding:16px 18px">0.16mm</div>
-              <div style="font-size:15px;color:#3A3A38;padding:16px 18px">Yellow</div>
-              <div style="font-size:15px;line-height:1.5;color:#3A3A38;padding:16px 18px">Insulin syringes and pen needles. The middle choice.</div>
-            </div>
-            <div data-tag="insulin" style="display:grid;grid-template-columns:80px 110px 110px 130px 1fr;gap:0;border-bottom:1px solid #E3E3E1;align-items:center">
-              <div style="font-family:'IBM Plex Mono',monospace;font-weight:500;font-size:15px;color:#0E0E0E;padding:16px 18px">31G</div>
-              <div style="font-family:'IBM Plex Mono',monospace;font-weight:500;font-size:14px;color:#3A3A38;padding:16px 18px">0.26mm</div>
-              <div style="font-family:'IBM Plex Mono',monospace;font-weight:500;font-size:14px;color:#3A3A38;padding:16px 18px">0.13mm</div>
-              <div style="font-size:15px;color:#3A3A38;padding:16px 18px">White</div>
-              <div style="font-size:15px;line-height:1.5;color:#3A3A38;padding:16px 18px">Insulin syringes and pen needles. Least sensation.</div>
-            </div>
-            <div data-tag="insulin" style="display:grid;grid-template-columns:80px 110px 110px 130px 1fr;gap:0;border-bottom:1px solid #E3E3E1;align-items:center">
-              <div style="font-family:'IBM Plex Mono',monospace;font-weight:500;font-size:15px;color:#0E0E0E;padding:16px 18px">32G</div>
-              <div style="font-family:'IBM Plex Mono',monospace;font-weight:500;font-size:14px;color:#3A3A38;padding:16px 18px">0.23mm</div>
-              <div style="font-family:'IBM Plex Mono',monospace;font-weight:500;font-size:14px;color:#3A3A38;padding:16px 18px">0.11mm</div>
-              <div style="font-size:15px;color:#3A3A38;padding:16px 18px">Deep green</div>
-              <div style="font-size:15px;line-height:1.5;color:#3A3A38;padding:16px 18px">Pen needles. The finest in common use.</div>
-            </div>
-            <div data-tag="insulin" style="display:grid;grid-template-columns:80px 110px 110px 130px 1fr;gap:0;border-bottom:1px solid #E3E3E1;align-items:center">
-              <div style="font-family:'IBM Plex Mono',monospace;font-weight:500;font-size:15px;color:#0E0E0E;padding:16px 18px">33G</div>
-              <div style="font-family:'IBM Plex Mono',monospace;font-weight:500;font-size:14px;color:#3A3A38;padding:16px 18px">0.21mm</div>
-              <div style="font-family:'IBM Plex Mono',monospace;font-weight:500;font-size:14px;color:#3A3A38;padding:16px 18px">0.11mm</div>
-              <div style="font-size:15px;color:#3A3A38;padding:16px 18px">Black</div>
-              <div style="font-size:15px;line-height:1.5;color:#3A3A38;padding:16px 18px">Speciality pen needles.</div>
-            </div>
-            <div data-tag="insulin" style="display:grid;grid-template-columns:80px 110px 110px 130px 1fr;gap:0;border-bottom:1px solid #E3E3E1;align-items:center">
-              <div style="font-family:'IBM Plex Mono',monospace;font-weight:500;font-size:15px;color:#0E0E0E;padding:16px 18px">34G</div>
-              <div style="font-family:'IBM Plex Mono',monospace;font-weight:500;font-size:14px;color:#3A3A38;padding:16px 18px">0.18mm</div>
-              <div style="font-family:'IBM Plex Mono',monospace;font-weight:500;font-size:14px;color:#3A3A38;padding:16px 18px">0.08mm</div>
-              <div style="font-size:15px;color:#3A3A38;padding:16px 18px">Orange</div>
-              <div style="font-size:15px;line-height:1.5;color:#3A3A38;padding:16px 18px">The finest made. Speciality use only.</div>
-            </div>
+            <p class="gc-status" role="status" aria-live="polite" aria-atomic="true"></p>
           </div>
+          <p id="gc-note" class="gc-note"><strong>Check the gauge on the pack.</strong> Some colours repeat.
+            This chart covers single use hypodermic needles only. <a class="gc-link" href="#chart-sources">Sources and scope</a></p>
+          <table aria-label="Needle gauges, hub colours and approximate diameters in millimetres" aria-describedby="gc-note">
+            <thead><tr>
+              <th scope="col">Gauge</th><th scope="col">Hub colour</th>
+              <th scope="col" aria-label="Outer diameter in millimetres">Outer (mm)</th>
+              <th scope="col" aria-label="Inner diameter in millimetres">Inner (mm)</th>
+            </tr></thead>
+            <tbody id="gc-results">
+              <tr id="gauge-10g" data-gauge="10G" data-hub="Olive brown">
+                <th scope="row"><a href="#gauge-10g" aria-label="Link to 10G">10G</a></th>
+                <td><span class="gc-name"><span class="gc-dot" style="background:#756132" aria-hidden="true"></span>Olive brown</span></td>
+                <td>3.40</td><td>2.69</td>
+              </tr>
+              <tr id="gauge-11g" data-gauge="11G" data-hub="Green-yellow">
+                <th scope="row"><a href="#gauge-11g" aria-label="Link to 11G">11G</a></th>
+                <td><span class="gc-name"><span class="gc-dot" style="background:#BDCE3D" aria-hidden="true"></span>Green-yellow</span></td>
+                <td>3.05</td><td>2.39</td>
+              </tr>
+              <tr id="gauge-12g" data-gauge="12G" data-hub="Pale blue">
+                <th scope="row"><a href="#gauge-12g" aria-label="Link to 12G">12G</a></th>
+                <td><span class="gc-name"><span class="gc-dot" style="background:#A9D6EF" aria-hidden="true"></span>Pale blue</span></td>
+                <td>2.77</td><td>2.16</td>
+              </tr>
+              <tr id="gauge-13g" data-gauge="13G" data-hub="Purple">
+                <th scope="row"><a href="#gauge-13g" aria-label="Link to 13G">13G</a></th>
+                <td><span class="gc-name"><span class="gc-dot" style="background:#6B428C" aria-hidden="true"></span>Purple</span></td>
+                <td>2.41</td><td>1.80</td>
+              </tr>
+              <tr id="gauge-14g" data-gauge="14G" data-hub="Pale green">
+                <th scope="row"><a href="#gauge-14g" aria-label="Link to 14G">14G</a></th>
+                <td><span class="gc-name"><span class="gc-dot" style="background:#A9D8A3" aria-hidden="true"></span>Pale green</span></td>
+                <td>2.11</td><td>1.60</td>
+              </tr>
+              <tr id="gauge-15g" data-gauge="15G" data-hub="Blue-grey">
+                <th scope="row"><a href="#gauge-15g" aria-label="Link to 15G">15G</a></th>
+                <td><span class="gc-name"><span class="gc-dot" style="background:#7C93A7" aria-hidden="true"></span>Blue-grey</span></td>
+                <td>1.83</td><td>1.37</td>
+              </tr>
+              <tr id="gauge-16g" data-gauge="16G" data-hub="White">
+                <th scope="row"><a href="#gauge-16g" aria-label="Link to 16G">16G</a></th>
+                <td><span class="gc-name"><span class="gc-dot" style="background:#FFFFFF" aria-hidden="true"></span>White</span></td>
+                <td>1.65</td><td>1.19</td>
+              </tr>
+              <tr id="gauge-17g" data-gauge="17G" data-hub="Red-violet">
+                <th scope="row"><a href="#gauge-17g" aria-label="Link to 17G">17G</a></th>
+                <td><span class="gc-name"><span class="gc-dot" style="background:#AF327E" aria-hidden="true"></span>Red-violet</span></td>
+                <td>1.47</td><td>1.07</td>
+              </tr>
+              <tr id="gauge-18g" data-gauge="18G" data-hub="Pink">
+                <th scope="row"><a href="#gauge-18g" aria-label="Link to 18G">18G</a></th>
+                <td><span class="gc-name"><span class="gc-dot" style="background:#F298B9" aria-hidden="true"></span>Pink</span></td>
+                <td>1.27</td><td>0.84</td>
+              </tr>
+              <tr id="gauge-19g" data-gauge="19G" data-hub="Cream">
+                <th scope="row"><a href="#gauge-19g" aria-label="Link to 19G">19G</a></th>
+                <td><span class="gc-name"><span class="gc-dot" style="background:#F6E6C0" aria-hidden="true"></span>Cream</span></td>
+                <td>1.07</td><td>0.69</td>
+              </tr>
+              <tr id="gauge-20g" data-gauge="20G" data-hub="Yellow">
+                <th scope="row"><a href="#gauge-20g" aria-label="Link to 20G">20G</a></th>
+                <td><span class="gc-name"><span class="gc-dot" style="background:#F7D642" aria-hidden="true"></span>Yellow</span></td>
+                <td>0.91</td><td>0.60</td>
+              </tr>
+              <tr id="gauge-21g" data-gauge="21G" data-hub="Deep green">
+                <th scope="row"><a href="#gauge-21g" aria-label="Link to 21G">21G</a></th>
+                <td><span class="gc-name"><span class="gc-dot" style="background:#087550" aria-hidden="true"></span>Deep green</span></td>
+                <td>0.82</td><td>0.51</td>
+              </tr>
+              <tr id="gauge-22g" data-gauge="22G" data-hub="Black">
+                <th scope="row"><a href="#gauge-22g" aria-label="Link to 22G">22G</a></th>
+                <td><span class="gc-name"><span class="gc-dot" style="background:#222523" aria-hidden="true"></span>Black</span></td>
+                <td>0.72</td><td>0.41</td>
+              </tr>
+              <tr id="gauge-23g" data-gauge="23G" data-hub="Deep blue">
+                <th scope="row"><a href="#gauge-23g" aria-label="Link to 23G">23G</a></th>
+                <td><span class="gc-name"><span class="gc-dot" style="background:#2456AB" aria-hidden="true"></span>Deep blue</span></td>
+                <td>0.64</td><td>0.34</td>
+              </tr>
+              <tr id="gauge-24g" data-gauge="24G" data-hub="Medium purple">
+                <th scope="row"><a href="#gauge-24g" aria-label="Link to 24G">24G</a></th>
+                <td><span class="gc-name"><span class="gc-dot" style="background:#9966BB" aria-hidden="true"></span>Medium purple</span></td>
+                <td>0.57</td><td>0.31</td>
+              </tr>
+              <tr id="gauge-25g" data-gauge="25G" data-hub="Orange">
+                <th scope="row"><a href="#gauge-25g" aria-label="Link to 25G">25G</a></th>
+                <td><span class="gc-name"><span class="gc-dot" style="background:#FA8937" aria-hidden="true"></span>Orange</span></td>
+                <td>0.51</td><td>0.26</td>
+              </tr>
+              <tr id="gauge-26g" data-gauge="26G" data-hub="Brown">
+                <th scope="row"><a href="#gauge-26g" aria-label="Link to 26G">26G</a></th>
+                <td><span class="gc-name"><span class="gc-dot" style="background:#915C3D" aria-hidden="true"></span>Brown</span></td>
+                <td>0.46</td><td>0.26</td>
+              </tr>
+              <tr id="gauge-27g" data-gauge="27G" data-hub="Medium grey">
+                <th scope="row"><a href="#gauge-27g" aria-label="Link to 27G">27G</a></th>
+                <td><span class="gc-name"><span class="gc-dot" style="background:#929292" aria-hidden="true"></span>Medium grey</span></td>
+                <td>0.41</td><td>0.21</td>
+              </tr>
+              <tr id="gauge-28g" data-gauge="28G" data-hub="Blue-green">
+                <th scope="row"><a href="#gauge-28g" aria-label="Link to 28G">28G</a></th>
+                <td><span class="gc-name"><span class="gc-dot" style="background:#139C9D" aria-hidden="true"></span>Blue-green</span></td>
+                <td>0.36</td><td>0.18</td>
+              </tr>
+              <tr id="gauge-29g" data-gauge="29G" data-hub="Red">
+                <th scope="row"><a href="#gauge-29g" aria-label="Link to 29G">29G</a></th>
+                <td><span class="gc-name"><span class="gc-dot" style="background:#D7333C" aria-hidden="true"></span>Red</span></td>
+                <td>0.34</td><td>0.18</td>
+              </tr>
+              <tr id="gauge-30g" data-gauge="30G" data-hub="Yellow">
+                <th scope="row"><a href="#gauge-30g" aria-label="Link to 30G">30G</a></th>
+                <td><span class="gc-name"><span class="gc-dot" style="background:#F7D642" aria-hidden="true"></span>Yellow</span></td>
+                <td>0.31</td><td>0.16</td>
+              </tr>
+              <tr id="gauge-31g" data-gauge="31G" data-hub="White">
+                <th scope="row"><a href="#gauge-31g" aria-label="Link to 31G">31G</a></th>
+                <td><span class="gc-name"><span class="gc-dot" style="background:#FFFFFF" aria-hidden="true"></span>White</span></td>
+                <td>0.26</td><td>0.13</td>
+              </tr>
+              <tr id="gauge-32g" data-gauge="32G" data-hub="Deep green">
+                <th scope="row"><a href="#gauge-32g" aria-label="Link to 32G">32G</a></th>
+                <td><span class="gc-name"><span class="gc-dot" style="background:#087550" aria-hidden="true"></span>Deep green</span></td>
+                <td>0.235</td><td>0.11</td>
+              </tr>
+              <tr id="gauge-33g" data-gauge="33G" data-hub="Black">
+                <th scope="row"><a href="#gauge-33g" aria-label="Link to 33G">33G</a></th>
+                <td><span class="gc-name"><span class="gc-dot" style="background:#222523" aria-hidden="true"></span>Black</span></td>
+                <td>0.21</td><td>0.11</td>
+              </tr>
+              <tr id="gauge-34g" data-gauge="34G" data-hub="Orange">
+                <th scope="row"><a href="#gauge-34g" aria-label="Link to 34G">34G</a></th>
+                <td><span class="gc-name"><span class="gc-dot" style="background:#FA8937" aria-hidden="true"></span>Orange</span></td>
+                <td>0.18</td><td>0.08</td>
+              </tr>
+            </tbody>
+          </table>
+          <p class="gc-note">Select a gauge number to link to that row. Inner diameters assume a regular wall and vary by manufacturer.</p>
         </div>
-        <div style="font-family:'IBM Plex Mono',monospace;font-weight:500;font-size:11.5px;color:#59595A;margin-top:24px;line-height:1.7;max-width:80ch">Hub colours are the ISO 6009 colours for single-use hypodermic needles. IV cannulas use a different scheme, and insulin syringes and pen needles do not always follow this one, so read the carton rather than trusting the colour alone. Diameters are nominal. The inner diameter is for a regular-wall needle and varies by maker: a thin-wall needle is the same width outside and wider inside.</div>
+        <aside id="chart-sources" aria-labelledby="gc-sources-title">
+          <img src="/_vercel/image?url=https%3A%2F%2Fd8j0ntlcm91z4.cloudfront.net%2Fuser_302vtY04kC9nbtUjJJAhLoDVMFw%2Fhf_20261215_062239_8640134d-1dbf-47c8-9efd-3c1401535759.png&w=1080&q=75" loading="lazy" decoding="async" alt="Six needles with different hub colours" srcset="/_vercel/image?url=https%3A%2F%2Fd8j0ntlcm91z4.cloudfront.net%2Fuser_302vtY04kC9nbtUjJJAhLoDVMFw%2Fhf_20261215_062239_8640134d-1dbf-47c8-9efd-3c1401535759.png&w=480&q=75 480w, /_vercel/image?url=https%3A%2F%2Fd8j0ntlcm91z4.cloudfront.net%2Fuser_302vtY04kC9nbtUjJJAhLoDVMFw%2Fhf_20261215_062239_8640134d-1dbf-47c8-9efd-3c1401535759.png&w=828&q=75 828w, /_vercel/image?url=https%3A%2F%2Fd8j0ntlcm91z4.cloudfront.net%2Fuser_302vtY04kC9nbtUjJJAhLoDVMFw%2Fhf_20261215_062239_8640134d-1dbf-47c8-9efd-3c1401535759.png&w=1440&q=75 1440w" sizes="(max-width: 700px) 100vw, (max-width: 1200px) 50vw, 33vw">
+          <h2 id="gc-sources-title">Sources and scope</h2>
+          <p><a class="gc-link" href="https://www.iso.org/standard/63277.html">ISO 6009:2016</a> sets out hub colours for single use hypodermic needles. Pen needles and IV cannulas fall outside this chart. Colours on screen are approximate.</p>
+          <p>Diameters are rounded from the <a class="gc-link" href="https://en.wikipedia.org/wiki/Birmingham_gauge#Sizes_of_hypodermic_needles">Birmingham gauge table</a>. Check the manufacturer’s specifications for the exact dimensions.</p>
+          <p style="font-size:14px;margin-top:16px">Table checked <time datetime="2026-12-20">20 December 2026</time></p>
+          <p><a class="gc-link" href="#chart">Back to the chart</a></p>
+        </aside>
       </div>
     </section>
 
     <section style="background:#F2F2F1;border-bottom:1px solid #E3E3E1">
       <div style="max-width:1440px;margin:0 auto;padding:clamp(48px,7vw,96px) clamp(20px,5vw,72px)">
         <div style="max-width:48ch;margin-bottom:clamp(28px,4vw,40px)">
-          <span style="display:inline-block;font-family:'IBM Plex Mono',monospace;font-weight:500;font-size:12px;letter-spacing:.16em;text-transform:uppercase;color:#1C4034;border:1px solid rgba(28,64,52,.3);border-radius:1000px;padding:7px 13px;margin-bottom:20px">Shop the gauges</span>
-          <h2 style="font-family:'Archivo',sans-serif;font-weight:600;font-size:clamp(26px,3vw,40px);letter-spacing:-.03em;line-height:1.05;margin:0 0 16px">Once you know the number.</h2>
-          <p style="margin:0;font-size:17.5px;line-height:1.55;color:#3A3A38;max-width:52ch">The gauges in our range. Prices go on the page, with no account needed, once ordering opens.</p>
+          <span style="display:inline-block;font-family:'IBM Plex Mono',monospace;font-weight:500;font-size:12px;letter-spacing:.16em;text-transform:uppercase;color:#1C4034;border:1px solid rgba(28,64,52,.3);border-radius:1000px;padding:7px 13px;margin-bottom:20px">Catalogue</span>
+          <h2 style="font-family:'Archivo',sans-serif;font-weight:600;font-size:clamp(26px,3vw,40px);letter-spacing:-.03em;line-height:1.05;margin:0 0 16px">Needles and syringes by size</h2>
+          <p style="margin:0;font-size:17.5px;line-height:1.55;color:#3A3A38;max-width:52ch">Compare proposed sizes and register interest on each product page. Ordering is closed.</p>
         </div>
-        <div data-reveal style="display:grid;grid-template-columns:repeat(auto-fit,minmax(min(260px,100%),1fr));gap:14px">
+        <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(min(260px,100%),1fr));gap:14px">
           <a href="/shop/syringes-needles/u-100-insulin-syringes" data-card style="background:#FAFAFA;border:1px solid #E3E3E1;border-radius:22px;padding:26px 24px;display:block" style-hover="border-color:#0E0E0E">
             <span style="display:block;font-family:'Archivo',sans-serif;font-weight:600;font-size:17px;letter-spacing:-.02em;margin-bottom:8px">Insulin syringes</span>
-            <span style="display:block;font-size:15px;line-height:1.5;color:#3A3A38">29G, 30G and 31G with the needle fixed and a unit scale.</span>
+            <span style="display:block;font-size:15px;line-height:1.5;color:#3A3A38">Fixed needles in 27G, 29G, 30G and 31G.</span>
           </a>
           <a href="/shop/syringes-needles/pen-needles" data-card style="background:#FAFAFA;border:1px solid #E3E3E1;border-radius:22px;padding:26px 24px;display:block" style-hover="border-color:#0E0E0E">
             <span style="display:block;font-family:'Archivo',sans-serif;font-weight:600;font-size:17px;letter-spacing:-.02em;margin-bottom:8px">Pen needles</span>
-            <span style="display:block;font-size:15px;line-height:1.5;color:#3A3A38">32G 4mm through 31G 8mm, universal thread.</span>
+            <span style="display:block;font-size:15px;line-height:1.5;color:#3A3A38">32G in 4 mm and 31G in 5 mm or 8 mm.</span>
           </a>
           <a href="/shop/syringes-needles/hypodermic-needles" data-card style="background:#FAFAFA;border:1px solid #E3E3E1;border-radius:22px;padding:26px 24px;display:block" style-hover="border-color:#0E0E0E">
             <span style="display:block;font-family:'Archivo',sans-serif;font-weight:600;font-size:17px;letter-spacing:-.02em;margin-bottom:8px">Hypodermic needles</span>
-            <span style="display:block;font-size:15px;line-height:1.5;color:#3A3A38">23G, 25G and 27G, ISO colour coded.</span>
+            <span style="display:block;font-size:15px;line-height:1.5;color:#3A3A38">Compare sizes in 23G, 25G and 27G.</span>
           </a>
           <a href="/shop/syringes-needles/drawing-up-needles" data-card style="background:#FAFAFA;border:1px solid #E3E3E1;border-radius:22px;padding:26px 24px;display:block" style-hover="border-color:#0E0E0E">
             <span style="display:block;font-family:'Archivo',sans-serif;font-weight:600;font-size:17px;letter-spacing:-.02em;margin-bottom:8px">Drawing-up needles</span>
@@ -475,8 +496,8 @@
     <section style="background:#1C4034;color:#FAFAFA">
       <div style="max-width:1440px;margin:0 auto;padding:clamp(48px,7vw,96px) clamp(20px,5vw,72px);display:flex;justify-content:space-between;gap:32px;flex-wrap:wrap;align-items:center">
         <div>
-          <h2 style="font-family:'Archivo',sans-serif;font-weight:600;font-size:clamp(26px,3vw,40px);letter-spacing:-.03em;line-height:1.05;margin:0 0 16px;color:#FAFAFA">Still not sure which one you want?</h2>
-          <p style="margin:0;font-size:16.5px;line-height:1.5;color:#B7CFC3;max-width:46ch">Three plain questions, no medical words, and the Gauge Finder picks the gauge and the length for you.</p>
+          <h2 style="font-family:'Archivo',sans-serif;font-weight:600;font-size:clamp(26px,3vw,40px);letter-spacing:-.03em;line-height:1.05;margin:0 0 16px;color:#FAFAFA">Compare gauges and lengths</h2>
+          <p style="margin:0;font-size:16.5px;line-height:1.5;color:#B7CFC3;max-width:46ch">Explore the sizes in the Gauge Finder. Check the specifications with your prescriber.</p>
         </div>
         <a href="/gauge-finder" data-cta style="background:#8FBFA6;color:#143026;border-radius:1000px;padding:16px 30px;font-size:16px;font-weight:600;white-space:nowrap">Open the Gauge Finder</a>
       </div>
@@ -485,24 +506,14 @@
     <section style="background:#F2F2F1;border-bottom:1px solid #E3E3E1">
       <div style="max-width:1440px;margin:0 auto;padding:clamp(48px,7vw,96px) clamp(20px,5vw,72px)">
         <div style="max-width:74ch">
-          <h2 style="font-family:'Archivo',sans-serif;font-weight:600;font-size:clamp(26px,3vw,40px);letter-spacing:-.03em;line-height:1.05;margin:0 0 16px">The gauges people actually search for</h2>
-          <p style="margin:0 0 18px;font-size:17px;line-height:1.62;color:#3A3A38">The scale runs backwards, so a higher number is a thinner needle. That is the single most useful thing to know about it and the reason 31G sounds bigger than 18G and is not.</p>
-          <p style="margin:0 0 18px;font-size:17px;line-height:1.62;color:#3A3A38">18G and 21G are drawing-up sizes. Wide enough to pull liquid through quickly and far too wide to inject with comfortably. 18G is usually a blunt fill needle, which is blunt on purpose: it cannot core a rubber stopper the way a sharp tip can, and it is not meant to go anywhere near skin.</p>
-          <p style="margin:0 0 18px;font-size:17px;line-height:1.62;color:#3A3A38">23G, 25G and 27G are the general injecting range, and this is where most of the searching happens. 23G is the thickest of the three and the fastest to draw through. 25G is the middle, and the one most people land on. 27G is finer and more comfortable and slower to fill. All three are ISO colour coded at the hub, which is why a box of 23G needles has the same blue hub whoever made it.</p>
-          <p style="margin:0 0 18px;font-size:17px;line-height:1.62;color:#3A3A38">29G, 30G and 31G are the fine end, almost always on an insulin syringe with the needle fixed to the barrel. The difference between them is comfort against draw time and nothing else. <a href="/learn/gauge-comparison" style="color:#1C4034;text-decoration:underline;text-underline-offset:2px">29G, 30G or 31G: which should I buy?</a> goes through that trade properly.</p>
-          <p style="margin:0 0 18px;font-size:17px;line-height:1.62;color:#3A3A38">32G is pen needle territory, 4mm to 8mm, screwed onto an injector pen rather than a syringe.</p>
+          <h2 style="font-family:'Archivo',sans-serif;font-weight:600;font-size:clamp(26px,3vw,40px);letter-spacing:-.03em;line-height:1.05;margin:0 0 16px">How to read a needle size</h2>
+          <p style="margin:0 0 18px;font-size:17px;line-height:1.62;color:#3A3A38">On a pack marked 25G × 16 mm, the 25G gives the gauge and the 16 mm gives the length. The outer diameter of a 25G needle is about 0.51 mm. A 25G needle with a different length has the same nominal outer diameter.</p>
+          <p style="margin:0 0 18px;font-size:17px;line-height:1.62;color:#3A3A38">The inner diameter is the width of the opening. Two needles of the same gauge can have different openings if the wall thickness differs. See <a href="/learn/needle-numbers-explained" style="color:#1C4034;text-decoration:underline;text-underline-offset:2px">what the numbers on a needle mean</a> for more on pack labels.</p>
         </div>
         <div style="max-width:74ch;margin-top:clamp(36px,5vw,60px)">
-          <h2 style="font-family:'Archivo',sans-serif;font-weight:600;font-size:clamp(26px,3vw,40px);letter-spacing:-.03em;line-height:1.05;margin:0 0 16px">Needle gauge by hub colour</h2>
-          <p style="margin:0 0 18px;font-size:17px;line-height:1.62;color:#3A3A38">The colour on the hub is a second way of reading the gauge. Pale green is 14G. Blue-grey is 15G. White is 16G. Red-violet is 17G. Pink is 18G. Cream is 19G. Yellow is 20G. Deep green is 21G. Black is 22G. Deep blue is 23G. Medium purple is 24G. Orange is 25G. Brown is 26G. Medium grey is 27G. Blue-green is 28G. Red is 29G.</p>
-          <p style="margin:0 0 18px;font-size:17px;line-height:1.62;color:#3A3A38">Five colours come round a second time at the fine end: yellow for 30G, white for 31G, deep green for 32G, black for 33G and orange for 34G. The two sizes that share a colour are never close. A yellow 20G is nearly three times as wide as a yellow 30G, so the needle itself tells you which one you are holding.</p>
-          <p style="margin:0 0 18px;font-size:17px;line-height:1.62;color:#3A3A38">The very large gauges have colours too: olive brown for 10G, green-yellow for 11G, pale blue for 12G and purple for 13G.</p>
-          <p style="margin:0 0 18px;font-size:17px;line-height:1.62;color:#3A3A38">An IV cannula is coloured on a different scheme, which is where most of the confusion comes from. On a cannula, 14G is orange, 16G is grey, 18G is green, 20G is pink, 22G is blue and 24G is yellow. So a pink hypodermic needle is 18G and a pink cannula is 20G.</p>
-        </div>
-        <div style="max-width:74ch;margin-top:clamp(36px,5vw,60px)">
-          <h2 style="font-family:'Archivo',sans-serif;font-weight:600;font-size:clamp(26px,3vw,40px);letter-spacing:-.03em;line-height:1.05;margin:0 0 16px">Length is the other number, and it is a separate decision</h2>
-          <p style="margin:0 0 18px;font-size:17px;line-height:1.62;color:#3A3A38">Gauge is how thick. Length is how far in, and the two are chosen independently. A 25G needle comes in 16mm, 25mm and 38mm, and those are three different jobs with the same hole.</p>
-          <p style="margin:0 0 18px;font-size:17px;line-height:1.62;color:#3A3A38">Which length reaches which layer depends on the medicine and on the person, so it is a question for whoever prescribed it rather than a rule to take off a chart. What the chart can tell you is which lengths exist.</p>
+          <h2 style="font-family:'Archivo',sans-serif;font-weight:600;font-size:clamp(26px,3vw,40px);letter-spacing:-.03em;line-height:1.05;margin:0 0 16px">Why more than one gauge can have the same colour</h2>
+          <p style="margin:0 0 18px;font-size:17px;line-height:1.62;color:#3A3A38">Five hub colours appear twice in the chart. Yellow marks 20G and 30G, white marks 16G and 31G, deep green marks 21G and 32G, black marks 22G and 33G, and orange marks 25G and 34G. Always confirm the gauge printed on the pack.</p>
+          <p style="margin:0 0 18px;font-size:17px;line-height:1.62;color:#3A3A38">A colour search includes related shades. Searching for blue shows pale blue, blue-grey, deep blue and blue-green. The written colour in each row gives the specific shade.</p>
         </div>
       </div>
     </section>
@@ -516,56 +527,44 @@
           </div>
           <div style="border-top:1px solid #E3E3E1">
             <div style="padding:22px 0;border-bottom:1px solid #E3E3E1">
-              <h3 style="font-family:'Archivo',sans-serif;font-weight:600;font-size:17px;letter-spacing:-.02em;margin:0 0 8px">What is a 25 gauge needle used for?</h3>
-              <div style="font-size:15.5px;line-height:1.6;color:#3A3A38">General injecting. It sits in the middle of the common range, thinner than 23G and thicker than 27G, and it is the one most people settle on when they are not drawing up and not using an insulin syringe.</div>
-            </div>
-            <div style="padding:22px 0;border-bottom:1px solid #E3E3E1">
-              <h3 style="font-family:'Archivo',sans-serif;font-weight:600;font-size:17px;letter-spacing:-.02em;margin:0 0 8px">What is an 18 gauge needle used for?</h3>
-              <div style="font-size:15.5px;line-height:1.6;color:#3A3A38">Drawing liquid out of a vial, not injecting. It is wide, usually blunt, and a blunt fill needle is blunt deliberately so it does not core the stopper.</div>
+              <h3 style="font-family:'Archivo',sans-serif;font-weight:600;font-size:17px;letter-spacing:-.02em;margin:0 0 8px">What colour is a 25 gauge needle?</h3>
+              <div style="font-size:15.5px;line-height:1.6;color:#3A3A38">A 25G hypodermic needle has an orange hub under ISO 6009. The same orange also appears at 34G.</div>
             </div>
             <div style="padding:22px 0;border-bottom:1px solid #E3E3E1">
               <h3 style="font-family:'Archivo',sans-serif;font-weight:600;font-size:17px;letter-spacing:-.02em;margin:0 0 8px">Is a 23 gauge needle bigger than a 25 gauge?</h3>
-              <div style="font-size:15.5px;line-height:1.6;color:#3A3A38">Yes. The scale runs backwards, so the lower number is the thicker needle. 23G is wider than 25G, which is wider than 27G.</div>
+              <div style="font-size:15.5px;line-height:1.6;color:#3A3A38">Yes. The outer diameter is about 0.64 mm for 23G and 0.51 mm for 25G. The lower gauge number means a wider needle.</div>
             </div>
             <div style="padding:22px 0;border-bottom:1px solid #E3E3E1">
               <h3 style="font-family:'Archivo',sans-serif;font-weight:600;font-size:17px;letter-spacing:-.02em;margin:0 0 8px">Is a 27 gauge needle smaller than a 25 gauge?</h3>
-              <div style="font-size:15.5px;line-height:1.6;color:#3A3A38">Yes. 27G is 0.41mm across and 25G is 0.51mm. A higher number is a thinner needle all the way along the scale, so 29G is thinner than 27G and 31G is thinner than 29G.</div>
+              <div style="font-size:15.5px;line-height:1.6;color:#3A3A38">Yes. A 27G needle is about 0.41 mm across, compared with 0.51 mm for a 25G needle.</div>
             </div>
             <div style="padding:22px 0;border-bottom:1px solid #E3E3E1">
               <h3 style="font-family:'Archivo',sans-serif;font-weight:600;font-size:17px;letter-spacing:-.02em;margin:0 0 8px">How many millimetres is a 21 gauge needle?</h3>
-              <div style="font-size:15.5px;line-height:1.6;color:#3A3A38">About 0.82mm across. 18G is 1.27mm, 23G is 0.64mm, 25G is 0.51mm and 27G is 0.41mm. These are outer diameters. The length is a separate number, printed after the gauge on the carton.</div>
+              <div style="font-size:15.5px;line-height:1.6;color:#3A3A38">A 21G needle has an outer diameter of about 0.82 mm. Check the separate length printed on the pack.</div>
             </div>
             <div style="padding:22px 0;border-bottom:1px solid #E3E3E1">
-              <h3 style="font-family:'Archivo',sans-serif;font-weight:600;font-size:17px;letter-spacing:-.02em;margin:0 0 8px">What is the biggest needle gauge?</h3>
-              <div style="font-size:15.5px;line-height:1.6;color:#3A3A38">The lowest number is the thickest needle. Of the gauges in this chart, 10G is the thickest at 3.40mm and 34G is the finest at 0.18mm.</div>
+              <h3 style="font-family:'Archivo',sans-serif;font-weight:600;font-size:17px;letter-spacing:-.02em;margin:0 0 8px">What is the biggest needle in the chart?</h3>
+              <div style="font-size:15.5px;line-height:1.6;color:#3A3A38">10G is the widest at about 3.40 mm. The finest is 34G at about 0.18 mm.</div>
             </div>
             <div style="padding:22px 0;border-bottom:1px solid #E3E3E1">
               <h3 style="font-family:'Archivo',sans-serif;font-weight:600;font-size:17px;letter-spacing:-.02em;margin:0 0 8px">How many millimetres is a 16 gauge needle?</h3>
-              <div style="font-size:15.5px;line-height:1.6;color:#3A3A38">About 1.65mm across on the outside and about 1.19mm inside. 14G is 2.11mm across, 12G is 2.77mm and 10G is 3.40mm.</div>
-            </div>
-            <div style="padding:22px 0;border-bottom:1px solid #E3E3E1">
-              <h3 style="font-family:'Archivo',sans-serif;font-weight:600;font-size:17px;letter-spacing:-.02em;margin:0 0 8px">What gauge is an orange needle?</h3>
-              <div style="font-size:15.5px;line-height:1.6;color:#3A3A38">On a hypodermic needle, orange is 25G, 0.51mm across. The colour is used again for 34G, which is far finer. An orange IV cannula is a different thing: 14G.</div>
+              <div style="font-size:15.5px;line-height:1.6;color:#3A3A38">About 1.65 mm across the outside. The inner diameter is about 1.19 mm for a regular wall.</div>
             </div>
             <div style="padding:22px 0;border-bottom:1px solid #E3E3E1">
               <h3 style="font-family:'Archivo',sans-serif;font-weight:600;font-size:17px;letter-spacing:-.02em;margin:0 0 8px">What gauge is a blue needle?</h3>
-              <div style="font-size:15.5px;line-height:1.6;color:#3A3A38">Deep blue is 23G, 0.64mm across. A blue IV cannula is 22G.</div>
+              <div style="font-size:15.5px;line-height:1.6;color:#3A3A38">Deep blue is 23G. Other shades include pale blue at 12G, blue-grey at 15G and blue-green at 28G.</div>
             </div>
             <div style="padding:22px 0;border-bottom:1px solid #E3E3E1">
               <h3 style="font-family:'Archivo',sans-serif;font-weight:600;font-size:17px;letter-spacing:-.02em;margin:0 0 8px">What gauge is a green needle?</h3>
-              <div style="font-size:15.5px;line-height:1.6;color:#3A3A38">Deep green is 21G, 0.82mm across, and the same colour is used again for 32G pen needles. Pale green is 14G. A green IV cannula is 18G.</div>
+              <div style="font-size:15.5px;line-height:1.6;color:#3A3A38">Deep green is 21G or 32G. Pale green is 14G. The chart also includes green-yellow at 11G and blue-green at 28G.</div>
             </div>
             <div style="padding:22px 0;border-bottom:1px solid #E3E3E1">
               <h3 style="font-family:'Archivo',sans-serif;font-weight:600;font-size:17px;letter-spacing:-.02em;margin:0 0 8px">What gauge is a pink needle?</h3>
-              <div style="font-size:15.5px;line-height:1.6;color:#3A3A38">Pink is 18G, 1.27mm across, the usual drawing-up size. A pink IV cannula is 20G.</div>
-            </div>
-            <div style="padding:22px 0;border-bottom:1px solid #E3E3E1">
-              <h3 style="font-family:'Archivo',sans-serif;font-weight:600;font-size:17px;letter-spacing:-.02em;margin:0 0 8px">What do the hub colours mean?</h3>
-              <div style="font-size:15.5px;line-height:1.6;color:#3A3A38">They are ISO 6009 and they encode the gauge, so on a hypodermic needle the same gauge is the same colour whoever made it. It is a convenience for reading a tray at a glance, not a rating of anything.</div>
+              <div style="font-size:15.5px;line-height:1.6;color:#3A3A38">Pink corresponds to 18G for a hypodermic needle, about 1.27 mm across. IV cannulas use a different colour code.</div>
             </div>
             <div style="padding:22px 0;border-bottom:1px solid #E3E3E1">
               <h3 style="font-family:'Archivo',sans-serif;font-weight:600;font-size:17px;letter-spacing:-.02em;margin:0 0 8px">Which gauge should I use?</h3>
-              <div style="font-size:15.5px;line-height:1.6;color:#3A3A38">That depends on the medicine and on you, so it is a question for whoever prescribed it. What this page can tell you is what each gauge is physically for and which lengths it comes in.</div>
+              <div style="font-size:15.5px;line-height:1.6;color:#3A3A38">Check the specifications with your prescriber. This chart compares physical dimensions and hub colours.</div>
             </div>
           </div>
         </div>
@@ -581,7 +580,7 @@
             <p style="margin:0;font-size:16px;line-height:1.55;color:#3A3A38;max-width:46ch">We are still building the range. Leave an address and we will tell you what has come in, without making a project of it.</p>
           </div>
           <div>
-            <form data-gp-subscribe data-gp-source="/learn/needle-gauge-chart" data-gp-interest="gauge chart" novalidate style="display:flex;flex-wrap:wrap;gap:10px">
+            <form data-gp-subscribe method="post" action="/api/subscribe" data-gp-source="/learn/needle-gauge-chart" data-gp-interest="gauge chart" novalidate style="display:flex;flex-wrap:wrap;gap:10px">
               <label for="gp-sub-email" style="position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap">Email address</label>
               <input id="gp-sub-email" name="email" type="email" inputmode="email" autocomplete="email" placeholder="you@example.com.au" style="width:100%;padding:13px 15px;border:1px solid #C4C4C2;border-radius:12px;font-family:'Archivo',sans-serif;font-size:16px;background:#FFF;color:#0E0E0E;flex:1 1 240px">
               <input name="website" type="text" tabindex="-1" autocomplete="off" aria-hidden="true" style="position:absolute;left:-9999px;width:1px;height:1px">
@@ -611,6 +610,7 @@
         ev.preventDefault();
         var status = form.querySelector('[data-gp-status]');
         var button = form.querySelector('button');
+        if (button.disabled) return;
         function say(msg, ok) {
           status.textContent = msg;
           status.style.color = ok ? '#1C4034' : '#8A2B22';
@@ -620,6 +620,11 @@
           say('That does not look like an email address.', false);
           return;
         }
+        if (location.hostname.endsWith('.vercel.app')) {
+          say('Preview only. No address was saved.', false);
+          return;
+        }
+        var trap = form.querySelector('[name=website]').value;
         button.disabled = true;
         say('Just a moment.', true);
         fetch('/api/subscribe', {
@@ -631,21 +636,22 @@
             interest: form.getAttribute('data-gp-interest') || 'general',
             option: form.getAttribute('data-gp-option') || '',
             pack: form.getAttribute('data-gp-pack') || '',
-            website: form.querySelector('[name=website]').value
+            website: trap
           })
         }).then(function (r) {
-          return r.json().catch(function () { return { ok: r.ok }; });
+          return r.json().then(function (d) {
+            if (!r.ok || !d || d.ok !== true) return { ok: false, message: d && d.message };
+            return { ok: true };
+          });
         }).then(function (d) {
           if (d && d.ok) {
             form.querySelector('[name=email]').value = '';
             say(form.getAttribute('data-gp-done') || 'You are on the list. Thanks.', true);
-            // Counted, when analytics is on. The page and the product go with
-            // it and the address never does.
-            if (window.gpTrack) {
-              window.gpTrack(form.hasAttribute('data-gp-product') ? 'product_interest' : 'sign_up', {
-                source: form.getAttribute('data-gp-source') || location.pathname,
-                interest: form.getAttribute('data-gp-interest') || 'general'
-              });
+            // A filled trap gets a friendly response but saves nothing.
+            if (!trap.trim() && window.gpTrack) {
+              try {
+                window.gpTrack(form.hasAttribute('data-gp-product') ? 'product_interest' : 'sign_up');
+              } catch (_) { /* A collector failure must not undo a real success. */ }
             }
           } else {
             say((d && d.message) || 'Something went wrong. Try again in a minute.', false);
@@ -722,34 +728,87 @@
 </x-dc>
 <script type="text/x-dc" data-dc-script data-props="{&quot;$preview&quot;:{&quot;width&quot;:1280,&quot;height&quot;:880}}">
 class Component extends DCLogic {
-  state = { menu: null, filter: 'all' };
+  state = { menu: null };
 
   componentDidMount() {
-    const nodes = Array.from(document.querySelectorAll('[data-reveal]'));
-    if (!nodes.length || !('IntersectionObserver' in window)) return;
-    this._io = new IntersectionObserver((entries, obs) => {
-      entries.filter(e => e.isIntersecting).forEach((e, i) => {
-        e.target.style.setProperty('--reveal-delay', (i * 70) + 'ms');
-        e.target.classList.add('is-in');
-        obs.unobserve(e.target);
-      });
-    }, { rootMargin: '0px 0px -12% 0px', threshold: 0.08 });
-    nodes.forEach(n => this._io.observe(n));
+    const chart = document.getElementById('chart');
+    const input = chart.querySelector('#gc-search');
+    const status = chart.querySelector('.gc-status');
+    const rows = Array.from(chart.querySelectorAll('tr[data-gauge]'));
+    const colours = Array.from(chart.querySelectorAll('button[data-colour]'));
+    const track = action => {
+      if (typeof window.gpTrack === 'function') window.gpTrack('chart_action', {action});
+    };
+    const normalise = text => text.toLowerCase().replace(/gray/g, 'grey')
+      .replace(/[-\s]+/g, ' ').trim();
+    const filter = () => {
+      const query = normalise(input.value);
+      const terms = query.replace(/\b(?:gauges?|needles?|hubs?|colou?rs?)\b/g, ' ')
+        .replace(/(\d)\s+g\b/g, '$1g').trim().split(/\s+/);
+      let count = 0;
+      for (const row of rows) {
+        const gauge = row.dataset.gauge.toLowerCase();
+        const words = normalise(row.dataset.hub).split(' ');
+        const match = !query || terms.every(term => term && (
+          /^\d+g?$/.test(term) ? gauge === term.replace(/g?$/, 'g') :
+          words.some(word => word.startsWith(term))
+        ));
+        row.hidden = !match;
+        if (match) count++;
+      }
+      colours.forEach(button => button.setAttribute('aria-pressed',
+        String(query === normalise(button.dataset.colour))));
+      status.textContent = !count ? 'No matches. Try 25G, blue or another hub colour.'
+        : count === rows.length ? 'Showing all ' + count + ' gauges'
+        : count === 1 ? '1 matching gauge' : count + ' matching gauges';
+      return count;
+    };
+    const choose = value => {
+      clearTimeout(this._chartTimer);
+      input.value = value;
+      filter();
+      track(value ? 'colour' : 'reset');
+    };
+    colours.forEach(button => button.addEventListener('click', () => {
+      choose(button.getAttribute('aria-pressed') === 'true' ? '' : button.dataset.colour);
+    }));
+    chart.querySelector('#gc-reset').addEventListener('click', () => {
+      choose('');
+      input.focus();
+    });
+    input.addEventListener('input', () => {
+      clearTimeout(this._chartTimer);
+      if (filter() && input.value.trim()) {
+        const action = /\d/.test(input.value) ? 'gauge' : 'colour';
+        this._chartTimer = setTimeout(() => track(action), 650);
+      }
+    });
+    chart.querySelector('tbody').addEventListener('click', event => {
+      if (event.target.closest('a')) track('share');
+    });
+
+    // A fragment can target a row hidden by a previous search, including on Back.
+    this._showGauge = () => {
+      const row = rows.find(item => '#' + item.id === window.location.hash);
+      if (!row) return;
+      if (row.hidden) {
+        input.value = '';
+        filter();
+      }
+      row.scrollIntoView({block: 'start'});
+    };
+    window.addEventListener('hashchange', this._showGauge);
+    chart.dataset.ready = 'true';
+    filter();
+    this._showGauge();
   }
 
   componentWillUnmount() {
-    if (this._io) this._io.disconnect();
+    clearTimeout(this._chartTimer);
+    window.removeEventListener('hashchange', this._showGauge);
   }
 
   renderVals() {
-    const f = this.state.filter;
-    const FILTERS = [
-      { tag: 'all', label: 'Every gauge' },
-      { tag: 'draw', label: 'Drawing up' },
-      { tag: 'im', label: 'Intramuscular' },
-      { tag: 'sub', label: 'Subcutaneous' },
-      { tag: 'insulin', label: 'Insulin & pen' }
-    ];
     return {
       shopOpen: this.state.menu === 'shop',
       shopCaret: this.state.menu === 'shop' ? 'rotate(180deg)' : 'none',
@@ -760,15 +819,6 @@ class Component extends DCLogic {
       navOpen: this.state.menu === 'nav',
       toggleNav: () => this.setState(s => ({ menu: s.menu === 'nav' ? null : 'nav' })),
       cartCount: String(this.state.cart || 0),
-      filters: FILTERS.map(o => ({
-        label: o.label,
-        on: f === o.tag,
-        bg: f === o.tag ? '#0E0E0E' : '#FAFAFA',
-        fg: f === o.tag ? '#FAFAFA' : '#0E0E0E',
-        border: f === o.tag ? '#0E0E0E' : '#E3E3E1',
-        pick: () => this.setState({ filter: o.tag })
-      })),
-
       learnCols: [
         { title: 'Getting started', links: [
           { label: 'Gauge Finder', href: '/gauge-finder' },
@@ -821,16 +871,6 @@ class Component extends DCLogic {
         ] }
       ],
     };
-  }
-
-  componentDidUpdate() { this.syncFilter(); }
-
-  syncFilter() {
-    // The full table is rendered server side so it stays crawlable.
-    const f = this.state.filter;
-    document.querySelectorAll('#chart [data-tag]').forEach(el => {
-      el.style.display = (f === 'all' || el.getAttribute('data-tag') === f) ? '' : 'none';
-    });
   }
 }
 </script>

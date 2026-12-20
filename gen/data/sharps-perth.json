@@ -167,7 +167,12 @@
    "quote": null,
    "phone": "(08) 9377 8000",
    "updated": null,
-   "note": "We found no web page about sharps on the council’s website. Its current waste and recycling guide does not mention sharps, needles or syringes."
+   "note": "We found no web page about sharps on the council’s website. Its current waste and recycling guide does not mention sharps, needles or syringes.",
+   "secondary": {
+    "url": "https://www.healthywa.health.wa.gov.au/Articles/F_I/Insulin-and-diabetes",
+    "label": "Read HealthyWA’s disposal guidance",
+    "note": "For sharps used in diabetes care, HealthyWA suggests asking Diabetes WA on 1300 001 880 or your local council about container disposal."
+   }
   },
   {
    "council": "Bayswater",
@@ -267,7 +272,13 @@
    "quote": null,
    "phone": "(08) 9285 4300",
    "updated": null,
-   "note": "The council’s West Metro Recycling Centre page does not mention sharps, needles or syringes. It sends readers to the regional council’s list of accepted items, which does not mention them either."
+   "note": "Claremont’s page for the West Metro Recycling Centre does not confirm acceptance of household sharps. Ask the town for a suitable return point before travelling.",
+   "secondary": {
+    "url": "https://www.healthywa.health.wa.gov.au/Articles/F_I/Insulin-and-diabetes",
+    "label": "Read HealthyWA’s disposal guidance",
+    "note": "For sharps used in diabetes care, HealthyWA suggests asking Diabetes WA on 1300 001 880 or your local council about container disposal."
+   },
+   "checked": "20 December 2026"
   },
   {
    "council": "Cockburn",
@@ -321,7 +332,13 @@
    "quote": null,
    "phone": "(08) 9339 9339",
    "updated": null,
-   "note": "The council’s public health page covers only discarded needles that someone finds. It says to seal the needle in a rigid plastic container and contact the Town’s Environmental Health Officer or Ranger to collect it, and not to put it in the green or yellow bin. It says nothing about a resident’s own sharps or the general waste bin."
+   "note": "The town’s public health page covers needles found by someone else. We could not confirm a service for returning your own household sharps.",
+   "secondary": {
+    "url": "https://www.healthywa.health.wa.gov.au/Articles/F_I/Insulin-and-diabetes",
+    "label": "Read HealthyWA’s disposal guidance",
+    "note": "For sharps used in diabetes care, HealthyWA suggests asking Diabetes WA on 1300 001 880 or your local council about container disposal."
+   },
+   "checked": "20 December 2026"
   },
   {
    "council": "Fremantle",
@@ -337,7 +354,15 @@
    "quote": null,
    "phone": "1300 693 736",
    "updated": null,
-   "note": "The council’s recycling centre page lists “Sharps and needles” among materials the centre does not accept. For where they do go it sends readers to the Recycle Right website, which we could not read. It gives no instruction of its own."
+   "note": "The recycling centre directs residents to Recycle Right for other options. Confirm a destination for your container before travelling.",
+   "secondary": {
+    "url": "https://www.healthywa.health.wa.gov.au/Articles/F_I/Insulin-and-diabetes",
+    "label": "Read HealthyWA’s disposal guidance",
+    "note": "For sharps used in diabetes care, HealthyWA suggests asking Diabetes WA on 1300 001 880 or your local council about container disposal."
+   },
+   "exclusion": "Fremantle Recycling Centre does not accept sharps or needles.",
+   "checked": "20 December 2026",
+   "gap_desc": "Fremantle Recycling Centre excludes sharps. Find the city’s contact details and HealthyWA guidance on diabetes supplies. Checked 20 December 2026."
   },
   {
    "council": "Gosnells",
@@ -353,7 +378,15 @@
    "quote": null,
    "phone": "08 9397 3000",
    "updated": null,
-   "note": "The council’s Special Waste Guide lists “Sharps” among the things its household hazardous waste drop-offs cannot accept. Neither it nor the council’s 2026/27 waste guide says where sharps do go."
+   "note": "The guide names Armadale Landfill and Recycling Centre and Ranford Road Transfer Station for other hazardous waste. It gives no destination for sharps.",
+   "secondary": {
+    "url": "https://www.healthywa.health.wa.gov.au/Articles/F_I/Insulin-and-diabetes",
+    "label": "Read HealthyWA’s disposal guidance",
+    "note": "For sharps used in diabetes care, HealthyWA suggests asking Diabetes WA on 1300 001 880 or your local council about container disposal."
+   },
+   "exclusion": "Gosnells lists sharps among items excluded from household hazardous waste collections.",
+   "checked": "20 December 2026",
+   "gap_desc": "Gosnells excludes sharps from household hazardous waste collections. Contact the city for household sharps disposal options. Checked 20 December 2026."
   },
   {
    "council": "Joondalup",
@@ -369,7 +402,15 @@
    "quote": null,
    "phone": "(08) 9400 4000",
    "updated": null,
-   "note": "The council’s household hazardous waste page lists “pharmaceuticals and sharps” under items not accepted and gives no alternative. Its A to Z waste guide is a search tool that showed us no entries."
+   "note": "The city lists sharps alongside pharmaceuticals under items the program cannot take. Ask which local service accepts a full household container of your size.",
+   "secondary": {
+    "url": "https://www.healthywa.health.wa.gov.au/Articles/F_I/Insulin-and-diabetes",
+    "label": "Read HealthyWA’s disposal guidance",
+    "note": "For sharps used in diabetes care, HealthyWA suggests asking Diabetes WA on 1300 001 880 or your local council about container disposal."
+   },
+   "exclusion": "Joondalup’s household hazardous waste service excludes sharps.",
+   "checked": "20 December 2026",
+   "gap_desc": "Joondalup’s household hazardous waste program excludes sharps. Find the city number and HealthyWA guidance on diabetes supplies. Checked 20 December 2026."
   },
   {
    "council": "Kalamunda",
@@ -385,7 +426,15 @@
    "quote": null,
    "phone": "(08) 9257 9999",
    "updated": null,
-   "note": "The council’s Walliston Transfer Station page lists “Hazardous needles and sharps” among items not accepted there. Neither it nor the council’s household hazardous waste page says where they do go."
+   "note": "The transfer station lists hazardous needles and sharps under items it cannot accept. Ask the city where residents can return a full container.",
+   "secondary": {
+    "url": "https://www.healthywa.health.wa.gov.au/Articles/F_I/Insulin-and-diabetes",
+    "label": "Read HealthyWA’s disposal guidance",
+    "note": "For sharps used in diabetes care, HealthyWA suggests asking Diabetes WA on 1300 001 880 or your local council about container disposal."
+   },
+   "exclusion": "Walliston Transfer Station does not accept needles or sharps.",
+   "checked": "20 December 2026",
+   "gap_desc": "Walliston Transfer Station does not take sharps. Contact the City of Kalamunda about returning a full household sharps container. Checked 20 December 2026."
   },
   {
    "council": "Kwinana",
@@ -468,7 +517,13 @@
    "quote": null,
    "phone": "08 9383 6600",
    "updated": null,
-   "note": "The council’s drop off services page does not mention sharps, needles or syringes. A search of its website found no page that does."
+   "note": "The town’s page on collection services does not confirm whether West Metro Recycling Centre takes household sharps.",
+   "secondary": {
+    "url": "https://www.healthywa.health.wa.gov.au/Articles/F_I/Insulin-and-diabetes",
+    "label": "Read HealthyWA’s disposal guidance",
+    "note": "For sharps used in diabetes care, HealthyWA suggests asking Diabetes WA on 1300 001 880 or your local council about container disposal."
+   },
+   "checked": "20 December 2026"
   },
   {
    "council": "Mundaring",
@@ -484,7 +539,15 @@
    "quote": null,
    "phone": "08 9290 6666",
    "updated": null,
-   "note": "The council’s household hazardous waste page lists “Sharps and needles” as not accepted through the Household Hazardous Waste Program and gives no alternative. Its bin guide does not mention them."
+   "note": "The shire lists the items the program cannot take. Its guide gives no separate collection point for a full sharps container.",
+   "secondary": {
+    "url": "https://www.healthywa.health.wa.gov.au/Articles/F_I/Insulin-and-diabetes",
+    "label": "Read HealthyWA’s disposal guidance",
+    "note": "For sharps used in diabetes care, HealthyWA suggests asking Diabetes WA on 1300 001 880 or your local council about container disposal."
+   },
+   "exclusion": "Mundaring’s household hazardous waste program excludes sharps and needles.",
+   "checked": "20 December 2026",
+   "gap_desc": "Mundaring excludes sharps from the household hazardous waste program. Find the shire’s contact details and HealthyWA guidance. Checked 20 December 2026."
   },
   {
    "council": "Nedlands",
@@ -500,7 +563,13 @@
    "quote": null,
    "phone": "08 9273 3500",
    "updated": null,
-   "note": "The council’s hazardous waste page does not mention sharps, needles or syringes. It is the only page of the council’s that we read, and a search of its website found no page about household sharps."
+   "note": "The city’s hazardous waste page does not identify a return point for household sharps.",
+   "secondary": {
+    "url": "https://www.healthywa.health.wa.gov.au/Articles/F_I/Insulin-and-diabetes",
+    "label": "Read HealthyWA’s disposal guidance",
+    "note": "For sharps used in diabetes care, HealthyWA suggests asking Diabetes WA on 1300 001 880 or your local council about container disposal."
+   },
+   "checked": "20 December 2026"
   },
   {
    "council": "Peppermint Grove",
@@ -516,7 +585,13 @@
    "quote": null,
    "phone": "(08) 9286 8600",
    "updated": null,
-   "note": "The council’s waste management page does not mention sharps, needles or syringes. For items it does not cover it gives a regional council hotline."
+   "note": "The shire’s waste management page does not give a destination for full sharps containers.",
+   "secondary": {
+    "url": "https://www.healthywa.health.wa.gov.au/Articles/F_I/Insulin-and-diabetes",
+    "label": "Read HealthyWA’s disposal guidance",
+    "note": "For sharps used in diabetes care, HealthyWA suggests asking Diabetes WA on 1300 001 880 or your local council about container disposal."
+   },
+   "checked": "20 December 2026"
   },
   {
    "council": "Perth",
@@ -532,7 +607,13 @@
    "quote": null,
    "phone": "(08) 9461 3333",
    "updated": null,
-   "note": "The council’s waste and recycling page for residents does not mention sharps, needles, syringes or medical waste. A search of its website found no page about household sharps."
+   "note": "The City of Perth’s residential waste page gives no collection point for household sharps. Ask the city which services take full containers.",
+   "secondary": {
+    "url": "https://www.healthywa.health.wa.gov.au/Articles/F_I/Insulin-and-diabetes",
+    "label": "Read HealthyWA’s disposal guidance",
+    "note": "For sharps used in diabetes care, HealthyWA suggests asking Diabetes WA on 1300 001 880 or your local council about container disposal."
+   },
+   "checked": "20 December 2026"
   },
   {
    "council": "Rockingham",
@@ -548,7 +629,15 @@
    "quote": null,
    "phone": "(08) 9528 0333",
    "updated": null,
-   "note": "We found no page about household sharps on the council’s website. Its landfill page, including the section on hazardous household substances, does not mention sharps, needles or syringes."
+   "note": "The city’s Millar Road Landfill page covers household hazardous substances. It does not confirm that the facility takes household sharps. Ask which local service accepts your container.",
+   "secondary": {
+    "url": "https://www.healthywa.health.wa.gov.au/Articles/F_I/Insulin-and-diabetes",
+    "label": "Read HealthyWA’s disposal guidance",
+    "note": "For sharps used in diabetes care, HealthyWA suggests asking Diabetes WA on 1300 001 880 or your local council about container disposal."
+   },
+   "checked": "20 December 2026",
+   "gap_answer": "Rockingham’s Millar Road Landfill page does not confirm a household sharps service. Call the city on (08) 9528 0333 to ask where to take a full container.",
+   "gap_desc": "Where can you take household sharps in Rockingham? Check the council contact, Millar Road facility information and HealthyWA guidance. Checked 20 December 2026."
   },
   {
    "council": "Serpentine-Jarrahdale",
@@ -564,7 +653,13 @@
    "quote": null,
    "phone": "(08) 9526 1111",
    "updated": null,
-   "note": "The council’s only words on the subject are about needles found in parks and other public places. They send the reader to the state’s HealthyWA website and give no instruction of the council’s own. Its bin guide does not mention sharps, needles or syringes."
+   "note": "The shire’s reporting page covers discarded needles in parks and other public places. It gives no return point for a full household container.",
+   "secondary": {
+    "url": "https://www.healthywa.health.wa.gov.au/Articles/F_I/Insulin-and-diabetes",
+    "label": "Read HealthyWA’s disposal guidance",
+    "note": "For sharps used in diabetes care, HealthyWA suggests asking Diabetes WA on 1300 001 880 or your local council about container disposal."
+   },
+   "checked": "20 December 2026"
   },
   {
    "council": "South Perth",
@@ -580,7 +675,15 @@
    "quote": null,
    "phone": "08 9474 0777",
    "updated": null,
-   "note": "The council’s 2025 waste services brochure does not use the words sharps, needles or syringes. It says medical waste must never go in a kerbside bin and sends residents to the Recycle Right website, which we could not read."
+   "note": "The city’s 2025 brochure covers medical waste generally. It does not identify a collection point for sharps containers.",
+   "secondary": {
+    "url": "https://www.healthywa.health.wa.gov.au/Articles/F_I/Insulin-and-diabetes",
+    "label": "Read HealthyWA’s disposal guidance",
+    "note": "For sharps used in diabetes care, HealthyWA suggests asking Diabetes WA on 1300 001 880 or your local council about container disposal."
+   },
+   "exclusion": "South Perth’s waste guide excludes medical waste from kerbside bins.",
+   "checked": "20 December 2026",
+   "gap_desc": "South Perth excludes medical waste from kerbside bins. Contact the city to confirm where to take a household sharps container. Checked 20 December 2026."
   },
   {
    "council": "Stirling",
@@ -615,7 +718,13 @@
    "quote": null,
    "phone": "(08) 9237 9222",
    "updated": null,
-   "note": "The council’s asbestos and hazardous waste page does not mention sharps, needles or syringes. A search of its website found no page about household sharps."
+   "note": "The city’s asbestos and hazardous waste page does not confirm a collection point for full sharps containers.",
+   "secondary": {
+    "url": "https://www.healthywa.health.wa.gov.au/Articles/F_I/Insulin-and-diabetes",
+    "label": "Read HealthyWA’s disposal guidance",
+    "note": "For sharps used in diabetes care, HealthyWA suggests asking Diabetes WA on 1300 001 880 or your local council about container disposal."
+   },
+   "checked": "20 December 2026"
   },
   {
    "council": "Swan",
@@ -670,7 +779,15 @@
    "quote": null,
    "phone": "(08) 9273 6000",
    "updated": null,
-   "note": "The council’s sorting page says “Medical sharps and clinical waste” must not go in kerbside bins. The two pages it points to for where to take such items do not mention sharps. The council’s A to Z waste guide did not load."
+   "note": "The city’s sorting guide covers clinical waste and medical sharps under items that must stay out of all bins. We could not confirm a local collection point.",
+   "secondary": {
+    "url": "https://www.healthywa.health.wa.gov.au/Articles/F_I/Insulin-and-diabetes",
+    "label": "Read HealthyWA’s disposal guidance",
+    "note": "For sharps used in diabetes care, HealthyWA suggests asking Diabetes WA on 1300 001 880 or your local council about container disposal."
+   },
+   "exclusion": "The City of Vincent excludes medical sharps from every kerbside bin.",
+   "checked": "20 December 2026",
+   "gap_desc": "The City of Vincent excludes medical sharps from kerbside bins. Find the council contact and HealthyWA disposal guidance. Checked 20 December 2026."
   },
   {
    "council": "Wanneroo",
@@ -686,7 +803,15 @@
    "quote": null,
    "phone": "(08) 9405 5000",
    "updated": null,
-   "note": "The council’s drop off page lists “Sharps and needles” as not accepted under the Household Hazardous Waste Program and gives no alternative for them."
+   "note": "The exclusion applies to the household hazardous waste program. Ask the city which service handles household sharps separately.",
+   "secondary": {
+    "url": "https://www.healthywa.health.wa.gov.au/Articles/F_I/Insulin-and-diabetes",
+    "label": "Read HealthyWA’s disposal guidance",
+    "note": "For sharps used in diabetes care, HealthyWA suggests asking Diabetes WA on 1300 001 880 or your local council about container disposal."
+   },
+   "exclusion": "Wanneroo’s household hazardous waste program excludes sharps and needles.",
+   "checked": "20 December 2026",
+   "gap_desc": "Wanneroo’s household hazardous waste program excludes sharps. Find the city’s number and HealthyWA guidance for diabetes supplies. Checked 20 December 2026."
   }
  ],
  "places_checked": "13 December 2026"

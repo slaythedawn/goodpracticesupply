@@ -9,9 +9,9 @@
 //
 // Needs a static server on 8777:  cd docs && python3 -m http.server 8777
 //
-import { chromium as loadChromium } from './browser.mjs';
+import { chromium as loadChromium, openRendered, sourceHeadingCount } from './browser.mjs';
 const chromium = await loadChromium();
-import { readdirSync, statSync } from 'fs';
+import { readdirSync, statSync, readFileSync } from 'fs';
 const SITE = p => !p.startsWith('/internal/');
 
 function walk(d, base=''){let o=[];for(const f of readdirSync(d)){const p=d+'/'+f;if(statSync(p).isDirectory())o=o.concat(walk(p,base+'/'+f));else if(f.endsWith('.html'))o.push(base+'/'+f);}return o;}
@@ -27,7 +27,8 @@ const pg = await b.newPage({viewport:{width:1280,height:900}});
 let bad=0, titles=new Set(), descs=new Set(); const counts={shop:0,learn:0,for:0,page:0};
 for (const p of all) {
   const errs=[]; const h=e=>errs.push(String(e).slice(0,80)); pg.on('pageerror',h);
-  await pg.goto('http://127.0.0.1:8777'+p,{waitUntil:'domcontentloaded',timeout:20000}).catch(()=>errs.push('nav'));
+  const headings = sourceHeadingCount(readFileSync('docs'+p,'utf8'));
+  await openRendered(pg, p);
   const r = await pg.evaluate(()=>{
     const g=s=>document.querySelector(s);
     const ld=[...document.querySelectorAll('script[type="application/ld+json"]')].map(s=>{try{return JSON.parse(s.textContent)['@type']}catch(e){return 'PARSE_ERROR'}});
@@ -54,7 +55,11 @@ for (const p of all) {
   const probs=[];
   if(!r.title||r.title.length>75) probs.push('title '+r.title.length);
   if(!r.desc||r.desc.length<70||r.desc.length>170) probs.push('desc '+r.desc.length);
-  if(!r.canon) probs.push('no canonical');
+  const path = p.replace(/\.html$/,'').replace(/\/index$/,'/');
+  if (r.canon !== 'https://goodpracticesupply.com.au' + path) probs.push('canonical '+r.canon);
+  if (headings !== 1) probs.push('source h1='+headings);
+  if (titles.has(r.title)) probs.push('duplicate title');
+  if (descs.has(r.desc)) probs.push('duplicate description');
   if(!r.og) probs.push('no og');
   if(!r.ogimg) probs.push('no og:image');
   if(r.lang!=='en-AU') probs.push('lang is '+JSON.stringify(r.lang));
@@ -84,3 +89,4 @@ for (const p of all) {
 console.log(`\nchecked ${all.length} pages (${counts.shop} shop, ${counts.learn} learn, ${counts.for} for, ${counts.page} other), ${bad} with problems`);
 console.log(`unique titles ${titles.size}/${all.length}, unique descriptions ${descs.size}/${all.length}`);
 await b.close();
+if (bad || !all.length) process.exitCode = 1;

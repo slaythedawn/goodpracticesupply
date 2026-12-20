@@ -62,11 +62,11 @@ SYNONYMS = {
 }
 
 PAGES = [
-    ('Gauge Finder', 'Three questions, then the gauge and length that suit you',
+    ('Gauge Finder', 'Explore needle gauges and lengths in three questions',
      '/gauge-finder', 'Tools', 'needle gauge which needle size picker help choose'),
     ('Peptide reconstitution calculator', 'Work out the dose on the barrel from the vial and the water',
      '/tools/reconstitution-calculator', 'Tools', 'reconstitution calculator mixing bac water units dose maths'),
-    ('Needle gauge chart', 'Every gauge, its colour and what it is used for',
+    ('Needle gauge chart', '10G to 34G, hub colours and diameters in mm',
      '/learn/needle-gauge-chart', 'Guides', 'gauge chart needle sizes colour code iso reference table'),
     ('Always Stocked', 'A standing order that arrives before you run out',
      '/always-stocked', 'Service', 'subscription standing order repeat delivery auto reorder never run out'),

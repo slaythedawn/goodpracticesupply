@@ -83,6 +83,9 @@ function mergeProducts(existing, entry) {
 module.exports = async function handler(req, res) {
   const body = guard(req, res);
   if (!body) return;
+  if (process.env.VERCEL_ENV === 'preview') {
+    return res.status(403).json({ ok: false, message: 'Preview only. No address was saved.' });
+  }
 
   const email = clean(body.email, 160);
   if (!validEmail(email)) {
@@ -101,15 +104,16 @@ module.exports = async function handler(req, res) {
   const segment = process.env.RESEND_SEGMENT_ID || SEGMENT_DEFAULT;
   const auth = { Authorization: `Bearer ${key}` };
 
+  const unavailable = () => res.status(502).json({ ok: false,
+    message: 'We could not save that just now. Try again in a minute.' });
+
   // An address this account already holds, from an earlier sign-up or from the
   // other brand, is put in the segment directly. The call does nothing if the
   // contact is already there.
   const join = () => fetch(
     `https://api.resend.com/contacts/${encodeURIComponent(email)}/segments/${segment}`,
     { method: 'POST', headers: { Authorization: `Bearer ${key}` } },
-  ).then((j) => {
-    if (!j.ok) console.error('resend did not add the contact to the segment', j.status);
-  }).catch((err) => console.error('resend segment request failed', err));
+  ).then((j) => j.ok).catch(() => false);
 
   // Look the address up before anything is written.
   //
@@ -128,14 +132,19 @@ module.exports = async function handler(req, res) {
   let held = null;
   try {
     const g = await fetch(at, { headers: auth });
-    if (g.ok) held = await g.json();
-    else if (g.status !== 404) console.error('resend contact lookup failed', g.status);
-  } catch (err) {
-    console.error('resend contact lookup request failed', err);
+    if (g.ok) {
+      held = await g.json();
+      if (!held || !held.id) return unavailable();
+    } else if (g.status !== 404) {
+      // A transient lookup failure must not turn into a destructive upsert.
+      return unavailable();
+    }
+  } catch (_) {
+    return unavailable();
   }
 
   if (held && held.id) {
-    await join();
+    if (!(await join())) return unavailable();
     const had = (held.properties || {}).products;
     const before = had && typeof had === 'object' ? had.value : had;
     const change = { unsubscribed: false };
@@ -146,11 +155,10 @@ module.exports = async function handler(req, res) {
         headers: { ...auth, 'Content-Type': 'application/json' },
         body: JSON.stringify(change),
       });
-      if (!u.ok) console.error('resend did not update the contact', u.status);
-    } catch (err) {
-      console.error('resend contact update failed', err);
+      if (!u.ok) return unavailable();
+    } catch (_) {
+      return unavailable();
     }
-    console.log('subscribe again', JSON.stringify({ source, interest, product }));
     return res.status(200).json({ ok: true });
   }
 
@@ -172,31 +180,13 @@ module.exports = async function handler(req, res) {
         segments: [{ id: segment }],
       }),
     });
-  } catch (err) {
-    console.error('resend contact request failed', err);
-    return res.status(502).json({ ok: false,
-      message: 'We could not save that just now. Try again in a minute.' });
+  } catch (_) {
+    return unavailable();
   }
 
-  if (r.ok) {
-    // The address is never logged. The page is, because knowing which guides
-    // convert is the entire reason the source property exists.
-    console.log('subscribe ok', JSON.stringify({ source, interest, product }));
-    return res.status(200).json({ ok: true });
-  }
-
-  const text = await r.text().catch(() => '');
-
-  // Somebody signing up twice has done nothing wrong and should not be shown an
-  // error. Resend reports the clash differently depending on the endpoint
-  // version, so match on the shape of the message rather than one status code.
-  if (/already|exists|duplicate/i.test(text)) {
-    await join();
-    console.log('subscribe again', JSON.stringify({ source, interest, product }));
-    return res.status(200).json({ ok: true });
-  }
-
-  console.error('resend rejected the contact', r.status, text);
-  return res.status(502).json({ ok: false,
-    message: 'We could not save that just now. Try again in a minute.' });
+  // Only the provider's explicit success counts. A conflict on creation
+  // does not confirm the requested product was recorded. A retry starts
+  // from the existing-contact lookup and preserves earlier requests.
+  if (!r.ok) return unavailable();
+  return res.status(200).json({ ok: true });
 };

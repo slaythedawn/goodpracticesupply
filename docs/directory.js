@@ -143,9 +143,16 @@
     if (!index) {
       if (!fetching) {
         fetching = true;
-        fetch('/directory-index.json').then(function (r) { return r.json(); }).then(function (rows) {
+        if (hint) hint.textContent = 'Searching the lists…';
+        fetch('/directory-index.json').then(function (r) {
+          if (!r.ok) throw new Error('Directory unavailable');
+          return r.json();
+        }).then(function (rows) {
           index = rows; searchAll(box);
-        }).catch(function () { fetching = false; });
+        }).catch(function () {
+          fetching = false;
+          if (hint && box.value.trim()) hint.textContent = 'Search could not load. Try again or browse the lists below.';
+        });
       }
       return;
     }
@@ -168,6 +175,26 @@
   doc.addEventListener('input', function (e) {
     var el = e.target;
     if (el && el.getAttribute && el.getAttribute('data-d') === 'allq') searchAll(el);
+  });
+
+  // Record the action category only. The query, result, destination, phone
+  // number and link text never become event parameters. Delegation survives
+  // the page component replacing the initial markup.
+  doc.addEventListener('click', function (e) {
+    var el = e.target.closest && e.target.closest('a[href],button[data-d="print"]');
+    if (!el) return;
+    var action = '', kind = el.getAttribute('data-d'), href = el.getAttribute('href') || '';
+    if (kind === 'print') action = 'print';
+    else if (kind === 'hit') action = el.closest('[data-finder]') ? 'council_result' : 'list_result';
+    else if (kind === 'act-q') action = 'correction';
+    else if (kind === 'site-map' || (kind === 'act' && href.indexOf('https://www.google.com/maps/') === 0)) action = 'map';
+    else if (el.closest('[data-i],[data-d="acts"],[data-d="prose"]')) {
+      if (href.indexOf('tel:') === 0) action = 'call';
+      else if (/^https?:\/\//.test(href)) action = 'source';
+      else if (kind === 'act' && href.indexOf('/directory/') === 0) action = 'council_result';
+    }
+    if (action && window.gpTrack) window.gpTrack('directory_action', { action: action });
+    if (action === 'print') window.print();
   });
 
   // Which council is this suburb or postcode in. The answers are in
@@ -194,20 +221,29 @@
     var out = wrap.querySelector('[data-d="results"]'), hint = wrap.querySelector('[data-d="allhint"]');
     var raw = box.value.trim(), text = norm(raw);
     if (text.length < 2) { out.innerHTML = ''; hint.textContent = hint.getAttribute('data-idle') || ''; return; }
+    if (/^\d+$/.test(text) && !/^\d{4}$/.test(raw)) {
+      out.innerHTML = ''; hint.textContent = 'A postcode has four digits.'; return;
+    }
     if (!places) {
       if (!placesLoading) {
         placesLoading = true;
-        fetch('/suburb-index.json').then(function (r) { return r.json(); }).then(function (d) {
+        hint.textContent = 'Looking up councils…';
+        fetch('/suburb-index.json').then(function (r) {
+          if (!r.ok) throw new Error('Lookup unavailable');
+          return r.json();
+        }).then(function (d) {
           places = d; findCouncil(box);
-        }).catch(function () { placesLoading = false; });
+        }).catch(function () {
+          placesLoading = false;
+          if (box.value.trim()) hint.textContent = 'The lookup could not load. Try again or browse the directory.';
+        });
       }
       return;
     }
     var home = box.getAttribute('data-region') || '', hits = [], seen = 0;
     if (/^\d+$/.test(text)) {
-      if (text.length < 4) { out.innerHTML = ''; hint.textContent = 'A postcode has four digits.'; return; }
-      var parts = places.p[text.slice(0, 4)] || [];
-      parts.forEach(function (w) { hits.push(councilHit(w, 'Postcode ' + text.slice(0, 4), 'the postcode', home)); });
+      var parts = places.p[text] || [];
+      parts.forEach(function (w) { hits.push(councilHit(w, 'Postcode ' + text, 'the postcode', home)); });
       seen = parts.length;
       hint.textContent = !seen ? 'That postcode is not in a council these lists cover.'
         : seen > 1 ? 'This postcode is shared by ' + seen + ' councils. Type your suburb to be sure.'
@@ -233,7 +269,7 @@
     out.innerHTML = hits.slice(0, 30).map(function (h) { return h[1]; }).join('');
     // Counted once a page, when analytics is on, and only that a lookup found a
     // council. What was typed is never sent.
-    if (hits.length && !lookupCounted && window.gpTrack) {
+    if (!lookupCounted && window.gpTrack && out.querySelector('a[data-d="hit"]')) {
       lookupCounted = true;
       window.gpTrack('council_lookup', { by: /^\d+$/.test(text) ? 'postcode' : 'suburb' });
     }

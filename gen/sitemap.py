@@ -5,11 +5,19 @@
 # the page, so blocking it is the one way to end up with URLs in an index that
 # you have no way to remove. Let them crawl; the noindex does the work.
 
-import io, os, json, hashlib, pathlib, datetime, sys
+import argparse
+import datetime
+import hashlib
+from html.parser import HTMLParser
+import io
+import json
+import os
+import pathlib
+import sys
+from urllib.parse import parse_qs, urlsplit
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from catalogue import CATEGORIES
 from guidecontent import GUIDES
-import directory as DIRECTORY
 import seo as SEO
 
 DOCS = str(pathlib.Path(__file__).resolve().parent.parent / 'docs')
@@ -37,15 +45,11 @@ STATIC = [
     ('/for/diabetes-at-home', '0.8', 'monthly'),
     ('/for/wound-care-at-home', '0.8', 'monthly'),
     ('/for/clinic-fit-out', '0.8', 'monthly'),
-] + [
-    (path, '0.7', 'monthly') for path, _, _ in DIRECTORY.pages()
-] + [
-    (path, '0.6', 'monthly') for path, _, _ in DIRECTORY.council_pages_meta()
 ]
 
 
-# path -> {hash, date}. Committed, because it is the only record of when a page
-# last actually changed.
+# Keep 'hash' stable during migration. IndexNow and the brief ledger use it as
+# their change token. 'content_hash' is the fingerprint compared on each build.
 STAMPS = str(pathlib.Path(__file__).resolve().parent / 'lastmod.json')
 
 
@@ -55,36 +59,114 @@ def page_file(path):
 
 def stamps():
     try:
-        return json.load(io.open(STAMPS, encoding='utf-8'))
-    except (IOError, ValueError):
+        with open(STAMPS, encoding='utf-8') as f:
+            return json.load(f)
+    except FileNotFoundError:
         return {}
 
 
-def lastmod(path, store, today):
-    """When this page last changed, not when the build last ran.
+class PageContent(HTMLParser):
+    """Collect search metadata, structured data and meaningful page content."""
 
-    Google uses lastmod when it can trust it, and stamping every page with
-    today's date on every build is how you teach it not to. The build is
-    idempotent, so an unchanged page hashes the same and keeps its date.
-    """
-    f = page_file(path)
-    if not os.path.isfile(f):
+    def __init__(self):
+        super().__init__()
+        self.in_title = self.in_main = self.skip = self.in_json = False
+        self.meta, self.text, self.links, self.images, self.structured = [], [], [], [], []
+
+    def handle_starttag(self, tag, attrs):
+        a = dict(attrs)
+        if tag == 'title' and not self.in_main:
+            self.in_title = True
+        elif tag == 'main':
+            self.in_main = True
+        elif tag in ('script', 'style'):
+            self.skip = True
+            self.in_json = a.get('type') == 'application/ld+json'
+        elif tag == 'link' and a.get('rel') == 'canonical':
+            self.meta.append(('canonical', a.get('href')))
+        elif tag == 'meta':
+            name = a.get('name') or a.get('property') or ''
+            if name in ('description', 'robots') or name.startswith(('og:', 'twitter:')):
+                self.meta.append((name, a.get('content')))
+        elif self.in_main:
+            if tag == 'a' and a.get('href'):
+                self.links.append(a['href'])
+            elif tag == 'img':
+                src = a.get('src') or ''
+                # A resize or a change of compression does not change the photo.
+                if src.startswith('/_vercel/image?'):
+                    src = parse_qs(urlsplit(src).query).get('url', [src])[0]
+                self.images.append((src, a.get('alt')))
+            elif tag in ('h1', 'h2', 'h3'):
+                self.text.append('<' + tag + '>')
+
+    def handle_endtag(self, tag):
+        if tag == 'main':
+            self.in_main = False
+        elif tag == 'title':
+            self.in_title = False
+        elif tag in ('script', 'style'):
+            self.skip = self.in_json = False
+
+    def handle_data(self, data):
+        if self.in_json:
+            self.structured.append(json.loads(data))
+        elif self.in_title:
+            self.meta.append(('title', ' '.join(data.split())))
+        elif self.in_main and not self.skip:
+            self.text.extend(data.split())
+
+
+def digest(raw):
+    return hashlib.sha256(raw).hexdigest()[:16]
+
+
+def content_hash(raw):
+    page = PageContent()
+    page.feed(raw.decode('utf-8'))
+    page.close()
+    if not page.text:
+        raise ValueError('cannot calculate a modification date without main content')
+    payload = [sorted(page.meta), page.structured, page.text, page.links, page.images]
+    return digest(json.dumps(payload, sort_keys=True).encode('utf-8'))
+
+
+def lastmod(path, store, today, baseline=None):
+    """Stamp only material changes. Never use a baseline that is not the last build."""
+    f = pathlib.Path(page_file(path))
+    if not f.is_file():
         raise SystemExit('sitemap: %s is listed but %s does not exist' % (path, f))
-    h = hashlib.sha256(io.open(f, 'rb').read()).hexdigest()[:16]
-    was = store.get(path)
-    if was and was.get('hash') == h:
+    raw = f.read_bytes()
+    current = content_hash(raw)
+    was = store.get(path, {})
+    before = was.get('content_hash')
+    if was and not before:
+        if was.get('hash') == digest(raw):
+            # Migration on an untouched document needs no old copy.
+            before = current
+        elif baseline:
+            old = (pathlib.Path(baseline) / f.relative_to(DOCS)).read_bytes()
+            if digest(old) != was.get('hash'):
+                raise ValueError('baseline does not match the recorded build for ' + path)
+            before = content_hash(old)
+    if before == current:
+        was['content_hash'] = current
         return was['date']
-    store[path] = {'hash': h, 'date': today}
+    store[path] = {'hash': current, 'content_hash': current, 'date': today}
     return today
 
 
-def urls():
+def urls(baseline=None):
+    # Importing directory also rebuilds the shop. Keep that out of hash-only tests.
+    import directory
     # Only pages that are actually indexable. Listing a noindexed URL in a
     # sitemap asks a crawler to fetch a page and then tells it to forget what it
     # found, which wastes crawl budget on a new domain that has little of it.
     today = datetime.date.today().isoformat()
     store = stamps()
-    paths = [(p, pr, cf) for p, pr, cf in STATIC if SEO.indexable(p)]
+    directories = [(p, '0.7', 'monthly') for p, _, _ in directory.pages()]
+    directories += [(p, '0.6', 'monthly') for p, _, _ in directory.council_pages_meta()]
+    paths = [(p, pr, cf) for p, pr, cf in STATIC + directories if SEO.indexable(p)]
     # Category and product are asked separately. They used to share one switch,
     # so gating the products on the category was the same question. It is not
     # any more: the categories index and the products do not, and gating one on
@@ -97,7 +179,7 @@ def urls():
             prod = '%s/%s' % (cat, p['slug'])
             if SEO.indexable(prod):
                 paths.append((prod, '0.7', 'weekly'))
-    out = [(p, pr, cf, lastmod(p, store, today)) for p, pr, cf in paths]
+    out = [(p, pr, cf, lastmod(p, store, today, baseline)) for p, pr, cf in paths]
     # Drop pages that are no longer listed, so the file does not grow forever.
     live = {p for p, _, _, _ in out}
     for gone in [k for k in store if k not in live]:
@@ -108,7 +190,10 @@ def urls():
 
 
 def main():
-    rows = urls()
+    parser = argparse.ArgumentParser()
+    parser.add_argument('--baseline', type=pathlib.Path,
+                        help='Previous unmodified docs folder for one-time hash migration')
+    rows = urls(parser.parse_args().baseline)
     o = ['<?xml version="1.0" encoding="UTF-8"?>',
          '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">']
     for path, pri, freq, lastmod in rows:

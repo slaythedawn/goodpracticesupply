@@ -263,7 +263,13 @@
    "quote": null,
    "phone": "1300 179 944",
    "updated": null,
-   "note": "We found no household sharps information on the council’s website. Its A to Z bin guide is a separate tool that we could not read."
+   "note": "The council’s household waste page gives no collection point for sharps. We could not verify an entry in its separate bin guide.",
+   "secondary": {
+    "url": "https://www.health.vic.gov.au/aod-treatment-services/needle-and-syringe-program",
+    "label": "See the Victorian Department of Health’s contacts",
+    "note": "Victoria’s disposal information line can help with needle and syringe disposal and local service contacts. Call 1300 365 482."
+   },
+   "checked": "20 December 2026"
   },
   {
    "council": "Hume",
@@ -351,7 +357,7 @@
    "quote": "We also offer a syringe container collection and disposal service to all residents within the municipality. You can pick up sharps containers from our customer service counter.",
    "phone": "(03) 9298 8000",
    "updated": null,
-   "note": "The only council page we read that lists individual pharmacies. One of them does not take drop-offs, and another charges for a replacement container.",
+   "note": "The council lists individual pharmacies. One of them does not take drop-offs, and another charges for a replacement container.",
    "declines": false,
    "places": [
     {
@@ -382,7 +388,12 @@
    "quote": null,
    "phone": "(03) 9840 9333",
    "updated": null,
-   "note": "The council’s disposal guide has entries for needles and syringes. Each says only “Contact us for advice”."
+   "note": "The council’s disposal guide has entries for needles and syringes. Each says only “Contact us for advice”.",
+   "secondary": {
+    "url": "https://www.health.vic.gov.au/aod-treatment-services/needle-and-syringe-program",
+    "label": "See the Victorian Department of Health’s contacts",
+    "note": "Victoria’s disposal information line can help with needle and syringe disposal and local service contacts. Call 1300 365 482."
+   }
   },
   {
    "council": "Maribyrnong",

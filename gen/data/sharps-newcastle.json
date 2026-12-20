@@ -176,18 +176,23 @@
   {
    "council": "Port Stephens",
    "slug": "port-stephens",
-   "url": "https://www.portstephens.nsw.gov.au/services/waste-and-recycling/a-to-z-of-waste",
-   "page_title": "A to Z of waste",
-   "status": "none",
-   "routes": [],
-   "listed": null,
+   "url": "https://www.portstephens.nsw.gov.au/council/news/2024/safe-disposal-of-community-sharps-for-residents",
+   "page_title": "Safe disposal of community sharps for residents",
+   "status": "found",
+   "routes": [
+    "Public sharps bins for personal quantities"
+   ],
+   "listed": "five sites",
    "container": null,
-   "cost": null,
-   "who": null,
+   "cost": "Free",
+   "who": "Residents with personal quantities. Businesses must arrange separate disposal for commercial quantities.",
    "quote": null,
    "phone": "(02) 4988 0255",
    "updated": null,
-   "note": "We read six of the council’s waste pages, including the red bin page and its page on help with medical waste. None mentions sharps, needles or syringes. The council’s A to Z of waste would not show its entries to us, so an entry may exist there."
+   "note": "The council’s 2024 notice lists bins with 24 hour access in Karuah, Medowie, Raymond Terrace, Mallabula and Salamander Bay. Check the council’s size limits and confirm access before travelling.",
+   "page_label": "See the five sites and size limits",
+   "checked": "20 December 2026",
+   "bin": false
   },
   {
    "council": "Central Coast",

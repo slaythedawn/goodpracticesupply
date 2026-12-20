@@ -554,207 +554,195 @@ def unprice(obj):
 PRODUCT_SEO = {
 
 'u-100-insulin-syringes': dict(
- title='U-100 insulin syringes, box of 100',
- desc='U-100 insulin syringes with a fixed needle, 27G to 31G, graduated in units. Box of 100, priced on the page, no account needed.' + FULFILMENT,
+ title='U-100 insulin syringes, 27G to 31G',
+ desc='Compare U-100 insulin syringes with fixed needles in 27G, 29G, 30G and 31G. See proposed lengths, barrel sizes and packs of 100, 200 or 500.',
  body=[
-  ('What a U-100 insulin syringe is', [
-   'U-100 means the barrel is graduated for insulin at a concentration of 100 units per millilitre. One hundred units fills one millilitre, so a unit mark is one hundredth of a millilitre. That is the whole reason these exist: at that scale a millilitre scale is unreadable, and a unit scale is not.',
-   'The needle is fixed rather than screwed on, which removes the dead space where a luer fitting would be. On a small dose that dead space is a meaningful share of what you drew up, which is why a fixed needle syringe is the standard choice for anything measured in units rather than millilitres.',
-   'These are single use and sterilised with ethylene oxide. They are consumables. Whatever goes in them comes from your pharmacy on a prescription, and we have nothing to do with that part.',
+  ('How to read the syringe size', [
+   'A label such as 30G × 8mm gives two measurements. The first is the needle gauge and the second is the needle length. Our proposed 27G and 29G options both have a 13mm needle. The 30G option has an 8mm needle and the 31G option has a 6mm needle.',
+   'Barrel capacity is a separate measurement. We are looking at 0.5mL and 1mL barrels with a U-100 scale. We have yet to confirm which barrel sizes will be paired with each needle.',
   ]),
-  ('Which gauge and length to choose', [
-   'Gauge is thickness and the scale runs backwards, so 31G is finer than 29G. A finer needle is noticeably more comfortable and draws more slowly, because you are pulling the same volume through a smaller hole. A thicker one fills faster and is easier to feel going in.',
-   'Length decides what layer you land in. For an injection into the fat under the skin, the shortest needle available is the one to reach for, and Australian and international diabetes guidance has moved that way for exactly this reason: a short needle is very unlikely to reach muscle whatever your body size.',
-   'If you are not certain which pair you want, the Gauge Finder asks three plain questions and tells you, without asking what you are injecting.',
+  ('Fixed needles and pen needles', [
+   'These syringes have a needle attached to the barrel. [Pen needles](/shop/syringes-needles/pen-needles) are listed separately, as are [luer-lock syringes](/shop/syringes-needles/luer-lock-syringes) with a screw fitting.',
+   'If you are comparing a box you already have, look for the barrel capacity as well as the gauge and length. Ask your pharmacist or clinician about suitability.',
   ]),
  ],
  faq=[
-  ('Do I need a prescription to buy insulin syringes in Australia?',
-   'No. Syringes and needles are consumables and you can buy them here without an account or a script. The medicine you are injecting is a different matter and comes from your pharmacy.'),
-  ('What is the difference between U-100 and U-40 syringes?',
-   'The graduations. A U-100 syringe is marked for insulin at 100 units per millilitre and a U-40 syringe for 40 units per millilitre. They are not interchangeable, and U-40 is mostly a veterinary concentration in Australia. Read the vial before you choose the syringe.'),
-  ('Is 27G too thick for a subcutaneous injection?',
-   '27G is a common and perfectly workable choice, and it is what the reference product for our launch range uses. Finer gauges from 29G to 31G are more comfortable and slower to draw. Comfort is the only thing that changes, provided the needle is long enough to clear the skin.'),
-  ('How do I dispose of used insulin syringes?',
-   'In a sharps container, never in household waste, anywhere in Australia. What happens to a full container depends on your state or territory, and our guide to sharps disposal covers each of them.'),
+  ('Which U-100 syringe packs are planned?',
+   'We are sourcing boxes of 100 or 200 syringes and a carton of 500. Final pack counts may change.'),
+  ('Can I request a particular needle size?',
+   'Yes. Select a gauge and length, then a pack size. Registering interest records both choices. It does not reserve stock or place an order.'),
  ],
 ),
 
 'alcohol-swabs': dict(
- title='Alcohol swabs, 70% isopropyl, box of 100 or 200',
- desc='70% isopropyl alcohol swabs, two ply non-woven, individually foil wrapped, about 65 x 30mm. Box of 100 or 200, priced on the page, no account needed.',
+ title='Alcohol swabs, 70% isopropyl, box of 200',
+ desc='Compare the proposed 70% isopropyl alcohol swabs in individual foil sachets. See the pad dimensions, box of 200 and carton of 20 boxes.',
  body=[
-  ('What is in the sachet', [
-   'A two ply non-woven pad saturated with 70% isopropyl alcohol, sealed in its own foil sachet so it is still wet when you open it. About 65 by 30mm opened out, which is the size that covers a stopper top and a patch of skin without folding.',
-   'Seventy per cent rather than higher is deliberate. Neat isopropyl flashes off almost at once, and the water in a seventy per cent mix keeps the pad wet for long enough to wipe with. Stronger is not better here.',
+  ('What to look for on a box of alcohol prep pads', [
+   'The proposed label gives the alcohol type, concentration and pad size. We are sourcing 70% isopropyl alcohol swabs, with a 65 × 30mm two ply pad in an individual foil sachet. The measurements refer to the pad inside the wrapper.',
+   'If you are comparing these with a larger wipe, check the product description as well as the pack count. [Clinical surface wipes](/shop/clinic-disposal/surface-wipes-clinical) have their own listing.',
   ]),
-  ('Buying them', [
-   'Two swabs per injection is the normal rate, one for the top of the vial or the pen and one for the skin, which is why these run out faster than anyone expects. The 200 box works out cheaper per swab than the 100 and takes up almost the same shelf.',
-   'Let the skin dry before the needle goes in. Alcohol stings on a wet injection site.',
+  ('How many swabs are in a carton?', [
+   'The proposed carton holds 20 boxes of 200 swabs. That works out to 4,000 individually wrapped pads. The single box and carton use the same pad specification.',
+   'You can register interest in either pack size. The selection helps us compare demand for a single box with demand for full cartons.',
   ]),
  ],
  faq=[
-  ('Are alcohol swabs and alcohol wipes the same thing?',
-   'For this purpose, yes. Both names describe a small individually wrapped pad of 70% isopropyl for cleaning skin and vial stoppers. Larger surface wipes for benches are a different product and are in clinic and disposal.'),
-  ('Why 70% isopropyl rather than a higher concentration?',
-   'Seventy per cent stays wet for long enough to wipe with. Above about 80% it evaporates almost at once. It is the standard concentration, not the cheap one.'),
-  ('Do I need to let the swab dry before injecting?',
-   'Yes. Alcohol that is still wet stings under a needle.'),
+  ('Are alcohol swabs and prep pads the same listing?',
+   'Yes. On this page both names refer to the individually wrapped isopropyl alcohol pads.'),
+  ('Does a box of 200 contain 200 sachets?',
+   'Yes. Each proposed sachet contains one swab. We will confirm the final count with the supplier.'),
+ ],
+),
+
+'hydrocolloid-foam-dressings': dict(
+ title='Hydrocolloid and foam dressings, 10 x 10cm',
+ desc='Compare planned 10 x 10cm hydrocolloid and foam dressings and a foam option with an adhesive border. See boxes of 5 or 10 and cartons of 50.',
+ body=[
+  ('Compare the three dressing labels', [
+   'Two of the proposed dressings share a size. One is a 10 x 10cm hydrocolloid dressing and the other is a 10 x 10cm foam dressing. The material name distinguishes them when the dimensions on the box are the same.',
+   'The third option is a foam dressing with an adhesive border. Its dimensions are still to be confirmed. If you are matching a dressing on a care plan, look for the material, dimensions and border description together.',
+  ]),
+  ('Pack counts and packaging', [
+   'We are looking at individual pouches in boxes of 5 or 10, and cartons of 50 dressings. Each pack count refers to a single dressing type. The final combinations will depend on supply.',
+   'You can also compare [island dressings](/shop/wound-care/island-dressings) and [non-adherent dressings](/shop/wound-care/non-adherent-dressings). Ask the clinician managing the wound which dressing and size are suitable.',
+  ]),
+ ],
+ faq=[
+  ('Which foam option has an adhesive border?',
+   'The option labelled Foam adhesive border is the one we are sourcing with a border. Its size is still to be confirmed.'),
+  ('Can I register interest in just the hydrocolloid dressing?',
+   'Yes. Select Hydrocolloid, 10 x 10cm and choose the pack count. Your request will record that specific combination.'),
  ],
 ),
 
 'hypodermic-needles': dict(
- title='Hypodermic needles, 18G to 25G, ISO colour coded',
- desc='Sterile hypodermic needles in the gauges people actually use, 18G to 25G, ISO colour coded hubs, 1 to 1.5 inch. Box of 100, priced on the page.',
+ title='Hypodermic needles, 23G, 25G and 27G',
+ desc='Compare four proposed hypodermic needle sizes, from 23G to 27G. See the length in inches for each option and pack counts of 100 or 500.',
  body=[
-  ('Reading a needle', [
-   'Two numbers describe a needle and they do different jobs. Gauge is the outer diameter and the scale runs backwards, so 25G is finer than 23G. Length decides the layer you land in: under the skin, or through it into muscle.',
-   'The hub colour follows ISO 6009, so 23G is blue and 25G is orange across every manufacturer that follows it. Manufacturers occasionally differ, so read the carton rather than trusting the colour alone. Our needle gauge chart lists every gauge with its outer diameter in millimetres.',
+  ('How the four sizes compare', [
+   'The two 23G options share a gauge and differ in length. One is 1 inch and the other is 1.5 inches. At 25G we are looking at a 1 inch needle, and at 27G a half inch needle.',
+   'The gauge and length are separate parts of the size. When checking a label against an existing box, compare both numbers and the unit of length. Your clinician can advise on the right size for you.',
   ]),
-  ('Intramuscular and subcutaneous', [
-   'An intramuscular injection has to clear skin and fat to reach muscle, which is why 23G to 25G at one inch to one and a half is the usual range. Too short and it goes into fat instead of muscle; the right length depends on the site and on the person.',
-   'Anything under the skin wants shorter and finer. If you are drawing from a vial and injecting with the same needle you are blunting it on the stopper, so draw up with an 18G and swap.',
+  ('Separate needles and fixed needles', [
+   'This listing is for needles on their own. The [U-100 insulin syringes](/shop/syringes-needles/u-100-insulin-syringes) listing covers syringes with the needle already attached. [Drawing-up needles](/shop/syringes-needles/drawing-up-needles) are listed separately by tip type.',
   ]),
  ],
  faq=[
-  ('What size needle is used for an intramuscular injection?',
-   'Commonly 23G to 25G at one inch to one and a half inches, but the right length depends on the site and the person, and that is a question for your prescriber rather than for us.'),
-  ('What does the colour of the needle hub mean?',
-   'It encodes the gauge under ISO 6009. Read the carton rather than trusting the colour alone, because manufacturers occasionally differ.'),
-  ('Can I buy needles without a prescription in Australia?',
-   'Yes. Needles are consumables and there is no script and no account required to buy them here.'),
+  ('Which lengths are listed for 23G?',
+   'We are sourcing a 1 inch option and a 1.5 inch option.'),
+  ('How many needles are in a box?',
+   'The proposed boxes contain 100 or 500 separate needles. The box count does not include syringes.'),
  ],
 ),
 
 'drawing-up-needles': dict(
- title='Drawing-up needles, 18G, box of 100',
- desc='Sterile 18G drawing-up and reconstitution needles, blunt or sharp fill, box of 100. Priced on the page, no account needed.' + FULFILMENT,
+ title='Drawing-up needles, 18G blunt and 21G sharp',
+ desc='Compare proposed 18G blunt fill and 21G sharp fill drawing-up needles. Check tip type, gauge and boxes of 100 or 500.',
  body=[
-  ('Why a separate needle to draw up', [
-   'Pushing a needle through a rubber stopper blunts it and can core a plug of rubber out of the stopper. Doing that with the needle you are about to inject with is the single most avoidable cause of an injection hurting more than it needs to.',
-   'An 18G draws fast, which matters when you are pulling a viscous diluent or a full millilitre. You swap it for the injecting needle before the needle goes anywhere near skin.',
+  ('Blunt fill and sharp fill options', [
+   'The two options on this page differ in both gauge and tip type. The 18G option is labelled blunt fill. The 21G option is labelled sharp fill. Each is listed as a drawing-up needle only.',
+   'If you have a product code from an existing box, check the full description alongside it. Gauge alone does not describe the tip. The [needle gauge chart](/learn/needle-gauge-chart) gives the outside diameter for each gauge.',
   ]),
-  ('Blunt fill or sharp fill', [
-   'A blunt fill needle will not pierce an unvented stopper, so it is for vials with a pierceable septum designed for it, and for drawing from an ampoule. A sharp fill will go through a standard rubber stopper.',
-   'If you are entering the same vial repeatedly, a vial access device is a better answer than either, because it seats once and gives you a luer port to attach to.',
+  ('Comparing the packs', [
+   'The planned smaller box contains 100 needles. The larger count is 500. Both counts refer to individual needles. [Luer-lock syringes](/shop/syringes-needles/luer-lock-syringes) and [vial access devices](/shop/syringes-needles/vial-access-devices) have separate pack options.',
   ]),
  ],
  faq=[
-  ('Can I inject with a drawing-up needle?',
-   'You can, but it is the wrong tool and it will hurt. An 18G is thick, and it is blunt after the stopper. Swap to the injecting needle before it touches skin.'),
-  ('What is the difference between blunt fill and sharp fill?',
-   'A blunt fill needle will not pierce a standard rubber stopper and is for ampoules and septa designed for it. A sharp fill will go through a stopper.'),
+  ('Is the 18G option sharp?',
+   'The 18G option in this listing is blunt fill. The sharp fill option is 21G.'),
+  ('Does a box include both tip types?',
+   'Each selection records a single tip type and pack size. We are sourcing separate boxes for the two options.'),
  ],
 ),
 
 'luer-lock-syringes': dict(
- title='Luer-lock syringes, 1mL and 3mL, box of 100',
- desc='Three part luer-lock syringes in 1mL, 3mL, 5mL and 10mL, sterile single use, box of 100. Priced on the page, no account needed.',
+ title='Luer-lock syringes, 1mL, 3mL and 5mL',
+ desc='Compare planned luer-lock syringes in 1mL, 3mL and 5mL. Check the threaded fitting, three part construction and boxes of 100 or 200.',
  body=[
-  ('What the lock is for', [
-   'A luer-lock tip has a thread, so the needle screws on and stays on. A luer-slip pushes on by friction. The difference only matters under pressure, and under pressure it matters a great deal: a slip fitting can separate while you are pushing, which is exactly when you do not want it to.',
-   'Three part means there is a rubber tip on the plunger, which is what makes the action smooth and the seal reliable. Two part syringes are cheaper and stickier.',
-  ]),
-  ('Choosing a volume', [
-   'Pick the smallest barrel your dose fits in. A dose measured near the bottom of a 10mL barrel is far harder to read accurately than the same dose most of the way up a 1mL, because the graduations are further apart on the smaller barrel.',
-   'For anything you are drawing from a vial, use a drawing-up needle to fill and swap to the injecting needle before you inject.',
+  ('Reading the barrel label', [
+   'The amount in millilitres is the barrel capacity. For this listing we are sourcing three capacities with the same style of threaded fitting. The number on the box gives the count of syringes in that pack.',
+   'The [luer-slip range](/shop/syringes-needles/luer-slip-syringes) has an unthreaded fitting. If you are matching a syringe you already have, look for the fitting name as well as the capacity.',
   ]),
  ],
  faq=[
-  ('What is the difference between luer-lock and luer-slip?',
-   'A luer-lock needle screws on and cannot be pushed off. A luer-slip pushes on by friction. Use a lock for anything under pressure.'),
-  ('Which syringe size should I use?',
-   'The smallest one your dose fits in, because the graduations are further apart and easier to read accurately on a smaller barrel.'),
-  ('Are these sterile?',
-   'Yes, sterilised with ethylene oxide, single use, individually wrapped.'),
+  ('Does the proposed luer-lock range include 10mL?',
+   'The three proposed sizes here are 1mL, 3mL and 5mL. The 10mL option is on the luer-slip page.'),
+  ('What pack sizes are listed?',
+   'You can register interest in a box of 100 or 200 syringes. Final pack counts may change.'),
  ],
 ),
 
 'sharps-container-bench': dict(
- title='Sharps container, 0.5L and 1.4L, yellow, AS 4031',
- desc='Puncture resistant yellow sharps containers in 0.5L and 1.4L with a finger guard and a lockable lid. Priced on the page, no account needed.',
+ title='Bench sharps containers, 0.5L, 1.4L and 2L',
+ desc='Compare proposed 0.5L, 1.4L and 2L bench sharps containers, individually or in cartons of 12. Find local sharps disposal options by postcode.',
  body=[
-  ('Why a container and not a bottle', [
-   'Used needles cannot go loose into household waste anywhere in Australia. A proper sharps container is rigid polypropylene, puncture resistant, yellow so it is recognisable to whoever handles it next, and it has a temporary closure you can operate one handed and a final closure that cannot be reopened.',
-   'A drink bottle fails on every one of those. It is not a container, it is a hazard with a lid on it.',
+  ('Compare bench and wall mounted sharps containers', [
+   'The smallest proposed bench container holds 0.5L, also written as 500mL. The other two capacities are 1.4L and 2L. These figures describe capacity. We are still waiting on the outside dimensions for each size.',
+   'The [wall mounted sharps containers](/shop/clinic-disposal/sharps-container-wall-mount) have a bracket in the proposed specification. That range starts at 5L and includes 10L and 20L options.',
   ]),
-  ('Sizing and filling', [
-   'Fill to the line and not past it. The line exists because an overfull container cannot be closed safely, and a container that cannot be closed safely is the problem it was bought to prevent.',
-   '0.5L suits a bag or a bathroom cupboard. 1.4L is the bench size for someone injecting regularly. Wall mounted containers for a treatment room are in clinic and disposal.',
+  ('Where to check disposal arrangements', [
+   'For household sharps, look up your postcode in the [sharps disposal directory](/directory). Check with the collection point about the size and type of container it accepts before travelling.',
+   'For a practice, the [clinical waste collectors directory](/directory/clinical-waste-collectors) lists services separately from household disposal options.',
   ]),
  ],
  faq=[
-  ('Where do I dispose of a full sharps container in Australia?',
-   'It depends on your state or territory. Community pharmacies, council collection points and hospital services all play a part, and the arrangements differ. Our guide to sharps disposal sets out what each state does.'),
-  ('Can I put needles in the household bin if I cap them first?',
-   'No, and recapping is itself the most common way people get a needlestick injury. Use a sharps container.'),
-  ('What size sharps container do I need?',
-   '0.5L for a bag or a cupboard, 1.4L for a bench if you inject regularly, and a wall mounted container for a treatment room.'),
+  ('Can I register interest in one sharps container?',
+   'Yes. Choose the capacity and select Each. A carton of 12 is the other planned pack size.'),
+  ('Does the capacity tell me how many needles will fit?',
+   'No. The litre figure describes volume. We do not list a needle count for any of the three proposed sizes.'),
  ],
 ),
 
 'vial-access-devices': dict(
- title='Vial access devices, needle-free, 13mm and 20mm',
- desc='Needle-free vial adapters with a luer-lock port, for 13mm and 20mm vial necks. Sterile, single use, priced on the page, no account needed.',
+ title='Vial access devices, 13mm and 20mm',
+ desc='Compare proposed 13mm and 20mm vial adapters with a vented filter and a luer-lock port. View the planned boxes of 50 or 100.',
  body=[
-  ('What an adapter replaces', [
-   'A vial access device seats on the neck of the vial once, pierces the stopper once, and leaves you a luer-lock port to attach a syringe to. Every entry after that is needle free.',
-   'That removes the two problems with entering a stopper repeatedly: the needle blunts, and each pass can core a small plug of rubber into the vial. It also removes a sharp from the part of the process where you are least likely to be paying attention to it.',
-  ]),
-  ('Getting the neck size right', [
-   'Measure the neck, not the vial. 13mm and 20mm are the two common sizes and an adapter for one will not seat on the other. The number is usually on the carton the vial came in.',
-   'Most have a vent with a filter, so pressure equalises as you draw rather than fighting you.',
+  ('Vial neck size and port type', [
+   'The size in millimetres refers to the vial neck. The 13mm and 20mm labels describe two separate adapter options. The proposed port type is the same for both sizes.',
+   'The fitting is listed as luer-lock. You can compare the barrel capacities on the separate [luer-lock syringe page](/shop/syringes-needles/luer-lock-syringes). Compatibility with specific equipment is still to be confirmed.',
   ]),
  ],
  faq=[
-  ('How do I know if I need a 13mm or 20mm adapter?',
-   'Measure across the metal crimp at the neck of the vial, or read it off the carton. They are not interchangeable.'),
-  ('Can I leave a vial adapter in place between doses?',
-   'That is what it is designed for, within the in-use period the vial instructions give. Keep the port capped and swab it before each connection.'),
+  ('Does the size refer to vial volume?',
+   'No. The size here describes the vial neck in millimetres.'),
+  ('Is the adapter included with a syringe?',
+   'This listing is for boxes of adapters. Syringes have their own listing and pack counts.'),
  ],
 ),
 
 # --- starred priority items from tab 2 -------------------------------------
 'nitrile-examination-gloves': dict(
- title='Nitrile examination gloves, powder free, box of 100',
- desc='Powder-free blue nitrile examination gloves in S, M, L and XL. Box of 100, priced on the page, no account needed.' + FULFILMENT,
+ title='Nitrile examination gloves, powder free',
+ desc='Compare proposed powder free nitrile examination gloves in small to extra large. See the textured fingertip design and box and carton counts.',
  body=[
-  ('Nitrile rather than latex', [
-   'Nitrile is a synthetic rubber, so it carries none of the latex protein that causes latex allergy. That is the main reason it has become the default examination glove, in clinics and in the bathroom cupboard both.',
-   'It is also more resistant to punctures and to most chemicals than latex, and it tears visibly when it fails rather than stretching, which is useful: you can see that a glove has gone.',
-  ]),
-  ('Sizing and fit', [
-   'A glove that is too big snags and a glove that is too small tires your hand and splits at the web of the thumb. Most people are a size smaller in nitrile than they expect, because it has less give than latex.',
-   'Powder free throughout. Powdered gloves have largely gone from Australian practice because the powder carries protein and irritates.',
+  ('Compare the proposed sizes', [
+   'This listing has four size labels, from small through extra large. The proposed nitrile gloves have textured fingertips and a powder free finish. Hand measurements for each size are still to be confirmed.',
+   'The [latex examination gloves](/shop/gloves-ppe/latex-examination-gloves) have their own size list. The proposed latex range stops at large. Size labels alone do not confirm an exact fit across different products.',
   ]),
  ],
  faq=[
-  ('Are nitrile gloves latex free?',
-   'Yes. Nitrile is a synthetic rubber and contains no natural rubber latex protein.'),
-  ('What is the difference between examination and surgical gloves?',
-   'Examination gloves are non-sterile, ambidextrous and sized in a range. Surgical gloves are sterile, hand specific and sized more finely. For anything short of a sterile procedure, examination grade is the correct choice.'),
-  ('Do I need an account to buy gloves by the carton?',
-   'No. Carton pricing is on the page like everything else. A Clinic Portal account adds trade rates on top of it, but it is not a gate.'),
+  ('Does the box count refer to pairs?',
+   'The proposed box contains 100 individual gloves. A carton would contain 10 boxes.'),
+  ('Is extra large included in this range?',
+   'Extra large is one of the four nitrile sizes under consideration. You can register interest in this size and your preferred pack.'),
  ],
 ),
 
 'latex-examination-gloves': dict(
- title='Latex examination gloves, powder free, box of 100',
- desc='Powder-free natural rubber latex examination gloves in S, M, L and XL. Box of 100, priced on the page, no account needed.',
+ title='Latex examination gloves, small to large',
+ desc='Compare proposed powder free natural rubber latex examination gloves in small, medium and large. View the box of 100 and carton of 10 boxes.',
  body=[
-  ('Why latex is still stocked', [
-   'Latex has better tactile sensitivity and more stretch than nitrile, and some people simply work better in it. It remains the preferred glove for a number of procedures for that reason.',
-   'The trade off is latex protein, which causes allergy in a small but real proportion of people, wearers and patients both. Any practice stocking latex should also stock nitrile, and should know which of its people cannot wear this.',
-  ]),
-  ('Powder free', [
-   'Powdered latex gloves have largely gone from Australian practice. The powder carries latex protein into the air, which turns a contact allergy into an airborne one.',
+  ('Material and finish', [
+   'The proposed material is natural rubber latex. Powder free describes the finish of the glove. The [nitrile examination gloves](/shop/gloves-ppe/nitrile-examination-gloves) have a separate listing with a different material and size range.',
+   'If you are comparing a box already on the shelf, check the material, size and count on its label. Final hand measurements for each of the three proposed latex sizes are still to be confirmed.',
   ]),
  ],
  faq=[
-  ('Should I stock latex or nitrile gloves?',
-   'Nitrile as the default, because it removes the allergy question entirely. Latex where the tactile sensitivity is worth having and nobody involved has a latex allergy.'),
-  ('Are these powdered?',
-   'No. Powder free only.'),
+  ('Is extra large included?',
+   'The planned latex sizes are small, medium and large. Extra large is listed in the nitrile range only.'),
+  ('How many gloves are in a carton?',
+   'The proposed carton contains 10 boxes of 100 individual gloves. A single box is the other pack option.'),
  ],
 ),
 
@@ -778,85 +766,79 @@ PRODUCT_SEO = {
 ),
 
 'cotton-wool-balls': dict(
- title='Cotton wool balls, 100% cotton, bulk bag',
- desc='Plain 100% cotton wool balls in bulk bags of 500 and 1000, plus tipped applicators. Priced on the page, no account needed.',
+ title='Cotton wool balls, bags of 500 or 1,000',
+ desc='Compare medium and large cotton wool balls, tipped applicators and planned bulk pack counts. See bags of 500 or 1,000 and cartons of 5,000.',
  body=[
-  ('What they are for', [
-   'Pressure after a needle comes out, and prep where a saturated alcohol swab is more than the job needs. Plain cotton, nothing added, non-sterile.',
-   'Bulk is the only sensible way to buy these. A jar of fifty from a supermarket costs several times what the same cotton costs in a bag, and a bag lasts a clinic a month.',
+  ('Product size and pack count', [
+   'The size labels medium and large describe the cotton wool balls. The number on the bag counts individual pieces. Two proposed bag sizes are listed alongside the larger carton.',
+   'Tipped applicators have their own option here. If the product you are comparing is labelled by weight, see the [cotton wool rolls](/shop/hygiene-cleaning/cotton-wool-rolls) listing for 375g and 500g rolls.',
   ]),
  ],
  faq=[
-  ('Are these sterile?',
-   'No. Cotton wool balls are non-sterile. Where you need sterile, use a sterile gauze swab from a pouch.'),
-  ('Cotton balls or gauze for pressure after an injection?',
-   'Either works. Cotton is softer and cheaper, gauze sheds less and is the better choice on anything that is still open.'),
+  ('Are the cotton wool balls supplied as a roll?',
+   'The proposed bags contain individual cotton wool balls. Rolls are a separate product.'),
+  ('Which pack counts can I select?',
+   'You can register interest in a bag of 500 or 1,000 or a carton of 5,000. The final combinations are still to be confirmed.'),
  ],
 ),
 
 'adhesive-plasters': dict(
- title='Adhesive plasters, plastic and fabric, box of 100',
- desc='Assorted adhesive plasters in plastic and fabric, latex free adhesive, sterile and individually wrapped. Box of 100, priced on the page.',
+ title='Adhesive plasters, plastic, fabric and blue',
+ desc='Compare assorted plastic and fabric adhesive plasters with a blue option. See proposed boxes of 100 or 250 and cartons of 1,000.',
  body=[
-  ('Plastic, fabric and blue', [
-   'Plastic plasters stay put in water and are the right choice for hands that get washed. Fabric plasters flex, so they survive a knuckle or an elbow that a plastic one peels straight off.',
-   'Blue detectable plasters exist because a plaster that comes off in food needs to be findable, by eye and by a metal detector. They belong in any kitchen first aid kit and nowhere else.',
-  ]),
-  ('Buying them', [
-   'Assorted rather than a single size, because the one you need is always the one the box has run out of. Latex free adhesive throughout, which matters more than it sounds: plaster adhesive is a common contact allergy.',
+  ('Compare the pack labels', [
+   'The plastic and fabric options both list assorted sizes. Each proposed pack contains one type of plaster. The exact number of each size in a box has yet to be confirmed.',
+   'The blue option is listed separately. Check the final product details for detection specifications and any requirements that apply to your workplace.',
   ]),
  ],
  faq=[
-  ('Are these plasters latex free?',
-   'Yes. Latex free acrylic adhesive throughout.'),
-  ('Why are some plasters blue?',
-   'So they can be found if they come off in food, by eye and by a metal detector. They are for food handling areas.'),
+  ('Is there a box of a single size?',
+   'The proposed plastic and fabric boxes each contain an assortment of sizes.'),
+  ('What does the pack count refer to?',
+   'The number is the total count of individual plasters in the pack. You can select a box of 100 or 250, or a carton of 1,000.'),
  ],
 ),
 
 'vaginal-speculum-disposable': dict(
- title='Vaginal speculum, single use, S, M and L',
- desc='Single-use vaginal speculums in small, medium and large, with or without an integral light. Priced on the page, no account needed.',
+ title='Disposable vaginal speculum, small to large',
+ desc='Compare proposed single use vaginal speculums in small, medium and large with a light channel. View planned boxes of 25 and cartons of 100.',
  body=[
-  ('Single use rather than reprocessed', [
-   'A single use speculum removes the reprocessing loop entirely: no soaking, no autoclave cycle, no tracking of how many cycles an instrument has been through. For a practice without a sterilising room that is not a convenience, it is the only workable option.',
-   'Moulded polymer, smooth edges, with a locking mechanism that holds position without a thumbscrew to work one handed.',
-  ]),
-  ('With or without a light', [
-   'An integral light source removes the need to position a lamp, which is most of the awkwardness. It adds cost per unit, so most practices stock both and use the lit ones where they help.',
+  ('What the size and light labels describe', [
+   'The proposed range has three size labels. Exact blade length and width for each size still need supplier confirmation. The size selection records the label your practice is interested in.',
+   'A light channel is part of the proposed design. The listing does not include an integral light or a separate light source. Compatibility with specific lighting equipment has yet to be confirmed.',
   ]),
  ],
  faq=[
-  ('What sizes do disposable speculums come in?',
-   'Small, medium and large. Sizing is by blade width and length, and the right one depends on the examination.'),
-  ('Can single-use speculums be sterilised and reused?',
-   'No. They are single use and are not built to survive a reprocessing cycle.'),
+  ('Can I select a version with an integral light?',
+   'The three options vary by size. Each lists a channel for a light source.'),
+  ('What are the planned pack sizes?',
+   'The proposed box contains 25 individually wrapped speculums and the proposed carton contains 100.'),
  ],
 ),
 
 'safety-lancets': dict(
- title='Safety lancets, 28G, single use, box of 100',
- desc='28G single-use safety lancets with a retracting needle that cannot be reused. Box of 100, priced on the page, no account needed.',
+ title='Safety lancets, 21G, 28G and 30G',
+ desc='Compare three proposed safety lancet sizes, with depths of 1.5mm, 1.8mm and 2.2mm. See the planned boxes of 100 or 200.',
  body=[
-  ('What makes it a safety lancet', [
-   'The needle retracts and locks after it fires, so the lancet cannot be used twice and cannot stick anyone afterwards. That is the whole design, and it is why safety lancets have replaced the older reusable devices nearly everywhere.',
-   'They still go in a sharps container. A retracted needle is safer, not absent.',
+  ('Gauge and depth on a lancet label', [
+   'Each option lists two figures. The gauge is marked with a G and the depth is listed in millimetres. A 28G label in this range goes with a depth of 1.8mm. The 30G option lists 1.5mm and the 21G option lists 2.2mm.',
+   'If you are comparing a particular lancet with an existing box, look for both figures alongside the mechanism. The proposed design is a retracting lancet for single use.',
   ]),
-  ('Gauge and depth', [
-   'A finer lancet hurts less and yields a smaller drop. 28G is the common compromise. If you are not getting enough blood, warming the hand and letting it hang below heart level does more than going to a thicker lancet.',
+  ('Other supplies', [
+   'Pack counts refer to lancets only. [Test strips](/shop/diagnostics/blood-glucose-test-strips) and [sharps containers](/shop/clinic-disposal/sharps-container-bench) have their own pack sizes. For local disposal information, look up your council in the [sharps directory](/directory).',
   ]),
  ],
  faq=[
-  ('Can safety lancets be reused?',
-   'No, by design. The needle retracts and locks after firing.'),
-  ('Do used lancets go in a sharps container?',
-   'Yes. A retracted needle is still a sharp.'),
+  ('Which pack counts are proposed?',
+   'The two planned boxes contain 100 or 200 lancets.'),
+  ('Is every size in the first range?',
+   'Safety lancets are outside the first range. You can register interest in a particular size and pack count to help us decide what to add.'),
  ],
 ),
 
 'incontinence-pads': dict(
- title='Incontinence pads and pants',
- desc='Shaped continence pads and pull-up pants, rated by absorbency rather than size. Packs and cartons priced on the page, no account needed.',
+ title='Incontinence pads and pull-up pants',
+ desc='Compare proposed shaped pads by absorbency and pull-up pants by size. View the planned pack of 14 and cartons of four or eight packs.',
 ),
 
 }
@@ -869,108 +851,44 @@ PRODUCT_SEO = {
 CATEGORY_SEO = {
 
 'syringes-needles': dict(
- title='Syringes & needles',
- desc='Insulin syringes, luer-lock and luer-slip barrels, hypodermic and drawing-up needles, and vial access devices. Priced on the page, no account needed.',
+ title='Syringes, pen needles and hypodermic needles',
+ desc='Compare planned U-100 insulin syringes, luer-lock and luer-slip barrels, pen needles and hypodermic needles. Check gauges, lengths and packs.',
  guide=[
-  ('Gauge, length and why the scale runs backwards', [
-   'Gauge is the outer diameter of the needle, and the number goes up as the needle gets finer. A 31G is thinner than a 29G, which is thinner than a 25G. Finer is more comfortable and slower to draw, because you are pulling the same volume through a smaller hole.',
-   'Length is the separate question and it decides which layer you land in. Under the skin wants short. Into muscle wants long enough to clear skin and fat first. Our needle gauge chart lists every gauge from 14G to 34G with its outer diameter in millimetres and its ISO hub colour.',
+  ('Which numbers are on the box?', [
+   'For a needle, look for a gauge and a length. In 30G × 8mm, the gauge is 30G and the length is 8mm. The [needle gauge chart](/learn/needle-gauge-chart) lists outside diameters from 10G to 34G. The needle sizes in this catalogue cover only part of that range.',
+   'A syringe also has a barrel capacity in millilitres. On our [U-100 insulin syringes](/shop/syringes-needles/u-100-insulin-syringes) page we list the proposed barrel capacities separately from needle sizes. Check both when comparing a box you already have.',
   ]),
-  ('Fixed needle or luer fitting', [
-   'An insulin syringe has the needle fixed to the barrel, which removes the dead space a luer fitting leaves behind. On a dose measured in units that dead space is a meaningful share of what you drew, so a fixed needle is the standard choice at that scale.',
-   'Anything you need to draw with one needle and inject with another wants a luer fitting. Lock where there is pressure, because a slip fitting can separate under it.',
-  ]),
-  ('Insulin needles, and the two different things people mean by it', [
-   'Searching for insulin needles turns up two products that are not '
-   'interchangeable, and which one you want depends on what you are injecting '
-   'with rather than on what you are injecting.',
-   'If you draw up from a vial, you want an '
-   '[insulin syringe](/shop/syringes-needles/u-100-insulin-syringes): one piece, '
-   'with the needle fixed to the barrel and the barrel marked in units. If you '
-   'use a pen, you want [pen needles](/shop/syringes-needles/pen-needles), which '
-   'screw onto the pen and have no barrel at all because the pen does the '
-   'measuring.',
-   'Asking for insulin needles and being sent the wrong one of those is the most '
-   'common mix-up in this category, and it is why both are listed separately here '
-   'rather than under one heading.',
-  ]),
- ('The sizes these actually come in', [
-   'Insulin syringes are commonly 29G, 30G or 31G, with 8mm the usual length, and '
-   'barrels of 0.3mL, 0.5mL or 1mL depending on how much you draw. The smaller '
-   'barrel is not a smaller dose, it is a finer scale: 0.3mL of barrel spread over '
-   'thirty units is easier to read than the same thirty units at the bottom of a '
-   '1mL one. [Reading a syringe](/learn/reading-a-syringe) covers which mark is '
-   'which.',
-   'Pen needles run 4mm, 5mm, 6mm and 8mm, at 31G or 32G. The length is the '
-   'decision and it belongs to whoever prescribed the medicine, not to a '
-   'preference for the shortest one.',
-   'The [Gauge Finder](/gauge-finder) asks three questions and narrows it.',
-  ]),
- ('Draw with one, inject with another', [
-   'Pushing a needle through a rubber stopper blunts it. Draw up with an 18G, swap to the injecting needle, and the injection is noticeably more comfortable. If you are entering the same vial repeatedly, a vial access device does the job better than either.',
+  ('Fixed needles, separate needles and pen needles', [
+   'A fixed needle is already attached to the syringe. For barrels with a separate fitting, compare [luer-lock syringes](/shop/syringes-needles/luer-lock-syringes) and [luer-slip syringes](/shop/syringes-needles/luer-slip-syringes). Needles have separate listings and pack counts.',
+   'If the label you are matching says pen needle, go to [pen needles](/shop/syringes-needles/pen-needles). The proposed lengths there are 4mm, 5mm and 8mm. Ask your clinician or pharmacist to confirm suitability and compatibility.',
   ]),
  ],
  faq=[
-  ('Can I buy syringes and needles without a prescription in Australia?',
-   'Yes. Syringes, needles, swabs and sharps containers are consumables. You can buy them here without an account and without a script.'),
-  ('Are insulin needles and pen needles the same thing?',
-   'No. An insulin syringe is one piece with the needle fixed to a barrel marked in '
-   'units, for drawing up from a vial. A pen needle screws onto an injector pen and '
-   'has no barrel, because the pen measures the amount.'),
-  ('Do I need a prescription for insulin needles in Australia?',
-   'No. Syringes and needles are consumables and are sold without one. The medicine '
-   'that goes in them is a separate matter and is not something we supply.'),
-  ('Which needle gauge is finest?',
-   'The highest number. 31G is finer than 29G, which is finer than 25G. The scale runs backwards.'),
-  ('What is the difference between an insulin syringe and a luer-lock syringe?',
-   'An insulin syringe has a fixed needle and a unit scale, for doses measured in units. A luer-lock syringe has a threaded tip and a millilitre scale, so the needle can be changed.'),
+  ('Which needle sizes are listed for the U-100 syringes?',
+   'The four proposed combinations are 27G × 13mm, 29G × 13mm, 30G × 8mm and 31G × 6mm.'),
+  ('Where are the blunt fill needles?',
+   'The drawing-up needles page lists the proposed 18G blunt fill and 21G sharp fill options.'),
  ],
 ),
 
 'diluents-swabs': dict(
- title='Swabs & saline',
- desc='Alcohol swabs in foil sachets, 70% isopropyl, with single use 0.9% saline sachets and cotton wool. Consumables only.',
+ title='Alcohol swabs, saline sachets and cotton wool',
+ desc='Browse planned 70% isopropyl alcohol swabs, 0.9% saline sachets and cotton wool balls. Compare pad sizes, sachet volumes and pack counts.',
  guide=[
-  ('What an alcohol swab is, and what size to get', [
-   'An alcohol swab is a small pad saturated with seventy per cent isopropyl, '
-   'sealed in a foil sachet so it is still wet when you open it. The sachet is the '
-   'product as much as the pad is: an open tub dries from the top down and the '
-   'swab at the top is not the swab you think it is.',
-   'Sizes are quoted folded or unfolded and the unfolded figure is the one that '
-   'matters, because that is the area you can actually wipe. A standard swab '
-   'opens to around 6cm square, which covers a vial top several times over and a '
-   'patch of skin once.',
-   '[Alcohol swabs](/shop/diluents-swabs/alcohol-swabs) are listed by sachet '
-   'count. The thing that runs out first in any room is always the swabs, which '
-   'is why they come in 100 and 200.',
+  ('How to compare alcohol swab packs', [
+   'The [alcohol swabs](/shop/diluents-swabs/alcohol-swabs) listing describes one pad per foil sachet. The proposed box contains 200 sachets and a carton holds 20 boxes. If you are comparing a carton with loose boxes, check the count per box as well as the number of boxes.',
+   'Pad dimensions describe the swab inside the sachet. The proposed pad measures 65 × 30mm. The label also lists 70% isopropyl alcohol. [Clinical surface wipes](/shop/clinic-disposal/surface-wipes-clinical) have a separate listing under Clinic and disposal.',
   ]),
- ('Seventy per cent, and why stronger is worse', [
-   'Stronger sounds better and is not. Ninety-nine per cent flashes off in a '
-   'couple of seconds. The water in a seventy per cent mix slows that down, so '
-   'the pad stays wet for long enough to wipe with.',
-   'Let it dry rather than wiping it off. Alcohol that is still wet stings under '
-   'a needle.',
-  ]),
- ('Saline, and when a sachet beats a bottle', [
-   'Sodium chloride at 0.9 per cent is the routine choice for cleaning, and it '
-   'comes as single use sachets or as a bottle. A sachet is opened for the job and '
-   'finished with, which is the point: once a bottle is open its contents are no '
-   'longer sterile, whatever the label says about the date.',
-   '[Saline sachets](/shop/diluents-swabs/sodium-chloride-sachets) are listed in '
-   '30mL, which is about one dressing change. A bottle makes sense for irrigation '
-   'volumes and nothing smaller.',
+  ('Saline sachets and cotton wool', [
+   'The [sodium chloride sachets](/shop/diluents-swabs/sodium-chloride-sachets) listing gives the volume of each sachet in millilitres. The two proposed sizes are 20mL and 30mL. Both are listed at 0.9%.',
+   'For cotton wool, the form is part of the product name. Find [cotton wool balls](/shop/diluents-swabs/cotton-wool-balls) here and [cotton wool rolls](/shop/hygiene-cleaning/cotton-wool-rolls) under Hygiene and cleaning.',
   ]),
  ],
  faq=[
-  ('Do you sell water for injection or skin antiseptics?',
-   'No. Water for injection, chlorhexidine and povidone iodine are on the Australian register as medicines, so they are not part of a consumables range. They come from a pharmacy.'),
-  ('What size is an alcohol swab?',
-   'A standard swab opens to roughly 6cm square. Sizes are quoted folded and '
-   'unfolded, and unfolded is the figure that tells you the area you can wipe.'),
-  ('Should I wipe the alcohol off or let it dry?',
-   'Let it dry. Alcohol that is still wet stings under a needle.'),
-  ('Why 70% isopropyl and not stronger?',
-   'Seventy per cent stays wet for long enough to wipe with. Stronger alcohol evaporates almost at once.'),
+  ('Where can I find alcohol prep pads?',
+   'Look for Alcohol swabs. We use both names for the proposed foil wrapped pads.'),
+  ('How many saline sachets are in a box?',
+   'The planned count is 50 sachets per box and 10 boxes per carton. Final pack sizes may change.'),
  ],
 ),
 
@@ -993,143 +911,105 @@ CATEGORY_SEO = {
 ),
 
 'wound-care': dict(
- title='Wound care',
- desc='Sterile gauze, non-adherent and island dressings, hydrocolloid and foam, fixation tape, crepe and cohesive bandages, plasters, sutures and first aid kits.',
+ title='Wound care, dressings, gauze and bandages',
+ desc='Compare hydrocolloid and foam dressings, island dressings, non-adherent pads, gauze, fixation tape and bandages. See planned sizes and pack counts.',
  guide=[
-  ('Match the dressing to the moisture', [
-   'A dry wound wants something that will not stick to it when it comes off, which is what a non-adherent dressing is for. A wound with light exudate suits hydrocolloid. More exudate than that wants foam, which absorbs and cushions at once.',
-   'Gauze is for cleaning, packing and absorbing, not for sitting on a healing surface, because it dries into it and takes the surface with it when you pull.',
+  ('Matching a dressing label', [
+   'Start with the name on the box or the wording on your care plan. A 10 x 10cm dressing could refer to more than one product. On the [hydrocolloid and foam dressings](/shop/wound-care/hydrocolloid-foam-dressings) page, two different materials share those dimensions.',
+   'A border is another detail to compare. Foam with an adhesive border has its own option. [Island dressings](/shop/wound-care/island-dressings) and [non-adherent dressings](/shop/wound-care/non-adherent-dressings) have separate listings. Your clinician can advise on the dressing, size and changing schedule for a particular wound.',
   ]),
-  ('Holding it on', [
-   'Tape for a flat surface, cohesive bandage for an awkward shape, crepe where you want light support as well. Cohesive sticks to itself and not to skin or hair, which is the reason to pay more for it.',
+  ('Tape and bandages', [
+   'The [fixation tape](/shop/wound-care/fixation-tape) listing gives the proposed roll sizes and counts. The [medical tape guide](/learn/medical-tape-types) explains how the names on different rolls compare.',
+   'For [crepe bandages](/shop/wound-care/crepe-bandages) or [conforming bandages](/shop/wound-care/conforming-bandages), compare the width on the pack as well as the number of rolls.',
   ]),
  ],
  faq=[
-  ('What is the difference between a non-adherent and an island dressing?',
-   'A non-adherent dressing is a pad that will not stick to the wound surface and needs taping down. An island dressing has the pad and the adhesive border in one piece.'),
-  ('When should I use a hydrocolloid dressing?',
-   'On a shallow wound with light exudate, where it can stay in place for several days. Follow the instructions on the box for wear time.'),
-  ('Do you sell sterile and non-sterile gauze?',
-   'Both. Sterile in pouches for anything open, non-sterile in bulk for cleaning and padding.'),
+  ('Which dressings are listed at 10 x 10cm?',
+   'The proposed hydrocolloid and foam options both list 10 x 10cm. The size of the foam option with an adhesive border is still to be confirmed.'),
+  ('Are the foam and hydrocolloid dressings in a mixed box?',
+   'No. Each proposed pack contains one dressing type. Select the material and pack count together to register interest.'),
  ],
 ),
 
 'diagnostics': dict(
- title='Diagnostics',
- desc='Safety lancets, blood glucose meters and strips, urinalysis strips, thermometer probe covers, otoscope specula, speculums, ECG electrodes and ultrasound gel.',
+ title='Diagnostics and examination supplies',
+ desc='Compare proposed glucose meters, test strips, safety lancets, thermometer covers, ear specula, ECG electrodes and ultrasound gel.',
  guide=[
-  ('Meters and strips are a closed pair', [
-   'A glucose meter only reads the strip it was designed for. A strip from another maker will not work in it, whatever the price looks like, so buy the strips that match the meter you already have rather than the cheapest strip on the page.',
-   'Strips are also the consumable that expires quietly. Keep the tube closed, keep the desiccant in it, and check the date before you trust a reading.',
+  ('Matching a meter and test strips', [
+   'The [blood glucose meter](/shop/diagnostics/blood-glucose-meter) page lists a meter on its own and a proposed starter kit. The [test strips](/shop/diagnostics/blood-glucose-test-strips) page lists vials of 50 or 100. A vial count describes pack size. Matching a strip to a meter also requires the model information.',
+   'We are still waiting on equipment compatibility details. Check the manufacturer’s instructions for a particular meter and strip combination.',
   ]),
-  ('Single use where it touches a patient', [
-   'Probe covers, ear specula and speculums are single use for the same reason: they are the part that goes near a patient, and reprocessing them costs more in time and risk than replacing them costs in money.',
-   'Check fittings before you order a carton. Otoscope specula are not universal between manufacturers.',
+  ('Compare examination supplies', [
+   'For [thermometer probe covers](/shop/diagnostics/thermometer-probe-covers), the proposed options are oral and tympanic. For [otoscope ear specula](/shop/diagnostics/otoscope-ear-specula), compare the listed sizes in millimetres and the mixed bag option.',
   ]),
  ],
  faq=[
-  ('Will any glucose strip work in my meter?',
-   'No. Meters and strips are matched pairs. Buy the strips that match your meter.'),
-  ('Are otoscope specula universal?',
-   'No. Fittings differ between manufacturers, so check one against your otoscope head before ordering in quantity.'),
-  ('Do lancets go in a sharps container?',
-   'Yes, including safety lancets. A retracted needle is still a sharp.'),
+  ('Where can I find lancet sizes?',
+   'The safety lancet page pairs each proposed gauge with its depth in millimetres.'),
+  ('Does the glucose meter include strips?',
+   'The proposed starter kit includes 10 strips. There is also a meter only option.'),
  ],
 ),
 
 'clinic-disposal': dict(
- title='Clinic & disposal',
- desc='Sharps containers for bench and wall, couch roll, blueys, clinical waste bags, surface wipes and continence products. Priced on the page.',
+ title='Sharps containers and clinic supplies',
+ desc='Compare bench sharps containers from 0.5L to 2L and wall mounted options from 5L to 20L. Find local disposal information and browse clinic supplies.',
  guide=[
-  ('Sharps containers, and the fill line', [
-   'Rigid polypropylene, yellow, puncture resistant, with a temporary closure you can work one handed and a final closure that cannot be reopened. Fill to the line and not past it, because an overfull container cannot be closed safely.',
-   'What happens to a full container depends on your state or territory. Our guide to sharps disposal sets out the arrangements in each.',
+  ('Compare the two sharps container ranges', [
+   'The [bench sharps container](/shop/clinic-disposal/sharps-container-bench) listing covers 0.5L, 1.4L and 2L. These capacities are listed individually and in cartons of 12. The [wall mounted containers](/shop/clinic-disposal/sharps-container-wall-mount) are planned in 5L, 10L and 20L, individually and in cartons of six.',
+   'The litre figure describes capacity. The outside measurements and final bracket details will depend on the supplier.',
   ]),
-  ('Getting rid of a full one', [
-   'A sharps container is the one consumable here with an exit problem: it is '
-   'easy to buy and the question nobody answers is where it goes afterwards. We '
-   'supply containers and we are not a collection service, so the route out is '
-   'somebody else\'s.',
-   'That route is a participating pharmacy, a council collection point or a '
-   'community health service, and which of those applies depends entirely on '
-   'which state you are in. [Sharps disposal, state by state]'
-   '(/learn/sharps-disposal-australia) has a table of who to ask where, and it '
-   'deliberately has no addresses: those lists go stale, and a stale one sends '
-   'somebody carrying used needles to a locked door.',
-   'Buy the size you will fill in a reasonable time rather than the biggest one. '
-   'A container is sealed and surrendered once, so a 5L box that takes three '
-   'years to fill is three years of a sharps container in a cupboard.',
-  ]),
- ('The fill line is not advice', [
-   'Every compliant container has a line at about three quarters. It is there '
-   'because a container filled past it cannot be closed properly and because '
-   'somebody has to handle it afterwards, which is the part that matters and the '
-   'part nobody filling it is thinking about.',
-   'Once it is at the line, close it and start another. A container is designed '
-   'to be sealed once and not reopened, which is also why a sealed one cannot be '
-   'checked, topped up or tidied.',
-  ]),
- ('The things that stop a room working', [
-   'Couch roll, blueys, waste bags and wipes are nobody’s job to order and everybody’s problem when they run out. This is exactly the category that belongs on a standing order rather than on someone’s memory.',
+  ('Find a disposal service', [
+   'For a household, start with the [sharps disposal directory](/directory) and enter your postcode. Check the collection point’s accepted container sizes before visiting. The [state and territory guide](/learn/sharps-disposal-australia) brings the regional information together.',
+   'For a clinic, see [clinical waste collectors](/directory/clinical-waste-collectors) for collection services. For room supplies, browse [couch roll](/shop/clinic-disposal/couch-roll), [underpads](/shop/clinic-disposal/blueys-underpads) and [surface wipes](/shop/clinic-disposal/surface-wipes-clinical).',
   ]),
  ],
  faq=[
-   ('Where do I dispose of a full sharps box?',
-    'A participating pharmacy, a council collection point or a community health '
-    'service, depending on the state. We supply the containers and do not collect '
-    'them, so the guide has a table of who to ask where you are.'),
-   ('Can I reopen a sealed container to fit more in?',
-    'No. They are built to be closed once, and the closure is not meant to be '
-    'reversible. Start another one.'),
-  ('Can used needles go in the household bin?',
-   'Not loose, anywhere in Australia. They go in a sharps container first, and recapping before disposal is itself a common cause of needlestick injury. Whether a sealed container can then go in the bin depends on your council, and most send it to a collection point.'),
-  ('What size sharps container do I need?',
-   '0.5L for a bag or a cupboard, 1.4L for a bench, wall mounted for a treatment room.'),
+  ('Where is the 500mL sharps container?',
+   'Select 0.5L on the bench container page. Both labels describe the same capacity.'),
+  ('Can I register interest in an individual container?',
+   'Yes. Both listings include an option called Each as well as a carton count.'),
  ],
 ),
 
 'hygiene-cleaning': dict(
- title='Hygiene & cleaning',
- desc='Liquid hand wash, interleaved hand towels, facial tissues and cotton wool, in pump bottles and bulk refills. Priced on the page, no account needed.',
+ title='Hand wash, towels and cleaning supplies',
+ desc='Compare liquid hand wash, interleaved hand towels, facial tissues and cotton wool rolls. See proposed pump, refill and carton sizes.',
  guide=[
-  ('Buy the refill, not the bottle', [
-   'A 500mL pump and a 5L refill hold the same product. Buying pumps repeatedly is the expensive way to run a basin, and it produces a bottle a fortnight that nobody wanted.',
-   'pH neutral for hands washed twenty times a day. Antibacterial where a protocol calls for it, not as a default, because it is harsher on skin that is already being washed constantly.',
+  ('Compare bottles and refills', [
+   'The [liquid hand wash](/shop/hygiene-cleaning/hand-soap) listing includes a 500mL pump bottle and a 5L refill. The larger carton holds two refills. The volume on the pack is for each bottle or refill.',
+   'The proposed formulations and final packaging still need supplier confirmation. You can register interest in a bottle, a refill or a carton.',
   ]),
-  ('Interleaved beats roll at a clinical basin', [
-   'One towel comes out and the next one waits, so the dispenser is touched once with wet hands rather than turned with them. Slimfold fits the standard dispenser, which is most of them.',
+  ('Paper sizes and folds', [
+   'The [hand towels](/shop/hygiene-cleaning/hand-towels) page lists slimfold and ultraslim options. If you are matching an existing dispenser, check its fold and dimensions against the final towel specification.',
+   'The [facial tissues](/shop/hygiene-cleaning/facial-tissues) have two box shapes. The box shape and number of boxes per carton are separate selections.',
   ]),
  ],
  faq=[
-  ('What is the difference between slimfold and ultraslim hand towels?',
-   'The fold and the dispenser they fit. Slimfold suits the standard dispenser, ultraslim the compact one. Check the dispenser before ordering a carton.'),
-  ('Should I use antibacterial hand wash?',
-   'Where a protocol calls for it. As a default, a pH neutral wash is kinder to hands that are being washed all day.'),
+  ('What are the proposed towel counts?',
+   'The two carton counts are 2,400 and 4,000 interleaved towels.'),
+  ('Which cotton wool products are listed here?',
+   'The proposed rolls are 375g and 500g. Cotton wool balls are listed under Swabs and saline.'),
  ],
 ),
 
 'taping-supports': dict(
- title='Taping & supports',
- desc='Rigid zinc oxide strapping tape, elastic adhesive bandage, kinesiology tape and Class 1 compression stockings. Priced on the page, no account needed.',
+ title='Strapping tape, elastic bandages and supports',
+ desc='Compare proposed rigid strapping tape, elastic adhesive bandages, kinesiology tape and knee high stockings. Check roll widths, lengths and pack counts.',
  guide=[
-  ('Rigid anchors, elastic survives the session', [
-   'Rigid zinc oxide tape does not stretch, which is the point of it: it is what stops a joint going where you do not want it to. Elastic adhesive bandage over the top lets the limb move without the strapping peeling off.',
-   'They are bought together and used together. A rigid tape job with no elastic over it comes apart; an elastic job with no rigid anchor does not restrict anything.',
+  ('Compare roll measurements', [
+   'The [rigid strapping tape](/shop/taping-supports/rigid-strapping-tape) listing gives widths of 25mm, 38mm and 50mm. The 13.7m figure describes roll length. For [elastic adhesive bandage](/shop/taping-supports/elastic-adhesive-bandage), the proposed widths are 50mm and 75mm and the 4.5m length is measured when stretched.',
+   'The [kinesiology tape](/shop/taping-supports/kinesiology-tape) page lists colours separately from the pre-cut strip option. The final combinations will depend on supply.',
   ]),
-  ('Kinesiology tape is a different job', [
-   'Cotton elastic with a wave pattern adhesive, cut to shape, worn for days. It does not restrict a joint, which is the opposite of what strapping is for, so it is not a substitute for it.',
-  ]),
-  ('Compression is sized on measurement', [
-   'Class 1 knee high stockings are sized on ankle and calf circumference, not on shoe size. A stocking that is too big does nothing and one that is too small does not get worn.',
+  ('Stocking measurements', [
+   'The [compression stocking](/shop/taping-supports/compression-stockings) listing gives four size labels. The proposed chart uses ankle and calf measurements. The size boundaries and compression rating are still to be confirmed. Ask your clinician about the appropriate product and fit.',
   ]),
  ],
  faq=[
-  ('What is the difference between rigid strapping tape and EAB?',
-   'Rigid zinc oxide tape does not stretch and does the anchoring. Elastic adhesive bandage stretches and goes over the top so the strapping moves with the limb.'),
-  ('Is kinesiology tape the same as strapping tape?',
-   'No. Kinesiology tape stretches and does not restrict a joint. Strapping tape is rigid and does.'),
-  ('How are compression stockings sized?',
-   'On ankle and calf circumference, not shoe size.'),
+  ('What does EAB stand for?',
+   'EAB is short for elastic adhesive bandage. It has a separate listing from the rigid strapping tape.'),
+  ('Which rolls list a 50mm width?',
+   'Both rigid strapping tape and elastic adhesive bandage have a proposed 50mm option. The two roll lengths differ.'),
  ],
 ),
 
@@ -1197,13 +1077,14 @@ def compose(cat, p):
         about.append('The %s.' % _sentence_list(made))
     ster = extra.get('Sterility') or extra.get('Sterilisation')
     if ster:
-        about.append('Supplied %s.' % ster.lower().rstrip('.'))
+        about.append(('Supplied %s.' if PURCHASABLE else 'The proposed specification lists %s.')
+                     % ster.lower().rstrip('.'))
 
     body = [('About %s' % lower_name(p['name']), about)]
     if len(opts) > 1:
-        lines = ['There %s %d to choose from: %s.' % ('are' if len(opts) > 1 else 'is', len(opts), _sentence_list(opts))]
-        lines += ['%s: %s.' % (label, hint.lower().rstrip('.')) for label, hint in p['variants']]
-        body.append(('Choosing between the options', lines))
+        lines = [('The options are %s.' if PURCHASABLE else 'The proposed options are %s.') % _sentence_list(opts)]
+        lines += ['%s (%s).' % (label, hint.rstrip('.')) for label, hint in p['variants'] if hint.strip()]
+        body.append(('Comparing the options', lines))
     body.append(('Pack sizes', [
         ('Available as %s. The larger packs work out cheaper per unit, and the price for every one of them is on this page rather than behind a login.'
          if SHOW_PRICES else
@@ -1213,9 +1094,9 @@ def compose(cat, p):
 
     faq = list(seo.get('faq') or [])
     if len(opts) > 1:
-        faq.append(('What options do %s come in?' % lower_name(p['name']),
-                    'There are %d: %s.' % (len(opts), _sentence_list(opts))))
-    if ster:
+        faq.append((('What options are listed for %s?' % lower_name(p['name'])),
+                    'The %d options are %s.' % (len(opts), _sentence_list(opts))))
+    if ster and PURCHASABLE:
         faq.append(('Are %s sterile?' % lower_name(p['name']),
                     'Supplied %s. It is on the spec table on this page and on the carton.' % ster.lower().rstrip('.')))
     if SHOW_PRICES:

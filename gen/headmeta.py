@@ -11,6 +11,8 @@
 import io, os, pathlib, re, sys
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import pagemeta as META
+import homepage
+import signup
 import seo as SEO
 
 DOCS = str(pathlib.Path(__file__).resolve().parent.parent / 'docs')
@@ -24,9 +26,14 @@ FILES = {
 
 
 def main():
+    # Keep forms on the hand-written pages in sync with the shared capture code.
+    signup.main()
     for f, path in sorted(FILES.items()):
+        # Leave enquiry and registration pages intact, including their existing tag order.
+        if f in ('contact.html', 'clinic-portal.html'):
+            continue
         p = os.path.join(DOCS, f)
-        s = io.open(p, encoding='utf-8').read()
+        s = (homepage.refresh(p) if path == '/' else io.open(p, encoding='utf-8').read())
         s = SEO.strip_headmeta(s)
         block = '%s\n%s\n%s\n' % (OPEN, META.blocks(path, META.FIXED[path]), CLOSE)
         assert '</head>' in s, f

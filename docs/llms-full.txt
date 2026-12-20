@@ -10,15 +10,15 @@ Good Practice Supply sells medical consumables only. It does not supply peptides
 
 Source: https://goodpracticesupply.com.au/learn/needle-numbers-explained
 
-**The short answer.** Gauge is the thickness of the needle and the scale runs backwards, so a higher number is a finer needle. The millimetres are the length. The units on the barrel measure the liquid, not the needle.
+**The short answer.** A higher gauge number means a thinner needle. On a label marked 31G × 6 mm, 31G is the gauge and 6 mm is the length. The scale on the syringe barrel measures the liquid.
 
 ## Gauge is thickness, and bigger means finer
 
-Gauge, written as a number followed by G, describes how thick the needle is. It runs backwards from what most people expect: 31G is finer than 29G, which is finer than 27G, which is finer than 23G. The number is roughly how many needles of that size would fit across a fixed width, so more of them means each one is thinner.
+The number before the G describes the outer diameter. A 31G needle is finer than 29G, which is finer than 27G, which is finer than 23G.
 
-The practical trade is comfort against speed. A finer needle is noticeably more comfortable going in and takes longer to draw through, because you are pulling the same volume of liquid through a smaller hole. A thicker needle fills faster and is easier to feel. Nothing else changes.
+Wall thickness affects the opening inside the needle. Two needles can have the same gauge and different inner diameters. The [needle gauge chart](https://goodpracticesupply.com.au/learn/needle-gauge-chart) compares both measurements.
 
-Hubs are colour coded to ISO 6009, which is why a box of 23G needles has the same blue hub whoever made them. The colour is a convenience for reading a tray at a glance, not a rating.
+Under ISO 6009, the hub colour for a 23G single use hypodermic needle is deep blue. Some colours repeat. Orange can mean 25G or 34G, so check the number on the pack. The standard excludes pen needles.
 
 ## Length is measured in millimetres or inches
 
@@ -30,17 +30,15 @@ Length decides which layer of tissue the tip reaches. That is a question for who
 
 A U-100 insulin syringe is graduated in units rather than millilitres. U-100 means the scale assumes a concentration of one hundred units per millilitre, so one hundred units fills exactly 1mL and a single unit mark is one hundredth of a millilitre.
 
-This is why insulin syringes exist as a separate thing. At that volume a millilitre scale is unreadable and a unit scale is not. It also means a U-100 syringe and a U-40 syringe are not interchangeable: the same mark means a different amount of liquid. U-40 is mostly a veterinary concentration in Australia. Read the vial before you choose the syringe.
-
-Luer-lock syringes are graduated in millilitres instead, because they are used for larger volumes where a unit scale would be meaningless.
+The same unit number represents a different volume on U-100 and U-40 scales. [Reading a syringe](https://goodpracticesupply.com.au/learn/reading-a-syringe) explains how to check the scale and the spacing of the marks on the barrel.
 
 ## Questions
 
 **Is a higher gauge number a bigger needle?** No, the opposite. A higher number is a finer needle. 31G is finer than 27G.
 
-**Does a finer needle hurt less?** Generally yes, and it is the main reason to choose one. It also draws more slowly, which is the trade you are making.
+**Does a finer needle hurt less?** Gauge describes the outside width. If discomfort is a concern, ask your prescriber before changing needle size.
 
-**What does the G stand for?** Gauge. It comes from wire gauge, where the number counts how many wires fit across a fixed width, which is why the scale runs backwards.
+**What does the G stand for?** G stands for gauge. A 25G needle has an outside diameter of about 0.51 mm.
 
 **Can I use a U-100 syringe for a U-40 product?** No. The graduations assume a different concentration, so the same mark means a different amount of liquid. Match the syringe to what the vial says.
 
@@ -389,15 +387,15 @@ Two needles make this easier than one: a wide blunt one to draw with and a fine 
 
 Source: https://goodpracticesupply.com.au/learn/sharps-disposal-australia
 
-**The short answer.** A full sharps container goes to one of four kinds of place: a council service counter or waste facility, a participating pharmacy, a public hospital or community health centre, or a public sharps bin. Which of those exist near you is decided council by council, so your council’s own waste page is the authority. We have read that page for 145 councils in nine regions, from Sydney to Darwin, and for the ACT, and listed what each one says.
+**The short answer.** Check your council’s waste page for a local sharps collection point. Options can include a council service centre, a waste facility, a participating pharmacy, a hospital or a community sharps bin. Our directory covers 145 councils across nine regions, plus the ACT.
 
 ## Sharps disposal near you: where to look first
 
-There is no national list of places that take household sharps, and most states keep no single list either. The arrangement is made council by council. The quickest route to a real answer is your own council’s website: search the council name with "sharps" or "needle disposal" and read its waste page. That page is kept by the people who run the service.
+Start with the [council finder](https://goodpracticesupply.com.au/directory). If your area is outside the directory, search your council’s website for “sharps” or “needle disposal” and read its waste page.
 
-We have done that search for nine regions and put each council’s answer on one page, with a link to the council page it came from: [Sydney](https://goodpracticesupply.com.au/directory/sharps-disposal-sydney), 33 councils, [Melbourne](https://goodpracticesupply.com.au/directory/sharps-disposal-melbourne), 31 councils, [Brisbane and South East Queensland](https://goodpracticesupply.com.au/directory/sharps-disposal-brisbane), 12 councils, [Perth](https://goodpracticesupply.com.au/directory/sharps-disposal-perth), 31 councils, [Adelaide](https://goodpracticesupply.com.au/directory/sharps-disposal-adelaide), 19 councils, [Hobart](https://goodpracticesupply.com.au/directory/sharps-disposal-hobart), 6 councils, [Newcastle and the Hunter](https://goodpracticesupply.com.au/directory/sharps-disposal-newcastle), 6 councils, [Geelong](https://goodpracticesupply.com.au/directory/sharps-disposal-geelong), 4 councils, and [Darwin](https://goodpracticesupply.com.au/directory/sharps-disposal-darwin), 3 councils. [Canberra](https://goodpracticesupply.com.au/directory/sharps-disposal-canberra) has a single page, because the ACT has no councils. Each list says the day it was checked.
+The directory links to council sources for nine regions. It covers [Sydney](https://goodpracticesupply.com.au/directory/sharps-disposal-sydney), 33 councils, [Melbourne](https://goodpracticesupply.com.au/directory/sharps-disposal-melbourne), 31 councils, [Brisbane and South East Queensland](https://goodpracticesupply.com.au/directory/sharps-disposal-brisbane), 12 councils, [Perth](https://goodpracticesupply.com.au/directory/sharps-disposal-perth), 31 councils, [Adelaide](https://goodpracticesupply.com.au/directory/sharps-disposal-adelaide), 19 councils, [Hobart](https://goodpracticesupply.com.au/directory/sharps-disposal-hobart), 6 councils, [Newcastle and the Hunter](https://goodpracticesupply.com.au/directory/sharps-disposal-newcastle), 6 councils, [Geelong](https://goodpracticesupply.com.au/directory/sharps-disposal-geelong), 4 councils, and [Darwin](https://goodpracticesupply.com.au/directory/sharps-disposal-darwin), 3 councils. [Canberra](https://goodpracticesupply.com.au/directory/sharps-disposal-canberra) has a single page, because the ACT has no councils. Each list says the day it was checked.
 
-Not every council publishes an answer. Of those 145, we found a page that says where household sharps go for 101. The gaps are not spread evenly: 18 of the 44 are in Perth. Where a council says nothing, ring it, or ask the pharmacy that dispenses for you. A pharmacy knows whether it takes containers itself, and usually which nearby one does.
+Some councils publish no clear advice about household sharps. If the directory has no confirmed answer for your area, ring the council or ask your pharmacy which local services take a full container.
 
 Sharps containers are in our range. We are not a collection service and we do not take full containers back, so the routes below are the ones that apply.
 
@@ -405,25 +403,25 @@ Sharps containers are in our range. We are not a collection service and we do no
 
 Four kinds of place take them. Which ones exist near you depends on the council.
 
-Council service centres and waste facilities. This is the usual route in Melbourne, where 20 of the 29 council pages we read send residents to a council counter, and many swap a full container for an empty one. In South East Queensland it is more often a council waste facility.
+Council service centres and waste facilities. Many Melbourne councils direct residents to a council counter. Some swap a full container for an empty one. In South East Queensland it is more often a council waste facility.
 
-Participating pharmacies. This is the usual route in Sydney, where 24 of the 27 council pages we read name them. Participation is voluntary, and some council pages say a pharmacy can accept only a medical grade sharps container. Ring before you make the trip.
+Participating pharmacies. Many Sydney council pages name them. Participation is voluntary, and some council pages say a pharmacy can accept only a medical grade sharps container. Ring before you make the trip.
 
-Public hospitals and community health centres. Twelve Sydney council pages name them, and three in South East Queensland name hospitals and health services. Needle and syringe program outlets take containers in some areas too.
+Public hospitals and community health centres. Some councils in Sydney and South East Queensland list these services. Needle and syringe program outlets take containers in some areas too.
 
 Public sharps bins. Some councils fix bins in public toilets and other places. Some are there for a syringe found in a park. Others are community sharps bins that take a sealed household container. The council page says which.
 
-A few councils do not take sharps themselves. Two Melbourne councils say so on their pages and send residents to other services instead.
+Some councils direct residents to other services instead of taking sharps themselves.
 
 ## The container
 
-A purpose-made sharps container is accepted everywhere that takes sharps. It is rigid and puncture resistant, with a lid that closes for good and a fill line. Seal it at the line, which is usually about three quarters full, and do not press the contents down to make room.
+A purpose-made sharps container is rigid and puncture resistant, with a lid that closes for good and a fill line. Seal it at the line, which is usually about three quarters full, and do not press the contents down to make room.
 
 A household container is a different matter, and councils do not agree about it. Some council pages accept a rigid, puncture-resistant plastic container with a screw-top lid, such as an empty laundry liquid bottle. Others take only an approved sharps container. Several rule out glass by name. If you are not using a purpose-made container, read your council page before you carry it anywhere.
 
 Official pages do not all name the same standard for the container. The Victorian Department of Health names AS 4031 and AS/NZS 4261. The Tasmanian tattooing guidelines issued in 2026 name AS 23907:2023. Others say only that a container should meet the relevant Australian Standard. [Sharps and clinical waste rules by state](https://goodpracticesupply.com.au/directory/sharps-rules-by-state) links to each of those pages.
 
-Do not recap a needle before it goes in, and do not try to bend, break or cut one. Recapping puts a moving hand directly in front of a sharp point.
+NSW Health’s community sharps guidance advises against recapping, bending or breaking needles.
 
 ## Can a sharps container go in the household bin?
 
@@ -431,13 +429,13 @@ Loose sharps never go in a household bin, and nothing sharp goes in the recyclin
 
 A sealed container in the general waste bin is where the answers split. It is the reason to read your own council’s page rather than a general guide, this one included.
 
-South Australia prohibits it. SA Health says the disposal of medical sharps in household waste and recycling bins is prohibited under the state’s waste policy. None of the 15 Adelaide council pages we read offers the bin, and at least five repeat the ban in words.
+South Australia prohibits it. SA Health says the disposal of medical sharps in household waste and recycling bins is prohibited under the state’s waste policy. See the [Adelaide directory](https://goodpracticesupply.com.au/directory/sharps-disposal-adelaide) for local options.
 
-Queensland allows it in places. Queensland Health says that in some council areas used sharps can legally be placed in a household rubbish bin if they are sealed inside an appropriate disposal container, and tells residents to check with their council first. Five of the six South East Queensland council pages we found list the general waste bin, one of them only if you must. The sixth does not offer it.
+Queensland allows it in places. Queensland Health says that in some council areas used sharps can legally be placed in a household rubbish bin if they are sealed inside an appropriate disposal container, and tells residents to check with their council first. See the [South East Queensland directory](https://goodpracticesupply.com.au/directory/sharps-disposal-brisbane).
 
-Western Australia is mixed. The state health department’s page allows a sealed, rigid container in the domestic rubbish bin for a needle found in the community when nothing else is possible. Two of the 13 Perth council pages with an answer allow the general waste bin, and others rule out the kerbside bin in words.
+Western Australia is mixed. The state health department’s page allows a sealed, rigid container in the domestic rubbish bin for a needle found in the community when nothing else is possible. For household sharps, check the [Perth directory](https://goodpracticesupply.com.au/directory/sharps-disposal-perth) for your council’s instructions.
 
-In Sydney, two of the 27 council pages we read allow the red-lid bin, one of them only when there is no other option, and at least four say in words that sharps do not go in a household bin. In Melbourne none of the 29 pages offers the bin, and at least four rule it out in words.
+In [Sydney](https://goodpracticesupply.com.au/directory/sharps-disposal-sydney) and [Melbourne](https://goodpracticesupply.com.au/directory/sharps-disposal-melbourne), most council pages direct residents to a collection point.
 
 Where your council offers a collection point, that is the route its page is asking you to use.
 
@@ -449,25 +447,21 @@ Victoria. Almost entirely a council service. Greater Melbourne has 31 councils. 
 
 Queensland. Hospitals, council waste facilities and public sharps bins, and in some council areas the general waste bin for a sealed container. Queensland Health says to check with the council.
 
-South Australia. Household waste and recycling bins are prohibited for medical sharps, so every route is a drop-off. Eleven of the 15 Adelaide councils with a published answer take sharps themselves, and the others name chemists or health services.
+South Australia. Household waste and recycling bins are prohibited for medical sharps. Some Adelaide councils take sharps themselves and others name chemists or health services.
 
-Western Australia. The least is published here. Eighteen of the 31 Greater Perth councils do not say where a resident’s own sharps go. Those that do name a pharmacy, a waste facility, a hospital or the council office. The state health department says most pharmacies and health services do not take used needles and syringes back, so ask before you take a container in.
+Western Australia. Greater Perth council pages list options including a pharmacy, a waste facility, a hospital or the council office. The state health department says most pharmacies and health services do not take used needles and syringes back, so ask before you take a container in.
 
-Tasmania, the ACT and the Northern Territory. We have not read these council by council yet, so we will not summarise them. The council waste page is the place to start in each.
-
-There is no single national answer, and anyone who gives you one has not checked.
+For Tasmania and the Northern Territory, see the local lists for [Hobart](https://goodpracticesupply.com.au/directory/sharps-disposal-hobart) and [Darwin](https://goodpracticesupply.com.au/directory/sharps-disposal-darwin). The [Canberra directory](https://goodpracticesupply.com.au/directory/sharps-disposal-canberra) covers the ACT.
 
 ## If the sharps come from a business
 
-Council counters and pharmacy schemes are for households. Fourteen of the Melbourne council pages we read say businesses or commercial quantities are excluded, and several tell a business to use a private contractor. Queensland Health says a service or business that generates sharps must have an arrangement with a commercial waste service provider, and gives cosmetic injectable clinics and massage clinics as examples.
+Council counters and pharmacy schemes are for households. Some Melbourne council pages say businesses or commercial quantities are excluded, and several tell a business to use a private contractor. Queensland Health says a service or business that generates sharps must have an arrangement with a commercial waste service provider, and gives cosmetic injectable clinics and massage clinics as examples.
 
 For a clinic, a studio or any other business, we list [clinical waste collectors](https://goodpracticesupply.com.au/directory/clinical-waste-collectors) and the [state pages on sharps and clinical waste](https://goodpracticesupply.com.au/directory/sharps-rules-by-state).
 
 ## Travelling with sharps
 
-Several airlines say on their own pages that the cabin crew carry a sharps box, so anything used in flight is handed to the crew rather than carried off the aircraft. [Flying with needles](https://goodpracticesupply.com.au/directory/flying-with-needles) has what each airline’s own page says about carrying needles and syringes.
-
-Going overseas, check the destination rather than assuming. Disposal arrangements that are routine here do not exist everywhere, and some countries treat used sharps as regulated waste with rules about carrying them.
+Several airlines ask passengers to request a sharps container from the cabin crew. [Flying with needles](https://goodpracticesupply.com.au/directory/flying-with-needles) links to each airline’s guidance on carrying needles and disposing of them on board.
 
 ## What the pages say, by state
 
@@ -476,27 +470,28 @@ Going overseas, check the destination rather than assuming. Disposal arrangement
 | NSW | Council by council. Sydney councils mostly name participating pharmacies, then hospitals and community health centres | Your council waste page, or our Sydney list |
 | VIC | Council by council. Most Melbourne councils take full containers at a service centre | Your council waste page, or our Melbourne list |
 | QLD | Hospitals, council waste facilities and public sharps bins. Some council areas allow a sealed container in the general waste bin | Your council, as Queensland Health advises, or our South East Queensland list |
-| SA | Household waste and recycling bins are prohibited for medical sharps. Most Adelaide councils take sharps themselves | Your council, or our Adelaide list |
-| WA | Council by council. More than half of Perth councils publish no answer | Your council, or our Perth list |
-| TAS, ACT, NT | Not yet read by us council by council | Your council waste page |
+| SA | Household waste and recycling bins are prohibited for medical sharps. Collection options vary by council | Your council, or our Adelaide list |
+| WA | Collection points vary by council | Your council, or our Perth list |
+| TAS, NT | Check local council services | Our Hobart and Darwin lists |
+| ACT | The territory provides local guidance | Our Canberra list |
 
 ## Questions
 
-**Where is the nearest sharps disposal to me?** Your council decides, so its waste page is the place to look. Search the council name with "sharps". It will name a council counter or waste facility, participating pharmacies, a hospital or community health centre, or public sharps bins. We have listed what each council says for Sydney, Melbourne, South East Queensland, Perth and Adelaide.
+**Where is the nearest sharps disposal to me?** Search the directory by suburb or postcode for your council. Check its waste page or ring the council to confirm where you can take a full container.
 
 **Can I put a sharps container in the wheelie bin?** It depends on where you live. South Australia prohibits it. Queensland Health says some council areas allow a sealed container in the household rubbish bin, and tells residents to check with their council first. Most Sydney and Melbourne council pages we read send sharps to a collection point instead. Loose sharps never go in a household bin, and nothing sharp goes in the recycling or the green waste.
 
-**Can I use a hard plastic bottle instead?** Some councils accept a rigid, puncture-resistant plastic container with a screw-top lid, and some accept only an approved sharps container. A purpose-made container is accepted everywhere that takes sharps, which is the practical reason to use one. A drink bottle also looks like a drink bottle, which matters in a household with children. Never use glass.
+**Can I use a hard plastic bottle instead?** Some councils accept a rigid, puncture-resistant plastic container with a screw-top lid, and some accept only an approved sharps container. Check your council’s requirements first. Never use glass.
 
-**Do pharmacies take full containers?** Many do and many do not, because participation is voluntary rather than required. In Sydney, 24 of the 27 council pages we read name participating pharmacies. Ring first. A pharmacy that does not accept them can usually tell you which nearby one does.
+**Do pharmacies take full containers?** Many do and many do not, because participation is voluntary rather than required. Many Sydney councils list participating pharmacies. Ring first. A pharmacy that does not accept them can usually tell you which nearby one does.
 
 **Where do I dispose of a full sharps container?** At a council counter or waste facility, a participating pharmacy, a public hospital or community health centre, or a community sharps bin, depending on your council. Never loose, and never in the recycling. The table above says where to start in each state.
 
 **Can I take a full container back to you?** No. Sharps containers are in our range, but we are not a collection service, so the routes above are the ones that apply.
 
-**Is sharps disposal free?** Often. Of the council pages we read, 15 of 27 in Sydney and 17 of 29 in Melbourne say the service is free for residents. The rest do not state a price. The empty container is free in some council areas and sold in others.
+**Is sharps disposal free?** Some Sydney and Melbourne councils offer a free service for residents. Check with your council for any fees. The empty container is free in some council areas and sold in others.
 
-**What do I do if I am stuck by a used needle?** Wash the area with soap and running water, do not squeeze it, cover it, and seek medical advice promptly rather than waiting to see what happens. In Australia that means a GP, an emergency department, or healthdirect on 1800 022 222 for advice on where to go.
+**What do I do if I am stuck by a used needle?** Healthdirect advises washing the area with soap and water, covering the wound without squeezing it and seeking immediate medical care from a doctor or hospital emergency department.
 
 ---
 
@@ -618,7 +613,7 @@ Use the oldest first. Put new stock behind old stock rather than on top of it, a
 
 Source: https://goodpracticesupply.com.au/learn/wound-dressing-types
 
-**The short answer.** Most dressings do one of three jobs. Gauze and non-adherent pads cover and absorb, and need something to hold them on. Island dressings add an adhesive border so they hold themselves. Hydrocolloid and foam dressings manage moisture and are made to stay on for longer.
+**The short answer.** Most dressings do one of three jobs. Gauze and non-adherent pads cover and absorb, and need something to hold them on. Island dressings add an adhesive border so they hold themselves. Hydrocolloid and foam dressings manage moisture. Check the care plan for when to change a dressing.
 
 ## Three jobs, not thirty products
 
@@ -628,23 +623,23 @@ Which dressing a particular wound needs is a clinical decision, and it changes a
 
 ## Gauze and non-adherent pads
 
-Gauze swabs are squares of woven cotton or non-woven fabric. They clean, they pad and they absorb. Sterile ones come individually wrapped for use on broken skin, and non-sterile ones come in bulk packs for everything else. Plain gauze left to dry on a wound surface can stick to it, which is why it is more often the cleaning cloth or the padding than the layer that touches the wound.
+Gauze swabs are squares of woven or non-woven fabric. The pack lists the size and number of layers. Check the label for the word “sterile” if your care plan specifies sterile gauze.
 
-A non-adherent pad is an absorbent pad with a smooth perforated film on its face. Fluid passes through the film into the pad and the film does not bond to the surface, so the pad lifts off rather than pulling. It has no adhesive of its own and needs [tape](https://goodpracticesupply.com.au/learn/medical-tape-types) or [a bandage](https://goodpracticesupply.com.au/learn/bandage-types) to hold it.
+A non-adherent pad has a contact layer designed to reduce sticking. Some have a perforated film over an absorbent pad. A separate pad may need [tape](https://goodpracticesupply.com.au/learn/medical-tape-types) or [a bandage](https://goodpracticesupply.com.au/learn/bandage-types) to hold it.
 
 ## Island dressings
 
-An island dressing is a low adherent pad sitting in the middle of an adhesive sheet, like an island. Pad and fixing arrive in one piece, which is why it is the usual cover for a closed surgical wound or a clean cut. The backing is either a breathable non-woven fabric or a thin waterproof film, and the film ones are the ones sold for showering.
+An island dressing has a pad in the middle of an adhesive sheet. The border holds the pad in place. A product may have a fabric or film backing.
 
-Size is chosen by the pad, not the outside edge. The pad covers the wound with room to spare, and the border needs intact, dry skin to stick to.
+Check whether the dimensions printed on the pack describe the central pad or the whole dressing including the border.
 
 ## Hydrocolloid and foam
 
-A hydrocolloid dressing is a flexible wafer containing gel forming particles, usually on a waterproof film backing. In contact with wound fluid the inside turns to a soft gel, which keeps the surface moist and can show as a pale bubble under the dressing. It sticks by itself, it is waterproof, and it handles only light fluid. Blister plasters are the small version of the same material.
+A hydrocolloid dressing contains particles that form a gel when they absorb fluid. The dressing sticks in place.
 
-A foam dressing is a pad of soft polyurethane foam that soaks up more fluid than a hydrocolloid and cushions the area as well. It comes plain, to be held with tape or a bandage, or with an adhesive border, often silicone, so that it holds itself and comes away gently.
+A foam dressing has an absorbent pad. Check whether the pack specifies an adhesive border or a plain pad that needs a separate fixing.
 
-Both are made to stay in place for several days. The wear time printed in the instructions is a maximum, and whoever is managing the wound sets the real schedule.
+For wear time, follow the product instructions and the schedule from the clinician managing the wound.
 
 ## What stays out of the cupboard
 
@@ -652,29 +647,29 @@ Film dressings, alginates, hydrogels and antimicrobial dressings exist too. They
 
 When a wound is slow to heal, the answer is an assessment and not a different box. That is the work of a wound nurse practitioner. [Wound Care Solutions](https://www.woundcaresolutions.com.au/) in Wonthaggi, Victoria, is one such practice, with clinic appointments, home visits across Gippsland and telehealth. Others are listed by state in the directory of [private wound care services](https://goodpracticesupply.com.au/directory/wound-care-services).
 
-Every sterile dressing is sterile only while its pouch is sealed, dry and in date. [Storing supplies correctly](https://goodpracticesupply.com.au/learn/storing-supplies) covers that, and it matters more for dressings than for almost anything else in the cupboard.
+Check the pouch, expiry date and storage directions on the pack. [Storing supplies correctly](https://goodpracticesupply.com.au/learn/storing-supplies) covers what to look for.
 
-A sterile dressing is a medical device, and the Australian company behind it is on a public register. [ARTG search](https://goodpracticesupply.com.au/learn/artg-explained) shows how to look one up and what the entry says.
+If you have an ARTG number, the [ARTG search guide](https://goodpracticesupply.com.au/learn/artg-explained) shows how to look up the entry and read it.
 
 ## The common types side by side
 
-| Type | What it is | Holds itself on | Fluid it handles |
-| --- | --- | --- | --- |
-| Gauze swab | Woven or non-woven square | No | Light to moderate |
-| Non-adherent pad | Absorbent pad with a perforated film face | No | Light to moderate |
-| Island dressing | Low adherent pad with an adhesive border | Yes | Light |
-| Hydrocolloid | Gel forming wafer with a waterproof back | Yes | Light |
-| Foam | Polyurethane foam pad, with or without a border | With a border | Moderate to heavy |
+| Type | Construction | What to check on the pack |
+| --- | --- | --- |
+| Gauze swab | Woven or non-woven square | Size, layers and sterility |
+| Non-adherent pad | Absorbent pad with a contact layer | Fixing method |
+| Island dressing | Pad with an adhesive border | Pad size and overall size |
+| Hydrocolloid | Adhesive dressing that forms a gel | Size and wear instructions |
+| Foam | Absorbent foam pad | With or without an adhesive border |
 
 ## Questions
 
-**What is the difference between a hydrocolloid and a foam dressing?** A hydrocolloid turns to gel against the wound and handles light fluid. A foam is a pad that soaks up more and cushions. Which one a wound needs is a decision for whoever is looking after it.
+**What is the difference between a hydrocolloid and a foam dressing?** A hydrocolloid forms a gel as it takes up fluid. A foam dressing absorbs fluid into a pad. Your clinician can advise which dressing suits the wound.
 
-**What is a non-adherent dressing?** An absorbent pad with a smooth perforated face that does not bond to the wound surface, so it lifts off without pulling. It needs tape or a bandage to hold it on.
+**What is a non-adherent dressing?** It has a contact layer designed to reduce sticking. Check the pack for how to hold the pad in place.
 
-**Are island dressings waterproof?** Only the ones with a film backing. Fabric backed island dressings breathe well and are not waterproof. The box says which it is.
+**Are island dressings waterproof?** Check the packaging for the word “waterproof” and follow the instructions for that product.
 
-**Does a dressing need to be sterile?** Anything placed on broken skin is supplied sterile in its own pouch. The pouch has to be intact, dry and in date for that to still be true.
+**Does a dressing need to be sterile?** Ask the clinician managing the wound what your care plan requires. Check the pack for the sterile marking, seal and expiry date.
 
 ---
 
@@ -682,47 +677,41 @@ A sterile dressing is a medical device, and the Australian company behind it is 
 
 Source: https://goodpracticesupply.com.au/learn/alcohol-swabs-and-wipes
 
-**The short answer.** An alcohol swab is a small pad soaked in 70% isopropyl alcohol and sealed in its own foil sachet, made for skin or the top of a vial. An alcohol wipe usually means a larger sheet from a tub or flat pack, made for hands or hard surfaces. The label says which job a product was made for. Swabs do expire, because alcohol slowly escapes through the foil seal.
+**The short answer.** Yes, alcohol swabs can expire. Look for an expiry date on the box or sachet. To compare a swab with a wipe, check the intended use on the label first. Two products can list the same alcohol percentage and have different directions.
 
-## What an alcohol swab is
+## What is in a swab sachet?
 
-A folded pad of non-woven fabric, usually about 65 by 30 millimetres, saturated with 70% isopropyl alcohol and sealed in a foil sachet. One sachet, one use. They are also sold as prep pads or alcohol prep swabs, and those are the same thing.
+An alcohol prep pad is a small pad packaged with alcohol. The sachet can tell you what the pad contains, how big it is and whether it is for single use.
 
-The foil is doing real work. Alcohol evaporates quickly, and a pad in an open packet is dry within minutes. Sealing each one separately means the two hundredth swab in the box is as wet as the first.
+Our proposed [alcohol swabs](https://goodpracticesupply.com.au/shop/diluents-swabs/alcohol-swabs) are two ply pads measuring 65 × 30 mm, each wrapped in foil. Two ply describes the two layers of fabric in one pad. A box of 200 refers to the number of swabs.
 
-Pads come in one ply and two ply, and in a larger size for covering more skin. Two ply holds more alcohol and feels less scratchy. That is the whole difference.
+## What 70% isopropyl alcohol means
 
-## Why 70 per cent and not stronger
+The percentage describes the alcohol concentration in the liquid on the pad. It tells you nothing about the pad size, the number of layers or what the manufacturer designed the product for.
 
-Stronger sounds better and is not. The water in the mix slows evaporation, so the pad stays wet for long enough to wipe with. Close to pure alcohol flashes off almost at once. Seventy per cent is the concentration nearly every prep pad settles on.
+When comparing two boxes, check the ingredient name alongside the percentage. Then read the directions on each box. Ask the clinic or prescriber if the product differs from the one specified in your instructions.
 
-It also explains the instruction on every box: let it dry. Alcohol that is still wet stings under a needle. [Your first injection](https://goodpracticesupply.com.au/learn/first-injection) covers where a swab fits in the routine, and whether to swab at all is your prescriber’s call.
+## How to compare a swab with a wipe
 
-## What an alcohol wipe is
+The word “wipe” can appear on packs for hands, skin, equipment or hard surfaces. Look for the stated use before comparing sizes or pack counts.
 
-Wipe is a looser word. It usually means a bigger sheet pulled from a tub, a canister or a resealable flat pack, and it covers three different products: hand wipes, wipes for hard surfaces and equipment, and large skin wipes.
+A tub of wipes has a shared lid. Individually wrapped swabs have a separate seal around each pad. Check whether the directions refer to opening a tub, a resealable pack or a single sachet.
 
-They are not interchangeable with swabs. A surface wipe can carry detergents and other ingredients that were never meant for skin, and a tub that has been opened is not a sealed single use item. A swab, for its part, is too small to clean a bench with.
+## Where to find the expiry date
 
-The claim on the label matters as well. In Australia a product sold to clean skin, one sold as a skin antiseptic and one sold to disinfect surfaces sit under different rules, and the label is where the manufacturer says which it is. [How to look a product up on the ARTG](https://goodpracticesupply.com.au/learn/artg-explained) shows how to check a claim.
+Look for an expiry date or “EXP” on the box and individual wrapper. “LOT” identifies the batch and “MFG” can mark the manufacturing date. The example label below shows these details together.
 
-## Storage and expiry
-
-Swabs carry an expiry date because a foil seal is good, not perfect, and alcohol slowly escapes through it. A pad that comes out of its sachet dry is finished, whatever the date says.
-
-Isopropyl alcohol is flammable. Boxes belong away from heat and flame, and not in a hot car. [Storing supplies correctly](https://goodpracticesupply.com.au/learn/storing-supplies) has the rest.
+Follow the storage directions on the packaging. If you cannot read the date, check with the manufacturer or supplier using the batch number. [Storing supplies correctly](https://goodpracticesupply.com.au/learn/storing-supplies) explains why it helps to keep the outer box.
 
 ## Questions
 
-**Are alcohol swabs and alcohol wipes the same thing?** No. A swab is a small single use pad in a sealed sachet, made for skin or a vial stopper. A wipe is usually a larger sheet from a multi use pack, made for hands or surfaces.
+**Are alcohol swabs and alcohol wipes the same thing?** The names alone do not tell you. Check the intended use, ingredients, pad size and directions on both packs.
 
-**Do alcohol swabs expire?** Yes. The sachet slowly loses alcohol through its seal, so the box carries an expiry date. A pad that is dry when the sachet is opened should not be used.
+**Do alcohol swabs expire?** Yes. Check the expiry date on the box or sachet. The batch number identifies the production lot.
 
-**Is 99% alcohol better than 70%?** Not for this. Seventy per cent stays wet for long enough to wipe with. Stronger alcohol evaporates almost at once.
+**Does 70% tell me what a wipe is for?** It gives the concentration. Read the intended use and directions on the pack to see what the wipe is for.
 
-**Can I use an alcohol swab on a phone or a bench?** It is made and labelled for skin, and it is very small. Follow the device maker’s cleaning instructions, and use a product labelled for surfaces on surfaces.
-
-**What is the difference between an alcohol swab and a chlorhexidine swab?** A chlorhexidine swab adds chlorhexidine to the alcohol. It is a different product with its own directions, and which one is used is decided by the clinic or the prescriber.
+**Can I use an alcohol swab on a phone or a bench?** Check the device maker’s cleaning instructions and the surfaces listed on the product label.
 
 ---
 

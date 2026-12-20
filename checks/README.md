@@ -86,3 +86,16 @@ everything CI has cached. That is the safe direction, and it is not free. Pass
 reaches the rules, because a gate that reports nothing looks exactly like a gate
 that sees nothing, and it proves the verdict cache skips and re-judges when it
 should, because a bug there is a page silently never judged.
+
+### Discovery and registration checks
+
+Use the full generator order in CI. The hand written signup forms refresh during headmeta. Run the following offline tests from the repository root.
+
+```sh
+node --test checks/*.test.mjs checks/directory_test.mjs
+python3 checks/discovery.py
+python3 checks/directory_test.py
+python3 checks/seo_regression.py
+```
+
+The Playwright layout sweep also checks mobile placement, postcode results, gauge matches and selected product options at 390 × 844. The scripts do not submit any email addresses. Report only builds are skipped on production if Git can prove that nothing outside seo/ has changed since the previous successful deployment.

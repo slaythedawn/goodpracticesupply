@@ -1,5 +1,6 @@
 {
   "outputDirectory": "docs",
+  "ignoreCommand": "sh checks/ignore-reports.sh",
   "cleanUrls": true,
   "trailingSlash": false,
   "redirects": [

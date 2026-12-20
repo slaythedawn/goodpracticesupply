@@ -57,6 +57,9 @@ PRODUCTS = {
                    'vial_swabs',
                    'Seventy per cent isopropyl in a foil sachet, which is the standard '
                    'because it dries at the right speed.'),
+ 'alcohol-swab-packs': ('Alcohol swab packs', '/shop/diluents-swabs/alcohol-swabs',
+                        'vial_swabs',
+                        'Compare the proposed packs of individually wrapped swabs and register your interest.'),
  'sharps-container-bench': ('Sharps container, 1.4L', '/shop/clinic-disposal/sharps-container-bench',
                             'sharps',
                             'The size that sits on a bench at home. Yellow, lidded, and '
@@ -100,8 +103,7 @@ TOOLS = {
                                'Volume in, concentration out, and the mark on the barrel '
                                'that corresponds to it.'),
  'gauge-chart': ('Needle gauge chart', '/learn/needle-gauge-chart',
-                 'Every gauge against its hub colour and the lengths it comes in, on one '
-                 'page.'),
+                 'Look up hub colours and compare needle diameters in millimetres.'),
 }
 
 # The page, and what its reader reaches for next. One entry per page that carries
@@ -118,7 +120,7 @@ FEATURED = {
  '/learn/artg-explained': 'product:nitrile-gloves',
  '/learn/storing-supplies': 'product:sharps-container-wall',
  '/learn/wound-dressing-types': 'product:non-adherent-dressings',
- '/learn/alcohol-swabs-and-wipes': 'product:alcohol-swabs',
+ '/learn/alcohol-swabs-and-wipes': 'product:alcohol-swab-packs',
  '/learn/medical-tape-types': 'product:fixation-tape',
  '/learn/bandage-types': 'product:crepe-bandages',
  '/learn/surgical-mask-levels': 'product:surgical-masks',

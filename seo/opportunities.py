@@ -49,6 +49,7 @@ SNAPSHOT = ROOT / 'seo' / 'gsc-snapshot.json'
 QUEUE = ROOT / 'seo' / 'queue.json'
 LEDGER = ROOT / 'seo' / 'ledger.json'
 LASTMOD = ROOT / 'gen' / 'lastmod.json'
+INSPECTIONS = ROOT / 'seo' / 'url-inspections.json'
 BRIEFS = ROOT / 'seo' / 'briefs'
 
 # Days before the same cluster can be briefed again.
@@ -618,7 +619,7 @@ def cluster(rows):
     return out
 
 
-def ready(c, recent=None, open_briefs=None):
+def ready(c, recent=None, open_briefs=None, *, for_inspection=False):
     """A cluster is only publishable when every term in it has been cleared."""
     recent = recent or {}
     open_briefs = open_briefs or {}
@@ -636,44 +637,95 @@ def ready(c, recent=None, open_briefs=None):
     if c['held']:
         return False, 'the safety triage rejected %s' % ', '.join(c['held'][:3])
     if c['unjudged']:
-        return False, ('%d term%s in this cluster have never been judged. Run '
-                       'seo/triage.py first.'
+        return False, ('%d term%s in this cluster need a recorded safety judgement '
+                       'before briefing.'
                        % (c['unjudged'], '' if c['unjudged'] == 1 else 's'))
     if c['action'] == 'optimise':
         return False, 'already inside the top %d, so this is an edit rather than a brief' % ALREADY_OURS
-    # A day's writing cannot fix a page Google has never fetched. Search Console
-    # says /shop/syringes-needles was last crawled on 22 September, eight weeks
-    # ago, while the 91 URL sitemap is downloaded cleanly and Google declines to
-    # visit. The page is correct and index,follow. Rewriting it changes nothing
-    # that is actually holding it back, and on 17 November every single job this
-    # function would have allowed was one of these: the loop's only legal moves
-    # were three guaranteed wasted days. Refusing them is what makes the queue
-    # tell the truth about the real blocker instead of inventing work.
-    if c.get('action_kind') == 'expand_unseen':
-        return False, ('Google has never shown %s for anything, so this is a '
-                       'crawl problem and writing will not fix it'
+    # Missing impressions alone do not tell us whether Google fetched the page.
+    if c.get('action_kind') == 'expand_unseen' and not for_inspection:
+        return False, ('no impressions for %s in this snapshot. Check indexing '
+                       'and discovery before considering a rewrite'
                        % (c.get('page') or 'the page'))
     return True, ''
 
 
-def near_misses(page, snapshot):
-    """What Google already shows this page for and it does not answer.
+def recrawl_hold(page, stamps, inspections, today):
+    """A crawl and an edit on the same day cannot be ordered from dates alone."""
+    changed = stamps.get(page, {}).get('date')
+    crawled = inspections.get('pages', {}).get(page)
+    if not changed:
+        return 'check indexability and the sitemap entry'
+    if not crawled:
+        return 'inspect the URL to confirm a crawl after %s' % changed
+    try:
+        updated, fetched, now = map(datetime.date.fromisoformat, (changed, crawled, today))
+        if updated <= now and fetched <= now:
+            if fetched > updated:
+                return ''
+            return 'last recorded crawl %s, latest edit %s' % (crawled, changed)
+    except (TypeError, ValueError):
+        pass
+    return 'check invalid or future crawl and modification dates'
 
-    The most useful lines in a brief. Ahrefs says what the market searches; this
-    says what the market searched, saw this page offered, and did not click.
-    """
+
+def prioritise(clusters, recent, open_briefs, stamps, inspections, today, snapshot):
+    """Surface inspection work without bypassing safety, cooldown or unseen holds."""
+    import performance
+    totals = collections.Counter()
+    for row in performance.tidy(snapshot or {}):
+        totals[row['path']] += row['impressions']
+    jobs, blocked, checks = [], [], []
+    for c in clusters:
+        ok, reason = ready(c, recent, open_briefs)
+        if c['action'] == 'expand' and ready(c, recent, open_briefs, for_inspection=True)[0]:
+            page = c['page']
+            hold = recrawl_hold(page, stamps, inspections, today)
+            if hold:
+                checks.append({'page': page, 'impressions': totals[page], 'reason': hold})
+                reason = 'URL inspection needed. ' + hold
+                ok = False
+        if ok:
+            jobs.append(c)
+        else:
+            blocked.append((c, reason))
+    checks.sort(key=lambda item: -item['impressions'])
+    return jobs, blocked, checks
+
+
+def data_ages(today, keywords, gaps, weights, snapshot, inspections):
+    """Show the age of the evidence separately from the brief's creation date."""
+    def age(data, field):
+        value = (data or {}).get(field)
+        try:
+            days = (datetime.date.fromisoformat(today) - datetime.date.fromisoformat(value)).days
+        except (ValueError, TypeError):
+            return 'date unknown'
+        return '%s (%d days old)' % (value, days) if days >= 0 else 'future date, check source'
+
+    return {'Keywords': age(keywords, 'pulled'), 'Competitor gaps': age(gaps, 'pulled'),
+            'Weights': age(weights, 'updated'), 'Search Console period ending': age(snapshot, 'end'),
+            'Search Console pull': age(snapshot, 'pulled'),
+            'URL inspections': age(inspections, 'checked')}
+
+
+def near_misses(page, snapshot, allowed=None):
+    """Prioritise observed demand in positions 4 to 20 within cleared terms."""
+
     if not page or not snapshot:
         return []
     import performance
-    records = [r for r in performance.tidy(snapshot) if r['path'] == page]
+    records = [r for r in performance.tidy(snapshot) if r['path'] == page
+               and (allowed is None or r['query'].casefold() in allowed)]
     deep = [r for r in records if r['position'] > performance.STRIKING[1]]
     close = [r for r in records
              if performance.STRIKING[0] <= r['position'] <= performance.STRIKING[1]]
-    return (sorted(close, key=lambda r: r['position'])
-            + sorted(deep, key=lambda r: r['position']))[:20]
+    def priority(r):
+        return -r['impressions'], r['position'], r['query']
+    return (sorted(close, key=priority) + sorted(deep, key=priority))[:20]
 
 
-def brief(c, today, snapshot=None):
+def brief(c, today, snapshot=None, ages=None):
     """Everything the writer needs, so nothing is decided twice."""
     import feature
 
@@ -684,9 +736,13 @@ def brief(c, today, snapshot=None):
     a('# %s' % ('Expand %s' % page if c['action'] == 'expand' else
                 'New page for "%s"' % c['target']))
     a('')
-    a('Generated %s by seo/opportunities.py. Every number here came from '
-      'seo/keywords-au.json, seo/competitor-gaps.json or seo/gsc-snapshot.json. '
-      'Nothing in it is a guess.' % today)
+    a('Generated %s by seo/opportunities.py. Search volumes and scores are estimates.' % today)
+    if ages:
+        a('')
+        a('## Age of the evidence')
+        a('')
+        for source, freshness in ages.items():
+            a('- %s, %s' % (source, freshness))
     a('')
     a('## The job')
     a('')
@@ -700,18 +756,19 @@ def brief(c, today, snapshot=None):
     if c['rivals']:
         a('- **Held by**: %s' % ', '.join(c['rivals']))
     a('')
-    misses = near_misses(page, snapshot)
+    cleared = {m['keyword'].casefold() for m in c['members']
+               if (m.get('safe_to_target') or 0) >= SAFE_ENOUGH}
+    misses = near_misses(page, snapshot, cleared)
     if misses:
-        a('## What Google already shows this page for, and it does not answer')
+        a('## Queries for this page in Search Console')
         a('')
-        a('These came out of Search Console, not out of a keyword tool. Every one is '
-          'a real search where this page was offered and was not good enough. Answer '
-          'them in the page, in plain words, and do not pad.')
+        a('Check whether the page already answers these searches. Impressions alone '
+          'cannot tell you whether the copy needs work.')
         a('')
-        a('| the actual search | position | impressions |')
-        a('| --- | --- | --- |')
+        a('| search | position | impressions | clicks |')
+        a('| --- | --- | --- | --- |')
         for m in misses:
-            a('| %s | %.0f | %d |' % (m['query'], m['position'], m['impressions']))
+            a('| %s | %.1f | %d | %d |' % (m['query'], m['position'], m['impressions'], m['clicks']))
         a('')
 
     a('## The market terms this cluster covers')
@@ -738,7 +795,7 @@ def brief(c, today, snapshot=None):
     a('- **An email sign-up**, from `gen/capture.py`, with the interest tag set so '
       'the contact can be segmented later.')
     a('- **Inbound links from at least two pages that already rank.** Run '
-      '`python seo/internal_links.py` after writing and apply what it suggests.')
+      '`python seo/internal_links.py --dry-run` and review the candidates for relevance.')
     a('- **Australian spelling, no em dashes, no emoji.**')
     a('')
     a('## The house rules that apply to every page')
@@ -753,14 +810,12 @@ def brief(c, today, snapshot=None):
     a('')
     a('## Before it goes live')
     a('')
-    a('```')
-    a('python gen/build.py && python gen/guides.py    # or the full build order')
-    a('python checks/compliance.py --only %s          # the TGA language gate'
-      % (page or '/learn/'))
-    a('node checks/seocheck.mjs && node checks/depth.mjs && node checks/linkcheck.mjs')
-    a('```')
-    a('')
-    a('A compliance finding blocks publication. It is not advisory.')
+    a('1. Run the full build and checks in `.github/workflows/daily-seo.yml`.')
+    a('2. Record sources for factual claims. Give an independent reviewer the rendered '
+      'copy of each changed page, including its title, description and FAQs, and '
+      'the eleven questions in `seo/copy-review.md`.')
+    a('3. Hold publication for any finding or uncertainty. Revise and repeat the review '
+      'until every answer passes. Record the result and page count in `seo/evergreen-plan.md`.')
     a('')
     return '\n'.join(lines)
 
@@ -777,6 +832,8 @@ def main():
     weights = read(WEIGHTS)
     triage = read(TRIAGE)
     snapshot = read(SNAPSHOT)
+    stamps = read(LASTMOD, {}) or {}
+    inspections = read(INSPECTIONS, {}) or {}
 
     import internal_links
     pages = internal_links.load()
@@ -793,19 +850,29 @@ def main():
                                       ('weights', weights), ('triage', triage),
                                       ('search console', snapshot)] if v) or 'none'))
 
-    print('%-9s %8s %7s %-34s %s' % ('action', 'score', 'volume', 'target', 'cluster'))
+    ages = data_ages(today, keywords, gaps, weights, snapshot, inspections)
+    for source, freshness in ages.items():
+        print('  %s, %s' % (source, freshness))
+
+    print('\n%-9s %8s %7s %-34s %s' % ('action', 'score', 'volume', 'target', 'cluster'))
     led = ledger()
     recent = on_cooldown(led, today)
     open_briefs = still_open(led)
+    actionable, blocked, checks = prioritise(
+        clusters, recent, open_briefs, stamps, inspections, today, snapshot)
+    queue = {'date': today, 'evidence': ages, 'inspections_needed': checks,
+             'clusters': clusters, 'actionable': [c['key'] for c in actionable]}
     for c in clusters[:args.top]:
-        ok, _ = ready(c, recent, open_briefs)
+        ok = c in actionable
         print('%-9s %8.1f %7d %-34s %s%s'
               % (c['action'], c['score'], c['volume'], c['target'][:34],
                  c['key'], '' if ok else '  (held)'))
 
-    actionable = [c for c in clusters if ready(c, recent, open_briefs)[0]]
-    blocked = [(c, ready(c, recent, open_briefs)[1])
-               for c in clusters if not ready(c, recent, open_briefs)[0]]
+    if checks:
+        print('\nInspect these URLs in Search Console before considering edits. '
+              'Record the last crawl in seo/url-inspections.json.')
+        for item in checks[:args.top]:
+            print('  %(impressions)5d impressions  %(page)s  %(reason)s' % item)
 
     if open_briefs:
         print('\n%d brief%s outstanding, written and never carried out:'
@@ -830,11 +897,13 @@ def main():
         for c, reason in blocked:
             if 'still outstanding' in reason:
                 k = 'a brief already written and never carried out'
-            elif 'crawl problem' in reason:
-                k = 'a page Google has never fetched, which writing cannot fix'
+            elif 'URL inspection needed' in reason:
+                k = 'a page awaiting inspection or a confirmed recrawl'
+            elif 'no impressions' in reason:
+                k = 'a page without impressions in this snapshot'
             elif 'not something the catalogue sells' in reason:
                 k = 'a term the catalogue does not stock'
-            elif 'never been judged' in reason:
+            elif 'recorded safety judgement' in reason:
                 k = 'a term the safety triage has not judged yet'
             else:
                 k = 'other'
@@ -844,16 +913,8 @@ def main():
               % (len(blocked), ' is' if len(blocked) == 1 else 's are'))
         for k, n in sorted(kinds.items(), key=lambda kv: -kv[1]):
             print('  %3d  %s' % (n, k))
-        if open_briefs:
-            print('\nThe %d outstanding brief%s %s the backlog. Writing %s is the '
-                  'next useful day of work, not choosing a new target.'
-                  % (len(open_briefs), '' if len(open_briefs) == 1 else 's',
-                     'is' if len(open_briefs) == 1 else 'are',
-                     'it' if len(open_briefs) == 1 else 'one of them'))
         if args.write:
-            QUEUE.write_text(json.dumps({'date': today, 'clusters': clusters,
-                                         'actionable': []}, indent=1) + '\n',
-                             encoding='utf-8')
+            QUEUE.write_text(json.dumps(queue, indent=1) + '\n', encoding='utf-8')
         return 0
 
     job = actionable[0]
@@ -867,12 +928,9 @@ def main():
         BRIEFS.mkdir(exist_ok=True)
         slug = re.sub(r'[^a-z0-9]+', '-', job['target'].lower()).strip('-')
         out = BRIEFS / ('%s-%s.md' % (today, slug))
-        out.write_text(brief(job, today, snapshot), encoding='utf-8')
-        QUEUE.write_text(json.dumps({'date': today, 'job': job['key'],
-                                     'brief': str(out.relative_to(ROOT)),
-                                     'clusters': clusters,
-                                     'actionable': [c['key'] for c in actionable]},
-                                    indent=1) + '\n', encoding='utf-8')
+        out.write_text(brief(job, today, snapshot, ages), encoding='utf-8')
+        queue.update({'job': job['key'], 'brief': str(out.relative_to(ROOT))})
+        QUEUE.write_text(json.dumps(queue, indent=1) + '\n', encoding='utf-8')
         led['entries'] = ([{'date': today, 'cluster': job['key'],
                             'target': job['target'], 'action': job['action'],
                             'page': job['page'],
