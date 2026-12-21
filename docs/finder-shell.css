@@ -1,0 +1,18 @@
+/* Loaded only by the Finder and the pen needle product page. */
+body [data-gp-header][data-gp-scrolled]{background:#151515}
+[data-gp-header]>div:first-child,[data-gp-header] [data-gp-pill],footer{background:#151515!important;border-color:#353535!important}
+[data-gp-header]>div:first-child,footer{color:#d0d0d0!important}
+[data-gp-header] [data-gp-pill]{border-radius:12px!important}
+[data-gp-header] a,[data-gp-header] button,[data-gp-header] [data-gp-navpanel],footer a{filter:grayscale(1)}
+[data-gp-header] [data-gp-desktoponly]:is(span){color:#aaa!important}
+main>section:has([data-gp-subscribe]:not([data-gp-product]))>div>div:first-child{filter:grayscale(1)}
+/* Keep the selected pack visible on the pen needle page. */
+#buy [data-gp-choice]{border-color:#aaa;border-radius:8px;background:#fff;color:#111}
+#buy [data-gp-choice]:hover{border-color:#111}
+#buy [data-gp-choice][aria-pressed=true]{background:#153f85;border-color:#153f85;color:#fff}
+#buy [data-gp-choice]:focus-visible{outline-color:#153f85}
+#buy [data-gp-jump],#buy [role=group]>div:first-child,#buy #product-alert a{color:#181818!important}
+#buy>div:first-child>span{color:#fff!important;background:#222!important;border-radius:5px!important}
+#buy #product-alert :is(button,input){border-radius:8px!important}
+[data-gp-gallery] img,main .gp-format,main #syringe-packs{filter:grayscale(1)}
+[data-gp-gallery]>div{border-radius:12px!important}

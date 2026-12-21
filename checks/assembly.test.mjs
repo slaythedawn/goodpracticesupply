@@ -52,7 +52,9 @@ function inspect(mesh) {
     }
     assert.ok(pixels>0);
     const span=Math.max(...columns)-Math.min(...columns)+1;
-    return {span,height:rows.size,gaps:span-columns.size,pixels};
+    let pieces=0;
+    for(const col of columns)if(!columns.has(col-1))pieces++;
+    return {span,height:rows.size,gaps:span-columns.size,pixels,pieces};
   };
 }
 
@@ -100,5 +102,37 @@ test('fixed barrels change girth independently of the needle and keep a fixed jo
       shaft.push(tip);
     }
     assert.deepEqual(shaft[0],shaft[1]);
+  }
+});
+
+test('each pen tip fits the illustration and separates from the body and cover',()=>{
+  for(const size of ['32G × 4mm','31G × 5mm','31G × 8mm']){
+    const full=geometry({device:'pen',size}), tip=geometry({device:'pen',size,tipOnly:true});
+    assert.ok(full.count>tip.count && full.left<0 && tip.left===0);
+    const penView=inspect(full), tipView=inspect(tip);
+    const joined=penView(), close=tipView();
+    assert.equal(joined.pieces,1);
+    assert.equal(close.pieces,1);
+    assert.ok(close.height>joined.height*2);
+    assert.equal(penView(0,1).pieces,3);
+    assert.equal(tipView(0,1).pieces,2);
+    assert.deepEqual(penView(),joined);
+    assert.deepEqual(tipView(),close);
+  }
+});
+
+test('the only colour accent on the models belongs to the pen hub',()=>{
+  for(const device of ['fixed','separate','barrel','pen']){
+    const {buffer:b,left,right}=geometry({device,size:''});
+    let blue=false;
+    for(let i=0;i<b.length;i+=12){
+      const r=b[i+6],g=b[i+7],v=b[i+8];
+      if(r===g && g===v)continue;
+      assert.ok(r<g && g<v && v<.6);
+      // The hub stays in the centre while the pen and cover move apart.
+      assert.ok(Math.abs(b[i+11]+(left+right)/2)<1e-6);
+      blue=true;
+    }
+    assert.equal(blue,device==='pen');
   }
 });

@@ -92,6 +92,10 @@ def product_page(file, product, path):
     original = file.read_text(encoding='utf-8')
     draw = gauzechoices if slug == 'sterile-gauze-swabs' else visualchoices
     with_choices = draw.decorate(original, product)
+    if slug == 'pen-needles':
+        theme = '<link rel="stylesheet" href="/finder-shell.css">'
+        if theme not in with_choices:
+            with_choices = replace_once(with_choices, '</head>', theme + '\n</head>')
     if with_choices != original:
         file.write_text(with_choices, encoding='utf-8')
     panels = (syringepacks.product(slug) + dressingpacks.block(path)

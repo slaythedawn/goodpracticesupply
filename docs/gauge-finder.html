@@ -15,6 +15,7 @@
 <script>window.__resources={"https://unpkg.com/react@18.3.1/umd/react.production.min.js":"/vendor/react.production.min.js","https://unpkg.com/react-dom@18.3.1/umd/react-dom.production.min.js":"/vendor/react-dom.production.min.js"};</script>
 <script src="/support.js"></script>
 <script src="/search.js" defer></script>
+<link rel="stylesheet" href="/finder-shell.css">
 <script src="/assembly-render.js" defer></script>
 <script>
 (function () {
@@ -134,60 +135,60 @@
     [data-gp-wordmark] { display: none !important; }
     [data-gp-pill] { padding: 10px 10px !important; gap: 10px !important; }
   }
-#finder{color:#17392e;max-width:1340px;margin:auto;padding:clamp(24px,3vw,46px) clamp(20px,5vw,66px) 48px}
+#finder{color:#111;max-width:1340px;margin:auto;padding:clamp(24px,3vw,46px) clamp(20px,5vw,66px) 48px}
 #finder button{font:inherit;color:inherit;cursor:pointer;background:transparent;border:0;padding:0;text-align:left;min-height:44px}
 #finder button:disabled{cursor:default}
-#finder :is(a,button):focus-visible{outline:3px solid #3b8266;outline-offset:3px}
+#finder :is(a,button):focus-visible{outline:3px solid #153f85;outline-offset:3px}
 #finder h1,#finder h2,#finder h3,#finder p{margin:0}
 #finder h1{font:600 clamp(34px,4vw,54px)/1.02 Archivo,sans-serif;letter-spacing:-.049em}
 #finder h2{font-size:clamp(23px,2.2vw,30px);letter-spacing:-.035em;line-height:1.1}
-#finder p{font-size:16px;line-height:1.5;color:#42584f}
+#finder p{font-size:16px;line-height:1.5;color:#434343}
 #finder .gf-lead{margin:12px 0 26px;max-width:68ch;font-size:clamp(16px,1.42vw,18px)}
 #finder .gf-dashboard{display:grid;align-items:start;grid-template-columns:1.28fr 1fr;gap:clamp(20px,3vw,38px)}
 #finder .gf-panel{min-width:0}
 #finder .gf-tabs{display:grid;grid-template-columns:1.18fr 1fr 1fr;gap:6px;margin:0 0 26px}
-#finder .gf-tabs button{display:flex;align-items:center;gap:8px;font-weight:600;font-size:15px;min-width:0;padding:6px 0 13px;border-bottom:3px solid #c6d6cd}
-#finder .gf-tabs [aria-current=step]{border-color:#195342}
-#finder .gf-tabs button:disabled{color:#68766e}
-#finder .gf-num{display:inline-grid;place-items:center;width:27px;height:27px;background:#e5eee8;border-radius:100%;font-size:14px;font-weight:600}
-#finder .gf-tabs [aria-current=step] .gf-num{background:#143b30;color:white}
+#finder .gf-tabs button{display:flex;align-items:center;gap:8px;font-weight:600;font-size:15px;min-width:0;padding:6px 0 13px;border-bottom:3px solid #d4d4d4}
+#finder .gf-tabs [aria-current=step]{border-color:#111}
+#finder .gf-tabs button:disabled{color:#666}
+#finder .gf-num{display:inline-grid;place-items:center;width:27px;height:27px;background:#e9e9e9;border-radius:100%;font-size:14px;font-weight:600}
+#finder .gf-tabs [aria-current=step] .gf-num{background:#111;color:white}
 #finder .gf-options{display:grid;gap:10px;margin:18px 0 10px}
-#finder .gf-choice{display:flex;align-items:center;min-height:86px;width:100%;background:white;border-radius:18px;padding:10px 18px 10px 12px;border:1px solid #c9d8cf;gap:18px;transition:background-color .2s,border-color .2s}
-#finder .gf-choice:is(:hover,[aria-pressed=true]){background:#ecf5ef;border-color:#276148}
-#finder .gf-picture{display:grid;place-items:center;width:102px;flex-shrink:0;border-radius:12px;background:#edf4ef;overflow:hidden}
+#finder .gf-choice{display:flex;align-items:center;min-height:86px;width:100%;background:white;border-radius:10px;padding:10px 18px 10px 12px;border:1px solid #cdcdcd;gap:18px;transition:background-color .2s,border-color .2s}
+#finder .gf-choice:is(:hover,[aria-pressed=true]){background:#fff;border-color:#153f85}
+#finder .gf-picture{display:grid;place-items:center;width:102px;flex-shrink:0;border-radius:7px;background:#eee;overflow:hidden}
 #finder svg{display:block;width:100%;height:auto}
 #finder .gf-name{display:block;font-size:18px;line-height:1.18;font-weight:600;letter-spacing:-.02em}
-#finder .gf-detail{display:block;font-size:14px;line-height:1.35;color:#51635a;margin-top:5px}
+#finder .gf-detail{display:block;font-size:14px;line-height:1.35;color:#515151;margin-top:5px}
 #finder .gf-arrow{font-size:22px;margin-left:auto}
 #finder .gf-sizes{grid-template-columns:repeat(2,minmax(0,1fr))}
 #finder .gf-sizes button{display:grid;gap:6px;align-content:center;min-height:94px;padding:16px}
 #finder .gf-sizes .gf-name{font-size:20px}
 #finder .gf-sizes .gf-detail{margin:0}
 #finder .gf-helper{display:flex;flex-wrap:wrap;align-items:center;gap:6px 24px;font-size:15px}
-#finder .gf-helper a,#finder .gf-helper button,#finder .gf-under a{display:inline-flex;align-items:center;text-decoration:underline;text-underline-offset:3px;min-height:44px;color:#205a46}
-#finder .gf-kit{background:#15382e;color:#fff;padding:clamp(18px,2vw,28px);border-radius:26px;min-width:0}
+#finder .gf-helper a,#finder .gf-helper button,#finder .gf-under a{display:inline-flex;align-items:center;text-decoration:underline;text-underline-offset:3px;min-height:44px;color:#242424}
+#finder .gf-kit{background:#151515;color:#fff;padding:clamp(18px,2vw,28px);border-radius:10px;min-width:0}
 #finder .gf-title{display:flex;align-items:center;justify-content:space-between;gap:12px;margin:-4px 0 14px}
-#finder .gf-kit :is(button,a):focus-visible{outline-color:#b3ead2}
-#finder .gf-kit :is(.gf-reset,.gf-copy){font-size:14px;text-decoration:underline;text-underline-offset:4px;color:#d9eee3}
-#finder .gf-visual{position:relative;display:flex;align-items:center;justify-content:center;gap:10px;border-radius:17px;background:radial-gradient(ellipse at 50% 30%,#f4faf6,#dceae1);overflow:hidden;padding:12px;min-height:148px}
+#finder .gf-kit :is(button,a):focus-visible{outline-color:#fff}
+#finder .gf-kit :is(.gf-reset,.gf-copy){font-size:14px;text-decoration:underline;text-underline-offset:4px;color:#e0e0e0}
+#finder .gf-visual{position:relative;display:flex;align-items:center;justify-content:center;gap:10px;border-radius:10px;background:#ededed;overflow:hidden;padding:12px;min-height:148px}
 #finder .gf-visual svg{max-width:42%;max-height:152px}
 #finder .gf-visual[data-group="all"] svg{max-width:31%;max-height:115px}
 #finder .gf-lines{padding:17px 0 0;font-size:18px;font-weight:600;letter-spacing:-.01em}
-#finder .gf-lines small{color:#d2e6da;font-weight:400;display:block;margin-top:5px;font-size:15px;line-height:1.4;letter-spacing:normal}
-#finder .gf-cta{display:flex;align-items:center;justify-content:center;gap:12px;background:#bde7ce;border-radius:30px;color:#143026;font-size:16px;font-weight:600;padding:16px 14px;line-height:1.2;margin:15px 0 9px;text-align:center}
+#finder .gf-lines small{color:#d5d5d5;font-weight:400;display:block;margin-top:5px;font-size:15px;line-height:1.4;letter-spacing:normal}
+#finder .gf-cta{display:flex;align-items:center;justify-content:center;gap:12px;background:#fff;border-radius:7px;color:#111;font-size:16px;font-weight:600;padding:16px 14px;line-height:1.2;margin:15px 0 9px;text-align:center}
 #finder .gf-cta:hover{background:#fff}
-#finder .gf-status{font-size:14px;line-height:1.45;color:#d2e6da}
-#finder .gf-extra{padding:17px 0 0;margin-top:20px;border-top:1px solid #416255}
+#finder .gf-status{font-size:14px;line-height:1.45;color:#d5d5d5}
+#finder .gf-extra{padding:17px 0 0;margin-top:20px;border-top:1px solid #484848}
 #finder .gf-extra h3{font-size:16px;margin:0 0 10px;letter-spacing:-.01em}
 #finder .gf-item{display:flex;align-items:center;gap:12px;margin-top:8px}
-#finder .gf-item .gf-picture{width:64px;border-radius:10px}
+#finder .gf-item .gf-picture{width:64px;border-radius:7px}
 #finder .gf-item button{display:flex;width:100%;align-items:center;gap:12px;font-weight:500;font-size:15px}
-#finder .gf-item button>span:last-child{margin-left:auto;display:flex;align-items:center;justify-content:center;border:1px solid #89ac9a;border-radius:24px;padding:7px 12px;min-width:56px;font-size:14px}
-#finder .gf-item [aria-pressed=true]>span:last-child{background:#d1edda;color:#143026}
-#finder .gf-inline{display:inline-block;padding:10px 0 10px 76px;font-size:14px;text-decoration:underline;text-underline-offset:3px;color:#d2f3df}
-#finder .gf-help{padding:18px;background:#e6f0e9;border-radius:16px;line-height:1.48;margin:12px 0}
+#finder .gf-item button>span:last-child{margin-left:auto;display:flex;align-items:center;justify-content:center;border:1px solid #999;border-radius:10px;padding:7px 12px;min-width:56px;font-size:14px}
+#finder .gf-item [aria-pressed=true]>span:last-child{background:#fff;color:#111}
+#finder .gf-inline{display:inline-block;padding:10px 0 10px 76px;font-size:14px;text-decoration:underline;text-underline-offset:3px;color:#fff}
+#finder .gf-help{padding:18px;background:#eee;border-radius:10px;line-height:1.48;margin:12px 0}
 #finder .gf-help a{display:inline-block;padding-top:12px;text-decoration:underline;font-weight:600}
-#finder .gf-under{margin-top:34px;border-top:1px solid #d5ded7;padding-top:30px;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:26px 46px}
+#finder .gf-under{margin-top:34px;border-top:1px solid #ccc;padding-top:30px;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:26px 46px}
 #finder .gf-under p{margin-top:9px}
 #finder .gf-under h2{font-size:22px}
 #finder .gf-review{display:flex;gap:10px;align-items:center;justify-content:space-between;margin:9px 0 0}
@@ -208,14 +209,14 @@
  #finder .gf-tabs button{font-size:14px;gap:6px;padding-bottom:9px}
  #finder .gf-num{width:23px;height:23px;font-size:13px}
  #finder .gf-options{margin:14px 0 3px;gap:8px}
- #finder .gf-choice{gap:11px;padding:8px 11px 8px 8px;min-height:69px;border-radius:15px}
- #finder .gf-choice .gf-picture{width:74px;border-radius:10px}
+ #finder .gf-choice{gap:11px;padding:8px 11px 8px 8px;min-height:69px;border-radius:10px}
+ #finder .gf-choice .gf-picture{width:74px;border-radius:7px}
  #finder .gf-name{font-size:16px}
  #finder .gf-detail{font-size:13px;margin-top:3px}
  #finder .gf-sizes button{min-height:77px;padding:11px 10px}
  #finder .gf-sizes .gf-name{font-size:17px}
  #finder .gf-title{margin:-6px 0 8px}
- #finder .gf-kit{border-radius:21px}
+ #finder .gf-kit{border-radius:10px}
  #finder .gf-visual{min-height:82px;padding:8px}
  #finder .gf-visual svg{max-height:86px}
  #finder .gf-helper{font-size:14px;gap:0 13px}
@@ -235,22 +236,22 @@
 #finder .gf-sizes img,#finder .gf-needle{width:100%;height:auto;max-width:330px;display:block;margin:auto}
 #finder .gf-sizes button{justify-items:center;text-align:center}
 #finder .gf-sizes .gf-name{font-variant-numeric:tabular-nums}
-#finder .gf-sizes [aria-pressed=true]{box-shadow:inset 0 0 0 1px #276148}
-#finder .gf-comparison{font-size:14px;line-height:1.4;margin:10px 0;color:#42584f}
+#finder .gf-sizes [aria-pressed=true]{box-shadow:inset 0 0 0 1px #153f85}
+#finder .gf-comparison{font-size:14px;line-height:1.4;margin:10px 0;color:#434343}
 #finder .gf-picture img{display:block;width:86%;height:auto}
 #finder .gf-visual{flex-direction:column;gap:6px}
 #finder .gf-drawing{width:100%;display:flex;gap:8px;align-items:center;justify-content:center}
-#finder .gf-drawing .gf-profile{width:100%;min-width:0;text-align:center;color:#15382e}
-#finder .gf-profile b{display:inline-block;font-size:16px;font-weight:600;border-radius:20px;padding:4px 12px;background:white}
+#finder .gf-drawing .gf-profile{width:100%;min-width:0;text-align:center;color:#151515}
+#finder .gf-profile b{display:inline-block;font-size:16px;font-weight:600;border-radius:10px;padding:4px 12px;background:white}
 #finder .gf-pack{width:28%;max-width:120px;flex:none}
-#finder .gf-extras{display:flex;align-items:center;justify-content:center;gap:16px;width:100%;border-top:1px solid #c5d9cd;padding-top:6px}
+#finder .gf-extras{display:flex;align-items:center;justify-content:center;gap:16px;width:100%;border-top:1px solid #c5c5c5;padding-top:6px}
 #finder .gf-added{width:72px;flex:none}
 #finder .gf-visual .gf-added svg{max-width:100%;width:100%}
 #finder .gf-peek{display:none}
 #finder .gf-under p a{display:inline;min-height:0}
 #finder .gf-lines small{overflow-wrap:anywhere}
 @media(max-width:860px){
- #finder .gf-peek{display:flex;align-items:center;gap:12px;background:#e5f0e9;border-radius:14px;padding:10px 12px;margin:12px 0 0;font-size:15px;font-weight:600}
+ #finder .gf-peek{display:flex;align-items:center;gap:12px;background:#eee;border-radius:7px;padding:10px 12px;margin:12px 0 0;font-size:15px;font-weight:600}
  #finder .gf-peek img{width:50%;max-width:250px;flex:none}
  #finder .gf-peek small{display:block;font-weight:400;font-size:13px;margin:0 0 4px}
  #finder .gf-visual{min-height:124px}
@@ -274,25 +275,25 @@
 #finder .gf-dashboard[data-guide=true] .gf-studio{display:none}
 #finder .gf-panel{grid-area:panel}
 #finder .gf-kit{grid-area:kit}
-#finder .gf-view{border:1px solid #c6dbce;padding:18px 20px 16px;border-radius:24px;background:radial-gradient(ellipse at 47% 30%,#fcfffa,#deeee4 78%)}
+#finder .gf-view{border:1px solid #d6d6d6;padding:18px 20px 16px;border-radius:10px;background:#ededed}
 #finder .gf-caption{display:flex;align-items:center;justify-content:space-between;gap:6px;font-size:17px;font-weight:600;letter-spacing:-.02em}
-#finder .gf-caption span:last-child{border-radius:12px;padding:5px 9px;background:#fff9;font:500 13px/1.3 'IBM Plex Mono',monospace;white-space:nowrap}
+#finder .gf-caption span:last-child{border-radius:7px;padding:5px 9px;background:#fff;font:500 13px/1.3 'IBM Plex Mono',monospace;white-space:nowrap}
 #finder #gp-assembly{display:block;width:100%;height:auto;aspect-ratio:2.35}
 #finder .gf-tools,#finder .gf-chips{display:flex;flex-wrap:wrap;gap:6px}
 #finder .gf-tools{justify-content:center}
-#finder :is(.gf-tools,.gf-chips) button{border-radius:30px;border:1px solid #a5c3b4;background:#fff;color:#154537;font-size:14px;font-weight:600;padding:8px 14px;min-height:42px}
-#finder :is(.gf-tools,.gf-chips) button:is(:hover,[aria-pressed=true]),#finder .gf-primary{color:white;background:#195343;border-color:#195343}
+#finder :is(.gf-tools,.gf-chips) button{border-radius:7px;border:1px solid #aaa;background:#fff;color:#1c1c1c;font-size:14px;font-weight:600;padding:8px 14px;min-height:42px}
+#finder :is(.gf-tools,.gf-chips) button:is(:hover,[aria-pressed=true]),#finder .gf-primary{color:white;background:#153f85;border-color:#153f85}
 #finder .gf-key{font-size:15px;line-height:1.38;max-width:47ch;margin:15px auto 4px;text-align:center}
-#finder .gf-fine{font-size:13px;text-align:center;color:#415c50}
-#finder .gf-unsure{display:flex;justify-content:space-between;gap:12px;align-items:center;padding:12px 16px;margin:14px 0;border-radius:12px;width:100%;font-size:16px;font-weight:600;background:#d9eddf}
-#finder .gf-unsure:hover{background:#c8e4d2}
-#finder .gf-lookup,#finder .gf-result{display:flex;justify-content:space-between;align-items:center;width:100%;font-size:16px;font-weight:600;border-radius:12px;border:1px solid #bed5c8;padding:11px 16px;gap:8px}
+#finder .gf-fine{font-size:13px;text-align:center;color:#505050}
+#finder .gf-unsure{display:flex;justify-content:space-between;gap:12px;align-items:center;padding:12px 16px;margin:14px 0;border-radius:7px;width:100%;font-size:16px;font-weight:600;background:#eee}
+#finder .gf-unsure:hover{background:#ddd}
+#finder .gf-lookup,#finder .gf-result{display:flex;justify-content:space-between;align-items:center;width:100%;font-size:16px;font-weight:600;border-radius:7px;border:1px solid #bbb;padding:11px 16px;gap:8px}
 #finder .gf-lookup{margin-top:-6px}
 #finder .gf-result{background:white;margin-top:8px}
 #finder .gf-marks{margin:20px 0 0}
-#finder .gf-lookup:hover,#finder .gf-result:hover{border-color:#185342;background:#f2f8f3}
-#finder .gf-questions,#finder .gf-note{background:#edf4ef;border-radius:16px;padding:18px;margin:15px 0}
-#finder .gf-questions{background:#f4f1e7}
+#finder .gf-lookup:hover,#finder .gf-result:hover{border-color:#111;background:#eee}
+#finder .gf-questions,#finder .gf-note{background:#eee;border-radius:10px;padding:18px;margin:15px 0}
+#finder .gf-questions{background:#ededed}
 #finder :is(.gf-guide,.gf-note) h3{font-weight:600;font-size:18px}
 #finder .gf-guide p,#finder .gf-note p{font-size:15px;margin-top:10px}
 #finder .gf-chips{margin:12px 0}
@@ -300,12 +301,12 @@
 #finder .gf-questions ol{padding-left:20px;margin:14px 0 0;line-height:1.45;font-size:15px}
 #finder .gf-questions li{margin:6px 0}
 #finder .gf-questions span{font-size:14px;margin-left:8px}
-#finder .gf-primary{border-radius:40px;padding:12px 22px;font-weight:600}
-#finder .gf-layers{display:grid;gap:3px;text-align:center;margin:15px 0;overflow:hidden;border-radius:12px;font-size:14px;font-weight:600;color:#553128}
-#finder .gf-layers span{padding:6px;background:#f0cbaf}
-#finder .gf-layers span:nth-child(2){padding:16px 6px;background:radial-gradient(#efcd83 26%,transparent 27%) 0 0/14px 14px,#ffe6a9}
-#finder .gf-layers span:last-child{padding:18px 6px;background:repeating-linear-gradient(163deg,#edb8aa 0 5px,#f3c4b7 5px 9px)}
-#finder .gf-layers[data-layer=fat] span:nth-child(2),#finder .gf-layers[data-layer=muscle] span:last-child{box-shadow:inset 0 0 0 3px #15382e;border-radius:7px}
+#finder .gf-primary{border-radius:7px;padding:12px 22px;font-weight:600}
+#finder .gf-layers{display:grid;gap:3px;text-align:center;margin:15px 0;overflow:hidden;border-radius:7px;font-size:14px;font-weight:600;color:#111}
+#finder .gf-layers span{padding:6px;background:#ccc}
+#finder .gf-layers span:nth-child(2){padding:16px 6px;background:radial-gradient(#c5c5c5 26%,transparent 27%) 0 0/14px 14px,#e5e5e5}
+#finder .gf-layers span:last-child{padding:18px 6px;background:repeating-linear-gradient(163deg,#aaa 0 5px,#bbb 5px 9px)}
+#finder .gf-layers[data-layer=fat] span:nth-child(2),#finder .gf-layers[data-layer=muscle] span:last-child{box-shadow:inset 0 0 0 3px #151515;border-radius:7px}
 #finder .gf-layers[data-layer=fat] span:nth-child(2):before,#finder .gf-layers[data-layer=muscle] span:last-child:before{content:"→  "}
 #finder .gf-visual{min-height:0}
 #finder .gf-lines{padding:0}
@@ -316,7 +317,7 @@
 #finder .gf-tabs{margin-bottom:18px}
 @media(max-width:860px){
   #finder .gf-dashboard{grid-template-columns:minmax(0,1fr);grid-template-rows:auto;grid-template-areas:"view" "panel" "kit";row-gap:18px}
-  #finder .gf-view{padding:12px;border-radius:18px}
+  #finder .gf-view{padding:12px;border-radius:10px}
   #finder .gf-caption{font-size:15px}
   #finder .gf-caption span:last-child{font-size:12px}
   #finder #gp-assembly{aspect-ratio:2.75;max-height:184px}
@@ -332,47 +333,46 @@
   #finder .gf-caption{font-size:13px}
 }
 /* Orbit view, purpose and site guide. */
-#finder .gf-view{background:radial-gradient(ellipse at 48% 31%,#fcfffe,#e0f0e9 70%,#d8ebe1);padding:16px}
-#finder .gf-stage{position:relative;margin:5px 0 8px;background:radial-gradient(ellipse 39% 6% at 48% 93%,#173e3224,transparent)}
-#finder .gf-stage #gp-assembly{aspect-ratio:1.96;width:100%;height:auto;max-height:none;cursor:grab;touch-action:none;border-radius:10px}
-#finder #gp-assembly:focus-visible{outline:2px solid #1f604a;outline-offset:-2px}
+#finder .gf-view{padding:16px}
+#finder .gf-stage{position:relative;margin:5px 0 8px;background:radial-gradient(ellipse 39% 6% at 48% 93%,#11111130,transparent)}
+#finder .gf-stage #gp-assembly{aspect-ratio:1.96;width:100%;height:auto;max-height:none;cursor:grab;touch-action:none;border-radius:7px}
+#finder #gp-assembly:focus-visible{outline:2px solid #153f85;outline-offset:-2px}
 #finder .gf-zoom{position:absolute;right:0;bottom:0;display:grid;grid-auto-flow:column;gap:4px}
-#finder .gf-zoom button{display:grid;place-items:center;min-height:38px;width:38px;background:#ffffffd9;border:1px solid #c0d8cb;border-radius:50%;font-weight:500;font-size:21px}
+#finder .gf-zoom button{display:grid;place-items:center;min-height:38px;width:38px;background:#ffffffd9;border:1px solid #aaa;border-radius:50%;font-weight:500;font-size:21px}
 #finder .gf-zoom button:disabled{opacity:.45}
 #finder .gf-tools button{padding:8px 12px}
-#finder .gf-tools button:first-child{background:#144837;color:white}
-#finder .gf-tools button:first-child[aria-pressed=true]{background:#ecf7f2;color:#194e3c;border-color:#194e3c}
+#finder .gf-tools button:first-child{background:#111;color:white}
 #finder .gf-fine{margin-top:7px;line-height:1.36}
 #finder .gf-key{max-width:48ch;margin:13px auto 0}
 #finder .gf-path>p{margin:9px 0;font-size:15px}
 #finder .gf-path h3{font-size:21px;font-weight:600;letter-spacing:-.03em;margin:20px 0 16px}
-#finder .gf-path .gf-chips{margin-bottom:14px;border-bottom:1px solid #cedfd5;padding-bottom:16px}
-#finder .gf-path button{background:#e8f3ec;border-color:#c5d9ca}
+#finder .gf-path .gf-chips{margin-bottom:14px;border-bottom:1px solid #ccc;padding-bottom:16px}
+#finder .gf-path button{background:#fff;border-color:#aaa}
 #finder .gf-map{display:flex;align-items:center;gap:15px;margin:14px 0}
 #finder .gf-body{width:46%;max-width:246px;flex:none}
 #finder .gf-body>svg{width:100%;height:auto;display:block}
 #finder .gf-body>div{display:grid;grid-template-columns:1fr 1fr;text-align:center;font-size:13px}
 #finder .gf-map .gf-chips{flex-direction:column;align-items:stretch;min-width:0;flex-grow:1;max-width:235px}
 #finder .gf-map button{line-height:1.2}
-#finder .gf-map[data-region=arm] .area-arm,#finder .gf-map[data-region=hip] .area-hip,#finder .gf-map[data-region=thigh] .area-thigh,#finder .gf-map[data-region=abdomen] .area-abdomen{fill:#349778}
-#finder .gf-layers[data-layer=skin] span:first-child{box-shadow:inset 0 0 0 3px #15382e;border-radius:7px}
+#finder .gf-map[data-region=arm] .area-arm,#finder .gf-map[data-region=hip] .area-hip,#finder .gf-map[data-region=thigh] .area-thigh,#finder .gf-map[data-region=abdomen] .area-abdomen{fill:#153f85}
+#finder .gf-layers[data-layer=skin] span:first-child{box-shadow:inset 0 0 0 3px #151515;border-radius:7px}
 #finder .gf-layers[data-layer=skin] span:first-child:before{content:"→  "}
-#finder .gf-lesson{padding:16px 18px;background:#edf5ef;border-radius:18px;margin-top:12px}
+#finder .gf-lesson{padding:16px 18px;background:#ededed;border-radius:10px;margin-top:12px}
 #finder .gf-lesson h3{font-weight:600;letter-spacing:-.02em;font-size:18px}
 #finder .gf-lesson p,#finder .gf-liquid{font-size:15px;line-height:1.42;margin-top:8px}
 #finder .gf-lesson .gf-chips{margin-bottom:4px}
-#finder .gf-liquid{color:#173f34}
+#finder .gf-liquid{color:#343434}
 #finder .gf-sizes .gf-detail{font-weight:400;letter-spacing:normal;font-size:14px;line-height:1.36}
 #finder .gf-sizes button{align-content:start}
 #finder .gf-comparison{margin-top:12px}
-#finder .gf-ready{border-radius:16px;background:#143d31;color:white;padding:14px;margin-top:14px}
+#finder .gf-ready{border-radius:10px;background:#151515;color:white;padding:14px;margin-top:14px}
 #finder .gf-ready .gf-cta{margin:8px 0}
 #finder .gf-ready .gf-inline{padding:10px 0 4px;font-size:15px}
-#finder .gf-ready .gf-cta:focus-visible{outline-color:#78b59e}
+#finder .gf-ready .gf-cta:focus-visible{outline-color:#fff}
 #finder .gf-ready .gf-summary{font-size:16px;font-weight:600}
 #finder .gf-ready .gf-buttons{display:flex;align-items:center;gap:18px;flex-wrap:wrap}
 #finder .gf-ready button{color:white;font-size:14px;text-decoration:underline;text-underline-offset:3px}
-#finder .gf-pair-link{display:block;padding:13px 2px 2px;color:#144837;text-decoration:underline;text-underline-offset:3px;font-size:15px;line-height:1.35}
+#finder .gf-pair-link{display:block;padding:13px 2px 2px;color:#111;text-decoration:underline;text-underline-offset:3px;font-size:15px;line-height:1.35}
 #finder .gf-right{display:contents}
 @media(min-width:861px){
   #finder .gf-dashboard{grid-template-areas:"panel display";grid-template-rows:auto;grid-template-columns:1.08fr 1fr}
@@ -403,65 +403,26 @@
   #finder .gf-tools button{padding:6px;font-size:12px}
   #finder .gf-sizes .gf-detail{grid-column:1 / -1}
 }
-/* Consistent section accents. Product labels, not hue, identify equipment. */
-#finder .gf-path{padding:0}
-#finder .gf-path .gf-chips{border-color:#d4dde7}
-#finder .gf-path .gf-chips button,#finder .gf-unsure{color:#284b77;background:#edf4ff;border:1px solid #cbdcf1}
-#finder .gf-path .gf-chips button:hover,#finder .gf-unsure:hover{background:#dce9ff;color:#1c4071;border-color:#92b2de}
-#finder .gf-lookup{color:#553b82;background:#f6f3fc;border-color:#dbd2ed}
-#finder .gf-lookup:hover{color:#3c2b6c;background:#eee8fa;border-color:#a48bce}
-#finder .gf-choice[data-item]{border-color:#d9dfe5}
-#finder .gf-choice[data-item=fixed]{--tone:#fff0e2;--line:#d07a36;--wash:#fff9f1}
-#finder .gf-choice[data-item=pen]{--tone:#f1eafd;--line:#8970c6;--wash:#f8f5ff}
-#finder .gf-choice[data-item=separate]{--tone:#e7eefc;--line:#5282c8;--wash:#f4f8ff}
-#finder .gf-choice[data-item=barrel]{--tone:#fae8ed;--line:#c2738a;--wash:#fff5f7}
-#finder .gf-choice[data-item] .gf-picture{background:var(--tone)}
-#finder .gf-choice[data-item]:is(:hover,[aria-pressed=true]){border-color:var(--line);background:var(--wash)}
-#finder .gf-choice[data-item] .gf-name{color:#182f42}
-#finder .gf-choice[data-item] .gf-detail{color:#4e5a69}
-#finder .gf-view{background:radial-gradient(ellipse at 40% 34%,#fff,#f2f5fb 55%,#e3eaf4);border-color:#cbd6e6;color:#20374d}
-#finder .gf-caption span{font-family:Archivo,sans-serif;font-size:16px;color:#213a56}
-#finder .gf-caption span:last-child{font-family:'IBM Plex Mono',monospace;font-size:13px;color:#273e59;background:white}
-#finder .gf-fine{color:#475d73}
-#finder .gf-stage{background:radial-gradient(ellipse 40% 6% at 50% 93%,#1f3f6826,transparent)}
-#finder .gf-tools button,#finder .gf-zoom button{border-color:#c0cddd;color:#253d59}
-#finder .gf-tools button:first-child,#finder .gf-tools button:hover,#finder .gf-tools button[aria-pressed=true]{background:#264b77;border-color:#264b77;color:white}
-#finder .gf-zoom button:hover{background:#e0ebfa}
-#finder .gf-caption span:first-child{display:flex;align-items:center;gap:8px;line-height:1.28}
-#finder .gf-caption span:first-child:before{content:"";width:10px;height:10px;background:#ce6e8d;border-radius:50%;flex:none}
-#finder .gf-view[data-kind=fixed] .gf-caption span:first-child:before{background:#ea8030}
-#finder .gf-view[data-kind=pen] .gf-caption span:first-child:before{background:#8054bd}
-#finder .gf-view[data-kind=separate] .gf-caption span:first-child:before{background:#3868c6}
-#finder .gf-lesson,#finder .gf-note{background:#f0f4fb;color:#203858}
-#finder .gf-lesson p,#finder .gf-note p,#finder .gf-liquid{color:#364c65}
-#finder .gf-lesson .gf-chips button,#finder .gf-note .gf-chips button{color:#284b77;border-color:#b9cde6}
-#finder .gf-lesson .gf-chips button:is(:hover,[aria-pressed=true]),#finder .gf-note .gf-chips button:is(:hover,[aria-pressed=true]){color:white;background:#284b77}
-#finder .gf-map:is([data-region=arm]) .area-arm,#finder .gf-map[data-region=hip] .area-hip,#finder .gf-map[data-region=thigh] .area-thigh,#finder .gf-map[data-region=abdomen] .area-abdomen{fill:#eb9560}
-#finder .gf-kit{background:#1e3045}
-#finder .gf-lines small,#finder .gf-kit .gf-status,#finder .gf-kit .gf-copy,#finder .gf-kit .gf-reset{color:#d5e1ef}
-#finder .gf-kit .gf-visual,#finder .gf-kit .gf-picture{background:#f3f6fc}
-#finder .gf-kit .gf-extra{border-color:#526276}
-#finder .gf-kit .gf-item button>span:last-child{border-color:#92a9c4}
 #finder .gf-volume p{font-size:15.5px;line-height:1.44;margin:10px 0}
 #finder .gf-volume h3{font-weight:600;font-size:19px;letter-spacing:-.03em;margin:0}
-#finder .gf-check-volume{background:#fff5e9;border:1px solid #f1d6b8;color:#673914;border-radius:19px;padding:18px;margin:18px 0 22px}
-#finder .gf-check-volume p{color:#634530;margin:8px 0 14px}
+#finder .gf-check-volume{background:#ededed;border:1px solid #d4d4d4;color:#151515;border-radius:10px;padding:18px;margin:18px 0 22px}
+#finder .gf-check-volume p{color:#393939;margin:8px 0 14px}
 #finder .gf-vol-choices,#finder .gf-barrels{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:9px;margin:12px 0}
-#finder .gf-vol-choices button{color:#663710;font-size:15px;text-align:center;font-weight:600;border:1px solid #e7c59e;border-radius:13px;padding:8px;background:white}
-#finder .gf-vol-choices button:hover,#finder .gf-vol-choices button[aria-pressed=true]{background:#87401a;color:#fff;border-color:#87401a}
+#finder .gf-vol-choices button{color:#111;font-size:15px;text-align:center;font-weight:600;border:1px solid #aaa;border-radius:7px;padding:8px;background:white}
+#finder .gf-vol-choices button:hover,#finder .gf-vol-choices button[aria-pressed=true]{background:#153f85;color:#fff;border-color:#153f85}
 #finder .gf-check-volume .gf-cap-note{margin:8px 0 0;font-size:15px}
-#finder .gf-barrel{display:grid;justify-items:center;gap:7px;min-width:0;padding:10px 14px 16px;font-size:23px;font-weight:600;letter-spacing:-.04em;color:#253f5f;border-radius:17px;border:1px solid #c5d1e1;background:white}
-#finder .gf-barrel:is(:hover,[aria-pressed=true]){border-color:#335e9b;background:#f2f7ff}
+#finder .gf-barrel{display:grid;justify-items:center;gap:7px;min-width:0;padding:10px 14px 16px;font-size:23px;font-weight:600;letter-spacing:-.04em;color:#111;border-radius:10px;border:1px solid #bbb;background:white}
+#finder .gf-barrel:is(:hover,[aria-pressed=true]){border-color:#153f85;background:#fff}
 #finder .gf-barrel img{width:100%;height:auto;max-width:212px;display:block}
-#finder .gf-bar{display:block;width:90%;max-width:200px;background:#e1e9f2;border-radius:4px;overflow:hidden}
-#finder .gf-bar span{display:block;background:#3867a7;height:7px;border-radius:4px}
+#finder .gf-bar{display:block;width:90%;max-width:200px;background:#ddd;border-radius:4px;overflow:hidden}
+#finder .gf-bar span{display:block;background:#222;height:7px;border-radius:4px}
 #finder .gf-bar[data-half=true] span{width:50%}
 #finder .gf-barrels[data-count="1"]{grid-template-columns:minmax(0,1fr)}
 #finder .gf-volume .gf-link{display:flex;width:fit-content}
-#finder .gf-revise{border-radius:13px;background:#fff0e1;font-size:14px;padding:10px 14px;display:flex;align-items:center;justify-content:space-between;gap:10px;width:100%;color:#6d3919;margin-bottom:12px}
+#finder .gf-revise{border-radius:7px;background:#eee;font-size:14px;padding:10px 14px;display:flex;align-items:center;justify-content:space-between;gap:10px;width:100%;color:#161616;margin-bottom:12px}
 #finder .gf-revise span:last-child{text-decoration:underline;text-underline-offset:3px}
 #finder .gf-revise span:first-child{font-weight:600}
-#finder .gf-pref{margin-top:10px;background:#fff3e5;border-radius:11px;color:#6b3915;font-size:14px;line-height:1.42;padding:10px 12px}
+#finder .gf-pref{margin-top:10px;background:#eaeaea;border-radius:7px;color:#151515;font-size:14px;line-height:1.42;padding:10px 12px}
 #finder .gf-pref a{text-decoration:underline;text-underline-offset:2px}
 @media(max-width:540px){
   #finder .gf-caption span:first-child{font-size:14px;gap:5px}
@@ -472,6 +433,28 @@
   #finder .gf-barrel{font-size:19px;padding:10px}
   #finder .gf-revise{font-size:13px}
 }
+/* Flat neutral surfaces, with the same selection cue across the three steps. */
+#finder .gf-caption>span:first-child{line-height:1.25;min-width:0}
+#finder .gf-caption>span:last-child{border:1px solid #c8c8c8;border-radius:5px;background:#fff}
+#finder .gf-view{background:#ededed}
+#finder .gf-view .gf-zoom button:hover{border-color:#222}
+#finder .gf-choice:hover,#finder .gf-barrel:hover{border-color:#222}
+#finder .gf-choice[aria-pressed=true],#finder .gf-barrel[aria-pressed=true]{border-color:#153f85;box-shadow:inset 0 0 0 1px #153f85}
+#finder .gf-choice[aria-pressed=true] .gf-name,#finder .gf-barrel[aria-pressed=true]{color:#153f85}
+#finder .gf-tools button:first-child{border-color:#111}
+#finder .gf-chips button:hover,#finder .gf-tools button:hover{background:#222;color:white;border-color:#222}
+#finder .gf-tools button[aria-pressed=true],#finder .gf-chips button[aria-pressed=true]{background:#153f85;color:#fff;border-color:#153f85}
+#finder .gf-unsure,#finder .gf-lookup{background:#fff;border:1px solid #aaa}
+#finder .gf-lookup:hover,#finder .gf-unsure:hover{border-color:#111;background:#eee}
+#finder .gf-ready :is(button,a):focus-visible{outline-color:white}
+#finder .gf-pref a:focus-visible{outline-color:#153f85}
+#finder .gf-ready .gf-cta:hover,#finder .gf-kit .gf-cta:hover{background:#dedede;color:#111}
+#finder .gf-kit .gf-item button:hover>span:last-child{border-color:white}
+#finder .gf-kit .gf-inline:hover,#finder .gf-ready .gf-inline:hover,#finder .gf-review a:hover{color:#eee}
+#finder .gf-pen-views{display:grid;grid-template-columns:1fr 1fr;max-width:244px;margin:12px auto 0;border-radius:7px;background:white;border:1px solid #999}
+#finder .gf-pen-views button{font-weight:600;min-height:40px;text-align:center;font-size:14px;border-radius:6px}
+#finder .gf-pen-views button[aria-pressed=true]{color:#fff;background:#153f85}
+#finder .gf-pen-views button:hover:not([aria-pressed=true]){background:#ddd}
 </style>
 </helmet>
 
@@ -612,118 +595,118 @@
                   <h3>Which area did your clinician mention?</h3>
                   <div class="gf-map" data-region="{{ region }}">
                     <div class="gf-body">
-                      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 450" width="240" height="225" aria-hidden="true" focusable="false" stroke="#2d5b4e" stroke-width="1.85" stroke-linejoin="round" stroke-linecap="round">
+                      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 450" width="240" height="225" aria-hidden="true" focusable="false" stroke="#4e4e4e" stroke-width="1.85" stroke-linejoin="round" stroke-linecap="round">
 <g transform="translate(120 0)">
-<ellipse cx="0" cy="430" rx="53" ry="6" stroke="none" fill="#184537" opacity=".1"/>
+<ellipse cx="0" cy="430" rx="53" ry="6" stroke="none" fill="#1f1f1f" opacity=".1"/>
 <g>
-<path fill="#e0f1e8" d="M0 225C5 244 5 267 10 287L12 305Q13 311 13 315C12 325 9 340 12 356C14 372 20 385 19 406L17 420Q14 430 21 430H39C44 430 44 426 41 422L32 410L30 406C31 376 39 360 37 338Q36 326 36 317L37 305C42 284 47 251 44 213L1 209Z"/>
-<path class="area-thigh" fill="#e0f1e8" stroke="none" d="M0 225C5 244 5 267 10 287L12 305Q13 311 13 315Q24 312 36 317L37 305C42 284 47 251 44 213L1 209Z"/>
-<path stroke="none" opacity=".12" fill="#235f4d" d="M44 242C41 271 35 291 32 307C29 323 35 339 31 357L26 405L30 407C31 376 39 360 37 338Q36 326 36 317L37 305C42 284 45 264 44 242Z"/>
+<path fill="#ececec" d="M0 225C5 244 5 267 10 287L12 305Q13 311 13 315C12 325 9 340 12 356C14 372 20 385 19 406L17 420Q14 430 21 430H39C44 430 44 426 41 422L32 410L30 406C31 376 39 360 37 338Q36 326 36 317L37 305C42 284 47 251 44 213L1 209Z"/>
+<path class="area-thigh" fill="#ececec" stroke="none" d="M0 225C5 244 5 267 10 287L12 305Q13 311 13 315Q24 312 36 317L37 305C42 284 47 251 44 213L1 209Z"/>
+<path stroke="none" opacity=".12" fill="#4e4e4e" d="M44 242C41 271 35 291 32 307C29 323 35 339 31 357L26 405L30 407C31 376 39 360 37 338Q36 326 36 317L37 305C42 284 45 264 44 242Z"/>
 <path stroke="none" opacity=".45" fill="#ffffff" d="M12 262C11 276 15 290 18 300L20 263ZM18 330Q12 342 19 371L22 348Z"/>
-<path stroke="#639383" stroke-width="1.35" fill="none" d="M16 311Q24 321 32 311M22 329L24 371M21 412L28 413"/>
-<path fill="#e0f1e8" d="M39 83C51 83 57 91 59 103C62 117 65 118 68 130L76 158Q79 166 82 171C88 184 88 202 93 215C95 220 102 225 105 231L111 241Q111 244 108 243L102 237C104 245 105 252 106 258Q105 262 101 261C95 258 92 252 90 247L84 236Q82 231 82 221C78 211 68 199 64 183L61 168L58 159C52 144 47 142 44 132L35 105Z"/>
-<path class="area-arm" stroke="none" fill="#e0f1e8" d="M39 83C51 83 57 91 59 103C62 117 65 118 68 130L76 158Q66 155 58 159C52 144 47 142 44 132L35 105Z"/>
-<path stroke="none" opacity=".12" fill="#235f4d" d="M42 116L46 116C48 134 56 144 59 155C66 162 68 184 75 199L86 220Q84 225 86 233L96 255Q91 248 84 236Q82 231 82 221C78 211 68 199 64 183L61 168L58 159C52 144 47 142 44 132Z"/>
+<path stroke="#858585" stroke-width="1.35" fill="none" d="M16 311Q24 321 32 311M22 329L24 371M21 412L28 413"/>
+<path fill="#ececec" d="M39 83C51 83 57 91 59 103C62 117 65 118 68 130L76 158Q79 166 82 171C88 184 88 202 93 215C95 220 102 225 105 231L111 241Q111 244 108 243L102 237C104 245 105 252 106 258Q105 262 101 261C95 258 92 252 90 247L84 236Q82 231 82 221C78 211 68 199 64 183L61 168L58 159C52 144 47 142 44 132L35 105Z"/>
+<path class="area-arm" stroke="none" fill="#ececec" d="M39 83C51 83 57 91 59 103C62 117 65 118 68 130L76 158Q66 155 58 159C52 144 47 142 44 132L35 105Z"/>
+<path stroke="none" opacity=".12" fill="#4e4e4e" d="M42 116L46 116C48 134 56 144 59 155C66 162 68 184 75 199L86 220Q84 225 86 233L96 255Q91 248 84 236Q82 231 82 221C78 211 68 199 64 183L61 168L58 159C52 144 47 142 44 132Z"/>
 <path stroke="none" opacity=".45" fill="#ffffff" d="M56 116L72 154Q69 134 62 119ZM75 171Q84 181 88 209Q78 194 75 171Z"/>
-<path stroke="#639383" stroke-width="1.35" fill="none" d="M61 157Q64 156 70 159M95 240L101 255M84 221L90 218"/>
+<path stroke="#858585" stroke-width="1.35" fill="none" d="M61 157Q64 156 70 159M95 240L101 255M84 221L90 218"/>
 </g>
 <g transform="scale(-1 1)">
-<path fill="#e0f1e8" d="M0 225C5 244 5 267 10 287L12 305Q13 311 13 315C12 325 9 340 12 356C14 372 20 385 19 406L17 420Q14 430 21 430H39C44 430 44 426 41 422L32 410L30 406C31 376 39 360 37 338Q36 326 36 317L37 305C42 284 47 251 44 213L1 209Z"/>
-<path class="area-thigh" fill="#e0f1e8" stroke="none" d="M0 225C5 244 5 267 10 287L12 305Q13 311 13 315Q24 312 36 317L37 305C42 284 47 251 44 213L1 209Z"/>
-<path stroke="none" opacity=".12" fill="#235f4d" d="M44 242C41 271 35 291 32 307C29 323 35 339 31 357L26 405L30 407C31 376 39 360 37 338Q36 326 36 317L37 305C42 284 45 264 44 242Z"/>
+<path fill="#ececec" d="M0 225C5 244 5 267 10 287L12 305Q13 311 13 315C12 325 9 340 12 356C14 372 20 385 19 406L17 420Q14 430 21 430H39C44 430 44 426 41 422L32 410L30 406C31 376 39 360 37 338Q36 326 36 317L37 305C42 284 47 251 44 213L1 209Z"/>
+<path class="area-thigh" fill="#ececec" stroke="none" d="M0 225C5 244 5 267 10 287L12 305Q13 311 13 315Q24 312 36 317L37 305C42 284 47 251 44 213L1 209Z"/>
+<path stroke="none" opacity=".12" fill="#4e4e4e" d="M44 242C41 271 35 291 32 307C29 323 35 339 31 357L26 405L30 407C31 376 39 360 37 338Q36 326 36 317L37 305C42 284 45 264 44 242Z"/>
 <path stroke="none" opacity=".45" fill="#ffffff" d="M12 262C11 276 15 290 18 300L20 263ZM18 330Q12 342 19 371L22 348Z"/>
-<path stroke="#639383" stroke-width="1.35" fill="none" d="M16 311Q24 321 32 311M22 329L24 371M21 412L28 413"/>
-<path fill="#e0f1e8" d="M39 83C51 83 57 91 59 103C62 117 65 118 68 130L76 158Q79 166 82 171C88 184 88 202 93 215C95 220 102 225 105 231L111 241Q111 244 108 243L102 237C104 245 105 252 106 258Q105 262 101 261C95 258 92 252 90 247L84 236Q82 231 82 221C78 211 68 199 64 183L61 168L58 159C52 144 47 142 44 132L35 105Z"/>
-<path class="area-arm" stroke="none" fill="#e0f1e8" d="M39 83C51 83 57 91 59 103C62 117 65 118 68 130L76 158Q66 155 58 159C52 144 47 142 44 132L35 105Z"/>
-<path stroke="none" opacity=".12" fill="#235f4d" d="M42 116L46 116C48 134 56 144 59 155C66 162 68 184 75 199L86 220Q84 225 86 233L96 255Q91 248 84 236Q82 231 82 221C78 211 68 199 64 183L61 168L58 159C52 144 47 142 44 132Z"/>
+<path stroke="#858585" stroke-width="1.35" fill="none" d="M16 311Q24 321 32 311M22 329L24 371M21 412L28 413"/>
+<path fill="#ececec" d="M39 83C51 83 57 91 59 103C62 117 65 118 68 130L76 158Q79 166 82 171C88 184 88 202 93 215C95 220 102 225 105 231L111 241Q111 244 108 243L102 237C104 245 105 252 106 258Q105 262 101 261C95 258 92 252 90 247L84 236Q82 231 82 221C78 211 68 199 64 183L61 168L58 159C52 144 47 142 44 132L35 105Z"/>
+<path class="area-arm" stroke="none" fill="#ececec" d="M39 83C51 83 57 91 59 103C62 117 65 118 68 130L76 158Q66 155 58 159C52 144 47 142 44 132L35 105Z"/>
+<path stroke="none" opacity=".12" fill="#4e4e4e" d="M42 116L46 116C48 134 56 144 59 155C66 162 68 184 75 199L86 220Q84 225 86 233L96 255Q91 248 84 236Q82 231 82 221C78 211 68 199 64 183L61 168L58 159C52 144 47 142 44 132Z"/>
 <path stroke="none" opacity=".45" fill="#ffffff" d="M56 116L72 154Q69 134 62 119ZM75 171Q84 181 88 209Q78 194 75 171Z"/>
-<path stroke="#639383" stroke-width="1.35" fill="none" d="M61 157Q64 156 70 159M95 240L101 255M84 221L90 218"/>
+<path stroke="#858585" stroke-width="1.35" fill="none" d="M61 157Q64 156 70 159M95 240L101 255M84 221L90 218"/>
 </g>
-<path fill="#add5c4" d="M-38 180Q-46 201-44 255Q-25 259-6 255L-2 230Q0 226 2 230L6 255Q25 259 44 255Q46 201 38 180Z"/>
+<path fill="#c9c9c9" d="M-38 180Q-46 201-44 255Q-25 259-6 255L-2 230Q0 226 2 230L6 255Q25 259 44 255Q46 201 38 180Z"/>
 <g>
-<path stroke="none" opacity=".12" fill="#235f4d" d="M34 185L39 254H44Q46 207 38 182Z"/>
-<path stroke="#639383" stroke-width="1.35" fill="none" d="M8 248Q25 251 42 248M32 191Q38 202 38 228"/>
+<path stroke="none" opacity=".12" fill="#4e4e4e" d="M34 185L39 254H44Q46 207 38 182Z"/>
+<path stroke="#858585" stroke-width="1.35" fill="none" d="M8 248Q25 251 42 248M32 191Q38 202 38 228"/>
 </g>
 <g transform="scale(-1 1)">
-<path stroke="none" opacity=".12" fill="#235f4d" d="M34 185L39 254H44Q46 207 38 182Z"/>
-<path stroke="#639383" stroke-width="1.35" fill="none" d="M8 248Q25 251 42 248M32 191Q38 202 38 228"/>
+<path stroke="none" opacity=".12" fill="#4e4e4e" d="M34 185L39 254H44Q46 207 38 182Z"/>
+<path stroke="#858585" stroke-width="1.35" fill="none" d="M8 248Q25 251 42 248M32 191Q38 202 38 228"/>
 </g>
-<path fill="#e0f1e8" d="M-12 46L-12 62Q-12 71-25 75L-22 98H22L25 75Q12 71 12 62L12 46Z"/>
-<path stroke="none" opacity=".12" fill="#235f4d" d="M-12 47H12V62Q10 68 0 72L-12 65Z"/>
-<path fill="#cee9dd" d="M-19 72Q-32 78-47 82Q-57 85-60 99L-64 113L-43 121L-40 111L-35 134C-29 151-31 161-38 183Q0 188 38 183C31 161 29 151 35 134L40 111L43 121L64 113L60 99Q57 85 47 82Q32 78 19 72C14 88-14 88-19 72Z"/>
-<path class="area-abdomen" stroke="none" fill="#cee9dd" d="M-35 134C-29 151-31 161-38 183Q0 188 38 183C31 161 29 151 35 134Q0 142-35 134Z"/>
+<path fill="#ececec" d="M-12 46L-12 62Q-12 71-25 75L-22 98H22L25 75Q12 71 12 62L12 46Z"/>
+<path stroke="none" opacity=".12" fill="#4e4e4e" d="M-12 47H12V62Q10 68 0 72L-12 65Z"/>
+<path fill="#e1e1e1" d="M-19 72Q-32 78-47 82Q-57 85-60 99L-64 113L-43 121L-40 111L-35 134C-29 151-31 161-38 183Q0 188 38 183C31 161 29 151 35 134L40 111L43 121L64 113L60 99Q57 85 47 82Q32 78 19 72C14 88-14 88-19 72Z"/>
+<path class="area-abdomen" stroke="none" fill="#e1e1e1" d="M-35 134C-29 151-31 161-38 183Q0 188 38 183C31 161 29 151 35 134Q0 142-35 134Z"/>
 <g>
-<path stroke="none" opacity=".12" fill="#235f4d" d="M40 111Q36 116 32 113Q33 120 27 126Q31 159 26 184L38 183C31 161 29 151 35 134ZM40 111Q42 107 45 102Q44 112 51 118L43 121Z"/>
+<path stroke="none" opacity=".12" fill="#4e4e4e" d="M40 111Q36 116 32 113Q33 120 27 126Q31 159 26 184L38 183C31 161 29 151 35 134ZM40 111Q42 107 45 102Q44 112 51 118L43 121Z"/>
 <path stroke="none" opacity=".45" fill="#ffffff" d="M29 83Q43 87 57 104Q55 89 46 87Z"/>
-<path stroke="#639383" stroke-width="1.35" fill="none" d="M44 115L61 109M40 110Q36 98 42 89M21 181L34 180"/>
+<path stroke="#858585" stroke-width="1.35" fill="none" d="M44 115L61 109M40 110Q36 98 42 89M21 181L34 180"/>
 </g>
 <g transform="scale(-1 1)">
-<path stroke="none" opacity=".12" fill="#235f4d" d="M40 111Q36 116 32 113Q33 120 27 126Q31 159 26 184L38 183C31 161 29 151 35 134ZM40 111Q42 107 45 102Q44 112 51 118L43 121Z"/>
+<path stroke="none" opacity=".12" fill="#4e4e4e" d="M40 111Q36 116 32 113Q33 120 27 126Q31 159 26 184L38 183C31 161 29 151 35 134ZM40 111Q42 107 45 102Q44 112 51 118L43 121Z"/>
 <path stroke="none" opacity=".45" fill="#ffffff" d="M29 83Q43 87 57 104Q55 89 46 87Z"/>
-<path stroke="#639383" stroke-width="1.35" fill="none" d="M44 115L61 109M40 110Q36 98 42 89M21 181L34 180"/>
+<path stroke="#858585" stroke-width="1.35" fill="none" d="M44 115L61 109M40 110Q36 98 42 89M21 181L34 180"/>
 </g>
-<path stroke="#639383" stroke-width="1.35" fill="none" d="M-23 75C-18 94 18 94 23 75M-28 129Q-22 134-17 134M17 134Q22 134 28 129"/>
+<path stroke="#858585" stroke-width="1.35" fill="none" d="M-23 75C-18 94 18 94 23 75M-28 129Q-22 134-17 134M17 134Q22 134 28 129"/>
 <path stroke="none" opacity=".45" fill="#ffffff" d="M-26 99Q-9 96-1 100L-24 116ZM-24 141L-23 169Q-17 154-16 141Z"/>
-<path fill="#e0f1e8" d="M-20 35Q-24 32-21 41L-18 46Q-15 54-7 60Q0 65 7 60Q15 54 18 46L21 41Q24 32 20 35C21 17 13 12 0 12C-13 12-21 17-20 35Z"/>
-<path stroke="none" opacity=".12" fill="#235f4d" d="M17 26Q18 52 0 62Q9 63 18 46L20 35Z"/>
-<path stroke="#639383" stroke-width="1.35" fill="none" d="M-12 34Q-8 32-5 34M5 34Q8 32 12 34M0 37L-2 44L1 45M-5 50Q0 53 5 50"/>
-<path fill="#598478" d="M-19 37Q-24 18-14 13Q-7 7 4 10Q14 10 16 17Q23 20 19 37L15 33L13 24Q3 29-12 25L-15 34Z"/>
-<path stroke="#639383" stroke-width="1.35" fill="none" d="M-14 21Q-9 13 2 14"/>
+<path fill="#ececec" d="M-20 35Q-24 32-21 41L-18 46Q-15 54-7 60Q0 65 7 60Q15 54 18 46L21 41Q24 32 20 35C21 17 13 12 0 12C-13 12-21 17-20 35Z"/>
+<path stroke="none" opacity=".12" fill="#4e4e4e" d="M17 26Q18 52 0 62Q9 63 18 46L20 35Z"/>
+<path stroke="#858585" stroke-width="1.35" fill="none" d="M-12 34Q-8 32-5 34M5 34Q8 32 12 34M0 37L-2 44L1 45M-5 50Q0 53 5 50"/>
+<path fill="#787878" d="M-19 37Q-24 18-14 13Q-7 7 4 10Q14 10 16 17Q23 20 19 37L15 33L13 24Q3 29-12 25L-15 34Z"/>
+<path stroke="#858585" stroke-width="1.35" fill="none" d="M-14 21Q-9 13 2 14"/>
 </g>
 <g transform="translate(360 0)">
-<ellipse cx="0" cy="430" rx="53" ry="6" stroke="none" fill="#184537" opacity=".1"/>
+<ellipse cx="0" cy="430" rx="53" ry="6" stroke="none" fill="#1f1f1f" opacity=".1"/>
 <g>
-<path fill="#e0f1e8" d="M0 225C5 244 5 267 10 287L12 305Q13 311 13 315C12 325 9 340 12 356C14 372 20 385 19 406L18 417L18 426Q18 430 23 430H33Q40 430 39 425L30 410L30 406C31 376 39 360 37 338Q36 326 36 317L37 305C42 284 47 251 44 213L1 209Z"/>
-<path class="area-thigh" fill="#e0f1e8" stroke="none" d="M0 225C5 244 5 267 10 287L12 305Q13 311 13 315Q24 312 36 317L37 305C42 284 47 251 44 213L1 209Z"/>
-<path stroke="none" opacity=".12" fill="#235f4d" d="M44 242C41 271 35 291 32 307C29 323 35 339 31 357L26 405L30 407C31 376 39 360 37 338Q36 326 36 317L37 305C42 284 45 264 44 242Z"/>
+<path fill="#ececec" d="M0 225C5 244 5 267 10 287L12 305Q13 311 13 315C12 325 9 340 12 356C14 372 20 385 19 406L18 417L18 426Q18 430 23 430H33Q40 430 39 425L30 410L30 406C31 376 39 360 37 338Q36 326 36 317L37 305C42 284 47 251 44 213L1 209Z"/>
+<path class="area-thigh" fill="#ececec" stroke="none" d="M0 225C5 244 5 267 10 287L12 305Q13 311 13 315Q24 312 36 317L37 305C42 284 47 251 44 213L1 209Z"/>
+<path stroke="none" opacity=".12" fill="#4e4e4e" d="M44 242C41 271 35 291 32 307C29 323 35 339 31 357L26 405L30 407C31 376 39 360 37 338Q36 326 36 317L37 305C42 284 45 264 44 242Z"/>
 <path stroke="none" opacity=".45" fill="#ffffff" d="M12 262C11 276 15 290 18 300L20 263ZM18 330Q12 342 19 371L22 348Z"/>
-<path stroke="#639383" stroke-width="1.35" fill="none" d="M15 316Q24 311 33 316M26 330Q20 343 25 358M19 418Q24 411 31 418"/>
-<path fill="#e0f1e8" d="M39 83C51 83 57 91 59 103C62 117 65 118 68 130L76 158Q79 166 82 171C88 184 88 202 93 215C95 220 102 225 105 231L111 241Q111 244 108 243L102 237C104 245 105 252 106 258Q105 262 101 261C95 258 92 252 90 247L84 236Q82 231 82 221C78 211 68 199 64 183L61 168L58 159C52 144 47 142 44 132L35 105Z"/>
-<path class="area-arm" stroke="none" fill="#e0f1e8" d="M39 83C51 83 57 91 59 103C62 117 65 118 68 130L76 158Q66 155 58 159C52 144 47 142 44 132L35 105Z"/>
-<path stroke="none" opacity=".12" fill="#235f4d" d="M42 116L46 116C48 134 56 144 59 155C66 162 68 184 75 199L86 220Q84 225 86 233L96 255Q91 248 84 236Q82 231 82 221C78 211 68 199 64 183L61 168L58 159C52 144 47 142 44 132Z"/>
+<path stroke="#858585" stroke-width="1.35" fill="none" d="M15 316Q24 311 33 316M26 330Q20 343 25 358M19 418Q24 411 31 418"/>
+<path fill="#ececec" d="M39 83C51 83 57 91 59 103C62 117 65 118 68 130L76 158Q79 166 82 171C88 184 88 202 93 215C95 220 102 225 105 231L111 241Q111 244 108 243L102 237C104 245 105 252 106 258Q105 262 101 261C95 258 92 252 90 247L84 236Q82 231 82 221C78 211 68 199 64 183L61 168L58 159C52 144 47 142 44 132L35 105Z"/>
+<path class="area-arm" stroke="none" fill="#ececec" d="M39 83C51 83 57 91 59 103C62 117 65 118 68 130L76 158Q66 155 58 159C52 144 47 142 44 132L35 105Z"/>
+<path stroke="none" opacity=".12" fill="#4e4e4e" d="M42 116L46 116C48 134 56 144 59 155C66 162 68 184 75 199L86 220Q84 225 86 233L96 255Q91 248 84 236Q82 231 82 221C78 211 68 199 64 183L61 168L58 159C52 144 47 142 44 132Z"/>
 <path stroke="none" opacity=".45" fill="#ffffff" d="M56 116L72 154Q69 134 62 119ZM75 171Q84 181 88 209Q78 194 75 171Z"/>
-<path stroke="#639383" stroke-width="1.35" fill="none" d="M63 156Q71 154 73 160M97 239L102 254M83 219L90 216"/>
+<path stroke="#858585" stroke-width="1.35" fill="none" d="M63 156Q71 154 73 160M97 239L102 254M83 219L90 216"/>
 </g>
 <g transform="scale(-1 1)">
-<path fill="#e0f1e8" d="M0 225C5 244 5 267 10 287L12 305Q13 311 13 315C12 325 9 340 12 356C14 372 20 385 19 406L18 417L18 426Q18 430 23 430H33Q40 430 39 425L30 410L30 406C31 376 39 360 37 338Q36 326 36 317L37 305C42 284 47 251 44 213L1 209Z"/>
-<path class="area-thigh" fill="#e0f1e8" stroke="none" d="M0 225C5 244 5 267 10 287L12 305Q13 311 13 315Q24 312 36 317L37 305C42 284 47 251 44 213L1 209Z"/>
-<path stroke="none" opacity=".12" fill="#235f4d" d="M44 242C41 271 35 291 32 307C29 323 35 339 31 357L26 405L30 407C31 376 39 360 37 338Q36 326 36 317L37 305C42 284 45 264 44 242Z"/>
+<path fill="#ececec" d="M0 225C5 244 5 267 10 287L12 305Q13 311 13 315C12 325 9 340 12 356C14 372 20 385 19 406L18 417L18 426Q18 430 23 430H33Q40 430 39 425L30 410L30 406C31 376 39 360 37 338Q36 326 36 317L37 305C42 284 47 251 44 213L1 209Z"/>
+<path class="area-thigh" fill="#ececec" stroke="none" d="M0 225C5 244 5 267 10 287L12 305Q13 311 13 315Q24 312 36 317L37 305C42 284 47 251 44 213L1 209Z"/>
+<path stroke="none" opacity=".12" fill="#4e4e4e" d="M44 242C41 271 35 291 32 307C29 323 35 339 31 357L26 405L30 407C31 376 39 360 37 338Q36 326 36 317L37 305C42 284 45 264 44 242Z"/>
 <path stroke="none" opacity=".45" fill="#ffffff" d="M12 262C11 276 15 290 18 300L20 263ZM18 330Q12 342 19 371L22 348Z"/>
-<path stroke="#639383" stroke-width="1.35" fill="none" d="M15 316Q24 311 33 316M26 330Q20 343 25 358M19 418Q24 411 31 418"/>
-<path fill="#e0f1e8" d="M39 83C51 83 57 91 59 103C62 117 65 118 68 130L76 158Q79 166 82 171C88 184 88 202 93 215C95 220 102 225 105 231L111 241Q111 244 108 243L102 237C104 245 105 252 106 258Q105 262 101 261C95 258 92 252 90 247L84 236Q82 231 82 221C78 211 68 199 64 183L61 168L58 159C52 144 47 142 44 132L35 105Z"/>
-<path class="area-arm" stroke="none" fill="#e0f1e8" d="M39 83C51 83 57 91 59 103C62 117 65 118 68 130L76 158Q66 155 58 159C52 144 47 142 44 132L35 105Z"/>
-<path stroke="none" opacity=".12" fill="#235f4d" d="M42 116L46 116C48 134 56 144 59 155C66 162 68 184 75 199L86 220Q84 225 86 233L96 255Q91 248 84 236Q82 231 82 221C78 211 68 199 64 183L61 168L58 159C52 144 47 142 44 132Z"/>
+<path stroke="#858585" stroke-width="1.35" fill="none" d="M15 316Q24 311 33 316M26 330Q20 343 25 358M19 418Q24 411 31 418"/>
+<path fill="#ececec" d="M39 83C51 83 57 91 59 103C62 117 65 118 68 130L76 158Q79 166 82 171C88 184 88 202 93 215C95 220 102 225 105 231L111 241Q111 244 108 243L102 237C104 245 105 252 106 258Q105 262 101 261C95 258 92 252 90 247L84 236Q82 231 82 221C78 211 68 199 64 183L61 168L58 159C52 144 47 142 44 132L35 105Z"/>
+<path class="area-arm" stroke="none" fill="#ececec" d="M39 83C51 83 57 91 59 103C62 117 65 118 68 130L76 158Q66 155 58 159C52 144 47 142 44 132L35 105Z"/>
+<path stroke="none" opacity=".12" fill="#4e4e4e" d="M42 116L46 116C48 134 56 144 59 155C66 162 68 184 75 199L86 220Q84 225 86 233L96 255Q91 248 84 236Q82 231 82 221C78 211 68 199 64 183L61 168L58 159C52 144 47 142 44 132Z"/>
 <path stroke="none" opacity=".45" fill="#ffffff" d="M56 116L72 154Q69 134 62 119ZM75 171Q84 181 88 209Q78 194 75 171Z"/>
-<path stroke="#639383" stroke-width="1.35" fill="none" d="M63 156Q71 154 73 160M97 239L102 254M83 219L90 216"/>
+<path stroke="#858585" stroke-width="1.35" fill="none" d="M63 156Q71 154 73 160M97 239L102 254M83 219L90 216"/>
 </g>
-<path fill="#add5c4" d="M-38 180Q-46 201-44 255Q-25 259-6 255L-2 230Q0 226 2 230L6 255Q25 259 44 255Q46 201 38 180Z"/>
-<path class="area-hip" stroke="none" fill="#add5c4" d="M-38 182C-40 189-44 199-44 213L-44 226Q0 232 44 226L44 213C44 199 40 189 38 182Z"/>
+<path fill="#c9c9c9" d="M-38 180Q-46 201-44 255Q-25 259-6 255L-2 230Q0 226 2 230L6 255Q25 259 44 255Q46 201 38 180Z"/>
+<path class="area-hip" stroke="none" fill="#c9c9c9" d="M-38 182C-40 189-44 199-44 213L-44 226Q0 232 44 226L44 213C44 199 40 189 38 182Z"/>
 <g>
-<path stroke="none" opacity=".12" fill="#235f4d" d="M34 185L39 254H44Q46 207 38 182Z"/>
-<path stroke="#639383" stroke-width="1.35" fill="none" d="M8 248Q25 251 42 248M32 191Q38 202 38 228"/>
+<path stroke="none" opacity=".12" fill="#4e4e4e" d="M34 185L39 254H44Q46 207 38 182Z"/>
+<path stroke="#858585" stroke-width="1.35" fill="none" d="M8 248Q25 251 42 248M32 191Q38 202 38 228"/>
 </g>
 <g transform="scale(-1 1)">
-<path stroke="none" opacity=".12" fill="#235f4d" d="M34 185L39 254H44Q46 207 38 182Z"/>
-<path stroke="#639383" stroke-width="1.35" fill="none" d="M8 248Q25 251 42 248M32 191Q38 202 38 228"/>
+<path stroke="none" opacity=".12" fill="#4e4e4e" d="M34 185L39 254H44Q46 207 38 182Z"/>
+<path stroke="#858585" stroke-width="1.35" fill="none" d="M8 248Q25 251 42 248M32 191Q38 202 38 228"/>
 </g>
-<path fill="#e0f1e8" d="M-12 46L-12 62Q-12 71-25 75L-22 98H22L25 75Q12 71 12 62L12 46Z"/>
-<path stroke="none" opacity=".12" fill="#235f4d" d="M-12 47H12V62Q10 68 0 72L-12 65Z"/>
-<path fill="#cee9dd" d="M-19 72Q-32 78-47 82Q-57 85-60 99L-64 113L-43 121L-40 111L-35 134C-29 151-31 161-38 183Q0 188 38 183C31 161 29 151 35 134L40 111L43 121L64 113L60 99Q57 85 47 82Q32 78 19 72Q0 78-19 72Z"/>
+<path fill="#ececec" d="M-12 46L-12 62Q-12 71-25 75L-22 98H22L25 75Q12 71 12 62L12 46Z"/>
+<path stroke="none" opacity=".12" fill="#4e4e4e" d="M-12 47H12V62Q10 68 0 72L-12 65Z"/>
+<path fill="#e1e1e1" d="M-19 72Q-32 78-47 82Q-57 85-60 99L-64 113L-43 121L-40 111L-35 134C-29 151-31 161-38 183Q0 188 38 183C31 161 29 151 35 134L40 111L43 121L64 113L60 99Q57 85 47 82Q32 78 19 72Q0 78-19 72Z"/>
 <g>
-<path stroke="none" opacity=".12" fill="#235f4d" d="M40 111Q36 116 32 113Q33 120 27 126Q31 159 26 184L38 183C31 161 29 151 35 134ZM40 111Q42 107 45 102Q44 112 51 118L43 121Z"/>
+<path stroke="none" opacity=".12" fill="#4e4e4e" d="M40 111Q36 116 32 113Q33 120 27 126Q31 159 26 184L38 183C31 161 29 151 35 134ZM40 111Q42 107 45 102Q44 112 51 118L43 121Z"/>
 <path stroke="none" opacity=".45" fill="#ffffff" d="M29 83Q43 87 57 104Q55 89 46 87Z"/>
-<path stroke="#639383" stroke-width="1.35" fill="none" d="M44 115L61 109M40 110Q36 98 42 89M21 181L34 180"/>
+<path stroke="#858585" stroke-width="1.35" fill="none" d="M44 115L61 109M40 110Q36 98 42 89M21 181L34 180"/>
 </g>
 <g transform="scale(-1 1)">
-<path stroke="none" opacity=".12" fill="#235f4d" d="M40 111Q36 116 32 113Q33 120 27 126Q31 159 26 184L38 183C31 161 29 151 35 134ZM40 111Q42 107 45 102Q44 112 51 118L43 121Z"/>
+<path stroke="none" opacity=".12" fill="#4e4e4e" d="M40 111Q36 116 32 113Q33 120 27 126Q31 159 26 184L38 183C31 161 29 151 35 134ZM40 111Q42 107 45 102Q44 112 51 118L43 121Z"/>
 <path stroke="none" opacity=".45" fill="#ffffff" d="M29 83Q43 87 57 104Q55 89 46 87Z"/>
-<path stroke="#639383" stroke-width="1.35" fill="none" d="M44 115L61 109M40 110Q36 98 42 89M21 181L34 180"/>
+<path stroke="#858585" stroke-width="1.35" fill="none" d="M44 115L61 109M40 110Q36 98 42 89M21 181L34 180"/>
 </g>
-<path stroke="#639383" stroke-width="1.35" fill="none" d="M-23 75Q0 84 23 75M-30 96Q-15 97-8 116M30 96Q15 97 8 116M0 89V121"/>
+<path stroke="#858585" stroke-width="1.35" fill="none" d="M-23 75Q0 84 23 75M-30 96Q-15 97-8 116M30 96Q15 97 8 116M0 89V121"/>
 <path stroke="none" opacity=".45" fill="#ffffff" d="M-26 99Q-9 96-1 100L-24 116ZM-24 141L-23 169Q-17 154-16 141Z"/>
-<path fill="#e0f1e8" d="M-20 35Q-24 32-21 41L-18 46Q-15 54-7 60Q0 65 7 60Q15 54 18 46L21 41Q24 32 20 35C21 17 13 12 0 12C-13 12-21 17-20 35Z"/>
-<path fill="#598478" d="M-19 37Q-24 18-14 13Q-7 7 4 10Q14 10 16 17Q23 20 19 37L15 43Q11 48 11 54Q0 50-11 54Q-11 48-15 43Z"/>
-<path stroke="#639383" stroke-width="1.35" fill="none" d="M-14 21Q-9 13 2 14"/>
+<path fill="#ececec" d="M-20 35Q-24 32-21 41L-18 46Q-15 54-7 60Q0 65 7 60Q15 54 18 46L21 41Q24 32 20 35C21 17 13 12 0 12C-13 12-21 17-20 35Z"/>
+<path fill="#787878" d="M-19 37Q-24 18-14 13Q-7 7 4 10Q14 10 16 17Q23 20 19 37L15 43Q11 48 11 54Q0 50-11 54Q-11 48-15 43Z"/>
+<path stroke="#858585" stroke-width="1.35" fill="none" d="M-14 21Q-9 13 2 14"/>
 </g>
 </svg>
                       <div><span>Front</span><span>Back</span></div>
@@ -805,9 +788,24 @@
           <sc-if value="{{ choosingItem }}" hint-placeholder-val="{{ true }}">
             <button type="button" class="gf-lookup" onClick="{{ findNumber }}">I have one number from a label <span aria-hidden="true">→</span></button>
             <div class="gf-options">
-              <button class="gf-choice" data-item="fixed" type="button" onClick="{{ steps.0.options.0.pick }}" aria-pressed="{{ steps.0.options.0.on }}"><span class="gf-picture"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 132 88" aria-hidden="true" fill="none" stroke="#293e5a" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><ellipse cx="59" cy="74" rx="43" ry="3.6" opacity=".10" fill="#293e5a" stroke="none"/><g transform="translate(66 43) rotate(-23) scale(1.04 .8)"><path fill="#dae7f5" d="M-54-3.7h35v7.4h-35z"/><path d="M-52 0h17" stroke="#8baac8" stroke-width="1.5"/><rect x="-57" y="-10" width="5" height="20" rx="1.8" fill="#b8ccde"/><path fill="#f8fbff" d="M-32-8.7H18l4 3.8h6v9.8h-6L18 8.7h-50z"/><path fill="#c4d7e9" stroke="none" d="M-31 2.8h49l3.4-2H27v3h-5.3l-4 3.8H-31z"/><path fill="#839db3" d="M-32-4h10v8h-10z" stroke-width="1.5"/><rect x="-22" y="-7.8" width="6.5" height="15.6" rx="1.6" fill="#28394c" stroke-width="1.5"/><path d="M-11-4.6h24" stroke="#bcc9d7" stroke-width="1.6"/><path d="M-10-8v6m5-6v4m5-4v6m5-6v4m5-4v6m7-6v16" stroke-width="1.5"/><rect x="-36" y="-14" width="5.5" height="28" rx="1.8" fill="#dde9f5"/><path d="M28-5.4l26 1Q57-4.2 57-1v2q0 3.2-3 3.4l-26 1z" fill="#ff943c"/><path d="M30 1l26-.4V2q-.2 1.3-2.4 1.4L30 4.3z" fill="#d75d21" stroke="none"/><path d="M34-2l18 .7" stroke="#ffdb95" stroke-width="1.5"/><rect x="25" y="-6.7" width="5.4" height="13.4" rx="1.2" fill="#fabb77"/></g></svg></span><span><span class="gf-name">Slim syringe with a built-in needle</span><span class="gf-detail">U-100 insulin syringe · Compare 0.5 mL and 1 mL barrels</span></span><span class="gf-arrow" aria-hidden="true">→</span></button>
-              <button class="gf-choice" data-item="pen" type="button" onClick="{{ steps.0.options.1.pick }}" aria-pressed="{{ steps.0.options.1.on }}"><span class="gf-picture"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 132 88" aria-hidden="true" fill="none" stroke="#443469" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><ellipse cx="68" cy="75" rx="31" ry="3.8" opacity=".10" fill="#443469" stroke="none"/><g transform="translate(64 41) rotate(24)"><path d="M-21 22v-11q0-4 3-7l4-5q2-2 2-5l1-19c.5-7 21.5-7 22 0l1 19q0 3 2 5l4 5q3 3 3 7v11c0 10-42 10-42 0z" fill="#f7f2fe"/><path d="M7-28l1 23q0 4 3 7l3 5q3 4 2 17l4-2V11l-1-4-6-7q-2-3-2-6l-1-19q0-1-3-3z" fill="#c0abe4" stroke="none"/><path fill="#997dd5" stroke-width="1.8" d="M-14 16V9l7-9 1-18c0-3 12-3 12 0L7 0l7 9v7z"/><path d="M-3-15V-2M-6 3h12" stroke="#ebe5fd" stroke-width="1.8"/><path d="M-18 11c0-5 36-5 36 0v11c0 6-36 6-36 0z" fill="#d0baf2" stroke-width="1.7"/><path d="M-13 13v7m5-8v8m5-8v8m6-8v8m5-8v8m5-7v7" stroke="#594787" stroke-width="1.5"/><path d="M-8-24l-.8 17M-13 0l-4 6" stroke="#fffef6" stroke-width="2.5"/><path d="M-21 22c0-4 9-6 21-6 10 0 18 1.6 21 5l9-1q7 0 7 4t-7 5h-12C7 35-21 32-21 22z" fill="#fffdf1"/><path d="M-15 24q15 6 29 0" stroke="#ac9ed0" stroke-width="1.6"/><path d="M18 29q5-3 3-8" stroke-width="1.5"/></g></svg></span><span><span class="gf-name">I use a pen device</span><span class="gf-detail">A replaceable pen needle, without the pen</span></span><span class="gf-arrow" aria-hidden="true">→</span></button>
-              <button class="gf-choice" data-item="separate" type="button" onClick="{{ steps.0.options.2.pick }}" aria-pressed="{{ steps.0.options.2.on }}"><span class="gf-picture"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 132 88" aria-hidden="true" fill="none" stroke="#233d62" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><ellipse cx="61" cy="73.5" rx="40" ry="3.6" opacity=".10" fill="#233d62" stroke="none"/><g transform="translate(65 43) rotate(-26)"><path fill="#a9c9f4" d="M-48-9.5h19l8 4.8h8v9.4h-8L-29 9.5h-19z"/><path fill="#658ccb" stroke="none" d="M-47 2h19l7-2h6v3.5h-6l-8.4 5H-47z"/><path d="M-44-5h12l7 4M-44 2h11M-30-9v18" stroke-width="1.7"/><rect x="-51" y="-12" width="6" height="24" rx="1.7" fill="#82abe1"/><path fill="#f2f6ff" d="M-21-9.5l69 3Q53-6 53-2v4q0 4-5 4.5l-69 3z"/><path fill="#d7e5f9" stroke="none" d="M-20 3.5L52 2q0 3.3-4 3.4l-68 3z"/><path fill="#c5d9f3" stroke-width="1.6" d="M-21-5h7l6 2.5v5L-14 5h-7z"/><path d="M-8 0h45l3-1" stroke-width="1.65" stroke="#476492"/><path d="M-7-5.7l53 2" stroke-width="1.7" stroke="#ceddf5"/><path d="M-15-9V9" stroke-width="1.5"/><rect x="-23.5" y="-11" width="5.5" height="22" rx="1.3" fill="#dde6f4"/></g></svg></span><span><span class="gf-name">I need a needle for a syringe</span><span class="gf-detail">Separate hypodermic needle, with an optional barrel</span></span><span class="gf-arrow" aria-hidden="true">→</span></button>
+              <button class="gf-choice" data-item="fixed" type="button" onClick="{{ steps.0.options.0.pick }}" aria-pressed="{{ steps.0.options.0.on }}"><span class="gf-picture"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 132 88" aria-hidden="true" fill="none" stroke="#242424" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><ellipse cx="59" cy="74" rx="43" ry="3.6" opacity=".10" fill="#242424" stroke="none"/><g transform="translate(66 43) rotate(-23) scale(1.04 .8)"><path fill="#e6e6e6" d="M-54-3.7h35v7.4h-35z"/><path d="M-52 0h17" stroke="#a7a7a7" stroke-width="1.5"/><rect x="-57" y="-10" width="5" height="20" rx="1.8" fill="#cacaca"/><path fill="#ffffff" d="M-32-8.7H18l4 3.8h6v9.8h-6L18 8.7h-50z"/><path fill="#d5d5d5" stroke="none" d="M-31 2.8h49l3.4-2H27v3h-5.3l-4 3.8H-31z"/><path fill="#9a9a9a" d="M-32-4h10v8h-10z" stroke-width="1.5"/><rect x="-22" y="-7.8" width="6.5" height="15.6" rx="1.6" fill="#1f1f1f" stroke-width="1.5"/><path d="M-11-4.6h24" stroke="#c8c8c8" stroke-width="1.6"/><path d="M-10-8v6m5-6v4m5-4v6m5-6v4m5-4v6m7-6v16" stroke-width="1.5"/><rect x="-36" y="-14" width="5.5" height="28" rx="1.8" fill="#e8e8e8"/><path d="M28-5.4l26 1Q57-4.2 57-1v2q0 3.2-3 3.4l-26 1z" fill="#363636"/><path d="M30 1l26-.4V2q-.2 1.3-2.4 1.4L30 4.3z" fill="#111" stroke="none"/><path d="M34-2l18 .7" stroke="#aaa" stroke-width="1.5"/><rect x="25" y="-6.7" width="5.4" height="13.4" rx="1.2" fill="#666"/></g></svg></span><span><span class="gf-name">Slim syringe with a built-in needle</span><span class="gf-detail">U-100 insulin syringe · Compare 0.5 mL and 1 mL barrels</span></span><span class="gf-arrow" aria-hidden="true">→</span></button>
+              <button class="gf-choice" data-item="pen" type="button" onClick="{{ steps.0.options.1.pick }}" aria-pressed="{{ steps.0.options.1.on }}"><span class="gf-picture"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 132 88" aria-hidden="true" fill="none" stroke="#161616" stroke-width="1.7" stroke-linejoin="round">
+  <ellipse cx="63" cy="74" rx="42" ry="3" stroke="none" fill="#000" opacity=".1"/>
+  <g transform="translate(66 44) rotate(-24)">
+    <rect x="-62" y="-4.5" width="10" height="9" rx="3" fill="#666"/>
+    <rect x="-59" y="-6.5" width="14" height="13" rx="2" fill="#555"/>
+    <path d="M-56 -5v10m3-10v10m3-10v10m3-10v10" stroke-width="1"/>
+    <rect x="-44" y="-8" width="80" height="16" rx="4" fill="#282828"/>
+    <rect x="-36" y="-4" width="11" height="8" rx="1.5" fill="white"/>
+    <path d="M-7 -8V8M-4 -8V8" stroke="#aaa"/>
+    <rect x="2" y="-4.3" width="28" height="8.6" rx="2" fill="white"/>
+    <path d="M8 -4v8" stroke-width="4"/>
+    <path d="M36 -5h8V5h-8z" fill="#bbb"/>
+    <path d="M43 -6h7l4 4h8v4h-8l-4 4h-7z" fill="#fff"/>
+    <rect x="42" y="-6.5" width="8" height="13" rx="1.5" fill="#153f85"/>
+  </g>
+</svg></span><span><span class="gf-name">I use a pen device</span><span class="gf-detail">Replaceable pen needle. Pen shown for context only.</span></span><span class="gf-arrow" aria-hidden="true">→</span></button>
+              <button class="gf-choice" data-item="separate" type="button" onClick="{{ steps.0.options.2.pick }}" aria-pressed="{{ steps.0.options.2.on }}"><span class="gf-picture"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 132 88" aria-hidden="true" fill="none" stroke="#232323" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><ellipse cx="61" cy="73.5" rx="40" ry="3.6" opacity=".10" fill="#232323" stroke="none"/><g transform="translate(65 43) rotate(-26)"><path fill="#c7c7c7" d="M-48-9.5h19l8 4.8h8v9.4h-8L-29 9.5h-19z"/><path fill="#8b8b8b" stroke="none" d="M-47 2h19l7-2h6v3.5h-6l-8.4 5H-47z"/><path d="M-44-5h12l7 4M-44 2h11M-30-9v18" stroke-width="1.7"/><rect x="-51" y="-12" width="6" height="24" rx="1.7" fill="#a9a9a9"/><path fill="#f6f6f6" d="M-21-9.5l69 3Q53-6 53-2v4q0 4-5 4.5l-69 3z"/><path fill="#e4e4e4" stroke="none" d="M-20 3.5L52 2q0 3.3-4 3.4l-68 3z"/><path fill="#d8d8d8" stroke-width="1.6" d="M-21-5h7l6 2.5v5L-14 5h-7z"/><path d="M-8 0h45l3-1" stroke-width="1.65" stroke="#636363"/><path d="M-7-5.7l53 2" stroke-width="1.7" stroke="#dddddd"/><path d="M-15-9V9" stroke-width="1.5"/><rect x="-23.5" y="-11" width="5.5" height="22" rx="1.3" fill="#e6e6e6"/></g></svg></span><span><span class="gf-name">I need a needle for a syringe</span><span class="gf-detail">Separate hypodermic needle, with an optional barrel</span></span><span class="gf-arrow" aria-hidden="true">→</span></button>
               <button class="gf-choice" data-item="barrel" type="button" onClick="{{ chooseBarrel }}" aria-pressed="{{ isBarrel }}"><span class="gf-picture"><img src="{{ barrelIcon }}" width="120" height="88" alt=""></span><span><span class="gf-name">I need a syringe without a needle</span><span class="gf-detail">Compare Luer lock and Luer slip barrels</span></span><span class="gf-arrow" aria-hidden="true">→</span></button>
             </div>
           </sc-if>
@@ -952,8 +950,14 @@
         <div class="gf-studio">
           <div class="gf-view" data-kind="{{ device }}">
             <div class="gf-caption"><span>{{ modelTitle }}</span><span>{{ modelTag }}</span></div>
+            <sc-if value="{{ penModel }}" hint-placeholder-val="{{ false }}">
+              <div class="gf-pen-views" role="group" aria-label="Pen view">
+                <button type="button" aria-pressed="{{ fullPen }}" onClick="{{ showPen }}">Full pen</button>
+                <button type="button" aria-pressed="{{ tipOnly }}" onClick="{{ showTip }}">Tip only</button>
+              </div>
+            </sc-if>
             <div class="gf-stage">
-              <canvas id="gp-assembly" tabindex="0" role="img" aria-label="{{ modelAlt }}" aria-describedby="gf-interact" data-device="{{ device }}" data-size="{{ modelSize }}" data-open="{{ exploded }}" data-angle="{{ angle }}" data-replay="{{ replay }}" data-connector="{{ connector }}" data-capacity="{{ capacity }}" data-zoom="{{ zoom }}" data-spin="{{ spin }}" width="760" height="430"></canvas>
+              <canvas id="gp-assembly" tabindex="0" role="img" aria-label="{{ modelAlt }}" aria-describedby="gf-interact" data-device="{{ device }}" data-tip-only="{{ tipOnly }}" data-size="{{ modelSize }}" data-open="{{ exploded }}" data-angle="{{ angle }}" data-replay="{{ replay }}" data-connector="{{ connector }}" data-capacity="{{ capacity }}" data-zoom="{{ zoom }}" data-spin="{{ spin }}" width="760" height="430"></canvas>
               <div class="gf-zoom">
                 <button type="button" onClick="{{ zoomIn }}" disabled="{{ maxZoom }}" aria-label="Zoom in">+</button>
                 <button type="button" onClick="{{ zoomOut }}" disabled="{{ minZoom }}" aria-label="Zoom out">−</button>
@@ -967,7 +971,7 @@
             </div>
             <div class="gf-fine" id="gf-interact">Drag in any direction or use the arrow keys. Replay resets the view.</div>
             <div class="gf-key" aria-live="polite">{{ parts }}</div>
-            <div class="gf-fine">Illustration only. Colours identify parts. Check the label for size and markings.</div>
+            <div class="gf-fine">Illustration only. Check the label for size and markings.</div>
           <sc-if value="{{ showReady }}" hint-placeholder-val="{{ false }}">
             <div class="gf-ready">
               <div class="gf-summary">{{ kitTitle }} · {{ kitDetail }}</div>
@@ -979,7 +983,7 @@
               <div class="gf-buttons"><button type="button" onClick="{{ steps.1.edit }}">Edit size</button><button type="button" onClick="{{ steps.2.edit }}">Edit pack</button><button type="button" onClick="{{ reset }}">Start again</button></div>
             </div>
           </sc-if>
-          <sc-if value="{{ needPairPack }}" hint-placeholder-val="{{ false }}"><p class="gf-status" style="color:#17392e;margin-top:10px">Choose a separate syringe pack in the Pack step to open both product pages individually.</p></sc-if>
+          <sc-if value="{{ needPairPack }}" hint-placeholder-val="{{ false }}"><p class="gf-status" style="color:#111;margin-top:10px">Choose a separate syringe pack in the Pack step to open both product pages individually.</p></sc-if>
           <sc-if value="{{ hasPairLink }}" hint-placeholder-val="{{ false }}">
             <a class="gf-pair-link" href="{{ secondLink }}" target="_blank" rel="noopener">{{ secondLabel }} · View syringe pack ↗</a>
           </sc-if>
@@ -998,8 +1002,8 @@
             </div>
             <sc-if value="{{ hasExtras }}" hint-placeholder-val="{{ false }}">
               <div class="gf-extras">
-                <sc-if value="{{ swabs }}" hint-placeholder-val="{{ false }}"><span class="gf-added"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 132 88" aria-hidden="true" fill="none" stroke="#193e32" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><ellipse cx="66" cy="75" rx="42" ry="4" opacity=".10" fill="#193e32" stroke="none"/><g transform="translate(49 42) rotate(-15)"><rect x="-24" y="-28" width="48" height="56" rx="2" fill="#cce5d9"/><path d="M-23-22h46M-23 22h46" stroke-width="1.6"/><rect x="-18.5" y="-17" width="37" height="34" rx="3.5" fill="#f6f9ed" stroke="#7aaa96" stroke-width="1.6"/><path d="M-18-27v4m5-4v4m5-4v4m5-4v4m-15 46v4m5-4v4m5-4v4m5-4v4" stroke-width="1.4" stroke="#7aaa96"/></g><g transform="translate(80 43) rotate(11)"><rect x="-25" y="-29" width="50" height="58" rx="2" fill="#fffdf4"/><path d="M-24-28h48v6h-48zM-24 22h48v6h-48z" stroke="none" fill="#b3dcca"/><path d="M-20-27v4m5-4v4m5-4v4m5-4v4m5-4v4m5-4v4m5-4v4m5-4v4m5-4v4M-20 23v4m5-4v4m5-4v4m5-4v4m5-4v4m5-4v4m5-4v4m5-4v4m5-4v4" stroke="#6da592" stroke-width="1.4"/><path d="M-24-22h48M-24 22h48" stroke-width="1.5"/><rect x="-19.5" y="-17.5" width="39" height="35" rx="4" fill="#e9f4e9" stroke="#a4cbbb" stroke-width="1.4"/><path d="M0-11C-3-6-8 0-8 4a8 8 0 0 0 16 0C8 0 3-6 0-11z" fill="#6db7a4" stroke-width="1.9"/><path d="M-4 3q0 4 4 5" stroke="#f6fff5" stroke-width="1.9"/></g></svg></span></sc-if>
-                <sc-if value="{{ bin }}" hint-placeholder-val="{{ false }}"><span class="gf-added"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 132 88" aria-hidden="true" fill="none" stroke="#193e32" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><ellipse cx="66" cy="75" rx="33" ry="4" opacity=".10" fill="#193e32" stroke="none"/><path d="M37 26h58l-4 42c-.7 9-49.3 9-50 0z" fill="#ffdc58"/><path d="M81 30l-2 42q10-1 11-5l4-37z" fill="#eeb636" stroke="none"/><path d="M43 32l2.5 32" stroke="#fff5aa" stroke-width="2.8"/><path d="M38 33q28 7 56 0l-.6 5q-27 6-54.8 0z" fill="#eeb636" stroke="none"/><path d="M34 22c0-10 64-10 64 0v6c0 10-64 10-64 0z" fill="#f5c43d"/><ellipse cx="66" cy="22" rx="32" ry="7.8" fill="#ffe375"/><path d="M48 21v-6c0-7.5 36-7.5 36 0v6c0 7-36 7-36 0z" fill="#efbb33"/><ellipse cx="66" cy="15" rx="18" ry="5.2" fill="#ffdf66"/><ellipse cx="66" cy="15" rx="11.8" ry="2.7" fill="#193e32" stroke="none"/><path d="M54 26h24v4c0 3-24 3-24 0z" fill="#ffdf66" stroke-width="1.7"/><path d="M64.2 43a2.1 2.1 0 0 1 3.6 0l10 17a2 2 0 0 1-1.8 3H56a2 2 0 0 1-1.8-3z" fill="#ffeb98"/><path d="M66 49v6.2" stroke-width="3.2"/><circle cx="66" cy="59.3" r="1.6" fill="#193e32" stroke="none"/></svg></span></sc-if>
+                <sc-if value="{{ swabs }}" hint-placeholder-val="{{ false }}"><span class="gf-added"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 132 88" aria-hidden="true" fill="none" stroke="#1a1a1a" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><ellipse cx="66" cy="75" rx="42" ry="4" opacity=".10" fill="#1a1a1a" stroke="none"/><g transform="translate(49 42) rotate(-15)"><rect x="-24" y="-28" width="48" height="56" rx="2" fill="#dddddd"/><path d="M-23-22h46M-23 22h46" stroke-width="1.6"/><rect x="-18.5" y="-17" width="37" height="34" rx="3.5" fill="#ffffff" stroke="#9c9c9c" stroke-width="1.6"/><path d="M-18-27v4m5-4v4m5-4v4m5-4v4m-15 46v4m5-4v4m5-4v4m5-4v4" stroke-width="1.4" stroke="#9c9c9c"/></g><g transform="translate(80 43) rotate(11)"><rect x="-25" y="-29" width="50" height="58" rx="2" fill="#ffffff"/><path d="M-24-28h48v6h-48zM-24 22h48v6h-48z" stroke="none" fill="#d0d0d0"/><path d="M-20-27v4m5-4v4m5-4v4m5-4v4m5-4v4m5-4v4m5-4v4m5-4v4m5-4v4M-20 23v4m5-4v4m5-4v4m5-4v4m5-4v4m5-4v4m5-4v4m5-4v4m5-4v4" stroke="#959595" stroke-width="1.4"/><path d="M-24-22h48M-24 22h48" stroke-width="1.5"/><rect x="-19.5" y="-17.5" width="39" height="35" rx="4" fill="#f0f0f0" stroke="#bfbfbf" stroke-width="1.4"/><path d="M0-11C-3-6-8 0-8 4a8 8 0 0 0 16 0C8 0 3-6 0-11z" fill="#a3a3a3" stroke-width="1.9"/><path d="M-4 3q0 4 4 5" stroke="#ffffff" stroke-width="1.9"/></g></svg></span></sc-if>
+                <sc-if value="{{ bin }}" hint-placeholder-val="{{ false }}"><span class="gf-added"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 132 88" aria-hidden="true" fill="none" stroke="#1a1a1a" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><ellipse cx="66" cy="75" rx="33" ry="4" opacity=".10" fill="#1a1a1a" stroke="none"/><path d="M37 26h58l-4 42c-.7 9-49.3 9-50 0z" fill="#d2d2d2"/><path d="M81 30l-2 42q10-1 11-5l4-37z" fill="#b2b2b2" stroke="none"/><path d="M43 32l2.5 32" stroke="#ededed" stroke-width="2.8"/><path d="M38 33q28 7 56 0l-.6 5q-27 6-54.8 0z" fill="#b2b2b2" stroke="none"/><path d="M34 22c0-10 64-10 64 0v6c0 10-64 10-64 0z" fill="#bdbdbd"/><ellipse cx="66" cy="22" rx="32" ry="7.8" fill="#dadada"/><path d="M48 21v-6c0-7.5 36-7.5 36 0v6c0 7-36 7-36 0z" fill="#b4b4b4"/><ellipse cx="66" cy="15" rx="18" ry="5.2" fill="#d6d6d6"/><ellipse cx="66" cy="15" rx="11.8" ry="2.7" fill="#1a1a1a" stroke="none"/><path d="M54 26h24v4c0 3-24 3-24 0z" fill="#d6d6d6" stroke-width="1.7"/><path d="M64.2 43a2.1 2.1 0 0 1 3.6 0l10 17a2 2 0 0 1-1.8 3H56a2 2 0 0 1-1.8-3z" fill="#e4e4e4"/><path d="M66 49v6.2" stroke-width="3.2"/><circle cx="66" cy="59.3" r="1.6" fill="#1a1a1a" stroke="none"/></svg></span></sc-if>
               </div>
             </sc-if>
           </div>
@@ -1009,11 +1013,11 @@
           <div class="gf-extra">
             <h3>Optional extras</h3>
             <div class="gf-item">
-              <button type="button" onClick="{{ toggleSwabs }}" aria-pressed="{{ swabs }}"><span class="gf-picture"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 132 88" aria-hidden="true" fill="none" stroke="#193e32" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><ellipse cx="66" cy="75" rx="42" ry="4" opacity=".10" fill="#193e32" stroke="none"/><g transform="translate(49 42) rotate(-15)"><rect x="-24" y="-28" width="48" height="56" rx="2" fill="#cce5d9"/><path d="M-23-22h46M-23 22h46" stroke-width="1.6"/><rect x="-18.5" y="-17" width="37" height="34" rx="3.5" fill="#f6f9ed" stroke="#7aaa96" stroke-width="1.6"/><path d="M-18-27v4m5-4v4m5-4v4m5-4v4m-15 46v4m5-4v4m5-4v4m5-4v4" stroke-width="1.4" stroke="#7aaa96"/></g><g transform="translate(80 43) rotate(11)"><rect x="-25" y="-29" width="50" height="58" rx="2" fill="#fffdf4"/><path d="M-24-28h48v6h-48zM-24 22h48v6h-48z" stroke="none" fill="#b3dcca"/><path d="M-20-27v4m5-4v4m5-4v4m5-4v4m5-4v4m5-4v4m5-4v4m5-4v4m5-4v4M-20 23v4m5-4v4m5-4v4m5-4v4m5-4v4m5-4v4m5-4v4m5-4v4m5-4v4" stroke="#6da592" stroke-width="1.4"/><path d="M-24-22h48M-24 22h48" stroke-width="1.5"/><rect x="-19.5" y="-17.5" width="39" height="35" rx="4" fill="#e9f4e9" stroke="#a4cbbb" stroke-width="1.4"/><path d="M0-11C-3-6-8 0-8 4a8 8 0 0 0 16 0C8 0 3-6 0-11z" fill="#6db7a4" stroke-width="1.9"/><path d="M-4 3q0 4 4 5" stroke="#f6fff5" stroke-width="1.9"/></g></svg></span>Alcohol swabs<span>{{ swabLabel }}</span></button>
+              <button type="button" onClick="{{ toggleSwabs }}" aria-pressed="{{ swabs }}"><span class="gf-picture"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 132 88" aria-hidden="true" fill="none" stroke="#1a1a1a" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><ellipse cx="66" cy="75" rx="42" ry="4" opacity=".10" fill="#1a1a1a" stroke="none"/><g transform="translate(49 42) rotate(-15)"><rect x="-24" y="-28" width="48" height="56" rx="2" fill="#dddddd"/><path d="M-23-22h46M-23 22h46" stroke-width="1.6"/><rect x="-18.5" y="-17" width="37" height="34" rx="3.5" fill="#ffffff" stroke="#9c9c9c" stroke-width="1.6"/><path d="M-18-27v4m5-4v4m5-4v4m5-4v4m-15 46v4m5-4v4m5-4v4m5-4v4" stroke-width="1.4" stroke="#9c9c9c"/></g><g transform="translate(80 43) rotate(11)"><rect x="-25" y="-29" width="50" height="58" rx="2" fill="#ffffff"/><path d="M-24-28h48v6h-48zM-24 22h48v6h-48z" stroke="none" fill="#d0d0d0"/><path d="M-20-27v4m5-4v4m5-4v4m5-4v4m5-4v4m5-4v4m5-4v4m5-4v4m5-4v4M-20 23v4m5-4v4m5-4v4m5-4v4m5-4v4m5-4v4m5-4v4m5-4v4m5-4v4" stroke="#959595" stroke-width="1.4"/><path d="M-24-22h48M-24 22h48" stroke-width="1.5"/><rect x="-19.5" y="-17.5" width="39" height="35" rx="4" fill="#f0f0f0" stroke="#bfbfbf" stroke-width="1.4"/><path d="M0-11C-3-6-8 0-8 4a8 8 0 0 0 16 0C8 0 3-6 0-11z" fill="#a3a3a3" stroke-width="1.9"/><path d="M-4 3q0 4 4 5" stroke="#ffffff" stroke-width="1.9"/></g></svg></span>Alcohol swabs<span>{{ swabLabel }}</span></button>
             </div>
             <sc-if value="{{ swabs }}" hint-placeholder-val="{{ false }}"><a class="gf-inline" target="_blank" rel="noopener" href="/shop/diluents-swabs/alcohol-swabs#buy">Choose a swab pack →</a></sc-if>
             <div class="gf-item">
-              <button type="button" onClick="{{ toggleBin }}" aria-pressed="{{ bin }}"><span class="gf-picture"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 132 88" aria-hidden="true" fill="none" stroke="#193e32" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><ellipse cx="66" cy="75" rx="33" ry="4" opacity=".10" fill="#193e32" stroke="none"/><path d="M37 26h58l-4 42c-.7 9-49.3 9-50 0z" fill="#ffdc58"/><path d="M81 30l-2 42q10-1 11-5l4-37z" fill="#eeb636" stroke="none"/><path d="M43 32l2.5 32" stroke="#fff5aa" stroke-width="2.8"/><path d="M38 33q28 7 56 0l-.6 5q-27 6-54.8 0z" fill="#eeb636" stroke="none"/><path d="M34 22c0-10 64-10 64 0v6c0 10-64 10-64 0z" fill="#f5c43d"/><ellipse cx="66" cy="22" rx="32" ry="7.8" fill="#ffe375"/><path d="M48 21v-6c0-7.5 36-7.5 36 0v6c0 7-36 7-36 0z" fill="#efbb33"/><ellipse cx="66" cy="15" rx="18" ry="5.2" fill="#ffdf66"/><ellipse cx="66" cy="15" rx="11.8" ry="2.7" fill="#193e32" stroke="none"/><path d="M54 26h24v4c0 3-24 3-24 0z" fill="#ffdf66" stroke-width="1.7"/><path d="M64.2 43a2.1 2.1 0 0 1 3.6 0l10 17a2 2 0 0 1-1.8 3H56a2 2 0 0 1-1.8-3z" fill="#ffeb98"/><path d="M66 49v6.2" stroke-width="3.2"/><circle cx="66" cy="59.3" r="1.6" fill="#193e32" stroke="none"/></svg></span>Sharps container<span>{{ binLabel }}</span></button>
+              <button type="button" onClick="{{ toggleBin }}" aria-pressed="{{ bin }}"><span class="gf-picture"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 132 88" aria-hidden="true" fill="none" stroke="#1a1a1a" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><ellipse cx="66" cy="75" rx="33" ry="4" opacity=".10" fill="#1a1a1a" stroke="none"/><path d="M37 26h58l-4 42c-.7 9-49.3 9-50 0z" fill="#d2d2d2"/><path d="M81 30l-2 42q10-1 11-5l4-37z" fill="#b2b2b2" stroke="none"/><path d="M43 32l2.5 32" stroke="#ededed" stroke-width="2.8"/><path d="M38 33q28 7 56 0l-.6 5q-27 6-54.8 0z" fill="#b2b2b2" stroke="none"/><path d="M34 22c0-10 64-10 64 0v6c0 10-64 10-64 0z" fill="#bdbdbd"/><ellipse cx="66" cy="22" rx="32" ry="7.8" fill="#dadada"/><path d="M48 21v-6c0-7.5 36-7.5 36 0v6c0 7-36 7-36 0z" fill="#b4b4b4"/><ellipse cx="66" cy="15" rx="18" ry="5.2" fill="#d6d6d6"/><ellipse cx="66" cy="15" rx="11.8" ry="2.7" fill="#1a1a1a" stroke="none"/><path d="M54 26h24v4c0 3-24 3-24 0z" fill="#d6d6d6" stroke-width="1.7"/><path d="M64.2 43a2.1 2.1 0 0 1 3.6 0l10 17a2 2 0 0 1-1.8 3H56a2 2 0 0 1-1.8-3z" fill="#e4e4e4"/><path d="M66 49v6.2" stroke-width="3.2"/><circle cx="66" cy="59.3" r="1.6" fill="#1a1a1a" stroke="none"/></svg></span>Sharps container<span>{{ binLabel }}</span></button>
             </div>
             <sc-if value="{{ bin }}" hint-placeholder-val="{{ false }}"><a class="gf-inline" target="_blank" rel="noopener" href="/shop/clinic-disposal/sharps-container-bench#buy">Choose a container size →</a></sc-if>
           </div>
@@ -1214,7 +1218,7 @@
 </x-dc>
 <script type="text/x-dc" data-dc-script data-props="{&quot;$preview&quot;:{&quot;width&quot;:1280,&quot;height&quot;:820}}">
 class Component extends DCLogic {
-  state = { fixedCap:'',barrelStep:false,band:'',region:'',liquid:'',spin:false,zoom:1,guidance:false,layer:'',mark:'',checkStatus:'',tipMenu:false,filter:'',fitting:'',capacity:'',sidePack:'',open:false,angle:0,replay:0, menu: null, item: '', size: '', pack: '', stage: 0, extraSwabs: false, extraBin: false, help: false, copied: '', counted: false };
+  state = { tipOnly:false,fixedCap:'',barrelStep:false,band:'',region:'',liquid:'',spin:false,zoom:1,guidance:false,layer:'',mark:'',checkStatus:'',tipMenu:false,filter:'',fitting:'',capacity:'',sidePack:'',open:false,angle:0,replay:0, menu: null, item: '', size: '', pack: '', stage: 0, extraSwabs: false, extraBin: false, help: false, copied: '', counted: false };
 
   focusNext(done) {
     if (typeof window.requestAnimationFrame !== 'function') return;
@@ -1302,6 +1306,7 @@ class Component extends DCLogic {
       if (index === 0) {
         if (next.item && next.item !== value) { next.size = ''; next.pack = ''; next.fitting = ''; next.capacity = ''; next.sidePack = ''; next.angle=0; }
         next.item = value;
+        next.tipOnly = false;
         if (narrow) { next.size=''; next.pack=''; next.fitting=''; next.capacity=''; next.sidePack=''; }
         if (value!=='fixed' || narrow || wanted || s.item!==value) next.fixedCap=wanted;
         if (wanted) { next.size=''; next.pack=''; }
@@ -1330,50 +1335,50 @@ class Component extends DCLogic {
     // length is proportional within a family. Thickness is an ordinal cue.
     const picture = (view, body) => 'data:image/svg+xml;charset=utf-8,' + encodeURIComponent(
       '<svg xmlns="http://www.w3.org/2000/svg" viewBox="' + view +
-      '" stroke="#233c56" stroke-width="2.3" stroke-linejoin="round" stroke-linecap="round" fill="none">' +
+      '" stroke="#151515" stroke-width="2.3" stroke-linejoin="round" stroke-linecap="round" fill="none">' +
       body + '</svg>');
     const bodies = {
-      fixed: `<path d="M9 41h46v9H9z" fill="#d1dfed"/>
-        <rect x="5" y="33" width="6" height="25" rx="2" fill="#95afcc"/>
-        <path d="M35 30h71l8 8h10v15h-10l-8 7H35z" fill="#f9fcff"/>
-        <path d="M38 52h66l8-6h10v6h-9l-8 6H38z" stroke="none" fill="#a8c3dc"/>
-        <path d="M42 34h60" stroke="#c7ddef"/>
+      fixed: `<path d="M9 41h46v9H9z" fill="#dedede"/>
+        <rect x="5" y="33" width="6" height="25" rx="2" fill="#adadad"/>
+        <path d="M35 30h71l8 8h10v15h-10l-8 7H35z" fill="#ffffff"/>
+        <path d="M38 52h66l8-6h10v6h-9l-8 6H38z" stroke="none" fill="#c0c0c0"/>
+        <path d="M42 34h60" stroke="#dadada"/>
         <path d="M55 31v10m7-10v5m7-5v10m7-10v5m7-5v10m7-10v5m7-5v10"/>
-        <rect x="31" y="23" width="6" height="45" rx="2" fill="#c1d5ed"/>
-        <rect x="41" y="31" width="9" height="28" rx="2" fill="#233a51"/>
-        <rect x="122" y="35" width="12" height="21" rx="3" fill="#ff9645"/> `,
-      pen: `<path d="M59 13h25q7 0 12 7l12 15 21 2v17l-21 2-12 15q-5 7-12 7H59z" fill="#eee8fc"/>
-        <path d="M66 58h27l14-11h22v6l-21 2-14 16-5 5H66z" fill="#a48ad7" stroke="none"/>
-        <path d="M90 25l12 13m-12 27 12-13" stroke="#66618c"/>
-        <rect x="49" y="11" width="37" height="69" rx="7" fill="#c9b9f6"/>
-        <path d="M51 59h32v15q0 5-5 5H56q-5 0-5-5z" fill="#8870c8" stroke="none"/>
-        <path d="M58 18v54m6-54v54m7-54v54m7-54v54" stroke="#5b4683"/>
-        <rect x="117" y="35" width="17" height="21" rx="4" fill="#a08add"/> `,
-      separate: `<path d="M44 24h48l21 12h17v19h-17L92 67H44z" fill="#c4dbfc"/>
-        <path d="M46 52h45l18-6h19v7h-16L92 65H46z" stroke="none" fill="#72a8ed"/>
-        <path d="M47 31h40l11 5" stroke="#fffef7" stroke-width="4"/>
+        <rect x="31" y="23" width="6" height="45" rx="2" fill="#d4d4d4"/>
+        <rect x="41" y="31" width="9" height="28" rx="2" fill="#1f1f1f"/>
+        <rect x="122" y="35" width="12" height="21" rx="3" fill="#a4a4a4"/> `,
+      pen: `<path d="M59 13h25q7 0 12 7l12 15 21 2v17l-21 2-12 15q-5 7-12 7H59z" fill="#ececec"/>
+        <path d="M66 58h27l14-11h22v6l-21 2-14 16-5 5H66z" fill="#9b9b9b" stroke="none"/>
+        <path d="M90 25l12 13m-12 27 12-13" stroke="#686868"/>
+        <rect x="49" y="11" width="37" height="69" rx="7" fill="#153f85"/>
+        <path d="M51 59h32v15q0 5-5 5H56q-5 0-5-5z" fill="#11274b" stroke="none"/>
+        <path d="M58 18v54m6-54v54m7-54v54m7-54v54" stroke="#828282"/>
+        <rect x="117" y="35" width="17" height="21" rx="4" fill="#303030"/> `,
+      separate: `<path d="M44 24h48l21 12h17v19h-17L92 67H44z" fill="#dadada"/>
+        <path d="M46 52h45l18-6h19v7h-16L92 65H46z" stroke="none" fill="#a5a5a5"/>
+        <path d="M47 31h40l11 5" stroke="#ffffff" stroke-width="4"/>
         <path d="M44 39h32m-32 13h32m9-28v43m11-39v35"/>
-        <rect x="36" y="19" width="11" height="53" rx="3" fill="#99b6ea"/>
-        <rect x="114" y="35" width="20" height="21" rx="3" fill="#97b8ea"/>`
+        <rect x="36" y="19" width="11" height="53" rx="3" fill="#b6b6b6"/>
+        <rect x="114" y="35" width="20" height="21" rx="3" fill="#b7b7b7"/>`
     };
     const gauges = [...new Set(spec.sizes.map(val => parseInt(val,10)))].sort((a,b)=>a-b);
     const proportion = val => length(val) / longest;
     const tipArt = id => picture('0 0 120 88',
       '<g transform="translate(3 59) rotate(-16)"><path d="M3 -12V12M4 0H30M25 -17V17" stroke-width="4"/>'+
-      '<rect x="27" y="-12" width="56" height="24" rx="3" fill="#f7fbff"/>'+
-      '<path d="M33 -11V9M43 -11V-3M52 -11V-5M61 -11V-3M70 -11V-5M83 -5L108 -3V3L83 5" fill="#b6cfea"/>'+
-      (id==='lock'?'<path d="M83 -10H102V10H83Z" fill="#df9fb3"/><path d="M87 -9L91 9M94 -9L98 9"/>':'')+'</g>');
+      '<rect x="27" y="-12" width="56" height="24" rx="3" fill="#ffffff"/>'+
+      '<path d="M33 -11V9M43 -11V-3M52 -11V-5M61 -11V-3M70 -11V-5M83 -5L108 -3V3L83 5" fill="#cdcdcd"/>'+
+      (id==='lock'?'<path d="M83 -10H102V10H83Z" fill="#b1b1b1"/><path d="M87 -9L91 9M94 -9L98 9"/>':'')+'</g>');
     const barrelArt = val => {
       const depth = 20+Math.round(38*Math.sqrt(proportion(val)));
       const y = 47-depth/2;
       const outline = 'M14 28V66M14 47H69M53 '+(y-9)+'V'+(94-y+9);
       const marks = Array.from({length:10},(_,i)=>'M'+(83+i*10)+' '+y+'v'+(i%2?8:14)).join('');
       return picture('0 0 320 94','<path d="'+outline+'" stroke-width="6"/>'+
-        '<rect x="56" y="'+y+'" width="134" height="'+depth+'" rx="5" fill="#e6edf8"/>'+
+        '<rect x="56" y="'+y+'" width="134" height="'+depth+'" rx="5" fill="#ededed"/>'+
         '<path d="M69 '+y+'v'+depth+'" stroke-width="12"/><path d="'+marks+'"/>'+
-        '<path d="M190 40L228 43V51L190 54Z" fill="#ecb5c2"/>'+
-        (spec.id==='lock'?'<path d="M190 35H219V59H190Z" fill="#e0aec0"/><path d="M194 36l7 22m2-22 7 22m1-22 6 22"/>':'')+
-        '<text x="242" y="54" font-family="Arial,sans-serif" font-size="22" stroke="none" fill="#233d5a">'+val+'</text>');
+        '<path d="M190 40L228 43V51L190 54Z" fill="#c4c4c4"/>'+
+        (spec.id==='lock'?'<path d="M190 35H219V59H190Z" fill="#bdbdbd"/><path d="M194 36l7 22m2-22 7 22m1-22 6 22"/>':'')+
+        '<text x="242" y="54" font-family="Arial,sans-serif" font-size="22" stroke="none" fill="#171717">'+val+'</text>');
     };
     const sizeArt = val => {
       if (val.endsWith('mL')) return barrelArt(val);
@@ -1383,34 +1388,34 @@ class Component extends DCLogic {
       const top = (45.5 - thickness/2).toFixed(1);
       const bottom = (45.5 + thickness/2).toFixed(1);
       return picture('0 0 320 94', `
-        <path d="M134 74H308" stroke="#c8d4e4" stroke-dasharray="2 6"/>
-        <path d="M134 67v14m0-7H${end}m0-7v14" stroke="#6683a1" stroke-width="3"/>
-        <path d="M134 ${top}H${end}L${end-10} ${bottom}H134Z" stroke-width="1.6" fill="#465872"/>
-        <path d="M135 ${Number(top)+1.25}H${end-8}" stroke="#e8f1ff" stroke-width="1.2"/>
+        <path d="M134 74H308" stroke="#d3d3d3" stroke-dasharray="2 6"/>
+        <path d="M134 67v14m0-7H${end}m0-7v14" stroke="#808080" stroke-width="3"/>
+        <path d="M134 ${top}H${end}L${end-10} ${bottom}H134Z" stroke-width="1.6" fill="#343434"/>
+        <path d="M135 ${Number(top)+1.25}H${end-8}" stroke="#f1f1f1" stroke-width="1.2"/>
         ${bodies[spec.id]}
         <g transform="translate(157 19)">
-          <circle r="13" fill="#f9fcff" stroke="#c3cfde" stroke-width="1.5"/>
-          <circle r="${thickness*.95}" fill="#355680" stroke="none"/>
-          <text x="20" y="6" fill="#233d5a" stroke="none" font-family="Arial,sans-serif" font-size="19" font-weight="700">${gauge}G</text>
+          <circle r="13" fill="#ffffff" stroke="#cecece" stroke-width="1.5"/>
+          <circle r="${thickness*.95}" fill="#161616" stroke="none"/>
+          <text x="20" y="6" fill="#171717" stroke="none" font-family="Arial,sans-serif" font-size="19" font-weight="700">${gauge}G</text>
         </g>`);
     };
     const packArt = val => {
       const count = Number(val.split(' ').pop());
       const carton = val.startsWith('Carton');
-      const front = carton ? '#f5e2bb' : '#fffef8';
-      const side = carton ? '#d3b388' : '#8bc8b0';
-      const band = carton ? '#e8c895' : '#c5e4d5';
+      const front = carton ? '#d5d5d5' : '#ffffff';
+      const side = carton ? '#888' : '#bbb';
+      const band = carton ? '#aaa' : '#dedede';
       // One mark per hundred items, never a guess at the internal packaging.
       const marks = Array.from({length:count>500?10:5},(_,i)=>
         '<rect x="'+(22+(i%5)*12)+'" y="'+(i<5?69:77)+'" width="9" height="6" rx="1.5" fill="'+
-        (i*100<count ? '#1b5946' : '#d1ded5')+'" stroke="none"/>').join('');
-      return picture('0 0 120 102', `<ellipse cx="61" cy="91" rx="47" ry="5" fill="#173e32" stroke="none" opacity=".10"/>
+        (i*100<count ? '#111' : '#ccc')+'" stroke="none"/>').join('');
+      return picture('0 0 120 102', `<ellipse cx="61" cy="91" rx="47" ry="5" fill="#1a1a1a" stroke="none" opacity=".10"/>
         <path fill="${front}" d="M13 25h73v61H13z"/>
         <path fill="${band}" d="M13 25L36 10h72L86 25z"/>
         <path fill="${side}" d="M86 25l22-15v59L86 86z"/>
-        <path d="M15 27h69v10H15z" fill="#377861" stroke="none"/>
-        ${carton?'<path d="M42 25l23-15h14L56 25v13H42z" fill="#fff4d6" stroke-width="1.5"/>':'<path d="M86 38l22-15"/>'}
-        <text x="50" y="64" text-anchor="middle" font-size="29" font-weight="700" font-family="Arial,sans-serif" stroke="none" fill="#15382e">${count}</text>
+        <path d="M15 27h69v10H15z" fill="#222" stroke="none"/>
+        ${carton?'<path d="M42 25l23-15h14L56 25v13H42z" fill="#f2f2f2" stroke-width="1.5"/>':'<path d="M86 38l22-15"/>'}
+        <text x="50" y="64" text-anchor="middle" font-size="29" font-weight="700" font-family="Arial,sans-serif" stroke="none" fill="#151515">${count}</text>
         ${marks}`);
     };
     const labels = ['Product','Size','Pack'];
@@ -1493,13 +1498,13 @@ class Component extends DCLogic {
     const fixedArt=cap=>{
       const r=cap==='0.5mL'?7:10;
       const ticks=Array.from({length:14},(_,i)=>'M'+(67+i*6)+' '+(30-r)+'v'+(i%4===0?r:4)).join('');
-      return picture('0 0 212 60','<g stroke="#263d59" stroke-width="1.6">'+
-        '<path d="M14 30H54" stroke-width="5" stroke="#95afc8"/><rect x="10" y="18" width="6" height="24" rx="2" fill="#eef4fb"/>'+
-        '<rect x="48" y="'+(30-r)+'" width="113" height="'+(2*r)+'" rx="3" fill="#f6fcff"/>'+
+      return picture('0 0 212 60','<g stroke="#222222" stroke-width="1.6">'+
+        '<path d="M14 30H54" stroke-width="5" stroke="#acacac"/><rect x="10" y="18" width="6" height="24" rx="2" fill="#f4f4f4"/>'+
+        '<rect x="48" y="'+(30-r)+'" width="113" height="'+(2*r)+'" rx="3" fill="#ffffff"/>'+
         '<path d="M48 '+(23-r)+'v'+(2*r+14)+'M59 '+(31-r)+'v'+(2*r-2)+'" stroke-width="5"/>'+
-        '<path d="'+ticks+'" stroke-width="1.4"/><path d="M161 25L174 27V33L161 35Z" fill="#abc5e3"/>'+
-        '<rect x="170" y="23" width="32" height="14" rx="4" fill="#ff9f51" stroke="#b24c15"/>'+
-        '<path d="M175 26H197" stroke="#ffdda2" stroke-width="2.2"/></g>');
+        '<path d="'+ticks+'" stroke-width="1.4"/><path d="M161 25L174 27V33L161 35Z" fill="#c3c3c3"/>'+
+        '<rect x="170" y="23" width="32" height="14" rx="4" fill="#383838" stroke="#111"/>'+
+        '<path d="M175 26H197" stroke="#999" stroke-width="2.2"/></g>');
     };
     const fixedChoices=optionsFixed.map(value=>({label:capLabel(value),art:fixedArt(value),
       on:chosen===value,half:value==='0.5mL',pick:()=>selectCap(value)}));
@@ -1511,13 +1516,19 @@ class Component extends DCLogic {
     const connector = preview ? 'slip' : isBarrel ? s.item : barrel ? barrel.id : '';
     const capacity = preview ? '' : fixedItem ? chosen : isBarrel ? s.size : barrel ? s.capacity : '';
     const paired = !!(barrel && capacity);
+    const penModel = device==='pen', tipOnly = penModel && s.tipOnly;
+    const penView = close => {
+      if (!penModel || close===tipOnly) return;
+      this.setState({tipOnly:close,open:false,angle:0,zoom:1,spin:false,replay:s.replay+1});
+    };
     const modelSize = preview ? '' : s.size;
     const modelTitle = preview ? 'Example · Luer slip syringe' : current ? current.label : 'Example · Fixed needle syringe';
     const modelTag = modelSize || (chosen ? capLabel(chosen) : '3D view');
     const parts = {
       fixed:chosen ? capLabel(chosen)+' barrel preview. The needle is built in. Check the capacity, scale and needle label separately.' : 'The slim barrel and needle come as one piece. The plunger slides inside the barrel.',
       barrel:'The plunger moves inside the barrel. The tip has ' + (connector==='lock'?'a threaded collar.':'a smooth fitting.'),
-      pen:'The hub fits onto a compatible pen. The clear cover surrounds the needle.',
+      pen:tipOnly ? 'The blue hub is part of the replaceable needle. Check that it fits your pen model.' :
+        'The blue tip is the replaceable pen needle. The example pen is not included.',
       separate:paired ? barrel.label+' · '+capacity+' with separate needle. The model can’t verify the fit.' : 'The wider end is the hub. The needle sits inside a clear cover. The syringe is separate.'
     }[device];
     const prompts = {
@@ -1594,7 +1605,7 @@ class Component extends DCLogic {
     const message = 'Product enquiry\n' + lines.join('\n');
     const selection = ready ? current.path + '#kit-' + token(s.size) + '--' + token(s.pack) : '/contact';
     const reset = () => {
-      this.setState({fixedCap:'',barrelStep:false,band:'',revising:false,region:'',liquid:'',spin:false,zoom:1,guidance:false,layer:'',mark:'',checkStatus:'',tipMenu:false,filter:'',fitting:'',capacity:'',sidePack:'',open:false,angle:0,replay:0,item:'',size:'',pack:'',stage:0,extraSwabs:false,extraBin:false,help:false,copied:'',counted:false});
+      this.setState({tipOnly:false,fixedCap:'',barrelStep:false,band:'',revising:false,region:'',liquid:'',spin:false,zoom:1,guidance:false,layer:'',mark:'',checkStatus:'',tipMenu:false,filter:'',fitting:'',capacity:'',sidePack:'',open:false,angle:0,replay:0,item:'',size:'',pack:'',stage:0,extraSwabs:false,extraBin:false,help:false,copied:'',counted:false});
       this.focusNext(false);
     };
     const copyList = async () => {
@@ -1635,6 +1646,8 @@ class Component extends DCLogic {
       zoom:s.zoom,zoomIn:()=>this.setState({zoom:Math.min(2,s.zoom+.25)}),zoomOut:()=>this.setState({zoom:Math.max(.75,s.zoom-.25)}),
       maxZoom:s.zoom>=2,minZoom:s.zoom<=.75,
       device, connector, capacity, modelSize, modelTitle, modelTag, parts,
+      penModel, tipOnly, fullPen:penModel && !tipOnly,
+      showPen:()=>penView(false),showTip:()=>penView(true),
       modelAlt:[modelTitle,modelSize,parts].filter(Boolean).join('. '),
       exploded:s.open, angle:s.angle, replay:s.replay, partsLabel:s.open?'Put together':'Show parts',
       toggleParts:()=>this.setState({open:!s.open}),turn:()=>this.setState({spin:false,angle:s.angle+60}),

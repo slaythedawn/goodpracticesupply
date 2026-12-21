@@ -1,19 +1,20 @@
-/* Original procedural syringe meshes. Distances are for illustration only.
+/* Original procedural syringe and pen meshes. Distances are for illustration only.
    Each vertex carries xyz, surface normal, pigment, opacity, gloss and travel.
    Both renderers use the same triangles and perspective camera. */
 (() => {
   'use strict';
   const TAU = 2*Math.PI, RAD = Math.PI/180;
   const clamp = (x,a,b)=>Math.max(a,Math.min(x,b));
-  const dark=[.10,.14,.20,1,.34];
-  const ink=[.06,.12,.22,1,.08], ivory=[.94,.96,1,1,.42], edge=[.63,.76,.92,1,.68];
-  const glass=[.53,.74,.99,.24,.96], rim=[.62,.79,.97,.72,.88], steel=[.61,.67,.76,1,1];
-  const cover=[.68,.79,.94,.19,.96];
-  const shadow=[.045,.065,.12,1,.14];
-  function geometry({device,size,connector,capacity}) {
+  const grey=(value,gloss,alpha=1)=>[value,value,value,alpha,gloss];
+  const dark=grey(.117,.34), ink=grey(.064,.08), ivory=grey(.97,.42), edge=grey(.68,.68);
+  const glass=grey(.71,.96,.23), rim=grey(.78,.88,.72), steel=grey(.64,1);
+  const cover=grey(.77,.96,.19), shadow=grey(.035,.14);
+  function geometry({device,size,connector,capacity,tipOnly=false}) {
     const fixed=device==='fixed', pen=device==='pen', bare=device==='barrel';
-    const accent=fixed?[1,.50,.105,1,.38]:pen?[.62,.48,.93,1,.55]:bare?[.90,.57,.64,1,.42]:[.34,.57,.96,1,.55];
-    const baseColour=fixed?[.83,.29,.055,1,.38]:pen?[.33,.23,.61,1,.46]:bare?[.62,.32,.43,1,.46]:[.12,.32,.69,1,.55];
+    const fullPen=pen&&!tipOnly;
+    // Only the replaceable pen hub has a blue accent.
+    const accent=pen?[.12,.29,.57,1,.52]:grey(.36,.45);
+    const baseColour=pen?[.06,.16,.35,1,.42]:grey(.16,.48);
     const paired=device==='separate' && !!connector && !!capacity, body=bare||fixed||paired;
     const found=/^(\d+)G × (\d+(?:\.\d+|\/2)?)(mm|in)$/.exec(size);
     const gauge=found ? +found[1] : pen?31:fixed?29:25;
@@ -23,11 +24,11 @@
     // The fixed product has two proposed capacities. Their different
     // silhouettes are comparative, never volume or graduation scales.
     const barrelRadius=fixed?(capacity==='0.5mL'?12.5:capacity==='1mL'?17.5:15):({1:17,3:23,5:28,10:34}[parseInt(capacity,10)]||24);
-    const start=body?-194:pen?-70:0;
+    const start=fullPen?-942:body?-194:pen?-70:0;
     const hub=paired?94:0, tip=fixed?112:pen?0:hub+76;
     const end=bare?115:tip+shaft+13;
     const span=end-start, unit=2/span, mid=(start+end)/2;
-    const plungerShift=body?-181:0, hubShift=paired?77:0, capShift=bare?0:shaft+26+hubShift;
+    const rearShift=fullPen?-215:body?-181:0, hubShift=paired?77:0, capShift=bare?0:shaft+26+hubShift;
     const solid=[],clear=[];
     let travel=0;
     const point=(x,y,z,nx,ny,nz)=>[x,y,z,nx,ny,nz];
@@ -35,7 +36,7 @@
       const dest=m[3]===1?solid:clear;
       function emit(v){
         dest.push((v[0]-mid)*unit,v[1]*unit,v[2]*unit,v[3],v[4],v[5],
-          m[0],m[1],m[2],m[3],m[4],(travel-(plungerShift+capShift)*.5)*unit);
+          m[0],m[1],m[2],m[3],m[4],(travel-(rearShift+capShift)*.5)*unit);
       }
       emit(a); emit(b); emit(c); emit(a); emit(c); emit(d);
     }
@@ -84,9 +85,49 @@
     const ribs=(a,b,r,n,m)=>{
       for(let i=0;i<n;i++)strip(a,b-a,r,i*TAU/n,TAU/(n*2.5),m,1.05);
     };
+    if(fullPen){
+      // One unbranded pen for context. It slides away as a single piece.
+      travel=rearShift;
+      const graphite=grey(.20,.38), aluminium=grey(.72,.72);
+      // Rear button, knurled selector and silver collar.
+      tube(-942,-906,41,dark);
+      tube(-938,-930,42,aluminium);
+      tube(-915,-825,53,grey(.34,.47));
+      ribs(-905,-835,53,40,ink);
+      tube(-830,-820,54,aluminium);
+      tube(-822,-805,53,dark);
+      band(-808,-793,53,62,graphite);
+      tube(-795,-472,62,graphite);
+      tube(-790,-781,62.4,edge);
+      tube(-487,-473,62.4,aluminium);
+      tube(-475,-459,60,ink);
+      // A blank counter with a single index beside the bezel.
+      strip(-748,92,62,1.08,1.08,aluminium,1.7);
+      strip(-743,82,63.8,1.17,.90,ivory,.6);
+      strip(-639,20,62,1.57,.10,ivory,.5);
+      for(let k=0;k<3;k++)strip(-550+8*k,3.5,62,.91,1.30,aluminium,.7);
+      // Two opposed viewing slots around the clear cartridge and piston.
+      tube(-463,-421,59,graphite);
+      tube(-430,-148,43,glass);
+      tube(-427,-343,29,ivory);
+      tube(-354,-333,41,dark);
+      for(const x of [-352,-337])tube(x,x+4,42,ink);
+      for(const side of [0,Math.PI]){
+        strip(-425,280,55,side-1,2,graphite,3);
+        for(const a of [-1,1])strip(-425,280,58,side+a-.024,.048,edge,.4);
+      }
+      // The narrow neck nests inside the hub, leaving its ribs visible.
+      tube(-160,-127,58,graphite);
+      band(-130,-107,58,48,graphite);
+      tube(-111,-99,49,aluminium);
+      band(-101,-86,48,35,dark);
+      tube(-88,-36,31,edge);
+      strip(-79,4,31,0,4*Math.PI,aluminium,2,30);
+      tube(-41,-34,23,shadow);
+    }
     if(body){
       const r=barrelRadius;
-      travel=plungerShift;
+      travel=rearShift;
       // Thumb rest, cruciform shaft and dark elastomer piston.
       tube(-194,-188,r*1.19,ivory);
       tube(-193,-191,r*1.22,accent);
@@ -179,16 +220,17 @@
       const base=tip-7, cr=pen?14:fixed?9.7:11;
       band(base,base+5,cr+.7,cr+.7,fixed?baseColour:rim);
       band(base,base,cr+.7,cr-1,edge);
-      band(base+5,end-4,cr,cr*.74,fixed?[1,.49,.076,.72,.44]:cover);
-      band(end-4,end,cr*.74,cr*.54,fixed?[1,.50,.105,.92,.38]:rim);
-      band(end,end,cr*.54,0,fixed?[1,.50,.105,.92,.38]:rim);
+      const capEnd=fixed?grey(.23,.38,.92):rim;
+      band(base+5,end-4,cr,cr*.74,fixed?grey(.36,.44,.72):cover);
+      band(end-4,end,cr*.74,cr*.54,capEnd);
+      band(end,end,cr*.54,0,capEnd);
       for(let k=0;k<4;k++)strip(base+6,Math.min(9,shaft/4),cr-.4,TAU*k/4,.14,rim,.42);
     }
     const buffer=new Float32Array(solid.length+clear.length);
     buffer.set(solid);buffer.set(clear,solid.length);
-    return {buffer,count:solid.length/12,left:plungerShift*unit,right:capShift*unit,
+    return {buffer,count:solid.length/12,left:rearShift*unit,right:capShift*unit,
       // Reserve enough room to rotate the whole device, including the flanges.
-      radius:(body?barrelRadius*1.7:pen?45:18)*unit};
+      radius:(fullPen?66:body?barrelRadius*1.7:pen?45:18)*unit};
   }
   // GPU path. Render pigment and moulded parts into the depth buffer first.
   // Use a depth prepass for the visible surface of the clear sleeves.
@@ -238,11 +280,11 @@
         float softbox=1.-smoothstep(.025,.14,abs(R.y-.61+.14*R.x));
         float bounce=1.-smoothstep(.018,.09,abs(R.y+.63-.1*R.x));
         float shine=gloss*(.61*sparkle+.54*softbox+.29*bounce+.14*grazing);
-        c+=shine*vec3(.99,1.,1.);
+        c+=shine*vec3(1.);
         c+=gloss*.06*max(0.,R.y);
         float alpha=col.a;
         if(col.a<.98){
-          c=mix(c,vec3(.14,.22,.36),grazing*.78);
+          c=mix(c,vec3(.19),grazing*.78);
           alpha=min(1.,alpha+grazing*.58+shine*.61);
         }
         gl_FragColor=vec4(c,alpha);
@@ -443,14 +485,15 @@
     }
     function sync(){
       const d=el.dataset;
-      const key=[d.device,d.size,d.connector,d.capacity].join('/');
+      const key=[d.device,d.size,d.connector,d.capacity,d.tipOnly].join('/');
       const fresh=key!==previous;
       const nextAngle=Number(d.angle)||0, nextOpen=d.open==='true'?1:0;
       const reset=d.replay!==replay;
       const nextZoom=clamp(Number(d.zoom)||1,.67,2.1);
       spinning=d.spin==='true';
       if(fresh){
-        mesh=geometry({device:d.device||'fixed',size:d.size||'',connector:d.connector||'',capacity:d.capacity||''});
+        mesh=geometry({device:d.device||'fixed',size:d.size||'',connector:d.connector||'',
+          capacity:d.capacity||'',tipOnly:d.tipOnly==='true'});
         previous=key;
         backend.upload(mesh.buffer,mesh.count);
       }
@@ -501,7 +544,7 @@
       webglcontextrestored:()=>{if(backend.dispose)backend.dispose();init();resize();sync()}};
     for(const [event,fn] of Object.entries(handlers))el.addEventListener(event,fn);
     const attrs=new MutationObserver(sync),box=new ResizeObserver(resize);
-    attrs.observe(el,{attributes:true,attributeFilter:['data-device','data-size','data-connector','data-capacity','data-replay','data-open','data-angle','data-spin','data-zoom']});
+    attrs.observe(el,{attributes:true,attributeFilter:['data-device','data-size','data-connector','data-capacity','data-tip-only','data-replay','data-open','data-angle','data-spin','data-zoom']});
     box.observe(el);
     resize();sync();
     return ()=>{

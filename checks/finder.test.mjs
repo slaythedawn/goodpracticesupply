@@ -109,8 +109,8 @@ test('the selected profile and the illustrated pack match every option and clear
         const count=Number(pack.label.split(' ').pop());
         const art=svg(kit.packArt);
         assert.ok(art.includes('>'+count+'</text>'));
-        assert.equal((art.match(/fill="#1b5946"/g)||[]).length,count/100);
-        assert.equal(art.includes('#f5e2bb'),pack.label.startsWith('Carton'));
+        assert.equal((art.match(/width="9" height="6" rx="1.5" fill="#111"/g)||[]).length,count/100);
+        assert.equal(art.includes('M42 25l23-15h14L56 25v13H42z'),pack.label.startsWith('Carton'));
         distinct.add(kit.sizeArt+kit.packArt);
       }
     }
@@ -354,5 +354,34 @@ test('a fixed capacity lookup identifies a barrel only and reset discards the pr
     assert.equal(state().capacity,'');assert.equal(state().matches.length,0);
     assert.equal(state().message.trim(),'Product enquiry');
     assert.deepEqual(events,[]);
+  }
+});
+
+test('the illustrative pen and tip views never change the selected product',()=>{
+  for(const [j,label] of products['pen-needles'].v.entries()){
+    const {pick,state,events}=create();
+    pick(0,1);
+    assert.ok(state().penModel && state().fullPen && !state().tipOnly);
+    assert.match(state().modelAlt,/pen is not included/);
+    pick(1,j);pick(2,0);
+    const {selection,message}=state();
+    assert.equal(state().modelSize,label);
+    state().toggleParts();
+    state().showTip();
+    assert.ok(state().tipOnly && !state().fullPen && !state().exploded);
+    assert.equal(state().selection,selection);
+    assert.equal(state().message,message);
+    assert.equal(state().modelSize,label);
+    state().showPen();
+    assert.ok(state().fullPen && !state().tipOnly);
+    assert.equal(state().selection,selection);
+    assert.equal(events.length,1);
+    state().showTip();
+    pick(0,2);
+    assert.ok(!state().penModel && !state().tipOnly);
+    pick(0,1);
+    assert.ok(state().fullPen && !state().tipOnly);
+    state().reset();
+    assert.ok(!state().penModel && !state().tipOnly);
   }
 });
