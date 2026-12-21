@@ -42,9 +42,22 @@
         if (button && button.getAttribute('aria-pressed') !== 'true') button.click();
         window.requestAnimationFrame(function () {
           if (serial !== run) return;
-          var ok = token(form.getAttribute('data-gp-option') || '') === match[1] &&
+          function matchesKit() {
+            return token(form.getAttribute('data-gp-option') || '') === match[1] &&
                    token(form.getAttribute('data-gp-pack') || '') === match[2];
+          }
+          var ok = matchesKit();
           show(ok ? section.querySelector('#product-alert') : section);
+          // Only the initial, fully applied link can qualify. Snapshot the
+          // match before the form handler runs, never the input or labels.
+          if (ok && run === 1) {
+            document.addEventListener('submit', function (e) {
+              if (!e.target.hasAttribute('data-gp-product') || e.target.querySelector('button').disabled) return;
+              document.dispatchEvent(new CustomEvent('gp:finder-submission', {
+                detail: e.target === form && location.hash === match[0] && matchesKit()
+              }));
+            }, true);
+          }
         });
       });
     }

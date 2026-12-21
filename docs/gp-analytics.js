@@ -17,8 +17,12 @@
   // Use the page's own canonical, never the query string, a search, a
   // selected variant, a hash or a previous page's query string.
   const canonical = document.querySelector('link[rel="canonical"]');
-  let referrer = '';
-  try { referrer = new URL(document.referrer).origin; } catch (_) { /* Direct visit. */ }
+  let referrer = '', fromFinder = false;
+  try {
+    const previous = new URL(document.referrer);
+    referrer = previous.origin;
+    fromFinder = referrer === location.origin && /^\/gauge-finder(?:\.html)?$/.test(previous.pathname);
+  } catch (_) { /* Direct visit. */ }
   window.dataLayer = window.dataLayer || [];
   function gtag() { window.dataLayer.push(arguments); }
   window.gtag = gtag;
@@ -27,6 +31,33 @@
     page_location: location.origin + (canonical ? canonical.pathname : '/'),
     page_referrer: referrer
   });
+
+  // Keep the new events private to their triggers. The only extra signal
+  // from the pack selector is a boolean for the current submission.
+  function finderEvent(name) {
+    if (navigator.doNotTrack === '1' || window.doNotTrack === '1' || navigator.globalPrivacyControl) return;
+    gtag('event', name, {page_area: area});
+  }
+  let finderSubmission = false;
+  if (area === 'product' && fromFinder) {
+    document.addEventListener('gp:finder-submission', function (e) {
+      finderSubmission = e.detail === true;
+    });
+  }
+  if (area === 'finder') {
+    let started = false;
+    // Capture before the component replaces the current question. Back and
+    // camera controls never reset the kit. Only Start again does.
+    document.addEventListener('click', function (e) {
+      if (e.defaultPrevented || !e.target.closest) return;
+      if (e.target.closest('#finder .gf-nav > span:last-child button')) {
+        started = false;
+      } else if (!started && e.target.closest('#finder .gf-answer[data-question="start"] button')) {
+        started = true;
+        finderEvent('gauge_finder_start');
+      }
+    }, true);
+  }
 
   // Never relay the caller's object. Only these fixed action names and
   // labels may enter the event queue. No postcode, email, URL or answers.
@@ -47,6 +78,12 @@
       return;
     }
     gtag('event', name, fields);
+    // The existing form handler reports product_interest only after an
+    // untrapped submission receives an explicit success from the server.
+    if (name === 'product_interest' && finderSubmission) {
+      finderSubmission = false;
+      finderEvent('gauge_finder_registration');
+    }
   };
 
   // Delegation survives the component replacing the page body. Only
@@ -63,6 +100,11 @@
       window.gpTrack('catalogue_click', {
         action: depth === 1 ? 'range' : depth === 2 ? 'category' : 'product'
       });
+      if (area === 'finder' && /^\/shop\/syringes-needles\/[^/]+$/.test(dest) &&
+          /^#kit-[a-z0-9-]{1,40}--[a-z0-9-]{1,36}$/.test(link.hash) &&
+          link.matches('#finder .gf-ready a.gf-cta')) {
+        finderEvent('gauge_finder_alert_click');
+      }
     }
   });
 

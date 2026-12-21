@@ -746,3 +746,26 @@ test('the final instructions show both packs, restore a known area and keep it o
   assert.equal(state().region,'');
   assert.equal(state().previewLayer,'');
 });
+
+test('Finder search titles agree, use a clean canonical and make no offer',()=>{
+  const title = 'Needle Gauge Finder &amp; Syringe Size Guide Australia';
+  for(const tag of ['<title>'+title+'</title>', 'property="og:title" content="'+title+'"',
+    'name="twitter:title" content="'+title+'"','rel="canonical" href="https://goodpracticesupply.com.au/gauge-finder"']) {
+    assert.ok(html.includes(tag),tag);
+  }
+  const app = [...html.matchAll(/<script[^>]*type="application\/ld\+json"[^>]*>([\s\S]+?)<\/script>/g)]
+    .map(m=>JSON.parse(m[1])).find(s=>s['@type']==='WebApplication');
+  assert.ok(app && !('offers' in app));
+  assert.ok(html.includes('name="description" content="'+app.description+'"'));
+});
+
+test('contextual Finder buttons precede the chart and link directly from matching guides and products',()=>{
+  const group = 'shop/syringes-needles';
+  for(const path of ['learn/needle-gauge-chart','learn/reading-a-syringe',group+'/luer-lock-syringes']) {
+    const body = readFileSync('docs/'+path+'.html','utf8').split('<main')[1].split('</main>')[0];
+    const button = body.match(/<a (?=[^>]*data-cta)(?=[^>]*href="\/gauge-finder")[^>]*>[^<]*Gauge Finder/);
+    assert.ok(button,path);
+    if (path.endsWith('gauge-chart')) assert.ok(button.index < body.indexOf('id="gc-search"'));
+    if (path.endsWith('reading-a-syringe')) assert.ok(body.includes('Compare syringe tips'));
+  }
+});

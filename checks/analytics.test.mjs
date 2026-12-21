@@ -26,24 +26,30 @@ const measurement = forms[0].match(/data-measurement="([^"]+)"/)[1];
 const tick = () => settle();
 const asJSON = v => JSON.parse(JSON.stringify(v));
 
-function page(path, hostname = host) {
+function page(path, hostname = host, referrer = 'https://example.org/unknown?postcode=2112') {
   const listeners = {}, scripts = [], location = new URL('https://' + hostname + path);
   const document = {
     currentScript: {dataset: {host, measurement}},
-    referrer: 'https://example.org/unknown?postcode=2112',
+    referrer,
     head: {appendChild(s) { scripts.push(s); }},
     documentElement: { setAttribute() {} },
     createElement() { return {}; },
     querySelector(selector) { return selector === 'link[rel="canonical"]' ? location : null; },
     querySelectorAll() { return []; },
-    addEventListener(type, fn) { (listeners[type] ??= []).push(fn); }
+    addEventListener(type, fn, capture) {
+      const handlers = listeners[type] ??= [];
+      if (capture === true) handlers.unshift(fn);
+      else handlers.push(fn);
+    },
+    dispatchEvent(event) { for (const fn of listeners[event.type] || []) fn(event); }
   };
-  const ctx = {document, URL, location, addEventListener() {}};
+  const ctx = {document, URL, location, navigator:{}, addEventListener:document.addEventListener,
+    CustomEvent:class { constructor(type, {detail}) { Object.assign(this,{type,detail}); } }};
   ctx.window = ctx;
   function run(src) { return runInNewContext(src, ctx); }
   run(script);
-  function dispatch(type, target) {
-    for (const fn of listeners[type] || []) fn({ target, preventDefault() {} });
+  function dispatch(type, target, defaultPrevented=false) {
+    document.dispatchEvent({type, target, defaultPrevented, preventDefault() { this.defaultPrevented=true; }});
   }
   function events() {
     return asJSON((ctx.dataLayer || []).filter(row => row[0] === 'event').map(row => [...row].slice(1)));
@@ -76,6 +82,9 @@ test('only known actions and coarse labels are accepted', () => {
   p.ctx.gpTrack('council_lookup',{by:'private'});
   p.ctx.gpTrack('directory_action',{action:'private'});
   p.ctx.gpTrack('private',data);
+  for (const name of ['gauge_finder_start','gauge_finder_alert_click','gauge_finder_registration']) {
+    p.ctx.gpTrack(name,data);
+  }
   assert.deepEqual(p.events(),[
     ['directory_action',{page_area:'directory',action:'map'}],
     ['chart_action',{page_area:'directory',action:'share'}],
@@ -103,13 +112,91 @@ test('contextual catalogue links and product alert jumps exclude external and gl
   assert.deepEqual(p.events(),[['product_alert_jump',{page_area:'product'}]]);
 });
 
+const productPath = '/shop/syringes-needles/pen-needles';
+const packPath = productPath + '#kit-31g-5mm--box-of-200';
+const finderRef = 'https://' + host + '/gauge-finder?private=example';
+
+test('only an opening answer starts a kit, and only Start again permits a fresh start',()=>{
+  const p=page('/gauge-finder');
+  const click=(selector,prevented=false)=>p.dispatch('click',{closest:s=>s===selector?{}:null},prevented);
+  const answer='#finder .gf-answer[data-question="start"] button';
+  const restart='#finder .gf-nav > span:last-child button';
+  click('#finder .gf-studio button');
+  click('#finder .gf-prev');
+  click(answer,true);
+  click(restart);
+  assert.deepEqual(p.events(),[]);
+  click(answer);
+  click('#finder .gf-prev');
+  click(answer);
+  assert.deepEqual(p.events(),[['gauge_finder_start',{page_area:'finder'}]]);
+  click(restart);
+  click(answer);
+  assert.deepEqual(p.events(),Array(2).fill(['gauge_finder_start',{page_area:'finder'}]));
+});
+
+test('only exact alert CTAs add a Finder click, retaining catalogue events without link details',()=>{
+  const p=page('/gauge-finder');
+  const click=(href,cta=true,prevented=false)=>{
+    const link=new URL(href,p.ctx.location);
+    link.matches=s=>cta && s==='#finder .gf-ready a.gf-cta';
+    p.dispatch('click',{closest:s=>s==='main a[href]'?link:null},prevented);
+  };
+  click('/contact');
+  click('https://example.org'+packPath);
+  click(packPath,true,true);
+  click(packPath,false);
+  click(productPath+'#product-alert');
+  click(productPath+'#kit-invalid');
+  click('/shop/other/product#kit-31g-5mm--box-of-200');
+  const normal=['catalogue_click',{page_area:'finder',action:'product'}];
+  assert.deepEqual(p.events(),Array(4).fill(normal));
+  click(packPath);
+  click('/shop/syringes-needles/luer-lock-syringes#kit-3ml--box-of-200');
+  const alert=['gauge_finder_alert_click',{page_area:'finder'}];
+  assert.deepEqual(p.events().slice(4),[normal,alert,normal,alert]);
+});
+
+// Run the actual landing logic against two selectable catalogue labels.
+// The form attributes follow the pressed buttons as they do on the product page.
+function mountPack(p,form,attrs,landing) {
+  const choices={};
+  for (const [group,attr,labels] of [
+    ['variants','data-gp-option',['32G × 4mm','31G × 5mm']],
+    ['packs','data-gp-pack',['Box of 100','Box of 200']]
+  ]) {
+    attrs[attr]=labels[0];
+    choices['[data-gp-choice="'+group+'"]']=labels.map(label=>({
+      type:'button', querySelector:()=>({textContent:label}),
+      getAttribute:()=>String(attrs[attr]===label),
+      click() { if(!landing.blockSelection) attrs[attr]=label; }
+    }));
+  }
+  const section={
+    querySelector:s=>s==='#product-alert form[data-gp-product]'?form:section,
+    querySelectorAll:s=>choices[s], hasAttribute:()=>false, getBoundingClientRect:()=>({top:0})
+  };
+  p.ctx.document.querySelector=s=>s==='#dc-root #buy'?section:null;
+  p.ctx.requestAnimationFrame=fn=>fn();
+  p.ctx.scrollBy=()=>{};
+  p.run(read('docs/search.js'));
+  if (landing.laterHash) {
+    p.ctx.location.hash=landing.laterHash;
+    p.dispatch('hashchange',p.ctx);
+  }
+  if (landing.changePack) attrs['data-gp-pack']='Box of 100';
+}
+
 async function submit({product=false, hostname=host, email='sample@example.invalid',
                        trap='', status=200, data={ok:true}, network=false, malformed=false,
-                       collectorError=false}={}) {
-  const p=page(product?'/shop/a/b':'/',hostname);
+                       collectorError=false, landing, privacy={}, retry=false}={}) {
+  const p=page(landing ? landing.path ?? packPath : product?'/shop/a/b':'/',hostname,
+    landing ? landing.referrer ?? finderRef : undefined);
   const calls=[];
+  Object.assign(p.ctx.navigator,privacy);
   p.ctx.fetch = async (url, options) => {
     calls.push({url,options});
+    if (retry && calls.length===1) return {ok:false,json:async()=>({ok:false})};
     if (network) throw new Error('offline');
     return {ok:status===200,json:async()=>{ if(malformed) throw new Error('bad data');return data; }};
   };
@@ -121,13 +208,22 @@ async function submit({product=false, hostname=host, email='sample@example.inval
   p.run(src);
   const items = {'[name=email]':{value:email},'[name=website]':{value:trap},
     '[data-gp-status]':{style:{}},button:{disabled:false}};
+  const attrs={'data-gp-done':'Confirmed'};
   const form={closest:()=>form, querySelector:k=>items[k],
-    getAttribute:k=>k==='data-gp-done'?'Confirmed':null,
+    getAttribute:k=>attrs[k]??null,
     hasAttribute:k=>product && k==='data-gp-product'};
+  if (landing) mountPack(p,form,attrs,landing);
   p.dispatch('submit',form);
+  if (landing?.changeWhilePending) attrs['data-gp-pack']='Box of 100';
   p.dispatch('submit',form);
   await tick();
+  if (retry) {
+    assert.deepEqual(p.events(),[]);
+    p.dispatch('submit',form);
+    await tick();
+  }
   assert.equal(items.button.disabled,false);
+  assert.doesNotMatch(JSON.stringify(p.ctx.dataLayer||[]),/sample@|#kit-|private=|box-of-|31G|Box of 200/);
   return {calls,events:p.events(),msg:items['[data-gp-status]'].textContent};
 }
 
@@ -150,6 +246,55 @@ test('preview, invalid, honeypot, rejected and ambiguous responses never count',
     assert.deepEqual(r.events,[]);
     if (opts.hostname || opts.email) assert.equal(r.calls.length,0);
     if(!opts.trap) assert.notEqual(r.msg,'Confirmed');
+  }
+});
+
+test('a verified Finder landing counts a registration only on confirmed product interest',async()=>{
+  const normal=['product_interest',{page_area:'product'}];
+  const success=await submit({product:true,landing:{}});
+  assert.equal(success.calls.length,1);
+  assert.equal(success.msg,'Confirmed');
+  assert.deepEqual(success.events,[normal,['gauge_finder_registration',{page_area:'product'}]]);
+  for (const landing of [
+    {referrer:''},{referrer:'https://example.org/gauge-finder'},{referrer:finderRef.replace('gauge-finder','shop')},
+    {path:productPath},{path:productPath+'#kit-unknown--box-of-200'},
+    {path:packPath.replace('box-of-200','box-of-999')},{path:'/shop/other/product#kit-31g-5mm--box-of-200'},
+    {blockSelection:true},{changePack:true},{path:productPath,laterHash:'#kit-31g-5mm--box-of-200'}
+  ]) {
+    const result=await submit({product:true,landing});
+    assert.deepEqual(result.events,[normal],JSON.stringify(landing));
+    assert.equal(result.msg,'Confirmed');
+  }
+  assert.deepEqual((await submit({landing:{}})).events,[['sign_up',{page_area:'product'}]]);
+});
+
+test('failed or unverified stock submissions never count even after a valid Finder landing',async()=>{
+  for (const opts of [{hostname:'preview.vercel.app'},{email:'invalid'},{trap:'bot'},
+    {data:{ok:false}},{status:503},{network:true},{malformed:true},{data:{ok:'true'}}]) {
+    assert.deepEqual((await submit({product:true,landing:{},...opts})).events,[]);
+  }
+});
+
+test('registration follows the submitted pack even if the selection changes during a pending request',async()=>{
+  const normal=['product_interest',{page_area:'product'}];
+  const registration=['gauge_finder_registration',{page_area:'product'}];
+  const same={product:true,landing:{}};
+  const changed={product:true,landing:{changeWhilePending:true}};
+  assert.deepEqual((await submit(changed)).events,[normal,registration]);
+  assert.deepEqual((await submit({...same,retry:true})).events,[normal,registration]);
+  assert.deepEqual((await submit({...changed,retry:true})).events,[normal]);
+});
+
+test('the new Finder events respect browser privacy signals',async()=>{
+  for (const privacy of [{doNotTrack:'1'},{globalPrivacyControl:true}]) {
+    const p=page('/gauge-finder');
+    Object.assign(p.ctx.navigator,privacy);
+    p.dispatch('click',{closest:s=>s.includes('data-question')?{}:null});
+    const link=Object.assign(new URL(packPath,p.ctx.location),{matches:()=>true});
+    p.dispatch('click',{closest:s=>s==='main a[href]'?link:null});
+    assert.deepEqual(p.events(),[['catalogue_click',{page_area:'finder',action:'product'}]]);
+    const result=await submit({product:true,landing:{},privacy});
+    assert.deepEqual(result.events,[['product_interest',{page_area:'product'}]]);
   }
 });
 

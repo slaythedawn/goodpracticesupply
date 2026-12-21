@@ -66,7 +66,10 @@ def jump(path):
     label, destination = JUMPS[path]
     if destination.startswith(path + '#'):
         destination = destination[len(path):]
-    return links([(label, destination)])
+    actions = [(label, destination)]
+    if path == '/learn/reading-a-syringe':
+        actions.insert(0, ('Check a syringe size in Gauge Finder', '/gauge-finder'))
+    return links(actions)
 
 
 def product(slug):

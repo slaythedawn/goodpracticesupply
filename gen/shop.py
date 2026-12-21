@@ -401,6 +401,12 @@ def build_product(cat, p, idx):
     a('            </div>\n')
     a('            <h1 style="font-family:\'Archivo\',sans-serif;font-weight:600;font-size:clamp(30px,3.4vw,46px);letter-spacing:-.035em;line-height:1.04;margin:0 0 14px">%s</h1>\n'%E(p['name']))
     a('            <p style="margin:0 0 26px;font-size:17px;line-height:1.55;color:#3A3A38;max-width:46ch">%s</p>\n'%E(p['blurb']))
+    if cat['slug'] == 'syringes-needles' and p['slug'] == 'luer-lock-syringes':
+        a('            <a href="/gauge-finder" data-cta style="display:inline-flex;align-items:center;'
+          'gap:10px;min-height:44px;padding:11px 16px;border-radius:24px;border:1px solid #202020;'
+          'color:#171717;font-weight:600;font-size:15px;line-height:1.35;margin:0 12px 18px 0" '
+          'style-hover="background:#171717;color:#fff">Check my label in Gauge Finder'
+          ' <span aria-hidden="true">&rarr;</span></a>\n')
     guide=PRODUCT_GUIDE.get(p['slug'])
     if guide:
         a('            <a href="%s" data-link style="display:inline-block;color:#1C4034;font-weight:600;text-decoration:underline;text-underline-offset:4px;margin-bottom:24px">%s <span aria-hidden="true">&rarr;</span></a>\n'%(guide[0],E(guide[1])))

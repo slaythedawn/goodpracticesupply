@@ -119,6 +119,10 @@ def gauge_comparison(file):
         rows.append((name, outer, inner, colour))
     if len(rows) != html.count('data-gauge="') or len(rows) != 25:
         raise ValueError('Review chart rows and measurements')
+    # Keep the label matcher next to the lookup without passing on the search.
+    controls = '<div class="gc-controls" role="search"'
+    finder = stockroutes.links([('Match my label in Gauge Finder', '/gauge-finder')])
+    html = replace_once(html, controls, finder + '\n          ' + controls)
     source = '>Sources and scope</a></p>'
     html = replace_once(html, source, '>Sources and scope</a> · <a class="gc-link" href="#compare-gauges">Compare two gauges</a></p>')
     html = insert_before_section(html, '>Needles and syringes by size</h2>', gaugepair.block(rows, colours))

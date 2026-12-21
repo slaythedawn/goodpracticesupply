@@ -955,14 +955,14 @@
   "hash": "e18690dad62507a0"
  },
  "/gauge-finder": {
-  "content_hash": "8a8a8ca93a570054",
+  "content_hash": "dce8fc3fc7582da5",
   "date": "2026-12-22",
-  "hash": "8a8a8ca93a570054"
+  "hash": "dce8fc3fc7582da5"
  },
  "/learn": {
-  "content_hash": "fc9307f5174f5ba5",
-  "date": "2026-12-21",
-  "hash": "fc9307f5174f5ba5"
+  "content_hash": "a80a70b7aced79d5",
+  "date": "2026-12-22",
+  "hash": "a80a70b7aced79d5"
  },
  "/learn/alcohol-swabs-and-wipes": {
   "content_hash": "c50116b6f808f43c",
@@ -1005,9 +1005,9 @@
   "hash": "290225467aff8cd9"
  },
  "/learn/needle-gauge-chart": {
-  "content_hash": "eccc3ce04d1ca3fb",
-  "date": "2026-12-21",
-  "hash": "eccc3ce04d1ca3fb"
+  "content_hash": "4e294432e957be61",
+  "date": "2026-12-22",
+  "hash": "4e294432e957be61"
  },
  "/learn/needle-numbers-explained": {
   "content_hash": "1932a92b767056ad",
@@ -1015,9 +1015,9 @@
   "hash": "1932a92b767056ad"
  },
  "/learn/reading-a-syringe": {
-  "content_hash": "2a51690229b28c14",
-  "date": "2026-12-21",
-  "hash": "2a51690229b28c14"
+  "content_hash": "872e78eba77b156f",
+  "date": "2026-12-22",
+  "hash": "872e78eba77b156f"
  },
  "/learn/reconstitution-basics": {
   "content_hash": "82075ae1230c98a2",
@@ -1245,9 +1245,9 @@
   "hash": "9e2f73b44e669787"
  },
  "/shop/syringes-needles/luer-lock-syringes": {
-  "content_hash": "f472bdea2e7801f4",
-  "date": "2026-12-21",
-  "hash": "f472bdea2e7801f4"
+  "content_hash": "f4049bea11ff64ed",
+  "date": "2026-12-22",
+  "hash": "f4049bea11ff64ed"
  },
  "/shop/syringes-needles/luer-slip-syringes": {
   "content_hash": "a14bea30d172b5c4",

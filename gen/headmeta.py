@@ -27,9 +27,9 @@ FILES = {
 
 def finder_metadata(path):
     """Describe the label matcher. There is no offer to purchase a kit."""
-    title = META.FIXED[path]['title']
-    desc = ('Match a needle or syringe to the gauge and length on your pack. Build a kit, '
-            'compare proposed pack counts and register interest in your selection.')
+    title = 'Needle Gauge Finder & Syringe Size Guide Australia'
+    desc = ('Match the gauge, length or capacity on a needle or syringe label. '
+            'See the equipment in 3D, compare pack sizes and register for stock alerts.')
     app = SEO.web_application(path=path, name=title, description=desc)
     app.pop('offers', None)
     return '\n'.join([SEO.head_tags(path=path, title=title, description=desc),
