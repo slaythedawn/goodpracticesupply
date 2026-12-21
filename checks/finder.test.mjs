@@ -246,3 +246,42 @@ test('a separate syringe needs its own explicit capacity and pack and clears on 
   assert.equal(state().capacity,'');
   assert.deepEqual(events,[['gauge_finder_complete']]);
 });
+
+test('a body area, tissue layer or liquid never populates, filters or shares product choices',()=>{
+  const {state,events,pick}=create();
+  const initial=answers(state());
+  for(const method of ['showSkin','showMuscle','showFat','showArea','showFill','showSubstance']){
+    state()[method]();assert.equal(state().guidance,true);
+    if(method==='showArea')for(const a of state().areaOptions){
+      a.pick();assert.ok(state().areaTitle);assert.deepEqual(answers(state()),initial);
+    }
+    assert.deepEqual(answers(state()),initial);
+    state().back();assert.equal(state().region,'');
+  }
+  for (let family=0;family<3;family++){
+    pick(0,family);
+    const sizes=state().visible.map(s=>s.label).join(',');
+    for (const liquid of state().liquids){
+      liquid.pick();
+      assert.equal(state().visible.map(s=>s.label).join(','),sizes);
+      assert.ok(state().visible.every(s=>s.detail));
+      assert.equal(state().size,'');assert.equal(state().selection,'/contact');
+      assert.equal(state().message.trim(),'Product enquiry');
+    }
+  }
+  assert.equal(events.length,0);
+});
+
+test('spin, zoom, edit and reset keep the completed model and exact alert in sync',()=>{
+  const {state,events,pick}=create();
+  pick(0,2);pick(1,0);pick(2,1);
+  const url=state().selection;
+  state().toggleSpin();assert.equal(state().spin,true);
+  state().zoomIn();assert.ok(state().zoom>1);assert.equal(state().selection,url);
+  state().restartView();assert.equal(state().spin,false);assert.equal(state().zoom,1);
+  state().steps[1].edit();assert.equal(state().showReady,false);
+  pick(1,2);assert.equal(state().showReady,true);
+  assert.equal(state().selection,'/shop/syringes-needles/hypodermic-needles#kit-25g-1in--box-of-500');
+  assert.deepEqual(events,[['gauge_finder_complete']]);
+  state().reset();assert.equal(state().complete,false);
+});

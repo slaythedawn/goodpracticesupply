@@ -1,363 +1,518 @@
-/* Gauge Finder. An orthographic product illustration, drawn entirely on device.
-   Lengths compare labels within a family. Width is exaggerated for visibility. */
+/* Original procedural syringe meshes. Distances are for illustration only.
+   Each vertex carries xyz, surface normal, pigment, opacity, gloss and travel.
+   Both renderers use the same triangles and perspective camera. */
 (() => {
   'use strict';
-  const pi = Math.PI, tau = 2 * pi;
-  const clamp = (v, min, max) => Math.max(min, Math.min(max, v));
-  const mix = (a, b, t) => a + (b - a) * t;
-  const ease = t => 1 - (1 - clamp(t, 0, 1)) ** 3;
-  const reduced = window.matchMedia('(prefers-reduced-motion: reduce)');
-  const profiles = {
-    glass: ['#5f9f90', '#d7f0e9', '#fdfffe', '#ddf4ef', '#b5d9d0', '#83b6ad', '#d5f2ea', '#68958d'],
-    clear: ['#69ac9b', '#c9f8ed', '#ffffff', '#ccece4', '#d1f3ed', '#8ac1b5', '#e2fff9', '#629585'],
-    white: ['#7fafa5', '#e6f3ed', '#ffffff', '#fbfdfb', '#e3eee9', '#afcac1', '#dee8e4', '#8aafa5'],
-    mint: ['#2a7767', '#97d3bf', '#d3fae9', '#8dd8bc', '#56aa93', '#247760', '#59a184', '#225844'],
-    pine: ['#14372e', '#367660', '#659d8a', '#356451', '#174b3b', '#103429', '#39674f', '#142e24'],
-    steel: ['#243e42', '#8faba7', '#ffffff', '#c7d9d7', '#728787', '#1e403f', '#ccdcda', '#43565a']
-  };
-  const stops = [0, .11, .19, .29, .56, .83, .94, 1];
-  const needle = (device, label) => {
-    const parts = /^(\d+)G\s*×\s*([\d.]+(?:\/\d+)?)(mm|in)$/.exec(label);
-    const max = device === 'separate' ? 1.5 : device === 'pen' ? 8 : 13;
-    const value = parts ? (parts[2] === '1/2' ? 0.5 : +parts[2]) : max * .75;
-    const g = parts ? +parts[1] : 29;
-    return {
-      length: (device === 'fixed' ? 85 : device === 'pen' ? 90 : 174) * clamp(value / max, .1, 1),
-      radius: clamp(.96 + (32 - g) * .42, .9, 5)
+  const TAU = 2*Math.PI, RAD = Math.PI/180;
+  const clamp = (x,a,b)=>Math.max(a,Math.min(x,b));
+  const mint=[.17,.65,.55,1,.62], dark=[.025,.18,.17,1,.34], pine=[.025,.38,.34,1,.58];
+  const ink=[.025,.14,.135,1,.08], ivory=[.91,.98,.97,1,.42], edge=[.59,.83,.81,1,.68];
+  const glass=[.49,.81,.79,.25,.96], rim=[.55,.82,.81,.73,.88], steel=[.54,.63,.66,1,1];
+  const cover=[.62,.82,.86,.19,.96];
+  const shadow=[.035,.10,.115,1,.14];
+  function geometry({device,size,connector,capacity}) {
+    const fixed=device==='fixed', pen=device==='pen', bare=device==='barrel';
+    const paired=device==='separate' && !!connector && !!capacity, body=bare||fixed||paired;
+    const found=/^(\d+)G × (\d+(?:\.\d+|\/2)?)(mm|in)$/.exec(size);
+    const gauge=found ? +found[1] : pen?31:fixed?29:25;
+    const len=found ? found[2]==='1/2'?.5:+found[2] : pen?5:fixed?8:1;
+    const shaft=pen ? len*15 : fixed ? len*6.5 : len*114;
+    const radius=pen ? (gauge===32?1.65:2.55) : fixed ? 1.48+(31-gauge)*.62 : 1.72+(27-gauge)*.58;
+    const barrelRadius=fixed?21:({1:17,3:23,5:28,10:34}[parseInt(capacity,10)]||24);
+    const start=body?-194:pen?-70:0;
+    const hub=paired?94:0, tip=fixed?112:pen?0:hub+76;
+    const end=bare?115:tip+shaft+13;
+    const span=end-start, unit=2/span, mid=(start+end)/2;
+    const plungerShift=body?-181:0, hubShift=paired?77:0, capShift=bare?0:shaft+26+hubShift;
+    const solid=[],clear=[];
+    let travel=0;
+    const point=(x,y,z,nx,ny,nz)=>[x,y,z,nx,ny,nz];
+    function face(a,b,c,d,m) {
+      const dest=m[3]===1?solid:clear;
+      function emit(v){
+        dest.push((v[0]-mid)*unit,v[1]*unit,v[2]*unit,v[3],v[4],v[5],
+          m[0],m[1],m[2],m[3],m[4],(travel-(plungerShift+capShift)*.5)*unit);
+      }
+      emit(a); emit(b); emit(c); emit(a); emit(c); emit(d);
+    }
+    // Surface of revolution with optional elliptical flange or bevelled end.
+    function band(a,b,r,t,m,sy=1,sz=1,n=48,tilt=0) {
+      const len=Math.hypot(t-r,b-a)||1;
+      function at(x,rad,j){
+        const ang=TAU*j/n, y=Math.cos(ang),z=Math.sin(ang);
+        return point(x+(x===b?tilt*y:0),rad*y*sy,rad*z*sz,(r-t)/len,(b-a)*y/len/sy,(b-a)*z/len/sz);
+      }
+      let p=at(a,r,0),q=at(b,t,0);
+      for(let i=1;i<=n;i++){
+        const u=at(a,r,i),v=at(b,t,i);
+        face(p,u,v,q,m);
+        p=u;q=v;
+      }
+    }
+    function tube(a,b,r,m,sy=1,sz=1) {
+      const k=Math.min((b-a)*.24,r*.16,1.4);
+      band(a,a,0,r-k,m,sy,sz);
+      band(a,a+k,r-k,r,m,sy,sz);
+      band(a+k,b-k,r,r,m,sy,sz);
+      band(b-k,b,r,r-k,m,sy,sz);
+      band(b,b,r-k,0,m,sy,sz);
+    }
+    // Curved raised strips, used for moulding ribs, graduations and threads.
+    function strip(x,w,r,angle,sweep,m,h=0,advance=0){
+      const N=Math.max(1,Math.ceil(Math.abs(sweep)*8));
+      const sample=(k,delta,rr)=>{
+        const a=angle+sweep*k, y=Math.cos(a),z=Math.sin(a);
+        return point(x+advance*k+delta,rr*y,rr*z,0,y,z);
+      };
+      for(let j=0;j<N;j++){
+        const k=j/N,l=(j+1)/N;
+        face(sample(k,0,r+h),sample(l,0,r+h),sample(l,w,r+h),sample(k,w,r+h),m);
+        if(h){
+          for (const side of [0,w]){
+            face(sample(k,side,r),sample(l,side,r),sample(l,side,r+h),sample(k,side,r+h),m);
+          }
+        }
+      }
+      if(h) for(const k of [0,1]){
+        face(sample(k,0,r),sample(k,w,r),sample(k,w,r+h),sample(k,0,r+h),m);
+      }
+    }
+    const ribs=(a,b,r,n,m)=>{
+      for(let i=0;i<n;i++)strip(a,b-a,r,i*TAU/n,TAU/(n*2.5),m,1.05);
     };
-  };
-
-  function paint(ctx, w, h, device, length, radius, spread, degrees, connector, capacity) {
-    const syringe = device === 'fixed' || device === 'barrel';
-    const pen = device === 'pen';
-    const bare = device === 'barrel';
-    const roll = degrees * pi / 180;
-    // Projection of a cylinder whose axis runs along X. The viewer turns it
-    // around that axis and sees each end as the camera moves through the arc.
-    const yaw = -.24 + .56 * Math.sin(roll);
-    const c = Math.cos(yaw), s = Math.sin(yaw);
-    const tilt = (pen ? -.27 : -.196) + .062 * Math.sin(roll);
-    const rear = syringe ? -185 - 163 * spread : pen ? -106 : -110;
-    const tip = syringe ? 115 : 0;
-    const shift = syringe ? 0 : (length + 20) * spread;
-    const end = bare ? tip : tip + length + 16 + shift;
-    // Different barrel silhouettes aid comparison, without suggesting that
-    // labelled capacity determines the physical dimensions of a product.
-    const girth = bare ? ({1:.71,3:.94,5:1.12,10:1.37}[capacity] || 1) : 1;
-    const halfHeight = syringe ? 41*girth : pen ? 53 : 31;
-    const ext = (end - rear) * c + Math.abs(s) * (halfHeight + 15);
-    const scale = Math.min(w * .90 / ext, h * .89 / (2 * halfHeight + ext * Math.abs(Math.sin(tilt))));
-    const px = 1 / scale;
-    const centre = (rear + end) * c / 2 + s * (halfHeight - 15) * .23;
-    ctx.save();
-    ctx.translate(w * .5, h * (pen ? .40 : .472));
-    ctx.scale(scale, scale);
-    // Diffuse contact shadow on the display surface.
-    ctx.save();
-    ctx.translate(0, Math.min(h * .36 / scale, halfHeight + ext * .14));
-    ctx.scale(ext * .48, halfHeight * .38);
-    const shade = ctx.createRadialGradient(0, 0, 0, 0, 0, 1);
-    shade.addColorStop(0, 'rgba(27,71,53,.19)');
-    shade.addColorStop(.65, 'rgba(38,83,62,.065)');
-    shade.addColorStop(1, 'rgba(38,83,62,0)');
-    ctx.fillStyle = shade;
-    ctx.fillRect(-1,-1,2,2);
-    ctx.restore();
-    ctx.rotate(tilt);
-    ctx.translate(-centre, 0);
-    ctx.scale(1,girth);
-    ctx.lineJoin = 'round';
-    ctx.lineCap = 'round';
-    const point = (x, r, a) => [x * c - r * s * Math.cos(a), r * Math.sin(a)];
-    function polygon(points, colour, border) {
-      ctx.beginPath();
-      for (const [x,y] of points) ctx.lineTo(x,y);
-      ctx.closePath();
-      ctx.fillStyle = colour;
-      ctx.fill();
-      if (border) stroke(border,.7);
-    }
-    function stroke(colour, width) {
-      ctx.strokeStyle = colour;
-      ctx.lineWidth = Math.max(width, px * .8);
-      ctx.stroke();
-    }
-    function line(a,b,colour,width) {
-      ctx.beginPath();
-      ctx.moveTo(...a);
-      ctx.lineTo(...b);
-      stroke(colour,width);
-    }
-    function disc(x, r, fill, edge, height = r) {
-      ctx.beginPath();
-      ctx.ellipse(x*c,0,Math.abs(r*s),height,0,0,tau);
-      if (fill) {
-        ctx.fillStyle = fill;
-        ctx.fill();
+    if(body){
+      const r=barrelRadius;
+      travel=plungerShift;
+      // Thumb rest, cruciform shaft and dark elastomer piston.
+      tube(-194,-188,r*1.19,ivory);
+      tube(-193,-191,r*1.22,mint);
+      tube(-188,-181,r*.65,edge);
+      tube(-182,8,4,ivory);
+      for(let j=0;j<4;j++){
+        const ca=Math.cos(j*TAU/4),sa=Math.sin(j*TAU/4);
+        const pt=(x,y,z,u,v)=>point(x,y*ca-z*sa,z*ca+y*sa,0,u*ca-v*sa,v*ca+u*sa);
+        const h=r*.72;
+        for (const z of [-1.7,1.7]) {
+          face(pt(-184,1,z,0,z),pt(-184,h,z,0,z),pt(10,h,z,0,z),pt(10,1,z,0,z),ivory);
+        }
+        face(pt(-184,h,-1.7,1,0),pt(-184,h,1.7,1,0),pt(10,h,1.7,1,0),pt(10,h,-1.7,1,0),edge);
       }
-      if (edge) stroke(edge,.8);
-    }
-    function band(x, start, y, finish, material, opacity = 1, edges = true) {
-      const colours = profiles[material];
-      const extent = Math.max(start, finish);
-      const gradient = ctx.createLinearGradient(0,-extent,0,extent);
-      stops.forEach((p,i) => gradient.addColorStop(p,colours[i]));
-      ctx.save();
-      ctx.globalAlpha *= opacity;
-      ctx.beginPath();
-      ctx.ellipse(x*c,0,Math.abs(s)*start,start,0,pi/2,pi*1.5);
-      ctx.ellipse(y*c,0,Math.abs(s)*finish,finish,0,-pi/2,pi/2);
-      ctx.closePath();
-      ctx.fillStyle = gradient;
-      ctx.fill();
-      if (edges) stroke('#1641339c',.72);
-      if (edges) {
-        const near = s < 0 ? x : y, r = s < 0 ? start : finish;
-        disc(near,r,colours[4],'#20473e85');
-        disc(near,r*.91,null,'#ffffff76');
+      tube(3,9,r*.82,ivory);
+      tube(8,29,r*.87,dark);
+      for(const x of [9,15,25])tube(x,x+3,r*.955,shadow);
+      band(29,34,r*.855,r*.29,dark);
+      travel=0;
+      // Finger grips are annuli with a real central opening.
+      band(-94,-94,r*.96,r*1.08,rim);
+      band(-93,-93,r*1.1,r*1.68,rim,1,.82);
+      band(-93,-87,r*1.68,r*1.68,edge,1,.82);
+      band(-87,-87,r*1.68,r*1.1,rim,1,.82);
+      band(-94,-86,r*1.1,r*1.1,edge);
+      band(-93,82,r,r,glass);
+      band(82,92,r,r*.44,rim);
+      band(92,92,r*.44,0,edge);
+      for(const x of [-89,80])band(x,x+2,r+.15,r+.15,rim);
+      for(let k=0;k<2;k++){
+        const offset=Math.PI*k+1.03;
+        for(let j=0;j<=30;j++){
+          const large=j%5===0;
+          strip(-78+j*5,large?1.55:.82,r+.25,offset,large?1.02:j%2?.45:.62,ink);
+        }
+        strip(-78,151,r+.21,offset-.05,.035,ink);
+        strip(-77,29,r+.22,offset+1.34,.19,pine);
+        strip(-77,18,r+.23,offset+1.65,.08,ink);
       }
-      ctx.restore();
-    }
-    function tube(x,y,r,material,opacity,edges) {
-      band(x,r,y,r,material,opacity,edges);
-    }
-    function ribs(x, y, r, number, pitch = 0) {
-      for (let i=0;i<number;i++) {
-        const a = roll + tau*i/number;
-        if (Math.cos(a) < .08) continue;
-        line(point(x,r,a), point(y,r+pitch,a), '#154b416b',1.4);
-        line(point(x,r,a-.045), point(y,r+pitch,a-.045), '#f9fffaad',1);
-      }
-    }
-    function graduations() {
-      for (let i=0; i<=24; i++) {
-        const x = -67 + 5.95*i;
-        const width = i%4 === 0 ? .91 : i%2 === 0 ? .52 : .31;
-        for (let side=0;side<2;side++) {
-          ctx.beginPath();
-          let visible = false;
-          for(let j=0;j<=10;j++) {
-            const a = roll - .57 + width*j/10 + side*pi;
-            if (Math.cos(a)<.065) { visible = false; continue; }
-            const p = point(x,24,a);
-            if (visible) ctx.lineTo(...p);
-            else ctx.moveTo(...p);
-            visible = true;
-          }
-          stroke(i%4 ? '#154639c7' : '#0d3f33', i%4 ? .92 : 1.55);
+      if(fixed){
+        tube(90,107,8.7,edge);
+        tube(101,109,9.2,pine);
+        band(108,113,8.8,3.2,mint);
+      } else {
+        band(91,115,7,4.5,ivory);
+        band(115,115,4.5,2.5,edge);
+        tube(111,114,2.6,shadow);
+        if(connector==='lock'){
+          band(92,110,15.2,15.2,rim);
+          band(110,110,15.2,12.9,edge);
+          strip(92,2.6,15.2,0,4.8*Math.PI,edge,1.6,15);
         }
       }
     }
-    function plunger() {
-      const dx = -163 * spread;
-      ctx.save();
-      ctx.translate(c*dx,0);
-      tube(-179,12,8,'white');
-      // Four flutes on the piston stem.
-      for (let i=0;i<4;i++) {
-        const a = roll + i*pi/2 + .72;
-        if (Math.cos(a) < -.25) continue;
-        polygon([point(-179,6,a),point(10,6,a),point(10,17,a),point(-179,17,a)],
-          Math.sin(a)<0 ? '#f7fffa' : '#b2d2c8','#729f93');
-        line(point(-178,16,a),point(8,16,a),'#ffffffdb',1.5);
+    if(!bare){
+      travel=hubShift;
+      if(pen){
+        band(-70,-70,36,43,edge);
+        band(-70,-27,43,43,pine);
+        band(-70,-26,36,36,ivory);
+        band(-26,-26,36,0,edge);
+        tube(-34,-18,2.3,steel);
+        strip(-68,2.9,35.7,0,6*Math.PI,edge,1.5,29);
+        ribs(-68,-29,43,36,mint);
+        tube(-32,-26,44,ivory);
+        band(-26,-11,43,18,ivory);
+        band(-11,-3,18,11,edge);
+        tube(-6,2,11,pine);
+      }else if(!fixed){
+        // Common illustrative hub, without a claim about two products fitting.
+        band(hub,hub,8,13,mint);
+        band(hub,hub+21,12,12,pine);
+        band(hub,hub+21,8,7,edge);
+        if(!paired)band(hub+20,hub+20,7.8,0,shadow);
+        tube(hub+18,hub+41,17,pine);
+        ribs(hub+20,hub+40,17,16,mint);
+        tube(hub+39,hub+43,17.75,edge);
+        band(hub+43,hub+60,17,9,mint);
+        tube(hub+59,hub+74,9,edge);
+        band(hub+74,hub+77,9,4,pine);
       }
-      tube(-182,-176,25,'white');
-      tube(-185,-181,28,'mint');
-      band(6,17,10,21,'pine');
-      tube(10,31,21,'pine');
-      tube(11,14,22,'pine');
-      tube(25,29,22,'pine');
-      band(30,21,35,9,'pine');
-      ctx.restore();
+      // Sloping open tube with a visibly hollow bevel.
+      const p=tip+shaft-radius*1.8;
+      band(tip-1,p,radius,radius,steel,1,1,24,radius*1.8);
+      band(p-4*radius,p-.08,radius*.68,radius*.68,shadow,1,1,24,radius*1.8*.68);
+      const ring=(k,rad)=>{const a=TAU*k/24, y=Math.cos(a)*rad;
+        return point(p+1.8*y,y,Math.sin(a)*rad,1,-1.8,0)};
+      for(let k=0;k<24;k++) face(ring(k,radius),ring(k+1,radius),ring(k+1,radius*.68),ring(k,radius*.68),ivory);
+      travel=capShift;
+      const base=tip-7, cr=pen?14:11;
+      band(base,base+5,cr+.7,cr+.7,rim);
+      band(base,base,cr+.7,cr-1,edge);
+      band(base+5,end-4,cr,cr*.74,cover);
+      band(end-4,end,cr*.74,cr*.54,rim);
+      band(end,end,cr*.54,0,rim);
+      for(let k=0;k<4;k++)strip(base+6,Math.min(9,shaft/4),cr-.4,TAU*k/4,.14,rim,.42);
     }
-    function barrel() {
-      // The finger flange is a rounded elliptical plate rotating in 3D.
-      const wings = (x,offset) => Array.from({length:49},(_,i)=>{
-        const a=tau*i/48, y=41*Math.sin(a), z=27*Math.cos(a);
-        return [x*c - s*(z*Math.cos(roll)-y*Math.sin(roll)) + offset, y*Math.cos(roll)+z*Math.sin(roll)];
-      });
-      polygon(wings(-80,0),'#89bdae','#548374');
-      polygon(wings(-85,0),'#e1f4ed','#78aa9d');
-      tube(-84,84,24,'glass',.78);
-      band(84,24,93,10,'glass',.92);
-      if (bare) {
-        band(92,8,115,5,'glass');
-        if (connector === 'lock') {
-          tube(92,111,15,'clear',.53);
-          for (let i=0;i<3;i++) {
-            line([c*(92+i*5),-13],[c*(97+i*5),13],'#457865bf',1.65);
-          }
-          tube(109,112,15.5,'white',.81);
-        }
-      } else {
-        tube(92,108,10,'glass');
-        tube(103,110,11,'mint');
-        band(110,10,115,4,'mint');
-      }
-      tube(-87,-80,25,'clear',.78);
-      disc(-85,21,'#27524970','#edf8ef');
-      plunger();
-      // Front wall and rim overlay the stem, leaving it visible through the plastic.
-      tube(-81,84,24,'clear',.39,false);
-      for (const x of [-81,84]) {
-        disc(x,23.8,null,'#37695ec7');
-        disc(x+1.4,23,null,'#ffffffcc');
-      }
-      line(point(-79,24,-.77),point(82,24,-.77),'#ffffffd6',2.55);
-      line(point(-79,24,.92),point(82,24,.92),'#4d867871',1.3);
-      graduations();
-    }
-    function hub() {
-      if (pen) {
-        band(-68,46,-45,28,'white');
-        band(-45,28,-29,13,'glass');
-        band(-30,13,-3,10,'mint');
-        tube(-6,0,11,'mint');
-        tube(-102,-67,47,'mint');
-        ribs(-99,-69,47,36);
-        tube(-106,-100,51,'white');
-        disc(-106,43,'#b7d8cc','#578d7e');
-        disc(-106,38,'#edf6e7','#ffffff');
-        tube(-69,-64,47,'clear',.85);
-      } else {
-        band(-69,24,-37,13,'mint');
-        tube(-39,-7,13,'glass');
-        tube(-103,-64,24,'mint');
-        ribs(-101,-67,24,14);
-        tube(-110,-102,30,'mint');
-        disc(-110,20,'#356757','#b4e9d8');
-        disc(-110,14,'#1a443a','#739d91');
-        tube(-69,-65,25,'mint');
-        band(-12,13,0,5,'mint');
-      }
-    }
-    function shield() {
-      const a = tip - 10 + shift, b = end - 5;
-      const r = pen ? 19 : 13;
-      band(a,r,b,r*.7,'clear',.37,false);
-      band(b,r*.7,b+5,r*.44,'glass',.68);
-      tube(a-1,a+4,r+1.4,'clear',.82);
-      for (const t of [-1,1]) {
-        line([a*c,t*r],[b*c,t*r*.7],'#418572bb',1.08);
-        line([a*c,t*r*.68],[b*c,t*r*.46],t<0?'#ffffffeb':'#90c9bb',t<0?2.1:1.3);
-      }
-      disc(b,r*.7,null,'#78ab9e');
-    }
-    if (syringe) barrel();
-    else hub();
-    if (!bare) {
-      const a=tip*c, b=(tip+length)*c;
-      const thickness=Math.max(radius,px*1.32);
-      tube(tip,tip+length-5,thickness,'steel',1,false);
-      polygon([[b-5*c,-thickness],[b,-thickness],[b-5*c,thickness]],'#647d80');
-      line([a,thickness*.75],[b-5*c,thickness*.75],'#183e39',.88);
-      line([a,-thickness*.84],[b,-thickness*.84],'#2f5050',.72);
-      shield();
-    }
-    ctx.restore();
+    const buffer=new Float32Array(solid.length+clear.length);
+    buffer.set(solid);buffer.set(clear,solid.length);
+    return {buffer,count:solid.length/12,left:plungerShift*unit,right:capShift*unit,
+      // Reserve enough room to rotate the whole device, including the flanges.
+      radius:(body?barrelRadius*1.7:pen?45:18)*unit};
   }
+  // GPU path. Render pigment and moulded parts into the depth buffer first.
+  // Use a depth prepass for the visible surface of the clear sleeves.
+  function gpu(el) {
+    const gl=el.getContext('webgl',{alpha:true,antialias:true,premultipliedAlpha:true,powerPreference:'low-power'});
+    if(!gl)return null;
+    const program=gl.createProgram();
+    function shader(kind,source){
+      const obj=gl.createShader(kind);
+      gl.shaderSource(obj,source);gl.compileShader(obj);
+      if(!gl.getShaderParameter(obj,gl.COMPILE_STATUS))throw Error(gl.getShaderInfoLog(obj));
+      gl.attachShader(program,obj);gl.deleteShader(obj);
+    }
+    shader(gl.VERTEX_SHADER,`
+      attribute vec3 pos, normal;
+      attribute vec4 pigment;
+      attribute vec2 finish;
+      uniform mat3 view;
+      uniform vec2 scale;
+      uniform float spread;
+      varying mediump vec3 n, p;
+      varying mediump vec4 col;
+      varying mediump float gloss;
+      void main(){
+        p = view * (pos + vec3(finish.y*spread,0.,0.));
+        n = view * normal;
+        col = pigment;
+        gloss = finish.x;
+        gl_Position = vec4(p.xy*scale, -p.z*.125, 1. - p.z*.2);
+      }`);
+    shader(gl.FRAGMENT_SHADER,`
+      precision mediump float;
+      varying mediump vec3 n, p;
+      varying mediump vec4 col;
+      varying mediump float gloss;
+      void main(){
+        vec3 N = normalize(n);
+        vec3 V = normalize(vec3(0.,0.,5.) - p);
+        if(dot(N,V)<0.)N=-N;
+        vec3 light = normalize(vec3(-.42,.85,.52));
+        vec3 R = reflect(-V,N);
+        float grazing=pow(1.-clamp(dot(N,V),0.,1.),3.);
+        float key=max(0.,dot(N,light));
+        float fill=max(0.,dot(N,vec3(.65,.21,.54)));
+        vec3 c=col.rgb*(.50+.47*key+.20*fill+.125*N.y);
+        float sparkle=pow(max(0.,dot(R,light)),26.);
+        float softbox=1.-smoothstep(.025,.14,abs(R.y-.61+.14*R.x));
+        float bounce=1.-smoothstep(.018,.09,abs(R.y+.63-.1*R.x));
+        float shine=gloss*(.61*sparkle+.54*softbox+.29*bounce+.14*grazing);
+        c+=shine*vec3(.92,1.,.99);
+        c+=gloss*.06*max(0.,R.y);
+        float alpha=col.a;
+        if(col.a<.98){
+          c=mix(c,vec3(.12,.32,.32),grazing*.78);
+          alpha=min(1.,alpha+grazing*.58+shine*.61);
+        }
+        gl_FragColor=vec4(c,alpha);
+      }`);
+    gl.linkProgram(program);
+    if(!gl.getProgramParameter(program,gl.LINK_STATUS))throw Error(gl.getProgramInfoLog(program));
+    gl.useProgram(program);
+    const buf=gl.createBuffer();
+    gl.bindBuffer(gl.ARRAY_BUFFER,buf);
+    for(const [key,components,offset] of [['pos',3,0],['normal',3,3],['pigment',4,6],['finish',2,10]]){
+      const a=gl.getAttribLocation(program,key);
+      gl.enableVertexAttribArray(a);
+      gl.vertexAttribPointer(a,components,gl.FLOAT,false,48,offset*4);
+    }
+    const view=gl.getUniformLocation(program,'view'), scale=gl.getUniformLocation(program,'scale'),spread=gl.getUniformLocation(program,'spread');
+    let solid=0,total=0;
+    gl.enable(gl.DEPTH_TEST);
+    gl.blendFuncSeparate(gl.SRC_ALPHA,gl.ONE_MINUS_SRC_ALPHA,gl.ONE,gl.ONE_MINUS_SRC_ALPHA);
+    return {
+      upload(data,count){
+        total=data.length/12;solid=count;
+        gl.bufferData(gl.ARRAY_BUFFER,data,gl.STATIC_DRAW);
+      },
+      draw(matrix,open,zoom){
+        gl.viewport(0,0,el.width,el.height);
+        gl.uniform2f(scale,zoom*2/el.width,zoom*2/el.height);
+        gl.uniformMatrix3fv(view,false,matrix);
+        gl.uniform1f(spread,open);
+        gl.clear(gl.COLOR_BUFFER_BIT|gl.DEPTH_BUFFER_BIT);
+        gl.disable(gl.BLEND);gl.depthFunc(gl.LESS);
+        gl.drawArrays(gl.TRIANGLES,0,solid);
+        gl.colorMask(false,false,false,false);
+        gl.drawArrays(gl.TRIANGLES,solid,total-solid);
+        gl.colorMask(true,true,true,true);
+        gl.enable(gl.BLEND);gl.depthFunc(gl.EQUAL);
+        gl.drawArrays(gl.TRIANGLES,solid,total-solid);
+      },
+      dispose(){gl.deleteBuffer(buf);gl.deleteProgram(program)}
+    };
+  }
+  function camera(yaw,pitch,bank){
+    const a=Math.cos(yaw), b=Math.sin(yaw), c=Math.cos(pitch), d=Math.sin(pitch), u=Math.cos(bank),v=Math.sin(bank);
+    // Rz(bank) * Rx(pitch) * Ry(-yaw), stored in column order.
+    return new Float32Array([a*u+b*d*v,a*v-b*d*u,b*c,-v*c,u*c,d,-b*u+a*d*v,-b*v-a*d*u,a*c]);
+  }
+  // The same triangle mesh, perspective camera and moving parts on devices
+  // without WebGL. Reuse the colour, depth and triangle buffers between frames.
+  function software(canvas) {
+    const ctx = canvas.getContext('2d', {alpha:true});
+    if (!ctx) return null;
+    let mesh, solid, image, depth, background;
+    const p = new Float32Array(21);
 
-  // One active viewer. The page component may mount or replace its canvas
-  // after this deferred script has loaded.
-  let canvas, release;
-  function attach() {
-    const next = document.getElementById('gp-assembly');
-    if (canvas === next) return;
-    if (release) release();
-    canvas = next;
-    if (!canvas || typeof canvas.getContext !== 'function') return;
-    const el = canvas, ctx = el.getContext('2d');
-    if (!ctx) return;
-    let frame = 0, pointer, previous, current, from, start, duration;
-    let drag = 0;
-    el.style.touchAction = 'pan-y';
-    el.style.cursor = 'grab';
-    const draw = () => {
-      if (!current) return;
-      const {device, length, radius, open, angle, connector, capacity} = current;
-      const w = el.width, h = el.height;
-      if (!w || !h) return;
-      ctx.clearRect(0,0,w,h);
-      if (device === 'separate' && connector && capacity) {
-        // Render distinct catalogue items in nonoverlapping display areas.
-        // Their connectors never touch, even during a replay or rotation.
-        ctx.save();
-        // Keep the two illustrations on one axis without implying a verified fit.
-        const slope = Math.tan(-.196 + .062*Math.sin((angle+drag)*pi/180));
-        const dy = clamp(w*.5*slope,-h*.28,h*.28);
-        ctx.translate(0,-dy*.5);
-        paint(ctx,w*.57,h,'barrel',0,0,open,angle+drag,connector,capacity);
-        ctx.translate(w*.57,dy);
-        paint(ctx,w*.43,h,'separate',length,radius,open,angle+drag);
-        ctx.restore();
-      } else {
-        paint(ctx,w,h,device,length,radius,open,angle+drag,connector,capacity);
+    function upload(data, count) {
+      mesh = data;
+      solid = count * 12;
+    }
+
+    function draw(m, open, zoom) {
+      const w = canvas.width, h = canvas.height;
+      if (!mesh || !w || !h) return;
+      if (!image || image.width !== w || image.height !== h) {
+        image = ctx.createImageData(w,h);
+        depth = new Float32Array(w*h);
+        background = new Uint8ClampedArray(w*h*4);
       }
-    };
-    function resize() {
-      const ratio = Math.min(3,window.devicePixelRatio||1);
-      const width = Math.round(el.clientWidth * ratio), height = Math.round(el.clientHeight * ratio);
-      if (!width || !height) return;
-      if (el.width !== width) el.width = width;
-      if (el.height !== height) el.height = height;
+      const rgba = image.data;
+      rgba.fill(0);
+      depth.fill(0);
+      for (let i=0; i+35<mesh.length; i+=36) {
+        // Save the opaque image once. Each nearer transparent surface replaces
+        // the previous one instead of blending several layers in mesh order.
+        if (i === solid) background.set(rgba);
+        for (let j=i,k=0; j<i+36; j+=12,k+=7) {
+          const x=mesh[j]+open*mesh[j+11], y=mesh[j+1], z=mesh[j+2];
+          const rx=m[0]*x+m[3]*y+m[6]*z, ry=m[1]*x+m[4]*y+m[7]*z;
+          const q=1/(5-(m[2]*x+m[5]*y+m[8]*z));
+          p[k]=w*.5+rx*zoom*5*q;
+          p[k+1]=h*.5-ry*zoom*5*q;
+          p[k+2]=q;
+
+          // Two-sided vertex lighting with a broad key, edge light and gloss.
+          const u=mesh[j+3], v=mesh[j+4], t=mesh[j+5];
+          let nx=m[0]*u+m[3]*v+m[6]*t, ny=m[1]*u+m[4]*v+m[7]*t, nz=m[2]*u+m[5]*v+m[8]*t;
+          const eye=nz-q*(rx*nx+ry*ny);
+          const inv=(eye<0?-1:1)/Math.sqrt(nx*nx+ny*ny+nz*nz || 1);
+          nx*=inv; ny*=inv; nz*=inv;
+          const rim=1-Math.min(1,eye*inv);
+          const diffuse=.49+.48*Math.max(0,-.45*nx+.70*ny+.55*nz);
+          const half=Math.max(0,-.26*nx+.40*ny+.878*nz);
+          let gloss=half*half;
+          gloss*=gloss; gloss*=gloss; gloss*=gloss; gloss*=gloss;
+          const shine=.19*rim*rim+mesh[j+10]*gloss;
+          for (let c=0;c<3;c++) p[k+3+c]=255*Math.min(1,mesh[j+6+c]*diffuse+shine);
+          const opacity=mesh[j+9];
+          p[k+6]=opacity+(1-opacity)*(.36*rim*rim+.32*gloss);
+        }
+
+        const x0=p[0],y0=p[1], bx=p[7]-x0,by=p[8]-y0, cx=p[14]-x0,cy=p[15]-y0;
+        const area=bx*cy-by*cx;
+        if (Math.abs(area)<1e-8) continue;
+        const left=Math.max(0,Math.ceil(Math.min(x0,p[7],p[14])-.5));
+        const right=Math.min(w-1,Math.floor(Math.max(x0,p[7],p[14])-.5));
+        const top=Math.max(0,Math.ceil(Math.min(y0,p[8],p[15])-.5));
+        const bottom=Math.min(h-1,Math.floor(Math.max(y0,p[8],p[15])-.5));
+        if (left>right || top>bottom) continue;
+        const db=cy/area, dc=-by/area;
+        for (let y=top; y<=bottom; y++) {
+          let b=(left+.5-x0)*db-(y+.5-y0)*cx/area;
+          let c=(left+.5-x0)*dc+(y+.5-y0)*bx/area;
+          for (let x=left; x<=right; x++, b+=db, c+=dc) {
+            if (b< -1e-7 || c< -1e-7 || b+c>1.0000001) continue;
+            const n=y*w+x, k=4*n;
+            const q=(1-b-c)*p[2]+b*p[9]+c*p[16];
+            if (q<=depth[n]) continue;
+            depth[n]=q;
+            // Perspective-correct weights for the visible surface.
+            const B=b*p[9]/q, C=c*p[16]/q, A=1-B-C;
+            const a=i<solid?1:A*p[6]+B*p[13]+C*p[20];
+            const behind=a===1?0:(1-a)*background[k+3]/255;
+            const weight=a/(a+behind || 1);
+            for (let d=0;d<3;d++) {
+              const colour=A*p[3+d]+B*p[10+d]+C*p[17+d];
+              rgba[k+d]=behind?colour*weight+background[k+d]*(1-weight):colour;
+            }
+            rgba[k+3]=(a+behind)*255;
+          }
+        }
+      }
+      ctx.putImageData(image,0,0);
+    }
+    return {upload,draw};
+  }
+  const reduce=window.matchMedia('(prefers-reduced-motion: reduce)');
+  function mount(el){
+    let backend,soft=false,mesh,previous='',replay='',angle=0,zoom=1;
+    let yaw=0,pitch=0,spread=0,frame=0,last=0,drag=null,spinning=false;
+    let begin=0,from=0,to=0,duration=0,yawStart=0,yawEnd=0;
+    function init(){
+      // If a GPU fails after the context is reserved, use another surface
+      // for the CPU mesh. Preserve the original focus and control bindings.
+      try {backend=gpu(el)} catch {backend=null}
+      soft=!backend;
+      if(soft){
+        backend=software(el);
+        if(!backend){
+          const spare=document.createElement('canvas');
+          spare.setAttribute('aria-hidden','true');
+          spare.style.cssText='position:absolute;inset:0;width:100%;height:100%;pointer-events:none';
+          el.after(spare);
+          const fallback=software(spare);
+          if(!fallback){spare.remove();return}
+          backend={upload:fallback.upload,draw(matrix,open,zoom){
+            if(spare.width!==el.width)spare.width=el.width;
+            if(spare.height!==el.height)spare.height=el.height;
+            fallback.draw(matrix,open,zoom);
+          },dispose(){spare.remove()}};
+        }
+      }
+      if(mesh&&backend)backend.upload(mesh.buffer,mesh.count);
+    }
+    init();
+    if(!backend)return ()=>{};
+    function draw(){
+      if(!mesh||!el.width||!el.height)return;
+      const m=camera((yaw+30)*RAD,(pitch-12)*RAD,10*RAD);
+      const half=1+spread*(mesh.right-mesh.left)*.5;
+      // Frame both ends and the grips, even through an end-on rotation.
+      const radius=mesh.radius;
+      const near=Math.min(4,half*Math.abs(m[2])+radius*Math.sqrt(Math.max(0,1-m[2]*m[2])));
+      const fx=half*Math.abs(m[0])+radius*Math.sqrt(Math.max(0,1-m[0]*m[0]));
+      const fy=half*Math.abs(m[1])+radius*Math.sqrt(Math.max(0,1-m[1]*m[1]));
+      const fit=Math.min(el.width/(2*fx),el.height/(2*fy))*(1-near/5)*.95;
+      backend.draw(m,spread,fit*zoom);
+    }
+    function resize(){
+      const w=el.clientWidth,h=el.clientHeight;
+      if(!w||!h)return;
+      const scale=Math.min(window.devicePixelRatio||1,(soft?800:1600)/w,(soft?520:1040)/h);
+      const width=Math.round(w*scale),height=Math.round(h*scale);
+      if(el.width!==width)el.width=width;
+      if(el.height!==height)el.height=height;
       draw();
     }
-    function animate(time) {
-      const t = reduced.matches ? 1 : ease((time-start)/duration);
-      current = {...previous};
-      for (const key of ['open','angle','length','radius']) current[key] = mix(from[key],previous[key],t);
+    function tick(now){
+      frame=0;
+      const progress=!duration||reduce.matches?1:clamp((now-begin)/duration,0,1);
+      const k=1-Math.pow(1-progress,3);
+      spread=from+(to-from)*k;
+      if(yawStart!==yawEnd){
+        yaw=yawStart+(yawEnd-yawStart)*k;
+        if(progress===1)yawStart=yawEnd;
+      }
+      if(spinning&&!drag&&last&&progress===1)yaw+=Math.min(50,now-last)*.041;
+      last=now;
       draw();
-      if (t < 1) frame = requestAnimationFrame(animate);
+      if(progress<1||spinning)frame=requestAnimationFrame(tick);
     }
-    function change() {
+    function sync(){
       const d=el.dataset;
-      const device = ['fixed','pen','separate','barrel'].includes(d.device) ? d.device : 'fixed';
-      const replay = d.replay || '';
-      const angle = Number(d.angle)||0;
-      const connector = ['lock','slip'].includes(d.connector) ? d.connector : '';
-      const capacity = parseInt(d.capacity,10) || 0;
-      const target = {device, replay, angle, connector, capacity, ...needle(device,d.size||''), open:d.open==='true'?1:0};
-      const fresh = !previous || previous.device !== device || previous.connector !== connector || previous.capacity !== capacity;
-      const rebuild = fresh || previous.replay !== replay;
-      if (!rebuild && ['angle','open','length','radius'].every(k=>previous[k]===target[k])) return;
+      const key=[d.device,d.size,d.connector,d.capacity].join('/');
+      const fresh=key!==previous;
+      const nextAngle=Number(d.angle)||0, nextOpen=d.open==='true'?1:0;
+      const reset=d.replay!==replay;
+      const nextZoom=clamp(Number(d.zoom)||1,.67,2.1);
+      spinning=d.spin==='true';
+      if(fresh){
+        mesh=geometry({device:d.device||'fixed',size:d.size||'',connector:d.connector||'',capacity:d.capacity||''});
+        previous=key;
+        backend.upload(mesh.buffer,mesh.count);
+      }
+      if(fresh||reset||to!==nextOpen||nextAngle!==angle){
+        begin=performance.now();
+        from=reset||fresh?1-nextOpen:spread;
+        to=nextOpen;
+        if(reset||fresh){
+          yaw=nextAngle;pitch=0;
+          yawStart=yaw-32;yawEnd=yaw;
+        } else {
+          yawStart=yaw; yawEnd=yaw+nextAngle-angle;
+        }
+        duration=reset||fresh?920:540;
+        angle=nextAngle; replay=d.replay;
+      }
+      zoom=nextZoom;
       cancelAnimationFrame(frame);
-      if (fresh) drag=0;
-      from = fresh ? {...target} : {...current};
-      if (rebuild) from.open = target.open ? 0 : 1;
-      previous = target;
-      start = performance.now();
-      duration = rebuild ? 700 : 380;
-      animate(start);
+      last=0;tick(performance.now());
     }
-    const down = e => {
-      if (e.button !== 0 || pointer) return;
-      pointer = {id:e.pointerId, x:e.clientX, angle:drag};
-      el.setPointerCapture(e.pointerId);
-      el.style.cursor = 'grabbing';
-    };
-    const move = e => {
-      if (!pointer || e.pointerId !== pointer.id) return;
-      drag = pointer.angle + 320 * (e.clientX - pointer.x) / Math.max(1,el.clientWidth);
+    function turn(x,y){
+      yawStart=yawEnd=yaw+=x;
+      pitch=(pitch+y)%360;
       draw();
+    }
+    function down(e){
+      if(e.button!==0||drag)return;
+      drag={id:e.pointerId,x:e.clientX,y:e.clientY};
+      el.setPointerCapture(e.pointerId);
+      el.style.cursor='grabbing';
+    }
+    function move(e){
+      if(!drag||e.pointerId!==drag.id)return;
+      const dx=e.clientX-drag.x,dy=e.clientY-drag.y;
+      drag.x=e.clientX;drag.y=e.clientY;
+      turn(320*dx/Math.max(1,el.clientWidth),200*dy/Math.max(1,el.clientHeight));
+    }
+    function release(e){
+      if(drag&&drag.id===e.pointerId){drag=null;el.style.cursor='grab'}
+    }
+    function keys(e){
+      const delta={ArrowLeft:[-15,0],ArrowRight:[15,0],ArrowUp:[0,-15],ArrowDown:[0,15],Home:[-yaw,-pitch]}[e.key];
+      if(!delta)return;
+      e.preventDefault();turn(...delta);
+    }
+    const handlers={pointerdown:down,pointermove:move,pointerup:release,pointercancel:release,lostpointercapture:release,keydown:keys,
+      webglcontextlost:e=>{e.preventDefault();cancelAnimationFrame(frame)},
+      webglcontextrestored:()=>{if(backend.dispose)backend.dispose();init();resize();sync()}};
+    for(const [event,fn] of Object.entries(handlers))el.addEventListener(event,fn);
+    const attrs=new MutationObserver(sync),box=new ResizeObserver(resize);
+    attrs.observe(el,{attributes:true,attributeFilter:['data-device','data-size','data-connector','data-capacity','data-replay','data-open','data-angle','data-spin','data-zoom']});
+    box.observe(el);
+    resize();sync();
+    return ()=>{
+      cancelAnimationFrame(frame);box.disconnect();attrs.disconnect();
+      for(const [event,fn] of Object.entries(handlers))el.removeEventListener(event,fn);
+      if(backend.dispose)backend.dispose();
     };
-    const up = e => {
-      if (pointer && e.pointerId === pointer.id) { pointer=null; el.style.cursor='grab'; }
-    };
-    const listeners = {pointerdown:down, pointermove:move, pointerup:up, pointercancel:up, lostpointercapture:up};
-    for (const [name,fn] of Object.entries(listeners)) el.addEventListener(name,fn);
-    const observer = new MutationObserver(change);
-    observer.observe(el,{attributes:true,attributeFilter:['data-device','data-size','data-open','data-angle','data-replay','data-connector','data-capacity']});
-    const dimensions = new ResizeObserver(resize);
-    dimensions.observe(el);
-    resize();
-    change();
-    release = () => {
-      cancelAnimationFrame(frame);
-      dimensions.disconnect();
-      observer.disconnect();
-      for (const [name,fn] of Object.entries(listeners)) el.removeEventListener(name,fn);
-      release = null;
-    };
+  }
+  let current,dispose;
+  function attach(){
+    const next=document.getElementById('gp-assembly');
+    if(current===next)return;
+    if(dispose)dispose();
+    current=next;
+    dispose=next?mount(next):null;
   }
   new MutationObserver(attach).observe(document.documentElement,{childList:true,subtree:true});
   attach();
