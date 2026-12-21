@@ -171,8 +171,6 @@
 #finder .gf-visual{position:relative;display:flex;align-items:center;justify-content:center;gap:10px;border-radius:17px;background:radial-gradient(ellipse at 50% 30%,#f4faf6,#dceae1);overflow:hidden;padding:12px;min-height:148px}
 #finder .gf-visual svg{max-width:42%;max-height:152px}
 #finder .gf-visual[data-group="all"] svg{max-width:31%;max-height:115px}
-#finder .gf-visual .gf-size{background:#fff;padding:12px 10px;box-shadow:0 3px 10px #17392e13;color:#143026;border-radius:9px;font-weight:600;font-size:15px;text-align:center}
-#finder .gf-visual .gf-size small{display:block;margin-top:4px;font:500 12px/1.35 'IBM Plex Mono',monospace}
 #finder .gf-lines{padding:17px 0 0;font-size:18px;font-weight:600;letter-spacing:-.01em}
 #finder .gf-lines small{color:#d2e6da;font-weight:400;display:block;margin-top:5px;font-size:15px;line-height:1.4;letter-spacing:normal}
 #finder .gf-cta{display:flex;align-items:center;justify-content:center;gap:12px;background:#bde7ce;border-radius:30px;color:#143026;font-size:16px;font-weight:600;padding:16px 14px;line-height:1.2;margin:15px 0 9px;text-align:center}
@@ -219,7 +217,6 @@
  #finder .gf-kit{border-radius:21px}
  #finder .gf-visual{min-height:82px;padding:8px}
  #finder .gf-visual svg{max-height:86px}
- #finder .gf-visual .gf-size{padding:9px 7px;font-size:14px}
  #finder .gf-helper{font-size:14px;gap:0 13px}
  #finder .gf-status{font-size:13.5px}
 }
@@ -230,21 +227,44 @@
  #finder .gf-sizes button{min-height:55px;grid-template-columns:1fr auto;align-items:center}
 }
 @media(prefers-reduced-motion:no-preference){
- #finder .gf-visual svg,#finder .gf-size,#finder .gf-cta,#finder .gf-inline{animation:gf-arrive .27s ease-out both}
+ #finder .gf-visual svg,#finder .gf-cta,#finder .gf-inline{animation:gf-arrive .27s ease-out both}
  @keyframes gf-arrive{from{opacity:0;transform:translateY(6px) scale(.97)}to{opacity:1;transform:none}}
 }
-#finder .gf-measure{display:flex;align-items:center;height:7px;width:100%;background:#dcebe1;border-radius:8px;overflow:hidden}
-#finder .gf-measure span{height:100%;border-radius:8px;background:#417a65}
 #finder .gf-sizes button{grid-template-columns:minmax(0,1fr);gap:8px}
-#finder .gf-added{width:18%;flex-shrink:1;min-width:0}
+#finder .gf-sizes img,#finder .gf-needle{width:100%;height:auto;max-width:330px;display:block;margin:auto}
+#finder .gf-sizes button{justify-items:center;text-align:center}
+#finder .gf-sizes .gf-name{font-variant-numeric:tabular-nums}
+#finder .gf-sizes [aria-pressed=true]{box-shadow:inset 0 0 0 1px #276148}
+#finder .gf-comparison{font-size:14px;line-height:1.4;margin:10px 0;color:#42584f}
+#finder .gf-picture img{display:block;width:86%;height:auto}
+#finder .gf-visual{flex-direction:column;gap:6px}
+#finder .gf-drawing{width:100%;display:flex;gap:8px;align-items:center;justify-content:center}
+#finder .gf-drawing .gf-profile{width:100%;min-width:0;text-align:center;color:#15382e}
+#finder .gf-profile b{display:inline-block;font-size:16px;font-weight:600;border-radius:20px;padding:4px 12px;background:white}
+#finder .gf-pack{width:28%;max-width:120px;flex:none}
+#finder .gf-extras{display:flex;align-items:center;justify-content:center;gap:16px;width:100%;border-top:1px solid #c5d9cd;padding-top:6px}
+#finder .gf-added{width:72px;flex:none}
 #finder .gf-visual .gf-added svg{max-width:100%;width:100%}
-#finder .gf-visual:has(.gf-added){gap:4px}
-#finder .gf-visual:has(.gf-added)>svg{width:30%;min-width:0}
-#finder .gf-visual[data-group=all]:has(.gf-added)>svg{width:18%}
-#finder .gf-size{flex-shrink:0}
+#finder .gf-peek{display:none}
 #finder .gf-under p a{display:inline;min-height:0}
 #finder .gf-lines small{overflow-wrap:anywhere}
-@media(max-width:380px){#finder .gf-visual:has(.gf-added) .gf-size{font-size:12px;padding:6px}#finder .gf-size small{font-size:11px}}
+@media(max-width:860px){
+ #finder .gf-peek{display:flex;align-items:center;gap:12px;background:#e5f0e9;border-radius:14px;padding:10px 12px;margin:12px 0 0;font-size:15px;font-weight:600}
+ #finder .gf-peek img{width:50%;max-width:250px;flex:none}
+ #finder .gf-peek small{display:block;font-weight:400;font-size:13px;margin:0 0 4px}
+ #finder .gf-visual{min-height:124px}
+ #finder .gf-pack{max-width:98px}
+ #finder .gf-added{width:63px}
+}
+@media(max-width:370px){
+ #finder .gf-sizes button{grid-template-columns:minmax(0,1fr) auto;justify-items:start}
+ #finder .gf-sizes .gf-name{font-size:15px}
+ #finder .gf-peek{font-size:14px}
+ #finder .gf-profile b{font-size:14px}
+}
+@media(prefers-reduced-motion:no-preference){
+ #finder .gf-visual img,#finder .gf-peek,#finder .gf-sizes img{animation:gf-arrive .24s ease-out both}
+}
 </style>
 </helmet>
 
@@ -363,20 +383,22 @@
             </div>
           </sc-if>
           <sc-if value="{{ choosingSize }}" hint-placeholder-val="{{ false }}">
+            <p class="gf-comparison">Compare the lengths and thicknesses. The drawings exaggerate differences in thickness and are not to scale.</p>
             <div class="gf-options gf-sizes">
               <sc-for list="{{ sizes }}" as="o" hint-placeholder-count="3">
                 <button type="button" class="gf-choice" aria-pressed="{{ o.on }}" onClick="{{ o.pick }}">
+                  <img src="{{ o.art }}" width="320" height="94" alt="">
                   <span class="gf-name">{{ o.label }}</span>
-                  <span class="gf-measure" aria-hidden="true"><span style="width:{{ o.width }}"></span></span><span class="gf-detail">Length {{ o.length }}</span>
                 </button>
               </sc-for>
             </div>
           </sc-if>
           <sc-if value="{{ choosingPack }}" hint-placeholder-val="{{ false }}">
+            <div class="gf-peek" aria-hidden="true"><img src="{{ sizeArt }}" alt=""><span><small>{{ kitTitle }}</small>{{ size }}</span></div>
             <div class="gf-options">
               <sc-for list="{{ packs }}" as="o" hint-placeholder-count="2">
                 <button type="button" class="gf-choice" aria-pressed="{{ o.on }}" onClick="{{ o.pick }}">
-                  <span class="gf-picture"><sc-if value="{{ o.box }}" hint-placeholder-val="{{ true }}"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 132 88" aria-hidden="true" fill="none" stroke="#193e32" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><ellipse cx="66" cy="74" rx="44" ry="4" opacity=".10" fill="#193e32" stroke="none"/><path d="M25 25l25-14 57 9-24 15z" fill="#e7f1e6"/><path d="M25 25l58 10v41L25 65z" fill="#fffdf4"/><path d="M83 35l24-15v41L83 76z" fill="#b8d6c6"/><path d="M26 49l56 10v11L26 60z" fill="#79bda8" stroke="none"/><path d="M84 59l22-14v11L84 70z" fill="#469681" stroke="none"/><path d="M25 49l58 10 24-15M25 60l58 11 24-15" stroke-width="1.6"/><path d="M25 32l58 10 24-15" stroke-width="1.5"/><path d="M38 18l57 10" stroke="#89b8a5" stroke-width="1.6"/></svg></sc-if><sc-if value="{{ o.carton }}" hint-placeholder-val="{{ false }}"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 132 88" aria-hidden="true" fill="none" stroke="#193e32" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><ellipse cx="67" cy="75" rx="41" ry="4" opacity=".10" fill="#193e32" stroke="none"/><path d="M29 32L16 19 54 8l13 13 13-13 37 11-13 13z" fill="#f6e4c2"/><path d="M29 32l38-12 37 12-37 17z" fill="#a9855d"/><path d="M67 20v27l37-15z" fill="#846f51"/><path d="M29 32l38 13v32L29 63z" fill="#e6c99b"/><path d="M67 45l37-13v31L67 77z" fill="#c5a376"/><path d="M29 32l38 13-13 13-39-14z" fill="#f8e7c8"/><path d="M67 45l37-13 13 12-38 14z" fill="#efd9af"/><path d="M36 56l14 5v6l-14-5z" fill="#fffdf4" stroke="none"/><path d="M77 62l20-7" stroke="#ac895c" stroke-width="1.6"/></svg></sc-if></span>
+                  <span class="gf-picture"><img src="{{ o.art }}" width="120" height="102" alt=""></span>
                   <span class="gf-name">{{ o.label }}</span>
                   <span class="gf-arrow" aria-hidden="true">→</span>
                 </button>
@@ -394,13 +416,22 @@
         <aside class="gf-kit" aria-labelledby="gf-kit-heading">
           <div class="gf-title"><h2 id="gf-kit-heading">Your kit</h2><button class="gf-reset" type="button" onClick="{{ reset }}">Start again</button></div>
           <div class="gf-visual" data-group="{{ visualGroup }}" aria-hidden="true">
-            <sc-if value="{{ empty }}" hint-placeholder-val="{{ true }}"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 132 88" aria-hidden="true" fill="none" stroke="#193e32" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><ellipse cx="59" cy="74" rx="43" ry="3.6" opacity=".10" fill="#193e32" stroke="none"/><g transform="translate(66 43) rotate(-27)"><path fill="#d8e9dd" d="M-54-3.7h35v7.4h-35z"/><path d="M-52 0h17" stroke="#77a996" stroke-width="1.5"/><rect x="-57" y="-10" width="5" height="20" rx="1.8" fill="#99ccba"/><path fill="#f9fdf6" d="M-32-8.7H18l4 3.8h6v9.8h-6L18 8.7h-50z"/><path fill="#c4dfd2" stroke="none" d="M-31 2.8h49l3.4-2H27v3h-5.3l-4 3.8H-31z"/><path fill="#8abda9" d="M-32-4h10v8h-10z" stroke-width="1.5"/><rect x="-22" y="-7.8" width="6.5" height="15.6" rx="1.6" fill="#305c50" stroke-width="1.5"/><path d="M-11-4.6h24" stroke="#a4cabc" stroke-width="1.6"/><path d="M17-8v16" stroke-width="1.5"/><rect x="-36" y="-14" width="5.5" height="28" rx="1.8" fill="#d4e9de"/><path d="M28-5.4l26 1Q57-4.2 57-1v2q0 3.2-3 3.4l-26 1z" fill="#71bca8"/><path d="M30 1l26-.4V2q-.2 1.3-2.4 1.4L30 4.3z" fill="#469a86" stroke="none"/><path d="M34-2l18 .7" stroke="#d1f1e4" stroke-width="1.5"/><rect x="25" y="-6.7" width="5.4" height="13.4" rx="1.2" fill="#abd9ca"/></g></svg><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 132 88" aria-hidden="true" fill="none" stroke="#193e32" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><ellipse cx="68" cy="75" rx="31" ry="3.8" opacity=".10" fill="#193e32" stroke="none"/><g transform="translate(64 41) rotate(24)"><path d="M-21 22v-11q0-4 3-7l4-5q2-2 2-5l1-19c.5-7 21.5-7 22 0l1 19q0 3 2 5l4 5q3 3 3 7v11c0 10-42 10-42 0z" fill="#eaf5ee"/><path d="M7-28l1 23q0 4 3 7l3 5q3 4 2 17l4-2V11l-1-4-6-7q-2-3-2-6l-1-19q0-1-3-3z" fill="#b2d5c6" stroke="none"/><path fill="#71bca8" stroke-width="1.8" d="M-14 16V9l7-9 1-18c0-3 12-3 12 0L7 0l7 9v7z"/><path d="M-3-15V-2M-6 3h12" stroke="#cbeee1" stroke-width="1.8"/><path d="M-18 11c0-5 36-5 36 0v11c0 6-36 6-36 0z" fill="#b2dccb" stroke-width="1.7"/><path d="M-13 13v7m5-8v8m5-8v8m6-8v8m5-8v8m5-7v7" stroke="#467d6a" stroke-width="1.5"/><path d="M-8-24l-.8 17M-13 0l-4 6" stroke="#fffef6" stroke-width="2.5"/><path d="M-21 22c0-4 9-6 21-6 10 0 18 1.6 21 5l9-1q7 0 7 4t-7 5h-12C7 35-21 32-21 22z" fill="#fffdf1"/><path d="M-15 24q15 6 29 0" stroke="#96bfac" stroke-width="1.6"/><path d="M18 29q5-3 3-8" stroke-width="1.5"/></g></svg><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 132 88" aria-hidden="true" fill="none" stroke="#193e32" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><ellipse cx="61" cy="73.5" rx="40" ry="3.6" opacity=".10" fill="#193e32" stroke="none"/><g transform="translate(65 43) rotate(-26)"><path fill="#b3decf" d="M-48-9.5h19l8 4.8h8v9.4h-8L-29 9.5h-19z"/><path fill="#5eae97" stroke="none" d="M-47 2h19l7-2h6v3.5h-6l-8.4 5H-47z"/><path d="M-44-5h12l7 4M-44 2h11M-30-9v18" stroke-width="1.7"/><rect x="-51" y="-12" width="6" height="24" rx="1.7" fill="#6bb7a3"/><path fill="#eef7f0" d="M-21-9.5l69 3Q53-6 53-2v4q0 4-5 4.5l-69 3z"/><path fill="#c1ded0" stroke="none" d="M-20 3.5L52 2q0 3.3-4 3.4l-68 3z"/><path fill="#aad9c8" stroke-width="1.6" d="M-21-5h7l6 2.5v5L-14 5h-7z"/><path d="M-8 0h45l3-1" stroke-width="1.65" stroke="#537b6f"/><path d="M-7-5.7l53 2" stroke-width="1.7" stroke="#bcdbce"/><path d="M-15-9V9" stroke-width="1.5"/><rect x="-23.5" y="-11" width="5.5" height="22" rx="1.3" fill="#d8e9dd"/></g></svg></sc-if>
-            <sc-if value="{{ fixed }}" hint-placeholder-val="{{ false }}"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 132 88" aria-hidden="true" fill="none" stroke="#193e32" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><ellipse cx="59" cy="74" rx="43" ry="3.6" opacity=".10" fill="#193e32" stroke="none"/><g transform="translate(66 43) rotate(-27)"><path fill="#d8e9dd" d="M-54-3.7h35v7.4h-35z"/><path d="M-52 0h17" stroke="#77a996" stroke-width="1.5"/><rect x="-57" y="-10" width="5" height="20" rx="1.8" fill="#99ccba"/><path fill="#f9fdf6" d="M-32-8.7H18l4 3.8h6v9.8h-6L18 8.7h-50z"/><path fill="#c4dfd2" stroke="none" d="M-31 2.8h49l3.4-2H27v3h-5.3l-4 3.8H-31z"/><path fill="#8abda9" d="M-32-4h10v8h-10z" stroke-width="1.5"/><rect x="-22" y="-7.8" width="6.5" height="15.6" rx="1.6" fill="#305c50" stroke-width="1.5"/><path d="M-11-4.6h24" stroke="#a4cabc" stroke-width="1.6"/><path d="M17-8v16" stroke-width="1.5"/><rect x="-36" y="-14" width="5.5" height="28" rx="1.8" fill="#d4e9de"/><path d="M28-5.4l26 1Q57-4.2 57-1v2q0 3.2-3 3.4l-26 1z" fill="#71bca8"/><path d="M30 1l26-.4V2q-.2 1.3-2.4 1.4L30 4.3z" fill="#469a86" stroke="none"/><path d="M34-2l18 .7" stroke="#d1f1e4" stroke-width="1.5"/><rect x="25" y="-6.7" width="5.4" height="13.4" rx="1.2" fill="#abd9ca"/></g></svg></sc-if>
-            <sc-if value="{{ pen }}" hint-placeholder-val="{{ false }}"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 132 88" aria-hidden="true" fill="none" stroke="#193e32" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><ellipse cx="68" cy="75" rx="31" ry="3.8" opacity=".10" fill="#193e32" stroke="none"/><g transform="translate(64 41) rotate(24)"><path d="M-21 22v-11q0-4 3-7l4-5q2-2 2-5l1-19c.5-7 21.5-7 22 0l1 19q0 3 2 5l4 5q3 3 3 7v11c0 10-42 10-42 0z" fill="#eaf5ee"/><path d="M7-28l1 23q0 4 3 7l3 5q3 4 2 17l4-2V11l-1-4-6-7q-2-3-2-6l-1-19q0-1-3-3z" fill="#b2d5c6" stroke="none"/><path fill="#71bca8" stroke-width="1.8" d="M-14 16V9l7-9 1-18c0-3 12-3 12 0L7 0l7 9v7z"/><path d="M-3-15V-2M-6 3h12" stroke="#cbeee1" stroke-width="1.8"/><path d="M-18 11c0-5 36-5 36 0v11c0 6-36 6-36 0z" fill="#b2dccb" stroke-width="1.7"/><path d="M-13 13v7m5-8v8m5-8v8m6-8v8m5-8v8m5-7v7" stroke="#467d6a" stroke-width="1.5"/><path d="M-8-24l-.8 17M-13 0l-4 6" stroke="#fffef6" stroke-width="2.5"/><path d="M-21 22c0-4 9-6 21-6 10 0 18 1.6 21 5l9-1q7 0 7 4t-7 5h-12C7 35-21 32-21 22z" fill="#fffdf1"/><path d="M-15 24q15 6 29 0" stroke="#96bfac" stroke-width="1.6"/><path d="M18 29q5-3 3-8" stroke-width="1.5"/></g></svg></sc-if>
-            <sc-if value="{{ separate }}" hint-placeholder-val="{{ false }}"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 132 88" aria-hidden="true" fill="none" stroke="#193e32" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><ellipse cx="61" cy="73.5" rx="40" ry="3.6" opacity=".10" fill="#193e32" stroke="none"/><g transform="translate(65 43) rotate(-26)"><path fill="#b3decf" d="M-48-9.5h19l8 4.8h8v9.4h-8L-29 9.5h-19z"/><path fill="#5eae97" stroke="none" d="M-47 2h19l7-2h6v3.5h-6l-8.4 5H-47z"/><path d="M-44-5h12l7 4M-44 2h11M-30-9v18" stroke-width="1.7"/><rect x="-51" y="-12" width="6" height="24" rx="1.7" fill="#6bb7a3"/><path fill="#eef7f0" d="M-21-9.5l69 3Q53-6 53-2v4q0 4-5 4.5l-69 3z"/><path fill="#c1ded0" stroke="none" d="M-20 3.5L52 2q0 3.3-4 3.4l-68 3z"/><path fill="#aad9c8" stroke-width="1.6" d="M-21-5h7l6 2.5v5L-14 5h-7z"/><path d="M-8 0h45l3-1" stroke-width="1.65" stroke="#537b6f"/><path d="M-7-5.7l53 2" stroke-width="1.7" stroke="#bcdbce"/><path d="M-15-9V9" stroke-width="1.5"/><rect x="-23.5" y="-11" width="5.5" height="22" rx="1.3" fill="#d8e9dd"/></g></svg></sc-if>
-            <sc-if value="{{ swabs }}" hint-placeholder-val="{{ false }}"><span class="gf-added"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 132 88" aria-hidden="true" fill="none" stroke="#193e32" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><ellipse cx="66" cy="75" rx="42" ry="4" opacity=".10" fill="#193e32" stroke="none"/><g transform="translate(49 42) rotate(-15)"><rect x="-24" y="-28" width="48" height="56" rx="2" fill="#cce5d9"/><path d="M-23-22h46M-23 22h46" stroke-width="1.6"/><rect x="-18.5" y="-17" width="37" height="34" rx="3.5" fill="#f6f9ed" stroke="#7aaa96" stroke-width="1.6"/><path d="M-18-27v4m5-4v4m5-4v4m5-4v4m-15 46v4m5-4v4m5-4v4m5-4v4" stroke-width="1.4" stroke="#7aaa96"/></g><g transform="translate(80 43) rotate(11)"><rect x="-25" y="-29" width="50" height="58" rx="2" fill="#fffdf4"/><path d="M-24-28h48v6h-48zM-24 22h48v6h-48z" stroke="none" fill="#b3dcca"/><path d="M-20-27v4m5-4v4m5-4v4m5-4v4m5-4v4m5-4v4m5-4v4m5-4v4m5-4v4M-20 23v4m5-4v4m5-4v4m5-4v4m5-4v4m5-4v4m5-4v4m5-4v4m5-4v4" stroke="#6da592" stroke-width="1.4"/><path d="M-24-22h48M-24 22h48" stroke-width="1.5"/><rect x="-19.5" y="-17.5" width="39" height="35" rx="4" fill="#e9f4e9" stroke="#a4cbbb" stroke-width="1.4"/><path d="M0-11C-3-6-8 0-8 4a8 8 0 0 0 16 0C8 0 3-6 0-11z" fill="#6db7a4" stroke-width="1.9"/><path d="M-4 3q0 4 4 5" stroke="#f6fff5" stroke-width="1.9"/></g></svg></span></sc-if>
-            <sc-if value="{{ bin }}" hint-placeholder-val="{{ false }}"><span class="gf-added"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 132 88" aria-hidden="true" fill="none" stroke="#193e32" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><ellipse cx="66" cy="75" rx="33" ry="4" opacity=".10" fill="#193e32" stroke="none"/><path d="M37 26h58l-4 42c-.7 9-49.3 9-50 0z" fill="#ffdc58"/><path d="M81 30l-2 42q10-1 11-5l4-37z" fill="#eeb636" stroke="none"/><path d="M43 32l2.5 32" stroke="#fff5aa" stroke-width="2.8"/><path d="M38 33q28 7 56 0l-.6 5q-27 6-54.8 0z" fill="#eeb636" stroke="none"/><path d="M34 22c0-10 64-10 64 0v6c0 10-64 10-64 0z" fill="#f5c43d"/><ellipse cx="66" cy="22" rx="32" ry="7.8" fill="#ffe375"/><path d="M48 21v-6c0-7.5 36-7.5 36 0v6c0 7-36 7-36 0z" fill="#efbb33"/><ellipse cx="66" cy="15" rx="18" ry="5.2" fill="#ffdf66"/><ellipse cx="66" cy="15" rx="11.8" ry="2.7" fill="#193e32" stroke="none"/><path d="M54 26h24v4c0 3-24 3-24 0z" fill="#ffdf66" stroke-width="1.7"/><path d="M64.2 43a2.1 2.1 0 0 1 3.6 0l10 17a2 2 0 0 1-1.8 3H56a2 2 0 0 1-1.8-3z" fill="#ffeb98"/><path d="M66 49v6.2" stroke-width="3.2"/><circle cx="66" cy="59.3" r="1.6" fill="#193e32" stroke="none"/></svg></span></sc-if>
-            <sc-if value="{{ hasSize }}" hint-placeholder-val="{{ false }}"><span class="gf-size">{{ size }}<small>{{ pack }}</small></span></sc-if>
+            <div class="gf-drawing">
+              <sc-if value="{{ empty }}" hint-placeholder-val="{{ true }}"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 132 88" aria-hidden="true" fill="none" stroke="#193e32" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><ellipse cx="59" cy="74" rx="43" ry="3.6" opacity=".10" fill="#193e32" stroke="none"/><g transform="translate(66 43) rotate(-27)"><path fill="#d8e9dd" d="M-54-3.7h35v7.4h-35z"/><path d="M-52 0h17" stroke="#77a996" stroke-width="1.5"/><rect x="-57" y="-10" width="5" height="20" rx="1.8" fill="#99ccba"/><path fill="#f9fdf6" d="M-32-8.7H18l4 3.8h6v9.8h-6L18 8.7h-50z"/><path fill="#c4dfd2" stroke="none" d="M-31 2.8h49l3.4-2H27v3h-5.3l-4 3.8H-31z"/><path fill="#8abda9" d="M-32-4h10v8h-10z" stroke-width="1.5"/><rect x="-22" y="-7.8" width="6.5" height="15.6" rx="1.6" fill="#305c50" stroke-width="1.5"/><path d="M-11-4.6h24" stroke="#a4cabc" stroke-width="1.6"/><path d="M17-8v16" stroke-width="1.5"/><rect x="-36" y="-14" width="5.5" height="28" rx="1.8" fill="#d4e9de"/><path d="M28-5.4l26 1Q57-4.2 57-1v2q0 3.2-3 3.4l-26 1z" fill="#71bca8"/><path d="M30 1l26-.4V2q-.2 1.3-2.4 1.4L30 4.3z" fill="#469a86" stroke="none"/><path d="M34-2l18 .7" stroke="#d1f1e4" stroke-width="1.5"/><rect x="25" y="-6.7" width="5.4" height="13.4" rx="1.2" fill="#abd9ca"/></g></svg><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 132 88" aria-hidden="true" fill="none" stroke="#193e32" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><ellipse cx="68" cy="75" rx="31" ry="3.8" opacity=".10" fill="#193e32" stroke="none"/><g transform="translate(64 41) rotate(24)"><path d="M-21 22v-11q0-4 3-7l4-5q2-2 2-5l1-19c.5-7 21.5-7 22 0l1 19q0 3 2 5l4 5q3 3 3 7v11c0 10-42 10-42 0z" fill="#eaf5ee"/><path d="M7-28l1 23q0 4 3 7l3 5q3 4 2 17l4-2V11l-1-4-6-7q-2-3-2-6l-1-19q0-1-3-3z" fill="#b2d5c6" stroke="none"/><path fill="#71bca8" stroke-width="1.8" d="M-14 16V9l7-9 1-18c0-3 12-3 12 0L7 0l7 9v7z"/><path d="M-3-15V-2M-6 3h12" stroke="#cbeee1" stroke-width="1.8"/><path d="M-18 11c0-5 36-5 36 0v11c0 6-36 6-36 0z" fill="#b2dccb" stroke-width="1.7"/><path d="M-13 13v7m5-8v8m5-8v8m6-8v8m5-8v8m5-7v7" stroke="#467d6a" stroke-width="1.5"/><path d="M-8-24l-.8 17M-13 0l-4 6" stroke="#fffef6" stroke-width="2.5"/><path d="M-21 22c0-4 9-6 21-6 10 0 18 1.6 21 5l9-1q7 0 7 4t-7 5h-12C7 35-21 32-21 22z" fill="#fffdf1"/><path d="M-15 24q15 6 29 0" stroke="#96bfac" stroke-width="1.6"/><path d="M18 29q5-3 3-8" stroke-width="1.5"/></g></svg><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 132 88" aria-hidden="true" fill="none" stroke="#193e32" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><ellipse cx="61" cy="73.5" rx="40" ry="3.6" opacity=".10" fill="#193e32" stroke="none"/><g transform="translate(65 43) rotate(-26)"><path fill="#b3decf" d="M-48-9.5h19l8 4.8h8v9.4h-8L-29 9.5h-19z"/><path fill="#5eae97" stroke="none" d="M-47 2h19l7-2h6v3.5h-6l-8.4 5H-47z"/><path d="M-44-5h12l7 4M-44 2h11M-30-9v18" stroke-width="1.7"/><rect x="-51" y="-12" width="6" height="24" rx="1.7" fill="#6bb7a3"/><path fill="#eef7f0" d="M-21-9.5l69 3Q53-6 53-2v4q0 4-5 4.5l-69 3z"/><path fill="#c1ded0" stroke="none" d="M-20 3.5L52 2q0 3.3-4 3.4l-68 3z"/><path fill="#aad9c8" stroke-width="1.6" d="M-21-5h7l6 2.5v5L-14 5h-7z"/><path d="M-8 0h45l3-1" stroke-width="1.65" stroke="#537b6f"/><path d="M-7-5.7l53 2" stroke-width="1.7" stroke="#bcdbce"/><path d="M-15-9V9" stroke-width="1.5"/><rect x="-23.5" y="-11" width="5.5" height="22" rx="1.3" fill="#d8e9dd"/></g></svg></sc-if>
+              <sc-if value="{{ fixed }}" hint-placeholder-val="{{ false }}"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 132 88" aria-hidden="true" fill="none" stroke="#193e32" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><ellipse cx="59" cy="74" rx="43" ry="3.6" opacity=".10" fill="#193e32" stroke="none"/><g transform="translate(66 43) rotate(-27)"><path fill="#d8e9dd" d="M-54-3.7h35v7.4h-35z"/><path d="M-52 0h17" stroke="#77a996" stroke-width="1.5"/><rect x="-57" y="-10" width="5" height="20" rx="1.8" fill="#99ccba"/><path fill="#f9fdf6" d="M-32-8.7H18l4 3.8h6v9.8h-6L18 8.7h-50z"/><path fill="#c4dfd2" stroke="none" d="M-31 2.8h49l3.4-2H27v3h-5.3l-4 3.8H-31z"/><path fill="#8abda9" d="M-32-4h10v8h-10z" stroke-width="1.5"/><rect x="-22" y="-7.8" width="6.5" height="15.6" rx="1.6" fill="#305c50" stroke-width="1.5"/><path d="M-11-4.6h24" stroke="#a4cabc" stroke-width="1.6"/><path d="M17-8v16" stroke-width="1.5"/><rect x="-36" y="-14" width="5.5" height="28" rx="1.8" fill="#d4e9de"/><path d="M28-5.4l26 1Q57-4.2 57-1v2q0 3.2-3 3.4l-26 1z" fill="#71bca8"/><path d="M30 1l26-.4V2q-.2 1.3-2.4 1.4L30 4.3z" fill="#469a86" stroke="none"/><path d="M34-2l18 .7" stroke="#d1f1e4" stroke-width="1.5"/><rect x="25" y="-6.7" width="5.4" height="13.4" rx="1.2" fill="#abd9ca"/></g></svg></sc-if>
+              <sc-if value="{{ pen }}" hint-placeholder-val="{{ false }}"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 132 88" aria-hidden="true" fill="none" stroke="#193e32" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><ellipse cx="68" cy="75" rx="31" ry="3.8" opacity=".10" fill="#193e32" stroke="none"/><g transform="translate(64 41) rotate(24)"><path d="M-21 22v-11q0-4 3-7l4-5q2-2 2-5l1-19c.5-7 21.5-7 22 0l1 19q0 3 2 5l4 5q3 3 3 7v11c0 10-42 10-42 0z" fill="#eaf5ee"/><path d="M7-28l1 23q0 4 3 7l3 5q3 4 2 17l4-2V11l-1-4-6-7q-2-3-2-6l-1-19q0-1-3-3z" fill="#b2d5c6" stroke="none"/><path fill="#71bca8" stroke-width="1.8" d="M-14 16V9l7-9 1-18c0-3 12-3 12 0L7 0l7 9v7z"/><path d="M-3-15V-2M-6 3h12" stroke="#cbeee1" stroke-width="1.8"/><path d="M-18 11c0-5 36-5 36 0v11c0 6-36 6-36 0z" fill="#b2dccb" stroke-width="1.7"/><path d="M-13 13v7m5-8v8m5-8v8m6-8v8m5-8v8m5-7v7" stroke="#467d6a" stroke-width="1.5"/><path d="M-8-24l-.8 17M-13 0l-4 6" stroke="#fffef6" stroke-width="2.5"/><path d="M-21 22c0-4 9-6 21-6 10 0 18 1.6 21 5l9-1q7 0 7 4t-7 5h-12C7 35-21 32-21 22z" fill="#fffdf1"/><path d="M-15 24q15 6 29 0" stroke="#96bfac" stroke-width="1.6"/><path d="M18 29q5-3 3-8" stroke-width="1.5"/></g></svg></sc-if>
+              <sc-if value="{{ separate }}" hint-placeholder-val="{{ false }}"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 132 88" aria-hidden="true" fill="none" stroke="#193e32" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><ellipse cx="61" cy="73.5" rx="40" ry="3.6" opacity=".10" fill="#193e32" stroke="none"/><g transform="translate(65 43) rotate(-26)"><path fill="#b3decf" d="M-48-9.5h19l8 4.8h8v9.4h-8L-29 9.5h-19z"/><path fill="#5eae97" stroke="none" d="M-47 2h19l7-2h6v3.5h-6l-8.4 5H-47z"/><path d="M-44-5h12l7 4M-44 2h11M-30-9v18" stroke-width="1.7"/><rect x="-51" y="-12" width="6" height="24" rx="1.7" fill="#6bb7a3"/><path fill="#eef7f0" d="M-21-9.5l69 3Q53-6 53-2v4q0 4-5 4.5l-69 3z"/><path fill="#c1ded0" stroke="none" d="M-20 3.5L52 2q0 3.3-4 3.4l-68 3z"/><path fill="#aad9c8" stroke-width="1.6" d="M-21-5h7l6 2.5v5L-14 5h-7z"/><path d="M-8 0h45l3-1" stroke-width="1.65" stroke="#537b6f"/><path d="M-7-5.7l53 2" stroke-width="1.7" stroke="#bcdbce"/><path d="M-15-9V9" stroke-width="1.5"/><rect x="-23.5" y="-11" width="5.5" height="22" rx="1.3" fill="#d8e9dd"/></g></svg></sc-if>
+              <sc-if value="{{ hasSize }}" hint-placeholder-val="{{ false }}">
+                <div class="gf-profile"><img class="gf-needle" src="{{ sizeArt }}" width="320" height="94" alt=""><b>{{ size }}</b></div>
+              </sc-if>
+              <sc-if value="{{ complete }}" hint-placeholder-val="{{ false }}"><img class="gf-pack" src="{{ packArt }}" width="120" height="102" alt=""></sc-if>
+            </div>
+            <sc-if value="{{ hasExtras }}" hint-placeholder-val="{{ false }}">
+              <div class="gf-extras">
+                <sc-if value="{{ swabs }}" hint-placeholder-val="{{ false }}"><span class="gf-added"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 132 88" aria-hidden="true" fill="none" stroke="#193e32" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><ellipse cx="66" cy="75" rx="42" ry="4" opacity=".10" fill="#193e32" stroke="none"/><g transform="translate(49 42) rotate(-15)"><rect x="-24" y="-28" width="48" height="56" rx="2" fill="#cce5d9"/><path d="M-23-22h46M-23 22h46" stroke-width="1.6"/><rect x="-18.5" y="-17" width="37" height="34" rx="3.5" fill="#f6f9ed" stroke="#7aaa96" stroke-width="1.6"/><path d="M-18-27v4m5-4v4m5-4v4m5-4v4m-15 46v4m5-4v4m5-4v4m5-4v4" stroke-width="1.4" stroke="#7aaa96"/></g><g transform="translate(80 43) rotate(11)"><rect x="-25" y="-29" width="50" height="58" rx="2" fill="#fffdf4"/><path d="M-24-28h48v6h-48zM-24 22h48v6h-48z" stroke="none" fill="#b3dcca"/><path d="M-20-27v4m5-4v4m5-4v4m5-4v4m5-4v4m5-4v4m5-4v4m5-4v4m5-4v4M-20 23v4m5-4v4m5-4v4m5-4v4m5-4v4m5-4v4m5-4v4m5-4v4m5-4v4" stroke="#6da592" stroke-width="1.4"/><path d="M-24-22h48M-24 22h48" stroke-width="1.5"/><rect x="-19.5" y="-17.5" width="39" height="35" rx="4" fill="#e9f4e9" stroke="#a4cbbb" stroke-width="1.4"/><path d="M0-11C-3-6-8 0-8 4a8 8 0 0 0 16 0C8 0 3-6 0-11z" fill="#6db7a4" stroke-width="1.9"/><path d="M-4 3q0 4 4 5" stroke="#f6fff5" stroke-width="1.9"/></g></svg></span></sc-if>
+                <sc-if value="{{ bin }}" hint-placeholder-val="{{ false }}"><span class="gf-added"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 132 88" aria-hidden="true" fill="none" stroke="#193e32" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><ellipse cx="66" cy="75" rx="33" ry="4" opacity=".10" fill="#193e32" stroke="none"/><path d="M37 26h58l-4 42c-.7 9-49.3 9-50 0z" fill="#ffdc58"/><path d="M81 30l-2 42q10-1 11-5l4-37z" fill="#eeb636" stroke="none"/><path d="M43 32l2.5 32" stroke="#fff5aa" stroke-width="2.8"/><path d="M38 33q28 7 56 0l-.6 5q-27 6-54.8 0z" fill="#eeb636" stroke="none"/><path d="M34 22c0-10 64-10 64 0v6c0 10-64 10-64 0z" fill="#f5c43d"/><ellipse cx="66" cy="22" rx="32" ry="7.8" fill="#ffe375"/><path d="M48 21v-6c0-7.5 36-7.5 36 0v6c0 7-36 7-36 0z" fill="#efbb33"/><ellipse cx="66" cy="15" rx="18" ry="5.2" fill="#ffdf66"/><ellipse cx="66" cy="15" rx="11.8" ry="2.7" fill="#193e32" stroke="none"/><path d="M54 26h24v4c0 3-24 3-24 0z" fill="#ffdf66" stroke-width="1.7"/><path d="M64.2 43a2.1 2.1 0 0 1 3.6 0l10 17a2 2 0 0 1-1.8 3H56a2 2 0 0 1-1.8-3z" fill="#ffeb98"/><path d="M66 49v6.2" stroke-width="3.2"/><circle cx="66" cy="59.3" r="1.6" fill="#193e32" stroke="none"/></svg></span></sc-if>
+              </div>
+            </sc-if>
           </div>
           <div class="gf-lines" aria-live="polite" aria-atomic="true">{{ kitTitle }}<small>{{ kitDetail }}</small></div>
           <sc-if value="{{ complete }}" hint-placeholder-val="{{ false }}">
@@ -438,7 +469,7 @@
           <p>A <a href="/shop/syringes-needles/u-100-insulin-syringes">fixed needle syringe</a> includes the barrel. A <a href="/shop/syringes-needles/pen-needles">pen needle</a> and a <a href="/shop/syringes-needles/hypodermic-needles">separate needle</a> are different products. Matching a size alone does not confirm that a part fits your device.</p>
         </div>
         <div><h2>What goes in your kit?</h2>
-          <p>The proposed pack counts refer to the main product. Swabs and sharps containers have their own sizes and packs. Add either to your list if you want to ask about it. The bars compare lengths within each product type. The product drawings are not to scale.</p>
+          <p>The proposed pack counts refer to the main product. Swabs and sharps containers have their own sizes and packs. Add either to your list if you want to ask about it. The bars compare lengths within each product type. Each filled mark on a pack represents 100 items. The drawings are not to scale.</p>
         </div>
         <div><h2>Enquire about several items</h2>
           <p>Choose a pack, add any extras and copy your kit list. Open the contact form, select Product question and paste the list into the message. Check the details before sending.</p>
@@ -623,8 +654,13 @@ class Component extends DCLogic {
       if (!el) return;
       el.focus({preventScroll:true});
       const r = el.getBoundingClientRect();
-      if (r.top < 108 || r.bottom > window.innerHeight - 18) {
-        el.scrollIntoView({block:'center'});
+      const target = document.querySelector(done ? '.gf-kit' : '.gf-tabs');
+      const top = target ? target.getBoundingClientRect().top : r.top;
+      const header = document.querySelector('[data-gp-header]');
+      const padding = Math.max(110, header ? header.getBoundingClientRect().bottom + 12 : 0);
+      if (top < padding || r.bottom > window.innerHeight - 18 || window.innerWidth <= 860) {
+        const start = Math.max(r.bottom - window.innerHeight + 18, top - padding);
+        window.scrollBy(0, start);
       }
     });
   }
@@ -709,6 +745,75 @@ class Component extends DCLogic {
       return raw.startsWith('1/2') ? 0.5 : parseFloat(raw);
     };
     const longest = Math.max(...spec.sizes.map(length));
+    // Draw from the same proposed labels the buyer can select. Only the shaft
+    // length is proportional within a family. Thickness is an ordinal cue.
+    const picture = (view, body) => 'data:image/svg+xml;charset=utf-8,' + encodeURIComponent(
+      '<svg xmlns="http://www.w3.org/2000/svg" viewBox="' + view +
+      '" stroke="#163f34" stroke-width="2.3" stroke-linejoin="round" stroke-linecap="round" fill="none">' +
+      body + '</svg>');
+    const bodies = {
+      fixed: `<path d="M9 41h46v9H9z" fill="#b4dcca"/>
+        <rect x="5" y="33" width="6" height="25" rx="2" fill="#70baa2"/>
+        <path d="M35 30h71l8 8h10v15h-10l-8 7H35z" fill="#fffef8"/>
+        <path d="M38 52h66l8-6h10v6h-9l-8 6H38z" stroke="none" fill="#b6dfce"/>
+        <path d="M42 34h60" stroke="#c0e1d1"/>
+        <path d="M55 31v10m7-10v5m7-5v10m7-10v5m7-5v10m7-10v5m7-5v10"/>
+        <rect x="31" y="23" width="6" height="45" rx="2" fill="#b6ddce"/>
+        <rect x="41" y="31" width="9" height="28" rx="2" fill="#225646"/>
+        <rect x="122" y="35" width="12" height="21" rx="3" fill="#90d3bc"/> `,
+      pen: `<path d="M59 13h25q7 0 12 7l12 15 21 2v17l-21 2-12 15q-5 7-12 7H59z" fill="#e3f4eb"/>
+        <path d="M66 58h27l14-11h22v6l-21 2-14 16-5 5H66z" fill="#90cdb7" stroke="none"/>
+        <path d="M90 25l12 13m-12 27 12-13" stroke="#538575"/>
+        <rect x="49" y="11" width="37" height="69" rx="7" fill="#a3dac6"/>
+        <path d="M51 59h32v15q0 5-5 5H56q-5 0-5-5z" fill="#6fb099" stroke="none"/>
+        <path d="M58 18v54m6-54v54m7-54v54m7-54v54" stroke="#417862"/>
+        <rect x="117" y="35" width="17" height="21" rx="4" fill="#6ebaa3"/> `,
+      separate: `<path d="M44 24h48l21 12h17v19h-17L92 67H44z" fill="#bce5d6"/>
+        <path d="M46 52h45l18-6h19v7h-16L92 65H46z" stroke="none" fill="#72baa3"/>
+        <path d="M47 31h40l11 5" stroke="#fffef7" stroke-width="4"/>
+        <path d="M44 39h32m-32 13h32m9-28v43m11-39v35"/>
+        <rect x="36" y="19" width="11" height="53" rx="3" fill="#78bda6"/>
+        <rect x="114" y="35" width="20" height="21" rx="3" fill="#96d2bd"/>`
+    };
+    const gauges = [...new Set(spec.sizes.map(val => parseInt(val,10)))].sort((a,b)=>a-b);
+    const proportion = val => length(val) / longest;
+    const sizeArt = val => {
+      const gauge = parseInt(val,10);
+      const end = 134 + Math.round(174 * proportion(val));
+      const thickness = 10 - 7 * gauges.indexOf(gauge) / Math.max(1,gauges.length-1);
+      const top = (45.5 - thickness/2).toFixed(1);
+      const bottom = (45.5 + thickness/2).toFixed(1);
+      return picture('0 0 320 94', `
+        <path d="M134 74H308" stroke="#bdcfc5" stroke-dasharray="2 6"/>
+        <path d="M134 67v14m0-7H${end}m0-7v14" stroke="#398069" stroke-width="3"/>
+        <path d="M134 ${top}H${end}L${end-10} ${bottom}H134Z" stroke-width="1.6" fill="#54736f"/>
+        <path d="M135 ${Number(top)+1.25}H${end-8}" stroke="#d3eae4" stroke-width="1.2"/>
+        ${bodies[spec.id]}
+        <g transform="translate(157 19)">
+          <circle r="13" fill="#fffef8" stroke="#b4cebf" stroke-width="1.5"/>
+          <circle r="${thickness*.95}" fill="#276651" stroke="none"/>
+          <text x="20" y="6" fill="#15382e" stroke="none" font-family="Arial,sans-serif" font-size="19" font-weight="700">${gauge}G</text>
+        </g>`);
+    };
+    const packArt = val => {
+      const count = Number(val.split(' ').pop());
+      const carton = val.startsWith('Carton');
+      const front = carton ? '#f5e2bb' : '#fffef8';
+      const side = carton ? '#d3b388' : '#8bc8b0';
+      const band = carton ? '#e8c895' : '#c5e4d5';
+      // One mark per hundred items, never a guess at the internal packaging.
+      const marks = Array.from({length:5},(_,i)=>
+        '<rect x="'+(22+i*12)+'" y="70" width="9" height="7" rx="1.5" fill="'+
+        (i*100<count ? '#1b5946' : '#d1ded5')+'" stroke="none"/>').join('');
+      return picture('0 0 120 102', `<ellipse cx="61" cy="91" rx="47" ry="5" fill="#173e32" stroke="none" opacity=".10"/>
+        <path fill="${front}" d="M13 25h73v61H13z"/>
+        <path fill="${band}" d="M13 25L36 10h72L86 25z"/>
+        <path fill="${side}" d="M86 25l22-15v59L86 86z"/>
+        <path d="M15 27h69v10H15z" fill="#377861" stroke="none"/>
+        ${carton?'<path d="M42 25l23-15h14L56 25v13H42z" fill="#fff4d6" stroke-width="1.5"/>':'<path d="M86 38l22-15"/>'}
+        <text x="50" y="64" text-anchor="middle" font-size="29" font-weight="700" font-family="Arial,sans-serif" stroke="none" fill="#15382e">${count}</text>
+        ${marks}`);
+    };
     const labels = ['Product','Size','Pack'];
     const stages = [s.item,s.size,s.pack];
     const steps = [products.map(p=>p.id),spec.sizes,spec.packs].map((list,i)=>({
@@ -717,9 +822,8 @@ class Component extends DCLogic {
       edit:()=>edit(i),
       options:list.map(val=>({
         label:val, on:stages[i]===val, pick:()=>choose(i,val),
-        width:i===1 ? (100 * length(val) / longest) + '%' : '',
-        length:i===1 ? val.split(' × ')[1] : '',
-        carton:val.startsWith('Carton'), box:val.startsWith('Box')
+        width:i===1 ? (100 * proportion(val)) + '%' : '',
+        art:i===1 ? sizeArt(val) : i===2 ? packArt(val) : ''
       }))
     }));
     const summary = [s.size,s.pack].filter(Boolean).join(' · ');
@@ -745,7 +849,9 @@ class Component extends DCLogic {
       choosingItem:step===0, choosingSize:step===1, choosingPack:step===2,
       question:['Which product is on your label?', 'Which size is printed on the pack?', 'Which pack would you like?'][step],
       sizes:steps[1].options, packs:steps[2].options,
-      fixed:s.item==='fixed', pen:s.item==='pen', separate:s.item==='separate',
+      fixed:!s.size && s.item==='fixed', pen:!s.size && s.item==='pen', separate:!s.size && s.item==='separate',
+      hasExtras:s.extraSwabs || s.extraBin,
+      sizeArt:s.size ? sizeArt(s.size) : '', packArt:ready ? packArt(s.pack) : '',
       empty:!current, visualGroup:current ? s.item : 'all',
       size:s.size, hasSize:!!s.size, pack:s.pack,
       kitTitle:current ? current.label : 'Your selection will appear here',

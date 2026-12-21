@@ -74,3 +74,52 @@ test('fractional inch measures and millimetre measures use their own scales',()=
   pick(0,1);
   assert.deepEqual(Array.from(state().sizes,o=>o.width),['50%','62.5%','100%']);
 });
+
+function svg(src) {
+  assert.ok(src.startsWith('data:image/svg+xml;charset=utf-8,'));
+  return decodeURIComponent(src.split(',')[1]);
+}
+test('the selected profile and the illustrated pack match every option and clear on reset',()=>{
+  const distinct = new Set();
+  for (let i=0;i<3;i++) {
+    const {pick,state}=create();
+    pick(0,i);
+    for (const [j,size] of state().sizes.entries()) {
+      pick(1,j);
+      assert.equal(state().sizeArt,size.art);
+      assert.ok(svg(size.art).includes('>'+size.label.split(' ')[0]+'</text>'));
+      for (const [k,pack] of state().packs.entries()) {
+        pick(2,k);
+        const kit=state();
+        assert.equal(kit.packArt,pack.art);
+        const count=Number(pack.label.split(' ').pop());
+        const art=svg(kit.packArt);
+        assert.ok(art.includes('>'+count+'</text>'));
+        assert.equal((art.match(/fill="#1b5946"/g)||[]).length,count/100);
+        assert.equal(art.includes('#f5e2bb'),pack.label.startsWith('Carton'));
+        distinct.add(kit.sizeArt+kit.packArt);
+      }
+    }
+    pick(0,(i+1)%3);
+    assert.equal(state().sizeArt,'');
+    assert.equal(state().packArt,'');
+    pick(1,0);pick(2,0);state().reset();
+    assert.equal(state().sizeArt,'');assert.equal(state().packArt,'');
+  }
+  assert.equal(distinct.size,26);
+});
+test('needle dimensions change independently for same-length and same-gauge pairs',()=>{
+  const {pick,state}=create();
+  const profiles = i=>{
+    pick(0,i);
+    return state().sizes.map(o=>{
+      const [,top,end,,bottom]=svg(o.art).match(/M134 ([\d.]+)H(\d+)L(\d+) ([\d.]+)H134Z/);
+      return {length:Number(end)-134,thickness:Number(bottom)-Number(top)};
+    });
+  };
+  const f=profiles(0),p=profiles(1),s=profiles(2);
+  assert.equal(f[0].length,f[1].length);assert.ok(f[0].thickness>f[1].thickness);
+  assert.equal(p[1].thickness,p[2].thickness);assert.ok(p[1].length<p[2].length);
+  assert.equal(s[0].thickness,s[1].thickness);assert.equal(s[0].length,s[2].length);
+  assert.ok(s[0].thickness>s[2].thickness);assert.equal(s[3].length*3,s[1].length);
+});
