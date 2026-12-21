@@ -678,3 +678,71 @@ test('an area without a route never implies a layer or a product and alerts stay
   assert.equal(state().hasPairLink,false);
   assert.deepEqual(events,[['gauge_finder_complete']]);
 });
+
+test('the last step keeps the exact pack and camera and never infers where to inject',()=>{
+  for (const [index,[slug]] of choices.entries()){
+    const {state,pick,events}=create();
+    state().openInstructions();
+    assert.equal(state().page,'start');
+    assert.equal(state().showResult,false);
+    state().startProduct();pick(0,index);
+    if(index===0)state().fixedChoices[0].pick();
+    pick(1,0);pick(2,0);state().turn();state().zoomIn();
+    const before=state();
+    state().openInstructions();
+    const v=state();
+    assert.equal(v.page,'instructions');
+    assert.equal(v.heading,'How and where to inject');
+    assert.equal(v.section,'Guide');
+    assert.equal(v.progress.every(p=>p.used),true);
+    assert.ok(v.showResult && v.pairedView);
+    assert.equal(v.previewLayer,'');
+    assert.equal(v.areaName,'');
+    assert.ok(v.useHeading && v.deviceCheck);
+    assert.ok(v.selection.startsWith('/shop/syringes-needles/'+slug+'#kit-'));
+    for(const method of ['showFat','showSkin','showMuscle']){
+      state()[method]();
+      assert.equal(state().guideText,state().explanation);
+      assert.equal(state().page,'instructions');
+      for (const key of ['selection','message','deviceCheck','angle','zoom','modelSize'])assert.equal(state()[key],before[key]);
+    }
+    state().showArea();state().areaOptions[2].pick();
+    assert.equal(state().section,'Guide');
+    assert.equal(state().areaAction,'Back to instructions →');
+    state().areaNext();
+    assert.equal(state().page,'instructions');
+    assert.equal(state().previewLayer,'muscle');
+    assert.equal(state().areaName,'Thigh');
+    state().previous();
+    assert.equal(state().page,'review');
+    assert.equal(state().message,before.message);
+    assert.equal(state().selection,before.selection);
+    assert.deepEqual(events,[['gauge_finder_complete']]);
+    state().previous();
+    assert.equal(state().page,'pack');
+    assert.equal(state().showResult,false);
+  }
+});
+
+test('the final instructions show both packs, restore a known area and keep it out of registration',()=>{
+  const {state,pick,events}=create();
+  state().viewRoutes();state().showArea();state().areaOptions[1].pick();state().areaNext();
+  pick(0,2);pick(1,2);pick(2,0);
+  state().startPair();state().fittings[0].pick();state().capacities[1].pick();state().secondPacks[0].pick();
+  const before=state();
+  state().openInstructions();
+  assert.equal(state().areaName,'Abdomen');
+  assert.equal(state().previewLayer,'');
+  assert.equal(state().guideText,state().areaNote);
+  assert.equal(state().useHeading,'How to use your needle and syringe');
+  state().showFat();
+  assert.equal(state().guideTitle,'Subcutaneous');
+  assert.equal(state().selection,before.selection);
+  assert.equal(state().secondLink,before.secondLink);
+  assert.equal(state().message,before.message);
+  assert.deepEqual(events,[['gauge_finder_complete']]);
+  state().reset();
+  assert.equal(state().showResult,false);
+  assert.equal(state().region,'');
+  assert.equal(state().previewLayer,'');
+});

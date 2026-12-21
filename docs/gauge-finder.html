@@ -662,12 +662,29 @@
 #finder .gf-recap img{flex:none;width:68px;height:58px}
 #finder .gf-recap+.gf-recap{margin-top:9px}
 #finder .gf-checklist{font-size:15px;color:#363636;margin:10px 0 13px;line-height:1.4}
-#finder .gf-how{border-block:1px solid #ccc}
-#finder .gf-how summary{cursor:pointer;line-height:1.3;min-height:46px;font-weight:600;font-size:16px;padding:13px 0}
-#finder .gf-how h3{font-size:16px;font-weight:600;margin-top:14px}
-#finder .gf-how p{font-size:15px;line-height:1.42;margin:0 0 10px}
-#finder .gf-how a{display:flex;align-items:center;min-height:44px;font-size:15px;font-weight:500;line-height:1.3;text-decoration:underline;text-underline-offset:3px;padding:7px 0}
-#finder .gf-how a:last-child{margin-bottom:7px}
+#finder .gf-row.gf-instructions{min-height:56px;padding:14px 17px;margin:12px 0 8px;gap:12px;background:#171717;border-color:#171717;color:#fff;line-height:1.25}
+#finder .gf-row.gf-instructions:hover{background:#343434}
+#finder .gf-instructions svg{width:23px;height:23px;flex:none}
+#finder .gf-instructions .gf-chevron{border-color:currentColor}
+#finder .gf-how section{padding:15px 0 10px;border-bottom:1px solid #d0d0d0}
+#finder .gf-how section:first-child{padding-top:0}
+#finder .gf-how h3{font-size:19px;font-weight:600;line-height:1.25;letter-spacing:-.02em;margin:0 0 7px}
+#finder .gf-how p{font-size:15px;line-height:1.42;margin:0 0 8px;color:#333}
+#finder .gf-how .gf-layer-check{min-height:5.5em}
+#finder .gf-how .gf-layer-check p{margin:4px 0 0}
+#finder .gf-how .gf-pause{font-weight:600;color:#151515}
+#finder .gf-how a,#finder .gf-how summary{display:flex;align-items:center;min-height:44px;font-size:15px;font-weight:500;line-height:1.3;text-decoration:underline;text-underline-offset:3px;padding:7px 0}
+#finder .gf-how a.gf-leaflet{justify-content:space-between;padding:11px 14px;gap:8px;margin:11px 0 14px;border-radius:8px;background:white;color:#153f85;border:1px solid #153f85;text-decoration:none;font-weight:600}
+#finder .gf-how a.gf-leaflet:hover{background:#153f85;color:white}
+#finder .gf-how details{border-bottom:1px solid #d0d0d0}
+#finder .gf-how summary{cursor:pointer;display:list-item;padding:13px 0;font-weight:600;text-decoration:none}
+#finder .gf-how .gf-list-return{display:flex;justify-content:space-between;align-items:center;gap:10px;margin-top:13px}
+@media(max-width:540px){
+  #finder .gf-row.gf-instructions{padding:12px;gap:9px;min-height:50px}
+  #finder .gf-how h3{font-size:17px}
+  #finder .gf-how .gf-layer-check{min-height:6.5em}
+  #finder .gf-how .gf-list-return .gf-link{font-size:14px}
+}
 #finder .gf-layer-check{padding-left:12px;border-left:2px solid #153f85}
 #finder .gf-layer-check strong{font-weight:600;color:#153f85}
 #finder .gf-ready .gf-second{background:white;border:1px solid #222;color:#151515}
@@ -698,7 +715,7 @@
 #finder .gf-anatomy[data-map=false][data-area=true] .gf-location{display:block;line-height:1.25;font-size:12px;color:#444;text-align:center;padding-top:3px}
 #finder .gf-stage .gf-anatomy strong,#finder .gf-stage .gf-object-name{display:flex;align-items:center;justify-content:center;font-size:13px;font-weight:600;line-height:1.1;text-align:center;min-height:var(--tag)}
 #finder .gf-stage .gf-object-name{position:absolute;inset:auto 0 calc(-1 * var(--tag));pointer-events:none}
-#finder .gf-dashboard:has(.gf-how[open]) .gf-stage,#finder .gf-view[data-compare=true] .gf-stage{--model-left:calc(var(--inset) + 6px);--model-bottom:var(--tag);--reveal:visible;--display-alpha:1}
+#finder .gf-view[data-compare=true] .gf-stage{--model-left:calc(var(--inset) + 6px);--model-bottom:var(--tag);--reveal:visible;--display-alpha:1}
 #finder .gf-stage .gf-object{left:var(--model-left,0);bottom:var(--model-bottom,0)}
 #finder .gf-stage :is(.gf-anatomy,.gf-object-name){visibility:var(--reveal,hidden);opacity:var(--display-alpha,0)}
 #finder .gf-how .gf-link{font-size:15px;margin-bottom:6px}
@@ -714,7 +731,7 @@
 @media(prefers-reduced-motion:no-preference){
   #finder .gf-stage .gf-object{transition:left .25s ease,bottom .25s ease}
   #finder .gf-stage :is(.gf-anatomy,.gf-object-name){transition:opacity .11s ease,visibility .11s ease}
-  #finder .gf-view[data-compare=true] .gf-stage :is(.gf-anatomy,.gf-object-name),#finder .gf-dashboard:has(.gf-how[open]) .gf-stage :is(.gf-anatomy,.gf-object-name){transition-delay:.21s}
+  #finder .gf-view[data-compare=true] .gf-stage :is(.gf-anatomy,.gf-object-name){transition-delay:.21s}
   #finder .gf-ready a.gf-cta{animation:gf-notify .35s ease-out both;transition:background .15s ease}
   #finder .gf-ready .gf-cta.gf-second{animation-delay:.07s}
 }
@@ -850,7 +867,7 @@
             <span><sc-if value="{{ showRestart }}" hint-placeholder-val="{{ false }}"><button type="button" onClick="{{ reset }}">Start again</button></sc-if></span>
           </div>
           <div class="gf-track" aria-hidden="true">
-            <sc-for list="{{ progress }}" as="part" hint-placeholder-count="5"><span data-used="{{ part.used }}"></span></sc-for>
+            <sc-for list="{{ progress }}" as="part" hint-placeholder-count="6"><span data-used="{{ part.used }}"></span></sc-for>
           </div>
           <h2 id="gf-question" class="gf-target" tabindex="-1">{{ heading }}</h2>
           <sc-if value="{{ screen.start }}" hint-placeholder-val="{{ true }}">
@@ -1093,8 +1110,9 @@
           </sc-if>
             </div>
           </sc-if>
-          <sc-if value="{{ screen.review }}" hint-placeholder-val="{{ false }}">
-            <div class="gf-answer" data-question="review">
+          <sc-if value="{{ showResult }}" hint-placeholder-val="{{ false }}">
+            <div class="gf-answer" data-question="{{ page }}">
+              <sc-if value="{{ screen.review }}" hint-placeholder-val="{{ false }}">
               <div class="gf-recap">
                 <img loading="lazy" src="{{ packArt }}" alt="" width="80" height="68">
                 <div><strong>{{ reviewProduct }}</strong><p>{{ size }} · {{ pack }}</p></div>
@@ -1108,6 +1126,50 @@
               <p class="gf-checklist">{{ includes }}</p>
               <sc-if value="{{ hasExtras }}" hint-placeholder-val="{{ false }}">
                 <p class="gf-checklist">Separate enquiries · {{ extraNames }}</p>
+              </sc-if>
+              </sc-if>
+              <sc-if value="{{ screen.instructions }}" hint-placeholder-val="{{ false }}">
+                <div class="gf-how">
+                  <section aria-labelledby="gf-where">
+                    <h3 id="gf-where">Where does it go?</h3>
+                    <p>Match the words in your clinician’s instructions.</p>
+          <div class="gf-chips gf-routes" role="group" aria-label="Compare the wording in your instructions">
+            <button type="button" aria-pressed="{{ skin }}" onClick="{{ showSkin }}">Into the skin</button>
+            <button type="button" aria-pressed="{{ fat }}" onClick="{{ showFat }}">Under the skin</button>
+            <button type="button" aria-pressed="{{ muscle }}" onClick="{{ showMuscle }}">Into muscle</button>
+          </div>
+                    <div class="gf-layer-check" aria-live="polite" aria-atomic="true">
+                      <strong>{{ guideTitle }}</strong>
+                      <p>{{ guideText }}</p>
+                    </div>
+                    <button type="button" class="gf-link" onClick="{{ showArea }}">{{ areaLink }}</button>
+                    <p>The diagram shows tissue layers and broad areas only. It can’t confirm the exact spot or whether this kit is suitable.</p>
+                  </section>
+                  <section aria-labelledby="gf-technique">
+                    <h3 id="gf-technique">{{ useHeading }}</h3>
+                    <p>Search for the brand on your pack. Open the Consumer Medicine Information leaflet and look for “How do I use…?”</p>
+                    <a class="gf-leaflet" href="https://www.healthdirect.gov.au/medicines" target="_blank" rel="noopener noreferrer">Find my leaflet on healthdirect <span aria-hidden="true">↗</span></a>
+                    <p>Follow the instructions for your medicine and device. Ask your prescriber or pharmacist to show you the exact spot and technique. {{ deviceCheck }}</p>
+                    <p class="gf-pause">If you’re unsure about the site or any step, wait until your clinician has shown you what to do.</p>
+                  </section>
+                  <section aria-labelledby="gf-sharps">
+                    <h3 id="gf-sharps">Before and after</h3>
+                    <p>Clean your hands and have a sharps container ready. Use a new sterile needle each time. Put used sharps straight into the container.</p>
+                <a href="/learn/sharps-disposal-australia" target="_blank" rel="noopener">Find a sharps disposal point ↗</a>
+                  </section>
+                  <details>
+                    <summary>More help with labels and instructions</summary>
+                <a href="https://www.tga.gov.au/products/regulations-all-products/about-australian-register-therapeutic-goods-artg/consumer-medicine-information-cmi" target="_blank" rel="noopener noreferrer">Find a medicine leaflet on the TGA website ↗</a>
+                <sc-if value="{{ needleGuide }}" hint-placeholder-val="{{ false }}"><a href="/learn/needle-numbers-explained" target="_blank" rel="noopener">Check the needle label ↗</a></sc-if>
+                <sc-if value="{{ barrelGuide }}" hint-placeholder-val="{{ false }}"><a href="/learn/reading-a-syringe" target="_blank" rel="noopener">Read the syringe markings ↗</a></sc-if>
+                  </details>
+                  <div class="gf-list-return">
+                    <h3>Your shopping list</h3>
+                    <button type="button" class="gf-link" onClick="{{ previous }}">Review my kit</button>
+                  </div>
+                  <p>{{ reviewProduct }}<sc-if value="{{ hasPairLink }}" hint-placeholder-val="{{ false }}"> · {{ secondName }}</sc-if></p>
+                  <p>{{ includes }}</p>
+                </div>
               </sc-if>
               <div class="gf-ready">
                 <a id="gf-next" class="gf-cta" data-cta target="_blank" rel="noopener" href="{{ selection }}">
@@ -1127,28 +1189,14 @@
                   <div class="gf-pref">Registration covers the needle size and pack only. <a href="/contact" target="_blank" rel="noopener">Ask about the barrel ↗</a></div>
                 </sc-if>
               </div>
-              <details class="gf-how">
-                <summary>Where and how do I inject?</summary>
-                <p>Follow the instructions for your medicine and device. Ask your prescriber or pharmacist to show you the exact spot and technique. {{ deviceCheck }}</p>
-                <h3>Check the wording in your instructions</h3>
-          <div class="gf-chips gf-routes" role="group" aria-label="Compare the wording in your instructions">
-            <button type="button" aria-pressed="{{ skin }}" onClick="{{ showSkin }}">Into the skin</button>
-            <button type="button" aria-pressed="{{ fat }}" onClick="{{ showFat }}">Under the skin</button>
-            <button type="button" aria-pressed="{{ muscle }}" onClick="{{ showMuscle }}">Into muscle</button>
-          </div>
-                <sc-if value="{{ route }}" hint-placeholder-val="{{ false }}">
-                  <div class="gf-layer-check" aria-live="polite">
-                    <strong>{{ layerTitle }}</strong>
-                    <p>{{ explanation }}</p>
-                  </div>
-                </sc-if>
-                <button type="button" class="gf-link" onClick="{{ showArea }}">{{ areaLink }}</button>
-                <p>The route describes a layer. It can’t confirm the exact spot or whether this kit is suitable.</p>
-                <a href="https://www.tga.gov.au/products/regulations-all-products/about-australian-register-therapeutic-goods-artg/consumer-medicine-information-cmi" target="_blank" rel="noopener noreferrer">Find a medicine leaflet on the TGA website ↗</a>
-                <sc-if value="{{ needleGuide }}" hint-placeholder-val="{{ false }}"><a href="/learn/needle-numbers-explained" target="_blank" rel="noopener">Check the needle label ↗</a></sc-if>
-                <sc-if value="{{ barrelGuide }}" hint-placeholder-val="{{ false }}"><a href="/learn/reading-a-syringe" target="_blank" rel="noopener">Read the syringe markings ↗</a></sc-if>
-                <a href="/learn/sharps-disposal-australia" target="_blank" rel="noopener">Find a sharps disposal point ↗</a>
-              </details>
+              <sc-if value="{{ screen.review }}" hint-placeholder-val="{{ false }}">
+                <button type="button" class="gf-row gf-instructions" onClick="{{ openInstructions }}">
+                  <svg viewBox="0 0 24 24" aria-hidden="true" width="24" height="24" stroke="currentColor" fill="none" stroke-width="1.7" stroke-linejoin="round" stroke-linecap="round">
+                    <path d="M12 6Q8 3 2 5v14q6-2 10 1 4-3 10-1V5q-6-2-10 1v14M5.5 9l3 .4m-3 3.6 3 .4M18.5 9l-3 .4m3 3.6-3 .4"/>
+                  </svg>
+                  <span>How and where to inject</span>
+                  <span class="gf-chevron" aria-hidden="true"></span>
+                </button>
               <div class="gf-edits"><button type="button" class="gf-link" onClick="{{ steps.0.edit }}">Edit product</button><sc-if value="{{ fixedItem }}" hint-placeholder-val="{{ false }}"><button type="button" class="gf-link" onClick="{{ openVolume }}">Edit barrel</button></sc-if><button type="button" class="gf-link" onClick="{{ steps.1.edit }}">Edit size</button><button type="button" class="gf-link" onClick="{{ steps.2.edit }}">Edit pack</button></div>
               <sc-if value="{{ showBarrels }}" hint-placeholder-val="{{ false }}"><button type="button" class="gf-link" onClick="{{ startPair }}">{{ pairButton }}</button><sc-if value="{{ hasPairLink }}" hint-placeholder-val="{{ false }}"><button type="button" class="gf-link" onClick="{{ removePair }}">Remove syringe</button></sc-if></sc-if>
               <div class="gf-kit">
@@ -1170,6 +1218,7 @@
             </div>
           </sc-if>
               </div>
+              </sc-if>
             </div>
           </sc-if>
         </div>
@@ -1677,8 +1726,8 @@ class Component extends DCLogic {
       const trail=[...s.trail];
       let to=trail.pop() || 'start';
       // A changed product or an invalidated volume cannot return to an old review.
-      if(to==='review' && !ready) to='product';
-      const patch={revising:to!=='review',lookupOpen:['number','mark','matches'].includes(to)};
+      if((to==='review'||to==='instructions') && !ready) to='product';
+      const patch={revising:to!=='review' && to!=='instructions',lookupOpen:['number','mark','matches'].includes(to)};
       if(to==='routes' && !['skin','fat','muscle'].includes(s.layer))Object.assign(patch,{guidance:!!(s.lastRoute||s.region),layer:s.lastRoute||''});
       if (to==='review' && s.originalPair)Object.assign(patch,s.originalPair,{originalPair:null});
       if(to==='matches')patch.mark=s.lastMark;
@@ -2047,7 +2096,7 @@ class Component extends DCLogic {
       number:'Which marking do you have?',mark:'Which '+({ 'Gauge (G)':'gauge','Needle length':'length','Syringe capacity':'capacity' }[s.group]||'number')+' is on the label?',
       matches:'Which product shows '+s.mark+'?',barrel:'Which barrel is on the label?',volume:'How much must the barrel hold?',
       volumeHelp:'Check the barrel size',size:isBarrel?'Which capacity is on the pack?':'Which gauge and length match?',
-      pack:s.item==='separate'?'Which needle pack?':'Which pack would you like?',review:'Your shopping list',
+      pack:s.item==='separate'?'Which needle pack?':'Which pack would you like?',review:'Your shopping list',instructions:'How and where to inject',
       pairTip:'Which syringe fitting?',pairSize:'Which syringe capacity?',pairPack:'Which syringe pack?'
     };
     const includes = {
@@ -2059,32 +2108,46 @@ class Component extends DCLogic {
       lock:'Syringes only, with a threaded fitting. Needles are separate.',
       slip:'Syringes only, with a smooth push fitting. Needles are separate.'
     }[s.item];
+    // Only the equipment changes the device prompt. The instructions and
+    // demonstration for that specific model determine the site and technique.
+    const useHeading = {
+      pen:'How to use your pen',fixed:'How to use a fixed needle syringe',
+      separate:hasPairLink?'How to use your needle and syringe':'How to use a separate needle',
+      barrel:'How to use your syringe'
+    }[device];
     const deviceCheck = {
-      fixed:'Ask them to check the barrel markings on your fixed needle syringe.',
-      pen:'Have your pen and its instructions with you so they can check the exact model and tip.',
-      separate:'Ask them to check the syringe fitting and which needle is for each task.',
-      barrel:'Ask them to check the barrel scale and fitting on your syringe.'
+      fixed:'Have them show you how to read the markings on your fixed needle syringe.',
+      pen:'Take your pen and its instructions. Ask how to fit and remove the tip and how to tell when your pen has finished.',
+      separate:'Ask them to demonstrate the fitting and identify which needle is for drawing up and which is for injection.',
+      barrel:'Your syringe comes without a needle. Ask them to show you the fitting and how to read the barrel scale.'
     }[device];
     // An area and a layer are independent notes from the shopper's instructions.
     // Neither validates the device, changes a pack or leaves the Finder.
     const areaName=region && s.region!=='other' ? region[1] : '';
-    const fromReview=page==='area' && s.trail[s.trail.length-1]==='review';
+    const areaOrigin=page==='area' ? s.trail[s.trail.length-1] : '';
+    const fromGuide=areaOrigin==='instructions';
+    const fromReview=areaOrigin==='review'||fromGuide;
     const previewLayer=layerInfo ? s.layer : '';
     const mapView=page==='area'||(!previewLayer && !!areaName && page!=='routes');
-    const pairedView=page==='routes'||page==='area'||(!!(previewLayer||areaName) &&
+    const pairedView=page==='instructions'||page==='routes'||page==='area'||(!!(previewLayer||areaName) &&
       (page==='product'||!!current) && !diagram && page!=='start' && page!=='unsure');
     const anatomyName=mapView ? areaName||'Body area' : layerInfo ? layerInfo[0] : 'Tissue layers';
     const anatomyLabel=mapView ? anatomyName+' · Broad area only' :
       [areaName,anatomyName,layerInfo?layerInfo[1]:'Dermis, fat and muscle.'].filter(Boolean).join('. ')+' Diagram not to scale.';
     const objectName=!current ? 'Example syringe' : paired ? 'Needle + '+capacity+' syringe' : penModel ? 'Pen needle' :
       fixedItem ? 'Fixed needle syringe' : device==='separate' ? 'Separate needle' : modelTitle;
-    const sectionNames=['Start','Product','Size','Pack','Review'];
-    const sectionIndex=({product:1,tip:1,matches:1,barrel:2,volume:2,volumeHelp:2,size:2,pack:3,review:4,pairTip:4,pairSize:4,pairPack:4})[page]||0;
+    const sectionNames=['Start','Product','Size','Pack','Review','Guide'];
+    const sectionIndex=fromGuide?5:({instructions:5,product:1,tip:1,matches:1,barrel:2,volume:2,volumeHelp:2,size:2,pack:3,review:4,pairTip:4,pairSize:4,pairPack:4})[page]||0;
     return {
       pairedView,previewLayer,mapView,anatomyName,anatomyLabel,objectName,areaName,hasArea:!!areaName,
+      showResult:ready && (page==='review'||page==='instructions'),
+      openInstructions:()=>{if(ready && page==='review')go('instructions',{revising:false})},
+      useHeading,
+      guideTitle:layerInfo?layerInfo[0]:areaName?'Body area · '+areaName:'Not sure of the wording?',
+      guideText:layerInfo?layerInfo[1]:areaName?region[2]:'Ask your clinician to confirm the body area and tissue layer. Needle size alone can’t tell you either.',
       areaLink:areaName?'Body area · '+areaName:'Check a body area',
       fromRoutes:page==='area'&&!fromReview,areaNext:fromReview?previous:startProduct,
-      areaAction:fromReview?'Back to my list →':'Match my equipment →',
+      areaAction:fromGuide?'Back to instructions →':fromReview?'Back to my list →':'Match my equipment →',
       page,screen:{[page]:true},previous,startProduct,diagram:!!diagram,
       reviewProduct,includes,deviceCheck,needleGuide:!isBarrel,barrelGuide:fixedItem||isBarrel||hasPairLink,
       secondName:barrel?reviewProductFor(barrel.id):'',secondPack:s.sidePack,secondArt:hasPairLink?packArt(s.sidePack):'',
