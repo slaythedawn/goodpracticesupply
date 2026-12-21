@@ -443,3 +443,157 @@ test('route help and label comparison cannot lose the chosen barrel or resurrect
   state().fixedChoices[0].pick();
   assert.equal(state().capacity,'1mL');assert.equal(state().size,'');assert.equal(state().pack,'');
 });
+
+test('each formulation has its own question and leaves the product, enquiry and event independent',()=>{
+  const direct=create();
+  direct.state().startProduct();
+  direct.pick(0,1);direct.pick(1,1);direct.pick(2,0);
+  const questions=new Set(), notes=new Set();
+  for (const index of [0,1,2]) {
+    const {state,pick,events}=create();
+    const before=answers(state());
+    assert.equal(state().page,'start');
+    state().showSubstance();
+    assert.equal(state().page,'liquid');
+    state().liquids[index].pick();
+    const check=state();
+    assert.equal(check.page,'confirmLiquid');
+    assert.ok(check.liquidQuestion.trim() && check.liquidNote.trim());
+    questions.add(check.liquidQuestion);
+    notes.add(check.liquidNote);
+    assert.deepEqual(answers(check),before);
+    assert.deepEqual(events,[]);
+    check.previous();
+    assert.equal(state().page,'liquid');
+    state().liquids[index].pick();
+    assert.equal(state().page,'confirmLiquid');
+    state().startProduct();
+    assert.equal(state().page,'product');
+    assert.deepEqual(answers(state()),before);
+    pick(0,1);
+    assert.equal(state().page,'size');
+    assert.deepEqual(Array.from(state().visible,o=>o.label),products['pen-needles'].v);
+    pick(1,1);
+    assert.equal(state().page,'pack');
+    assert.deepEqual(events,[]);
+    pick(2,0);
+    assert.equal(state().page,'review');
+    assert.equal(state().selection,'/shop/syringes-needles/pen-needles#kit-31g-5mm--box-of-100');
+    assert.deepEqual(answers(state()),answers(direct.state()));
+    assert.deepEqual(events,[['gauge_finder_complete']]);
+    state().reset();
+    assert.equal(state().page,'start');
+    assert.deepEqual(answers(state()),before);
+    assert.ok(state().liquids.every(o=>!o.on));
+  }
+  assert.equal(questions.size,3);
+  assert.equal(notes.size,3);
+});
+
+test('Back and selecting the same answer preserve the current model and allow progress',()=>{
+  const {state,pick,events}=create();
+  state().startProduct();
+  pick(0,1);
+  state().showTip();state().zoomIn();state().turn();
+  const model=()=>[state().device,state().tipOnly,state().zoom,state().angle,state().replay];
+  const before=model();
+  state().previous();
+  assert.equal(state().page,'product');
+  assert.deepEqual(model(),before);
+  pick(0,1);
+  assert.equal(state().page,'size');
+  assert.deepEqual(model(),before);
+  pick(1,2);
+  assert.equal(state().page,'pack');
+  state().previous();
+  assert.equal(state().page,'size');
+  assert.equal(state().modelSize,'31G × 8mm');
+  pick(1,2);
+  assert.equal(state().page,'pack');
+  pick(2,1);
+  assert.equal(state().page,'review');
+  const kit=answers(state());
+  state().previous();
+  assert.equal(state().page,'pack');
+  assert.deepEqual(answers(state()),kit);
+  pick(2,1);
+  assert.equal(state().page,'review');
+  assert.deepEqual(answers(state()),kit);
+  assert.deepEqual(events,[['gauge_finder_complete']]);
+});
+
+test('the fixed barrel and separate syringe fitting each have a dedicated decision',()=>{
+  const {state,pick,events}=create();
+  state().startProduct();
+  pick(0,0);
+  assert.equal(state().page,'barrel');
+  state().fixedChoices[0].pick();
+  assert.equal(state().page,'size');
+  assert.equal(state().capacity,'0.5mL');
+  pick(1,3);
+  assert.equal(state().page,'pack');
+  for (const page of ['size','barrel','product']) {
+    state().previous();
+    assert.equal(state().page,page);
+  }
+  state().chooseBarrel();
+  assert.equal(state().page,'tip');
+  state().previous();
+  assert.equal(state().page,'product');
+  state().chooseBarrel();
+  state().tips[0].pick();
+  assert.equal(state().page,'size');
+  assert.equal(state().connector,'lock');
+  assert.equal(state().capacity,'');
+  assert.equal(state().size,'');
+  assert.equal(state().pack,'');
+  assert.deepEqual(events,[]);
+});
+
+test('review names the exact pack contents and never decides where to inject',()=>{
+  const content=[/Needle attached/,/Pen not included/,/Needles only/,/threaded fitting/,/smooth push fitting/];
+  for(const [index,[slug]] of choices.entries()){
+    const {state,pick,events}=create();
+    state().startProduct();
+    pick(0,index);
+    if(index===0)state().fixedChoices[0].pick();
+    pick(1,0);pick(2,0);
+    const v=state();
+    assert.equal(v.page,'review');
+    assert.equal(v.route,false);
+    assert.match(v.includes,content[index]);
+    assert.ok(v.message.includes(v.reviewProduct));
+    assert.ok(v.message.includes(products[slug].v[0]));
+    assert.ok(v.message.includes(products[slug].p[0]));
+    assert.equal(v.needleGuide,index<3);
+    assert.equal(v.barrelGuide,index===0||index>2);
+    if(index===0)assert.match(v.includes,/0\.5 mL is a preference only/);
+    for(const show of ['showSkin','showFat','showMuscle']){
+      state()[show]();
+      assert.equal(state().page,'review');
+      assert.equal(state().route,true);
+      assert.deepEqual(answers(state()),answers(v));
+    }
+    assert.deepEqual(events,[['gauge_finder_complete']]);
+  }
+});
+test('the additional syringe is a distinct pack and cancelling its edit restores the same list',()=>{
+  const {state,pick}=create();
+  state().startProduct();pick(0,2);pick(1,2);pick(2,0);
+  const single=state();
+  state().startPair();state().fittings[0].pick();state().capacities[1].pick();state().secondPacks[0].pick();
+  const pair=state();
+  assert.equal(pair.page,'review');
+  assert.match(pair.includes,/Two separate packs/);
+  assert.equal(pair.secondName,'Luer lock syringes');
+  assert.equal(pair.secondPack,'Box of 100');
+  assert.equal(pair.selection,single.selection);
+  assert.ok(pair.needleGuide && pair.barrelGuide);
+  state().startPair();state().fittings[1].pick();state().previous();state().previous();
+  assert.equal(state().page,'review');
+  assert.equal(state().secondLink,pair.secondLink);
+  assert.equal(state().message,pair.message);
+  state().removePair();assert.equal(state().hasPairLink,false);
+  assert.equal(state().message,single.message);
+});
+
