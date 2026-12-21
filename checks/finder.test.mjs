@@ -385,3 +385,61 @@ test('the illustrative pen and tip views never change the selected product',()=>
     assert.ok(!state().penModel && !state().tipOnly);
   }
 });
+
+test('routes change only the tissue comparison at every stage of a pen kit',()=>{
+  const {state,pick,events}=create();
+  const stable=()=>{
+    const v=state();
+    return [v.choosingItem,v.choosingSize,v.choosingPack,v.showingKit,v.showReady,v.selection,v.message,
+      v.device,v.tipOnly,v.angle,v.spin,v.zoom,v.exploded,v.replay,v.liquidNote,v.filterNote,v.modelAlt];
+  };
+  for (const stage of [0,1,2,3]){
+    if(stage===1){pick(0,1);state().showTip();state().liquids[0].pick();state().filters[0].pick();}
+    if(stage===2)pick(1,0);
+    if(stage===3){pick(2,1);state().toggleSwabs();}
+    state().turn();state().zoomIn();state().toggleParts();state().toggleSpin();
+    const before=stable();
+    assert.ok(state().choosingItem && state().showingKit);
+    assert.equal(state().choosingSize,stage>=1);
+    assert.equal(state().choosingPack,stage>=2);
+    for(const [fn,term,layer] of [['showFat','Subcutaneous','fat'],['showMuscle','Intramuscular','muscle'],['showSkin','Intradermal','dermis']]){
+      state()[fn]();
+      assert.equal(state().layerTitle,term);
+      assert.ok(state().explanation.toLowerCase().includes(layer));
+      assert.deepEqual(stable(),before);
+    }
+    state().showSkin();
+    assert.equal(state().guidance,false);
+    assert.deepEqual(stable(),before);
+    for (const fn of ['showArea','ask','showFill','showSubstance','findNumber']){
+      state()[fn]();
+      assert.deepEqual(stable(),before);
+      if(fn==='findNumber')state().findNumber();else state().back();
+      assert.deepEqual(stable(),before);
+    }
+    assert.equal(events.length,stage===3?1:0);
+  }
+});
+test('a size or pack update leaves the camera where the shopper put it',()=>{
+  const {state,pick}=create();
+  pick(0,1);state().turn();state().zoomIn();state().toggleParts();
+  const view=()=>[state().angle,state().zoom,state().exploded,state().replay];
+  const initial=view();
+  for(const [step,index] of [[1,1],[1,2],[2,0],[2,1]]){
+    pick(step,index);assert.deepEqual(view(),initial);
+  }
+  assert.equal(state().selection,'/shop/syringes-needles/pen-needles#kit-31g-8mm--box-of-200');
+});
+test('route help and label comparison cannot lose the chosen barrel or resurrect a stale pack',()=>{
+  const {state,pick}=create();
+  pick(0,0);state().fixedChoices[0].pick();pick(1,1);pick(2,1);
+  const path=state().selection;
+  state().showMuscle();state().findNumber();state().back();state().findNumber();
+  assert.equal(state().selection,path);assert.equal(state().capacity,'0.5mL');
+  assert.ok(state().choosingVolume && state().choosingSize && state().choosingPack);
+  state().volumeBands[1].pick();
+  assert.equal(state().capacity,'');assert.equal(state().choosingSize,false);
+  assert.equal(state().selection,'/contact');assert.equal(state().choosingPack,false);
+  state().fixedChoices[0].pick();
+  assert.equal(state().capacity,'1mL');assert.equal(state().size,'');assert.equal(state().pack,'');
+});

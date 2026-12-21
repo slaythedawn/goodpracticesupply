@@ -497,17 +497,17 @@
         previous=key;
         backend.upload(mesh.buffer,mesh.count);
       }
-      if(fresh||reset||to!==nextOpen||nextAngle!==angle){
+      if(reset||to!==nextOpen||nextAngle!==angle){
         begin=performance.now();
-        from=reset||fresh?1-nextOpen:spread;
+        from=reset?1-nextOpen:spread;
         to=nextOpen;
-        if(reset||fresh){
+        if(reset){
           yaw=nextAngle;pitch=0;
           yawStart=yaw-32;yawEnd=yaw;
         } else {
           yawStart=yaw; yawEnd=yaw+nextAngle-angle;
         }
-        duration=reset||fresh?920:540;
+        duration=reset?700:440;
         angle=nextAngle; replay=d.replay;
       }
       zoom=nextZoom;

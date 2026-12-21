@@ -271,13 +271,11 @@
 /* The model stays above the choices on a phone. Keep selection and pack summary in reading order. */
 #finder .gf-dashboard{grid-template-areas:"panel view" "panel kit";grid-template-columns:1.12fr 1fr;grid-template-rows:auto 1fr;row-gap:16px}
 #finder .gf-studio{grid-area:view;min-width:0}
-#finder .gf-dashboard[data-guide=true]{display:block;max-width:780px;margin:auto}
-#finder .gf-dashboard[data-guide=true] .gf-studio{display:none}
 #finder .gf-panel{grid-area:panel}
 #finder .gf-kit{grid-area:kit}
 #finder .gf-view{border:1px solid #d6d6d6;padding:18px 20px 16px;border-radius:10px;background:#ededed}
 #finder .gf-caption{display:flex;align-items:center;justify-content:space-between;gap:6px;font-size:17px;font-weight:600;letter-spacing:-.02em}
-#finder .gf-caption span:last-child{border-radius:7px;padding:5px 9px;background:#fff;font:500 13px/1.3 'IBM Plex Mono',monospace;white-space:nowrap}
+#finder .gf-caption>span:last-child{border-radius:7px;padding:5px 9px;background:#fff;font:500 13px/1.3 'IBM Plex Mono',monospace;white-space:nowrap}
 #finder #gp-assembly{display:block;width:100%;height:auto;aspect-ratio:2.35}
 #finder .gf-tools,#finder .gf-chips{display:flex;flex-wrap:wrap;gap:6px}
 #finder .gf-tools{justify-content:center}
@@ -285,8 +283,6 @@
 #finder :is(.gf-tools,.gf-chips) button:is(:hover,[aria-pressed=true]),#finder .gf-primary{color:white;background:#153f85;border-color:#153f85}
 #finder .gf-key{font-size:15px;line-height:1.38;max-width:47ch;margin:15px auto 4px;text-align:center}
 #finder .gf-fine{font-size:13px;text-align:center;color:#505050}
-#finder .gf-unsure{display:flex;justify-content:space-between;gap:12px;align-items:center;padding:12px 16px;margin:14px 0;border-radius:7px;width:100%;font-size:16px;font-weight:600;background:#eee}
-#finder .gf-unsure:hover{background:#ddd}
 #finder .gf-lookup,#finder .gf-result{display:flex;justify-content:space-between;align-items:center;width:100%;font-size:16px;font-weight:600;border-radius:7px;border:1px solid #bbb;padding:11px 16px;gap:8px}
 #finder .gf-lookup{margin-top:-6px}
 #finder .gf-result{background:white;margin-top:8px}
@@ -302,12 +298,6 @@
 #finder .gf-questions li{margin:6px 0}
 #finder .gf-questions span{font-size:14px;margin-left:8px}
 #finder .gf-primary{border-radius:7px;padding:12px 22px;font-weight:600}
-#finder .gf-layers{display:grid;gap:3px;text-align:center;margin:15px 0;overflow:hidden;border-radius:7px;font-size:14px;font-weight:600;color:#111}
-#finder .gf-layers span{padding:6px;background:#ccc}
-#finder .gf-layers span:nth-child(2){padding:16px 6px;background:radial-gradient(#c5c5c5 26%,transparent 27%) 0 0/14px 14px,#e5e5e5}
-#finder .gf-layers span:last-child{padding:18px 6px;background:repeating-linear-gradient(163deg,#aaa 0 5px,#bbb 5px 9px)}
-#finder .gf-layers[data-layer=fat] span:nth-child(2),#finder .gf-layers[data-layer=muscle] span:last-child{box-shadow:inset 0 0 0 3px #151515;border-radius:7px}
-#finder .gf-layers[data-layer=fat] span:nth-child(2):before,#finder .gf-layers[data-layer=muscle] span:last-child:before{content:"→  "}
 #finder .gf-visual{min-height:0}
 #finder .gf-lines{padding:0}
 #finder .gf-visual+.gf-lines{padding-top:14px}
@@ -319,13 +309,12 @@
   #finder .gf-dashboard{grid-template-columns:minmax(0,1fr);grid-template-rows:auto;grid-template-areas:"view" "panel" "kit";row-gap:18px}
   #finder .gf-view{padding:12px;border-radius:10px}
   #finder .gf-caption{font-size:15px}
-  #finder .gf-caption span:last-child{font-size:12px}
+  #finder .gf-caption>span:last-child{font-size:12px}
   #finder #gp-assembly{aspect-ratio:2.75;max-height:184px}
   #finder .gf-key{font-size:14px;margin-top:9px}
   #finder .gf-fine{font-size:12px}
   #finder :is(.gf-tools,.gf-chips) button{padding:7px 11px;font-size:13px;min-height:41px}
   #finder .gf-peek{display:none}
-  #finder .gf-unsure{font-size:15px;margin-top:12px}
 }
 @media(max-width:365px){
   #finder .gf-view{padding:10px 8px}
@@ -344,10 +333,6 @@
 #finder .gf-tools button:first-child{background:#111;color:white}
 #finder .gf-fine{margin-top:7px;line-height:1.36}
 #finder .gf-key{max-width:48ch;margin:13px auto 0}
-#finder .gf-path>p{margin:9px 0;font-size:15px}
-#finder .gf-path h3{font-size:21px;font-weight:600;letter-spacing:-.03em;margin:20px 0 16px}
-#finder .gf-path .gf-chips{margin-bottom:14px;border-bottom:1px solid #ccc;padding-bottom:16px}
-#finder .gf-path button{background:#fff;border-color:#aaa}
 #finder .gf-map{display:flex;align-items:center;gap:15px;margin:14px 0}
 #finder .gf-body{width:46%;max-width:246px;flex:none}
 #finder .gf-body>svg{width:100%;height:auto;display:block}
@@ -355,8 +340,6 @@
 #finder .gf-map .gf-chips{flex-direction:column;align-items:stretch;min-width:0;flex-grow:1;max-width:235px}
 #finder .gf-map button{line-height:1.2}
 #finder .gf-map[data-region=arm] .area-arm,#finder .gf-map[data-region=hip] .area-hip,#finder .gf-map[data-region=thigh] .area-thigh,#finder .gf-map[data-region=abdomen] .area-abdomen{fill:#153f85}
-#finder .gf-layers[data-layer=skin] span:first-child{box-shadow:inset 0 0 0 3px #151515;border-radius:7px}
-#finder .gf-layers[data-layer=skin] span:first-child:before{content:"→  "}
 #finder .gf-lesson{padding:16px 18px;background:#ededed;border-radius:10px;margin-top:12px}
 #finder .gf-lesson h3{font-weight:600;letter-spacing:-.02em;font-size:18px}
 #finder .gf-lesson p,#finder .gf-liquid{font-size:15px;line-height:1.42;margin-top:8px}
@@ -377,7 +360,6 @@
 @media(min-width:861px){
   #finder .gf-dashboard{grid-template-areas:"panel display";grid-template-rows:auto;grid-template-columns:1.08fr 1fr}
   #finder .gf-right{display:grid;grid-area:display;min-width:0;gap:14px;grid-template-areas:"view" "kit";position:sticky;top:106px}
-  #finder .gf-dashboard[data-guide=true] .gf-right{display:none}
 }
 @media(max-width:860px){
   #finder .gf-view{padding:12px 11px}
@@ -419,19 +401,15 @@
 #finder .gf-bar[data-half=true] span{width:50%}
 #finder .gf-barrels[data-count="1"]{grid-template-columns:minmax(0,1fr)}
 #finder .gf-volume .gf-link{display:flex;width:fit-content}
-#finder .gf-revise{border-radius:7px;background:#eee;font-size:14px;padding:10px 14px;display:flex;align-items:center;justify-content:space-between;gap:10px;width:100%;color:#161616;margin-bottom:12px}
-#finder .gf-revise span:last-child{text-decoration:underline;text-underline-offset:3px}
-#finder .gf-revise span:first-child{font-weight:600}
 #finder .gf-pref{margin-top:10px;background:#eaeaea;border-radius:7px;color:#151515;font-size:14px;line-height:1.42;padding:10px 12px}
 #finder .gf-pref a{text-decoration:underline;text-underline-offset:2px}
 @media(max-width:540px){
-  #finder .gf-caption span:first-child{font-size:14px;gap:5px}
-  #finder .gf-caption span:last-child{font-size:12px;padding:4px 7px}
+  #finder .gf-caption>span:first-child{font-size:14px;gap:5px}
+  #finder .gf-caption>span:last-child{font-size:12px;padding:4px 7px}
   #finder .gf-check-volume{padding:14px;margin:14px 0}
   #finder .gf-vol-choices button{font-size:14px}
   #finder .gf-volume p{font-size:14px}
   #finder .gf-barrel{font-size:19px;padding:10px}
-  #finder .gf-revise{font-size:13px}
 }
 /* Flat neutral surfaces, with the same selection cue across the three steps. */
 #finder .gf-caption>span:first-child{line-height:1.25;min-width:0}
@@ -444,8 +422,6 @@
 #finder .gf-tools button:first-child{border-color:#111}
 #finder .gf-chips button:hover,#finder .gf-tools button:hover{background:#222;color:white;border-color:#222}
 #finder .gf-tools button[aria-pressed=true],#finder .gf-chips button[aria-pressed=true]{background:#153f85;color:#fff;border-color:#153f85}
-#finder .gf-unsure,#finder .gf-lookup{background:#fff;border:1px solid #aaa}
-#finder .gf-lookup:hover,#finder .gf-unsure:hover{border-color:#111;background:#eee}
 #finder .gf-ready :is(button,a):focus-visible{outline-color:white}
 #finder .gf-pref a:focus-visible{outline-color:#153f85}
 #finder .gf-ready .gf-cta:hover,#finder .gf-kit .gf-cta:hover{background:#dedede;color:#111}
@@ -455,6 +431,177 @@
 #finder .gf-pen-views button{font-weight:600;min-height:40px;text-align:center;font-size:14px;border-radius:6px}
 #finder .gf-pen-views button[aria-pressed=true]{color:#fff;background:#153f85}
 #finder .gf-pen-views button:hover:not([aria-pressed=true]){background:#ddd}
+/* The route comparison and all unlocked choices share one page. */
+#finder{--gf-offset:var(--gp-header-h,118px);--gf-blue:#153f85;--gf-paper:#fafafa}
+#finder .gf-dashboard{align-items:start;overflow-anchor:none}
+#finder .gf-panel{min-width:0}
+#finder .gf-tabs{position:sticky;top:var(--gf-offset);background:var(--gf-paper);z-index:4;padding:7px 0 6px;margin:-7px 0 11px}
+#finder .gf-tabs button{padding:4px 0 8px}
+#finder .gf-tabs button:not(:disabled):hover{border-color:var(--gf-blue);color:var(--gf-blue)}
+#finder .gf-tabs button[aria-current=step] .gf-num{background:#151515}
+#finder .gf-route-head,#finder .gf-close-row{display:flex;align-items:center;justify-content:space-between;gap:10px}
+#finder .gf-route-head h2{font-size:clamp(21px,2vw,26px)}
+#finder .gf-clear{font-size:14px;text-align:right;min-width:45px;text-decoration:underline;text-underline-offset:3px}
+#finder .gf-clear:disabled{text-decoration:none;color:#666}
+#finder .gf-routes{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:5px;margin:9px 0 12px}
+#finder .gf-routes button{text-align:center;line-height:1.2;min-height:46px;padding:8px 4px;background:#fff}
+#finder .gf-routes button[aria-pressed=true]{background:var(--gf-blue);color:#fff;border-color:var(--gf-blue)}
+#finder .gf-cross{display:grid;grid-template-columns:clamp(135px,14vw,172px) 1fr;align-items:center;gap:clamp(12px,2vw,24px);padding:14px 18px 14px 14px;border-radius:10px;border:1px solid #d4d4d4;background:white}
+#finder .gf-definition h3{font-size:clamp(18px,1.7vw,22px);letter-spacing:-.03em;line-height:1.2;font-weight:600}
+#finder .gf-definition p{margin-top:7px;line-height:1.43;font-size:16px;color:#333}
+#finder .gf-definition{min-height:8.7em;display:flex;flex-direction:column;justify-content:center}
+#finder .gf-cross:is([data-layer=skin],[data-layer=fat],[data-layer=muscle]) h3{color:var(--gf-blue)}
+#finder .gf-cross .gf-band{--tissue:#ececec;--detail:#999;--text:#141414;--pad:white}
+#finder .gf-cross[data-layer=skin] .gf-skin,#finder .gf-cross[data-layer=fat] .gf-fat,#finder .gf-cross[data-layer=muscle] .gf-muscle{--tissue:var(--gf-blue);--detail:#fff;--text:white;--pad:var(--gf-blue)}
+#finder .gf-band .gf-base{fill:var(--tissue)}
+#finder .gf-band .gf-detail-line{stroke:var(--detail)}
+#finder .gf-band .gf-cell{fill:var(--tissue);stroke:var(--detail)}
+#finder .gf-band .gf-label-bg{fill:var(--pad)}
+#finder .gf-band .gf-label{fill:var(--text);font-family:Archivo,Arial,sans-serif}
+#finder .gf-band :is(.gf-cell,.gf-base,.gf-detail-line,.gf-label-bg,.gf-label){transition:fill .18s ease,stroke .18s ease}
+#finder .gf-scale{font-size:14px;line-height:1.4;margin:9px 0 13px;color:#484848}
+#finder .gf-other{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:6px}
+#finder .gf-other button{text-align:center;line-height:1.25;min-height:44px;padding:8px}
+#finder .gf-other button[aria-expanded=true],#finder .gf-lookup[aria-expanded=true]{background:#161616;color:#fff;border-color:#161616}
+#finder .gf-close-row{padding-inline:4px}
+#finder .gf-guide{padding-bottom:2px}
+#finder .gf-guide :is(.gf-note,.gf-questions){margin-top:0}
+#finder .gf-lookup{margin:14px 0 0}
+#finder .gf-lookup span{font-size:19px;font-weight:500}
+#finder .gf-lookup-panel{border-left:2px solid #ccc;padding:0 10px 0 16px;margin:14px 0 18px}
+#finder .gf-block{margin-top:24px;padding-top:22px;border-top:1px solid #ccc}
+#finder .gf-block h2{font-size:clamp(22px,2vw,26px);line-height:1.14;margin-bottom:12px}
+#finder .gf-target:focus{outline:none}
+#finder .gf-choice[aria-pressed=true] .gf-arrow{font-size:0}
+#finder .gf-choice[aria-pressed=true] .gf-arrow:before{content:"✓";font-size:19px;font-weight:600;color:var(--gf-blue)}
+#finder .gf-choice .gf-arrow{width:21px;flex-shrink:0;text-align:center}
+#finder .gf-step-links{display:flex;align-items:center;justify-content:space-between;margin:10px 0;gap:16px}
+#finder .gf-step-links button{text-decoration:underline;text-underline-offset:3px;font-weight:600;font-size:15px}
+#finder .gf-step-links .gf-continue{margin-left:auto;text-decoration:none;background:#151515;color:white;padding:12px 18px;border-radius:7px}
+#finder .gf-step-links .gf-continue:hover{background:var(--gf-blue)}
+#finder .gf-helper{margin-top:12px}
+#finder .gf-ready{padding:18px}
+#finder .gf-ready .gf-buttons{gap:10px 18px}
+#finder .gf-lesson{padding:0;background:transparent;margin:12px 0}
+#finder .gf-lesson summary{font-weight:600;cursor:pointer;line-height:1.4;padding:12px 0}
+#finder .gf-lesson[open]{background:#eee;padding:0 14px 14px}
+#finder .gf-liquid{min-height:5.7em}
+#finder .gf-cap-note{min-height:4.4em}
+#finder .gf-kit .gf-visual{min-height:126px}
+#finder .gf-kit .gf-lines{min-height:50px}
+#finder .gf-right{top:calc(var(--gf-offset) + 8px)}
+#finder .gf-view{position:relative}
+#finder .gf-caption{min-height:40px}
+#finder .gf-view[data-kind=pen] .gf-caption>span:first-child{visibility:hidden}
+#finder .gf-pen-views{position:absolute;top:14px;left:16px;width:min(59%,218px);margin:0;z-index:2}
+#finder .gf-caption>span:first-child{font-size:14px}
+#finder .gf-stage #gp-assembly{aspect-ratio:2.12}
+#finder .gf-key{min-height:4.15em}
+#finder .gf-tools{display:grid;grid-template-columns:1fr 1.14fr 1.65fr 1fr;max-width:420px;margin:auto}
+#finder .gf-tools button{padding:6px 3px;text-align:center}
+#finder .gf-product-list{margin-top:12px}
+@media (max-width:999px){
+  #finder{--gf-offset:88px}
+}
+@media (min-width:861px) and (max-width:1040px){
+  #finder .gf-cross{grid-template-columns:124px 1fr;gap:10px;padding:12px}
+  #finder .gf-definition{min-height:154px}
+  #finder .gf-definition p{font-size:15px}
+  #finder .gf-tools button{font-size:13px;padding:5px 2px}
+  #finder .gf-view{padding:12px}
+  #finder .gf-pen-views{top:10px;left:12px}
+}
+@media (max-width:860px){
+  #finder{--gf-preview:clamp(120px,33vw,170px)}
+  #finder .gf-dashboard{row-gap:9px}
+  #finder .gf-view{padding:6px 10px 9px}
+  #finder .gf-caption{min-height:40px}
+  #finder .gf-caption>span:first-child{font-size:12px;line-height:1.15}
+  #finder .gf-caption>span:last-child{font-size:12px;flex:none}
+  #finder .gf-pen-views{top:5px;left:10px;width:min(55%,204px)}
+  #finder .gf-pen-views button{min-height:39px;font-size:13px}
+  #finder .gf-stage{margin:2px 0 6px}
+  #finder .gf-stage #gp-assembly{height:var(--gf-preview);max-height:none;aspect-ratio:auto}
+  #finder .gf-tools button{padding:4px 2px;min-height:40px}
+  #finder .gf-tools{grid-template-columns:1fr 1.10fr 1.66fr 1fr}
+  #finder .gf-studio{background:var(--gf-paper);align-self:start;z-index:5}
+  #finder .gf-tabs{margin:0 0 9px}
+  #finder .gf-stage .gf-zoom button{width:36px;min-height:36px}
+  #finder .gf-view .gf-key,#finder .gf-view .gf-fine{display:none}
+  #finder .gf-caption>span:first-child{overflow-wrap:anywhere}
+  #finder .gf-route-head h2{font-size:21px}
+  #finder .gf-kit .gf-visual{min-height:104px}
+}
+@media (max-width:860px) and (min-height:640px) {
+  #finder .gf-studio{position:sticky;top:var(--gf-offset)}
+}
+@media(max-width:540px){
+  #finder .gf-cross{grid-template-columns:39% minmax(0,1fr);gap:12px;padding:11px}
+  #finder .gf-definition h3{font-size:18px}
+  #finder .gf-definition p{font-size:14px;line-height:1.36;margin-top:6px}
+  #finder .gf-definition{min-height:142px}
+  #finder .gf-routes button{font-size:13px;padding:6px 3px}
+  #finder .gf-other button{font-size:13px;padding:6px 4px}
+  #finder .gf-scale{font-size:13px}
+  #finder .gf-ready{padding:13px}
+  #finder .gf-status{font-size:14px}
+  #finder .gf-step-links{gap:9px}
+  #finder .gf-step-links button{font-size:14px}
+}
+@media(max-width:369px){
+  #finder .gf-cross{grid-template-columns:37% minmax(0,1fr);gap:9px;padding:9px}
+  #finder .gf-definition{min-height:158px}
+  #finder .gf-definition h3{font-size:16px}
+  #finder .gf-pen-views button{font-size:12px}
+  #finder .gf-tools button{font-size:12px}
+}
+#finder .gf-phone-info{display:none}
+#finder .gf-fitting{margin:18px 0 10px;font-size:19px}
+#finder .gf-context{margin:-4px 0 13px;font-size:15px;font-weight:600}
+#finder .gf-close-row .gf-link{padding:0 3px}
+#finder .gf-choice[data-item=barrel][aria-pressed=true]{border-color:#153f85}
+#finder .gf-lookup{border:1px solid #aaa;background:#fff}
+#finder .gf-lookup:hover{border-color:#111}
+#finder .gf-cross .gf-fat{--tissue:#f3f3f3}
+#finder .gf-cross .gf-muscle{--tissue:#ddd}
+@media (max-width:860px){
+  #finder .gf-phone-info{display:block;text-align:center;margin-top:5px;font-size:12px;line-height:16px;color:#434343}
+}
+@media (max-width:860px) and (min-height:640px){
+  #finder .gf-tabs{top:calc(var(--gf-offset) + var(--gf-preview) + 125px)}
+}
+#finder .gf-tabs{grid-template-columns:.88fr 1.23fr 1fr 1fr}
+#finder .gf-tabs .gf-route-jump{justify-content:center;color:#373737}
+#finder .gf-tabs .gf-route-jump:hover{color:var(--gf-blue)}
+#finder .gf-caption>span:first-child{white-space:normal;letter-spacing:-.01em}
+#finder .gf-model-guide{display:none}
+#finder .gf-visual{animation:none}
+#finder .gf-panel :is(button,a,summary){scroll-margin-top:calc(var(--gf-offset) + 68px)}
+#finder .gf-tabs button{scroll-margin-top:0}
+#finder .gf-choice[data-item] .gf-arrow,#finder .gf-choice[aria-pressed] .gf-arrow{font-size:0;width:19px;height:19px;border-radius:50%;border:1px solid #929292;display:grid;place-items:center}
+#finder .gf-choice[aria-pressed=true] .gf-arrow{background:var(--gf-blue);border-color:var(--gf-blue)}
+#finder .gf-choice[aria-pressed=true] .gf-arrow:before{font-size:13px;line-height:1;color:#fff}
+@media(max-width:860px){
+  #finder .gf-model-guide{display:block;margin-top:14px}
+  #finder .gf-model-guide summary{font-weight:600;font-size:15px;cursor:pointer;min-height:44px;padding:13px 0}
+  #finder .gf-model-guide p{font-size:14px;margin:0 0 7px}
+  #finder .gf-tabs button{gap:5px;justify-content:center}
+  #finder .gf-tabs .gf-route-jump{justify-content:flex-start}
+}
+@media(max-width:860px) and (min-height:640px){
+  #finder .gf-panel :is(button,a,summary){scroll-margin-top:calc(var(--gf-offset) + var(--gf-preview) + 190px)}
+  #finder .gf-tabs button{scroll-margin-top:0}
+}
+@media(max-width:860px) and (min-height:640px) and (max-height:709px){
+  #finder{--gf-preview:105px}
+}
+@media(max-width:370px){
+  #finder .gf-tabs{gap:4px;grid-template-columns:.83fr 1.3fr 1fr 1fr}
+  #finder .gf-num{width:19px;height:19px;font-size:12px}
+  #finder .gf-tabs button{gap:3px}
+  #finder .gf-caption>span:last-child{padding-inline:5px}
+  #finder .gf-item button>span:last-child{white-space:nowrap}
+}
 </style>
 </helmet>
 
@@ -556,39 +703,71 @@
   <main>
     <section id="finder" aria-labelledby="gf-heading">
       <h1 id="gf-heading">Gauge Finder</h1>
-      <p class="gf-lead">Start with your instructions or a number on your pack. Build the model, spin it around and compare the parts.</p>
-      <div class="gf-dashboard" data-guide="{{ guidance }}">
+      <p class="gf-lead">Compare the wording in your instructions or go straight to the equipment on your pack.</p>
+      <div class="gf-dashboard">
         <div class="gf-panel">
-          <div class="gf-tabs" role="group" aria-label="Edit your selection">
+          <div class="gf-tabs" role="group" aria-label="Jump to a section">
+            <button type="button" class="gf-route-jump" onClick="{{ jumpGuide }}">Routes</button>
             <sc-for list="{{ steps }}" as="s" hint-placeholder-count="3">
-              <button type="button" aria-current="{{ s.current }}" disabled="{{ s.locked }}" onClick="{{ s.edit }}"><span class="gf-num" aria-hidden="true">{{ s.marker }}</span>{{ s.label }}</button>
+              <button type="button" aria-current="{{ s.current }}" disabled="{{ s.locked }}" onClick="{{ s.jump }}"><span class="gf-num" aria-hidden="true">{{ s.marker }}</span>{{ s.label }}</button>
             </sc-for>
           </div>
-          <h2 id="gf-question" tabindex="-1">{{ question }}</h2>
-          <sc-if value="{{ choosingItem }}" hint-placeholder-val="{{ true }}">
-            <div class="gf-path">
-              <p>Use the wording from your clinician. If you already have a label, skip to the product below.</p>
-              <div class="gf-chips" role="group" aria-label="Injection route or task">
-                <button type="button" onClick="{{ showFat }}">Under the skin</button>
-                <button type="button" onClick="{{ showMuscle }}">Into muscle</button>
-                <button type="button" onClick="{{ showSkin }}">Into the skin</button>
-                <button type="button" onClick="{{ showArea }}">I know the body area</button>
-                <button type="button" onClick="{{ showFill }}">Drawing up only</button>
-                <button type="button" onClick="{{ ask }}">I’m not sure</button>
-              </div>
-              <h3>What equipment do you have?</h3>
+          <div class="gf-route-head">
+            <h2 id="gf-question" class="gf-target" tabindex="-1">What do your instructions say?</h2>
+            <button class="gf-clear" type="button" onClick="{{ back }}" disabled="{{ noGuide }}">Clear</button>
+          </div>
+          <div class="gf-chips gf-routes" role="group" aria-label="Compare the wording in your instructions">
+            <button type="button" aria-pressed="{{ skin }}" onClick="{{ showSkin }}">Into the skin</button>
+            <button type="button" aria-pressed="{{ fat }}" onClick="{{ showFat }}">Under the skin</button>
+            <button type="button" aria-pressed="{{ muscle }}" onClick="{{ showMuscle }}">Into muscle</button>
+          </div>
+          <div class="gf-cross" data-layer="{{ layer }}">
+            <div class="gf-cutaway">
+              <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 154" width="160" height="154" aria-hidden="true" fill="none" stroke-linecap="round" stroke-linejoin="round">
+  <path fill="#777" stroke="#555" d="M1 5Q1 1 6 1H154Q159 1 159 5V10Q151 6 143 10T127 10T111 10T95 10T79 10T63 10T47 10T31 10T15 10Q8 6 1 10Z"/>
+  <path stroke="#bbb" d="M5 4H155"/>
+  <g class="gf-band gf-skin">
+    <path class="gf-base" fill="#eee" stroke="#777" d="M1 10Q8 6 15 10T31 10T47 10T63 10T79 10T95 10T111 10T127 10T143 10T159 10V51Q139 57 119 52T79 52T39 52Q20 48 1 53Z"/>
+    <path class="gf-detail-line" stroke="#999" stroke-width="1.5" d="M5 17Q13 25 23 18T44 18T65 18T86 18T107 18T128 18T155 19M5 40C15 21 24 46 32 33S47 20 56 26M4 25C12 21 15 39 25 25S47 21 50 33M5 45Q14 38 25 44T47 44T69 44T91 44T113 44T135 44Q145 37 155 46M105 30C114 22 117 38 126 29S146 21 154 34M106 39Q115 44 122 36T138 33Q148 44 155 38"/>
+    <path class="gf-detail-line" stroke="#aaa" d="M7 15Q19 17 25 34T48 40M4 31Q11 37 19 28T33 18Q38 18 43 14M29 47Q34 36 45 36M108 17C119 16 127 39 136 39S147 23 155 24M48 14Q56 23 66 15T87 16T109 15M119 47Q125 39 134 46T152 44"/>
+    <rect class="gf-label-bg" x="43" y="19" width="74" height="24" rx="5" fill="#fff"/>
+    <text class="gf-label" x="80" y="37" text-anchor="middle" font-family="Archivo, Arial, sans-serif" font-size="17" font-weight="700" fill="#111">Dermis</text>
+  </g>
+  <g class="gf-band gf-fat">
+    <path class="gf-base" fill="#ccc" stroke="#777" d="M1 53Q20 48 39 52T79 52T119 52Q139 57 159 51V106Q140 101 119 105T79 105T39 105Q20 109 1 104Z"/>
+    <path class="gf-cell" fill="#f9f9f9" stroke="#999" d="M3 56Q7 52 16 53Q22 55 20 63Q19 71 9 71Q2 69 3 56ZM24 54Q38 49 40 60Q42 69 34 72Q22 73 22 63Q22 57 24 54ZM43 56Q51 52 58 57Q65 64 57 72Q47 77 43 69Q40 63 43 56ZM63 56Q78 51 80 60Q82 68 73 70Q62 72 61 62ZM84 55Q92 50 101 54Q108 61 100 69Q92 75 84 68Q80 63 84 55ZM106 56Q115 51 124 57Q131 64 124 71Q112 77 107 68Q104 62 106 56ZM130 57Q137 54 143 58Q148 66 141 71Q134 78 128 69Q127 61 130 57ZM146 56Q155 51 157 56V70Q148 74 146 66Z"/>
+    <path class="gf-cell" fill="#eee" stroke="#999" d="M3 71Q11 74 10 83T3 91ZM12 74Q19 66 27 73Q32 81 25 87Q15 93 11 83ZM32 75Q41 69 49 77Q54 86 44 90Q34 94 30 84ZM50 76Q59 68 67 76Q73 83 65 90Q55 95 52 86ZM96 75Q106 67 114 76Q119 84 112 90Q101 94 96 84ZM119 76Q128 69 136 76Q142 83 134 90Q123 95 118 86ZM142 75Q151 68 157 73V88Q150 94 142 89Q137 84 142 75Z"/>
+    <path class="gf-cell" fill="#fff" stroke="#999" d="M3 94Q13 84 21 92Q26 100 19 104Q9 105 3 101ZM25 91Q33 84 40 94Q43 102 34 104Q24 108 24 98ZM44 93Q53 86 60 94Q65 103 54 101Q40 103 44 93ZM64 93Q73 86 81 94Q85 106 75 103Q62 104 64 93ZM85 93Q92 86 102 94Q106 105 96 105Q83 106 85 93ZM106 94Q114 86 122 94Q127 103 114 103Q104 106 106 94ZM126 94Q136 86 142 94Q146 102 135 101Q124 102 126 94ZM146 94Q154 91 157 94V103Q141 102 146 94Z"/>
+    <rect class="gf-label-bg" x="55" y="67" width="50" height="24" rx="5" fill="#fff"/>
+    <text class="gf-label" x="80" y="85" text-anchor="middle" font-family="Archivo, Arial, sans-serif" font-size="17" font-weight="700" fill="#111">Fat</text>
+  </g>
+  <g class="gf-band gf-muscle">
+    <path class="gf-base" fill="#ddd" stroke="#777" d="M1 104Q20 109 39 105T79 105T119 105Q140 101 159 106V148Q159 153 154 153H6Q1 153 1 148Z"/>
+    <path class="gf-detail-line" stroke="#888" stroke-width="2" d="M4 115L36 108M4 125L85 108M4 135L139 106M4 145L156 112M24 151L156 122M70 151L156 132M116 151L156 142"/>
+    <path class="gf-detail-line" stroke="#999" stroke-width="1.2" d="M4 120L67 106M4 130L102 109M4 140L153 108M5 150L156 117M47 151L156 127M93 151L156 137M139 151L156 147"/>
+    <path class="gf-detail-line" stroke="#aaa" stroke-width="1.1" d="M6 108L15 150M12 110L21 150M18 110L27 150M24 110L33 150M30 110L39 150M36 109L45 150M42 109L51 150M48 108L57 150M54 107L63 150M60 107L69 150M66 108L75 150M72 108L81 150M78 109L87 150M84 110L93 150M90 110L99 150M96 110L105 150M102 110L111 150M108 109L117 150M114 109L123 150M120 108L129 150M126 108L135 150M132 107L141 150M138 107L147 150M144 108L153 150M150 109L156 136"/>
+    <rect class="gf-label-bg" x="43" y="117" width="74" height="24" rx="5" fill="#fff"/>
+    <text class="gf-label" x="80" y="135" text-anchor="middle" font-family="Archivo, Arial, sans-serif" font-size="17" font-weight="700" fill="#111">Muscle</text>
+  </g>
+</svg>
             </div>
-          </sc-if>
+            <div class="gf-definition" aria-live="polite" aria-atomic="true">
+              <h3>{{ layerTitle }}</h3>
+              <p>{{ explanation }}</p>
+            </div>
+          </div>
+          <p class="gf-scale">Diagram not to scale. A route tells you the layer. Check your pack or ask your clinician for the gauge and length.</p>
+          <div class="gf-chips gf-other" role="group" aria-label="Other details in your instructions">
+            <button type="button" aria-expanded="{{ byArea }}" onClick="{{ showArea }}">I know the body area</button>
+            <button type="button" aria-expanded="{{ substance }}" onClick="{{ showSubstance }}">I know the substance</button>
+            <button type="button" aria-expanded="{{ filling }}" onClick="{{ showFill }}">Drawing up only</button>
+            <button type="button" aria-expanded="{{ uncertain }}" onClick="{{ ask }}">I’m not sure</button>
+          </div>
           <sc-if value="{{ advice }}" hint-placeholder-val="{{ false }}">
             <div class="gf-guide">
-              <p>A substance name alone can’t tell you which needle to use. Check the task or injection route in your instructions.</p>
-              <div class="gf-chips" role="group" aria-label="Understand a task or injection route">
-                <button type="button" aria-pressed="{{ byArea }}" onClick="{{ showArea }}">Body area</button>
-                <button type="button" aria-pressed="{{ skin }}" onClick="{{ showSkin }}">Into the skin</button>
-                <button type="button" aria-pressed="{{ substance }}" onClick="{{ showSubstance }}">I know the substance</button>
-                <button type="button" aria-pressed="{{ filling }}" onClick="{{ showFill }}">Drawing up</button>
-                <button type="button" aria-pressed="{{ fat }}" onClick="{{ showFat }}">Under the skin</button>
-                <button type="button" aria-pressed="{{ muscle }}" onClick="{{ showMuscle }}">Into muscle</button>
+              <div class="gf-close-row">
+                <strong>{{ helpTitle }}</strong>
+                <button type="button" class="gf-link" onClick="{{ back }}">Close</button>
               </div>
               <sc-if value="{{ byArea }}" hint-placeholder-val="{{ false }}">
                 <div class="gf-note">
@@ -735,15 +914,7 @@
                   <a href="/shop/syringes-needles/drawing-up-needles#buy">Compare drawing up needles →</a>
                 </div>
               </sc-if>
-              <sc-if value="{{ route }}" hint-placeholder-val="{{ false }}">
-                <div class="gf-note" aria-live="polite">
-                  <h3>{{ layerTitle }}</h3>
-                  <div class="gf-layers" data-layer="{{ layer }}">
-                    <span>Skin</span><span>Tissue beneath the skin</span><span>Muscle</span>
-                  </div>
-                  <p>{{ explanation }} The route alone doesn’t tell you the exact spot, gauge or needle length.</p>
-                </div>
-              </sc-if>
+              <sc-if value="{{ uncertain }}" hint-placeholder-val="{{ false }}">
               <div class="gf-questions">
                 <h3>What to ask your clinician or pharmacist</h3>
                 <p>Take the packaging or written instructions with you.</p>
@@ -751,15 +922,16 @@
                 <button class="gf-link" type="button" onClick="{{ copyChecks }}">Copy these questions</button>
                 <span role="status">{{ checkStatus }}</span>
               </div>
-              <button class="gf-primary" type="button" onClick="{{ back }}">Back to the Finder</button>
-              <button class="gf-link" style="margin-left:10px" type="button" onClick="{{ findNumber }}">Match a number on my label</button>
+              </sc-if>
             </div>
           </sc-if>
-          <sc-if value="{{ selecting }}" hint-placeholder-val="{{ true }}">
-            <button class="gf-unsure" type="button" onClick="{{ ask }}"><span>{{ unsure }}</span><span aria-hidden="true">→</span></button>
-          </sc-if>
+          <div class="gf-block">
+            <h2 class="gf-target" id="gf-products" tabindex="-1">What equipment do you have?</h2>
+            <button type="button" class="gf-lookup" onClick="{{ findNumber }}" aria-expanded="{{ lookup }}">I have one number from a label <span aria-hidden="true">{{ lookupIcon }}</span></button>
+          </div>
           <sc-if value="{{ lookup }}" hint-placeholder-val="{{ false }}">
-            <div class="gf-guide">
+            <div class="gf-guide gf-lookup-panel" role="group" aria-label="Label lookup">
+              <h3>Which number can you see?</h3>
               <p>Choose a marking from your pack or written instructions. The same number can appear on different products.</p>
               <sc-for list="{{ groups }}" as="g" hint-placeholder-count="3">
                 <div class="gf-marks">
@@ -781,13 +953,11 @@
                   <button type="button" class="gf-link" onClick="{{ clearMark }}">Try another marking</button>
                 </div>
               </sc-if>
-              <button class="gf-link" type="button" onClick="{{ ask }}">I’m still unsure what I need</button><br>
-              <button class="gf-primary" type="button" onClick="{{ back }}">Back to the Finder</button>
+              <button class="gf-link" type="button" onClick="{{ findNumber }}">Close label lookup</button>
             </div>
           </sc-if>
           <sc-if value="{{ choosingItem }}" hint-placeholder-val="{{ true }}">
-            <button type="button" class="gf-lookup" onClick="{{ findNumber }}">I have one number from a label <span aria-hidden="true">→</span></button>
-            <div class="gf-options">
+            <div class="gf-options gf-product-list">
               <button class="gf-choice" data-item="fixed" type="button" onClick="{{ steps.0.options.0.pick }}" aria-pressed="{{ steps.0.options.0.on }}"><span class="gf-picture"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 132 88" aria-hidden="true" fill="none" stroke="#242424" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><ellipse cx="59" cy="74" rx="43" ry="3.6" opacity=".10" fill="#242424" stroke="none"/><g transform="translate(66 43) rotate(-23) scale(1.04 .8)"><path fill="#e6e6e6" d="M-54-3.7h35v7.4h-35z"/><path d="M-52 0h17" stroke="#a7a7a7" stroke-width="1.5"/><rect x="-57" y="-10" width="5" height="20" rx="1.8" fill="#cacaca"/><path fill="#ffffff" d="M-32-8.7H18l4 3.8h6v9.8h-6L18 8.7h-50z"/><path fill="#d5d5d5" stroke="none" d="M-31 2.8h49l3.4-2H27v3h-5.3l-4 3.8H-31z"/><path fill="#9a9a9a" d="M-32-4h10v8h-10z" stroke-width="1.5"/><rect x="-22" y="-7.8" width="6.5" height="15.6" rx="1.6" fill="#1f1f1f" stroke-width="1.5"/><path d="M-11-4.6h24" stroke="#c8c8c8" stroke-width="1.6"/><path d="M-10-8v6m5-6v4m5-4v6m5-6v4m5-4v6m7-6v16" stroke-width="1.5"/><rect x="-36" y="-14" width="5.5" height="28" rx="1.8" fill="#e8e8e8"/><path d="M28-5.4l26 1Q57-4.2 57-1v2q0 3.2-3 3.4l-26 1z" fill="#363636"/><path d="M30 1l26-.4V2q-.2 1.3-2.4 1.4L30 4.3z" fill="#111" stroke="none"/><path d="M34-2l18 .7" stroke="#aaa" stroke-width="1.5"/><rect x="25" y="-6.7" width="5.4" height="13.4" rx="1.2" fill="#666"/></g></svg></span><span><span class="gf-name">Slim syringe with a built-in needle</span><span class="gf-detail">U-100 insulin syringe · Compare 0.5 mL and 1 mL barrels</span></span><span class="gf-arrow" aria-hidden="true">→</span></button>
               <button class="gf-choice" data-item="pen" type="button" onClick="{{ steps.0.options.1.pick }}" aria-pressed="{{ steps.0.options.1.on }}"><span class="gf-picture"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 132 88" aria-hidden="true" fill="none" stroke="#161616" stroke-width="1.7" stroke-linejoin="round">
   <ellipse cx="63" cy="74" rx="42" ry="3" stroke="none" fill="#000" opacity=".1"/>
@@ -810,13 +980,20 @@
             </div>
           </sc-if>
           <sc-if value="{{ choosingTip }}" hint-placeholder-val="{{ false }}">
+            <h3 class="gf-fitting">Which fitting is on the syringe?</h3>
             <div class="gf-options">
               <sc-for list="{{ tips }}" as="t" hint-placeholder-count="2">
                 <button class="gf-choice" type="button" onClick="{{ t.pick }}" aria-pressed="{{ t.on }}"><span class="gf-picture"><img src="{{ t.icon }}" width="120" height="88" alt=""></span><span><span class="gf-name">{{ t.label }}</span><span class="gf-detail">{{ t.detail }}</span></span><span class="gf-arrow" aria-hidden="true">→</span></button>
               </sc-for>
             </div>
             <p>A 3mL syringe, for example, can come with either tip. Check the fitting printed on the pack.</p>
-            <button class="gf-link" type="button" onClick="{{ steps.0.edit }}">See all products</button>
+          </sc-if>
+          <sc-if value="{{ hasProduct }}" hint-placeholder-val="{{ false }}">
+            <div class="gf-step-links"><button type="button" onClick="{{ jumpGuide }}">Back to routes</button><button type="button" class="gf-continue" onClick="{{ steps.1.jump }}">Go to size ↓</button></div>
+            <div class="gf-block">
+              <h2 class="gf-target" tabindex="-1" id="gf-size">{{ sizeHeading }}</h2>
+              <p class="gf-context">{{ kitTitle }}</p>
+            </div>
           </sc-if>
           <sc-if value="{{ choosingVolume }}" hint-placeholder-val="{{ false }}">
             <div class="gf-volume">
@@ -853,12 +1030,12 @@
           </sc-if>
           <sc-if value="{{ choosingSize }}" hint-placeholder-val="{{ false }}">
             <sc-if value="{{ fixedItem }}" hint-placeholder-val="{{ false }}">
-              <button type="button" class="gf-revise" onClick="{{ openVolume }}"><span>{{ preference }}</span><span>Compare barrels</span></button>
+              <h3 class="gf-fitting" id="gf-needle-label" tabindex="-1">Which gauge and length match?</h3>
             </sc-if>
             <p>{{ sizePrompt }}</p>
             <sc-if value="{{ showFilters }}" hint-placeholder-val="{{ false }}">
-              <div class="gf-lesson">
-                <h3>Why do the sizes differ?</h3>
+              <details class="gf-lesson">
+                <summary>Why do the sizes differ?</summary>
                 <p><strong>Gauge affects flow.</strong> A higher G means a thinner needle. A thicker liquid can take more force to move through a narrow opening.</p>
                 <p><strong>Length affects reach.</strong> Your clinician considers the tissue layer and the distance from the skin at the chosen site.</p>
                 <p>{{ useCase }}</p>
@@ -868,7 +1045,7 @@
                   </sc-for>
                 </div>
                 <div class="gf-liquid" aria-live="polite">{{ liquidNote }}</div>
-              </div>
+              </details>
             </sc-if>
             <p class="gf-comparison">{{ finePrint }}</p>
             <sc-if value="{{ showFilters }}" hint-placeholder-val="{{ false }}">
@@ -884,7 +1061,7 @@
             <sc-if value="{{ narrowedBarrel }}" hint-placeholder-val="{{ false }}">
               <button type="button" class="gf-link" onClick="{{ clearFilter }}">See all barrel sizes</button>
             </sc-if>
-            <div class="gf-options gf-sizes">
+            <div class="gf-options gf-sizes" role="group" aria-label="Sizes on your pack">
               <sc-for list="{{ visible }}" as="o" hint-placeholder-count="3">
                 <button type="button" class="gf-choice" aria-pressed="{{ o.on }}" onClick="{{ o.pick }}">
                   <img src="{{ o.art }}" width="320" height="94" alt="">
@@ -895,6 +1072,14 @@
             </div>
           </sc-if>
           <sc-if value="{{ choosingPack }}" hint-placeholder-val="{{ false }}">
+            <div class="gf-step-links">
+              <button type="button" onClick="{{ steps.0.jump }}">Back to product</button>
+              <button type="button" class="gf-continue" onClick="{{ steps.2.jump }}">Go to pack ↓</button>
+            </div>
+            <div class="gf-block">
+              <h2 class="gf-target" tabindex="-1" id="gf-pack">{{ packHeading }}</h2>
+              <p class="gf-context">{{ kitTitle }} · {{ size }}</p>
+            </div>
             <sc-if value="{{ showBarrels }}" hint-placeholder-val="{{ false }}">
               <div class="gf-note gf-pair">
                 <h3>Do you also need a syringe?</h3>
@@ -938,6 +1123,26 @@
               </sc-for>
             </div>
           </sc-if>
+          <sc-if value="{{ showReady }}" hint-placeholder-val="{{ false }}">
+            <div class="gf-ready">
+              <div class="gf-summary">{{ kitTitle }} · {{ kitDetail }}</div>
+              <a id="gf-next" class="gf-cta" data-cta target="_blank" rel="noopener" href="{{ selection }}">{{ registerLabel }} <span aria-hidden="true">↗</span></a>
+              <sc-if value="{{ hasPreference }}" hint-placeholder-val="{{ false }}">
+                <div class="gf-pref">{{ preference }}. Registration covers the needle size and pack only. Copy your kit list below and <a href="/contact" target="_blank" rel="noopener">ask about the barrel</a> to confirm the combination.</div>
+              </sc-if>
+              <div class="gf-status">The product opens in a new tab with your pack selected. Ordering is not open yet.</div>
+              <div class="gf-buttons"><button type="button" onClick="{{ steps.1.jump }}">Edit size</button><button type="button" onClick="{{ steps.2.jump }}">Edit pack</button><button type="button" onClick="{{ reset }}">Start again</button></div>
+            </div>
+          </sc-if>
+          <sc-if value="{{ needPairPack }}" hint-placeholder-val="{{ false }}"><p class="gf-status" style="color:#111;margin-top:10px">Choose a separate syringe pack in the Pack step to open both product pages individually.</p></sc-if>
+          <sc-if value="{{ hasPairLink }}" hint-placeholder-val="{{ false }}">
+            <a class="gf-pair-link" href="{{ secondLink }}" target="_blank" rel="noopener">{{ secondLabel }} · View syringe pack ↗</a>
+          </sc-if>
+          <details class="gf-model-guide">
+            <summary>About the 3D model</summary>
+            <p>{{ parts }}</p>
+            <p>Drag or use the arrow keys to rotate. Replay resets the view. Check the label for size and markings.</p>
+          </details>
           <div class="gf-helper">
             <button type="button" aria-expanded="{{ showHelp }}" aria-controls="gf-missing" onClick="{{ toggleHelp }}">Can’t find a match?</button>
             <a href="/learn/needle-gauge-chart">View the gauge chart</a>
@@ -972,21 +1177,7 @@
             <div class="gf-fine" id="gf-interact">Drag in any direction or use the arrow keys. Replay resets the view.</div>
             <div class="gf-key" aria-live="polite">{{ parts }}</div>
             <div class="gf-fine">Illustration only. Check the label for size and markings.</div>
-          <sc-if value="{{ showReady }}" hint-placeholder-val="{{ false }}">
-            <div class="gf-ready">
-              <div class="gf-summary">{{ kitTitle }} · {{ kitDetail }}</div>
-              <a id="gf-next" class="gf-cta" data-cta target="_blank" rel="noopener" href="{{ selection }}">{{ registerLabel }} <span aria-hidden="true">↗</span></a>
-              <sc-if value="{{ hasPreference }}" hint-placeholder-val="{{ false }}">
-                <div class="gf-pref">{{ preference }}. Registration covers the needle size and pack only. Copy your kit list below and <a href="/contact" target="_blank" rel="noopener">ask about the barrel</a> to confirm the combination.</div>
-              </sc-if>
-              <div class="gf-status">The product opens in a new tab with your pack selected. Ordering is not open yet.</div>
-              <div class="gf-buttons"><button type="button" onClick="{{ steps.1.edit }}">Edit size</button><button type="button" onClick="{{ steps.2.edit }}">Edit pack</button><button type="button" onClick="{{ reset }}">Start again</button></div>
-            </div>
-          </sc-if>
-          <sc-if value="{{ needPairPack }}" hint-placeholder-val="{{ false }}"><p class="gf-status" style="color:#111;margin-top:10px">Choose a separate syringe pack in the Pack step to open both product pages individually.</p></sc-if>
-          <sc-if value="{{ hasPairLink }}" hint-placeholder-val="{{ false }}">
-            <a class="gf-pair-link" href="{{ secondLink }}" target="_blank" rel="noopener">{{ secondLabel }} · View syringe pack ↗</a>
-          </sc-if>
+            <div class="gf-phone-info">{{ phoneNote }}</div>
           </div>
         </div>
         <sc-if value="{{ showingKit }}" hint-placeholder-val="{{ true }}">
@@ -1218,24 +1409,18 @@
 </x-dc>
 <script type="text/x-dc" data-dc-script data-props="{&quot;$preview&quot;:{&quot;width&quot;:1280,&quot;height&quot;:820}}">
 class Component extends DCLogic {
-  state = { tipOnly:false,fixedCap:'',barrelStep:false,band:'',region:'',liquid:'',spin:false,zoom:1,guidance:false,layer:'',mark:'',checkStatus:'',tipMenu:false,filter:'',fitting:'',capacity:'',sidePack:'',open:false,angle:0,replay:0, menu: null, item: '', size: '', pack: '', stage: 0, extraSwabs: false, extraBin: false, help: false, copied: '', counted: false };
+  state = { lookupOpen:false,tipOnly:false,fixedCap:'',barrelStep:false,band:'',region:'',liquid:'',spin:false,zoom:1,guidance:false,layer:'',mark:'',checkStatus:'',tipMenu:false,filter:'',fitting:'',capacity:'',sidePack:'',open:false,angle:0,replay:0, menu: null, item: '', size: '', pack: '', stage: 0, extraSwabs: false, extraBin: false, help: false, copied: '', counted: false };
 
-  focusNext(done) {
+  jump(id) {
     if (typeof window.requestAnimationFrame !== 'function') return;
     window.requestAnimationFrame(() => {
-      const el = document.querySelector(done ? '#gf-next' : '#gf-question');
+      const el = document.getElementById(id);
       if (!el) return;
+      const tabs = document.querySelector('#finder .gf-tabs');
+      const top = tabs ? parseFloat(getComputedStyle(tabs).top) + tabs.offsetHeight : 0;
       el.focus({preventScroll:true});
-      const r = el.getBoundingClientRect();
-      const showModel = !this.state.guidance && !this.state.tipMenu && !this.state.revising && window.innerWidth <= 860;
-      const target = document.querySelector(done || showModel ? '.gf-view' : '.gf-tabs');
-      const top = target ? target.getBoundingClientRect().top : r.top;
-      const header = document.querySelector('[data-gp-header]');
-      const padding = Math.max(110, header ? header.getBoundingClientRect().bottom + 12 : 0);
-      if (done || top < padding || r.bottom > window.innerHeight - 18 || window.innerWidth <= 860) {
-        const start = Math.max(r.bottom - window.innerHeight + 18, top - padding);
-        window.scrollBy(0, start);
-      }
+      window.scrollBy({top:el.getBoundingClientRect().top - (top || 0) - 10,
+        behavior:window.matchMedia('(prefers-reduced-motion: reduce)').matches?'instant':'smooth'});
     });
   }
 
@@ -1297,13 +1482,17 @@ class Component extends DCLogic {
     const ready = !!(current && s.size && s.pack);
     const step = s.stage;
     const token = str => str.toLowerCase().replace(/[^a-z0-9]+/g, '-');
+    const jumpStep = index => this.jump(['gf-products','gf-size','gf-pack'][index]);
     const edit = index => {
-      this.setState({stage:index,revising:true,barrelStep:false,band:'',guidance:false,tipMenu:false,layer:'',filter:'',help:false,copied:''});
-      this.focusNext(false);
+      this.setState({stage:index,revising:true,filter:'',help:false,copied:''});
+      jumpStep(index);
     };
     const choose = (index,value,narrow = '',wanted = '') => {
-      const next = {revising:false,barrelStep:false,band:'',region:'',liquid:'',spin:false,angle:0,zoom:1,item:s.item, size:s.size, pack:s.pack, help:false, copied:'', tipMenu:false, guidance:false,filter:narrow,mark:'',layer:'',open:false,replay:s.replay+1};
+      const next = {revising:false,item:s.item,size:s.size,pack:s.pack,copied:''};
       if (index === 0) {
+        if (s.item===value && !narrow && !wanted && !s.tipMenu && !s.filter) return;
+        Object.assign(next,{tipMenu:false,lookupOpen:false,mark:'',liquid:'',filter:narrow,band:'',angle:0,
+          zoom:1,spin:false,open:false,replay:s.replay+1});
         if (next.item && next.item !== value) { next.size = ''; next.pack = ''; next.fitting = ''; next.capacity = ''; next.sidePack = ''; next.angle=0; }
         next.item = value;
         next.tipOnly = false;
@@ -1324,7 +1513,6 @@ class Component extends DCLogic {
         if (window.gpTrack) window.gpTrack('gauge_finder_complete');
       }
       this.setState(next);
-      this.focusNext(done);
     };
     const length = val => {
       const raw = val.split(' × ')[1] || val;
@@ -1420,11 +1608,13 @@ class Component extends DCLogic {
     };
     const labels = ['Product','Size','Pack'];
     const stages = [s.item,s.size,s.pack];
-        // The guide is independent of the purchasing path. No route, area or
+    // The guide is independent of the purchasing path. No route, area or
     // formulation is used to rank options, fill in forms or create events.
+    // Only the inline explanation changes. No navigation, refocus or camera reset.
+    const clearGuide = () => this.setState({guidance:false,layer:'',region:'',checkStatus:''});
     const category = key => {
-      this.setState({guidance:true,layer:key,region:'',liquid:'',help:false,mark:'',checkStatus:'',spin:false});
-      if(!s.guidance)this.focusNext(false);
+      if(s.layer===key && s.guidance) return clearGuide();
+      this.setState({guidance:true,layer:key,region:'',checkStatus:''});
     };
     const areas = [
       ['arm','Upper arm','The upper arm is a body area. Instructions for that area can refer to different tissue layers.'],
@@ -1435,10 +1625,11 @@ class Component extends DCLogic {
     ];
     const region=areas.find(a=>a[0]===s.region);
     const layerInfo = {
-      skin:['Intradermal means into the skin','This is the skin itself. Some clinical skin tests use this shallow layer. Into the skin and under the skin mean different things.'],
-      fat:['Subcutaneous means under the skin','This is the tissue between skin and muscle. Some pen devices deliver liquid here. The intended layer is one reason the length matters.'],
-      muscle:['Intramuscular means into muscle','For a muscle injection, the clinician accounts for the tissue over the muscle. For example, Australian vaccination guidance lists different lengths within the same gauge range.']
+      skin:['Intradermal','“Into the skin” means within the dermis. That’s the part of the skin just below its outer surface.'],
+      fat:['Subcutaneous','“Under the skin” means the layer of fat. It’s below the skin itself, but above the muscle.'],
+      muscle:['Intramuscular','“Into muscle” means the muscle fibres beneath the fat. This is the deepest of the three layers shown.']
     }[s.layer];
+    const helpTitle = {area:'Body area',fill:'Drawing up',substance:'Type of liquid',unsure:'Questions to take with you'}[s.layer];
     const liquidTypes = [
       ['water','Water based','A solution can look like water and still flow differently. A clear appearance doesn’t tell you the gauge. Check the formulation with your pharmacist.'],
       ['oil','Oil based','Some oil based solutions are thick. A wider opening offers less resistance to flow. Needle wall thickness also affects that opening, so check the exact equipment specified.'],
@@ -1457,7 +1648,7 @@ class Component extends DCLogic {
     const steps = [products.map(p=>p.id),spec.sizes,spec.packs].map((list,i)=>({
       label:labels[i], marker:stages[i] && step !== i ? '✓' : String(i+1),
       current:i === step ? 'step' : 'false', locked: i===1 ? !current : i===2 ? !current || !s.size : false,
-      edit:()=>edit(i),
+      edit:()=>edit(i),jump:()=>jumpStep(i),
       options:list.map((val,j)=>({
         detail:i===1 && why ? why[j] : '',
         label:val, on:stages[i]===val, pick:()=>choose(i,val),
@@ -1471,7 +1662,7 @@ class Component extends DCLogic {
     const capacitiesFixed=['0.5mL','1mL'];
     const capLabel=value=>value.replace('mL',' mL');
     const chosen=fixedItem && capacitiesFixed.includes(s.fixedCap) ? s.fixedCap : '';
-    const inVolume=fixedItem && step===1 && s.barrelStep;
+    const inVolume=fixedItem && s.barrelStep;
     const ranges=[
       ['small','Up to 0.5 mL','Both proposed barrels hold this volume. Check which capacity and scale your clinician specified.'],
       ['large','Over 0.5 to 1 mL','Only the 1 mL barrel has enough capacity in this comparison. Confirm the scale and needle details separately.'],
@@ -1480,20 +1671,16 @@ class Component extends DCLogic {
     ];
     const band=ranges.find(x=>x[0]===s.band);
     const optionsFixed=(!band || s.band==='small') ? capacitiesFixed : s.band==='large' ? ['1mL'] : [];
-    const openVolume=()=>{
-      this.setState({stage:1,barrelStep:true,band:'',revising:true,filter:'',help:false,copied:''});
-      this.focusNext(false);
-    };
+    const openVolume=()=>jumpStep(1);
     const selectCap=fixedCap=>{
-      this.setState({fixedCap,stage:1,barrelStep:false,band:'',filter:'',help:false,copied:'',revising:!!s.size,
-        angle:0,zoom:1,open:false,spin:false,replay:s.replay+1});
-      this.focusNext(false);
+      this.setState({fixedCap,stage:s.size?2:1,barrelStep:false,filter:'',copied:'',revising:false});
     };
     const volumeBands=ranges.map(([key,label])=>({label,on:s.band===key,pick:()=>{
       const value=s.band===key?'':key;
       const blocked=value==='over'||value==='units';
-      this.setState({band:value,copied:'',fixedCap:blocked||value==='large'&&chosen==='0.5mL'?'':chosen,
-        size:blocked?'':s.size,pack:blocked?'':s.pack});
+      const invalid=blocked || (value==='large' && chosen==='0.5mL');
+      this.setState({band:value,copied:'',barrelStep:invalid||s.barrelStep,stage:invalid?1:s.stage,fixedCap:invalid?'':chosen,
+        size:invalid?'':s.size,pack:invalid?'':s.pack});
     }}));
     const fixedArt=cap=>{
       const r=cap==='0.5mL'?7:10;
@@ -1508,9 +1695,8 @@ class Component extends DCLogic {
     };
     const fixedChoices=optionsFixed.map(value=>({label:capLabel(value),art:fixedArt(value),
       on:chosen===value,half:value==='0.5mL',pick:()=>selectCap(value)}));
-    const guide = s.guidance;
     const isBarrel = s.item === 'lock' || s.item === 'slip';
-    const preview = s.tipMenu;
+    const preview = s.tipMenu && !current;
     const device = preview || isBarrel ? 'barrel' : current ? s.item : 'fixed';
     const barrel = products.find(p => s.item==='separate' && p.id===s.fitting);
     const connector = preview ? 'slip' : isBarrel ? s.item : barrel ? barrel.id : '';
@@ -1547,16 +1733,12 @@ class Component extends DCLogic {
       pick:()=>updatePair({fitting:s.fitting===p.id?'':p.id})
     }));
     const capacities = barrel ? barrel.sizes.map(v=>({
-      label:v, on:s.capacity===v, pick:()=>{updatePair({fitting:s.fitting,capacity:v,replay:s.replay+1,open:false,angle:0,zoom:1,spin:false});this.focusNext(false);}
+      label:v, on:s.capacity===v, pick:()=>{updatePair({fitting:s.fitting,capacity:v,replay:s.replay+1,open:false,angle:0,zoom:1,spin:false});}
     })) : [];
     const hasPairLink = !!(paired && barrel.packs.includes(s.sidePack));
     const secondPacks = paired ? barrel.packs.map(v=>({
       label:v, on:s.sidePack===v, pick:()=>this.setState({revising:false,sidePack:v,copied:''})
     })) : [];
-    const guideMode = guidance => {
-      this.setState({guidance,layer:'',region:'',liquid:'',spin:false,mark:'',checkStatus:'',help:false});
-      this.focusNext(false);
-    };
     const copyChecks = async () => {
       const questions = Array.from(document.querySelectorAll('.gf-questions li'), el=>el.textContent).join('\n');
       try {
@@ -1567,13 +1749,12 @@ class Component extends DCLogic {
       }
     };
     const goToTips = () => {
-      this.setState({tipMenu:true,help:false});
-      this.focusNext(false);
+      if(isBarrel || s.tipMenu)return;
+      this.setState({tipMenu:true,item:'',size:'',pack:'',filter:'',fitting:'',capacity:'',sidePack:'',
+        stage:0,barrelStep:false,band:'',fixedCap:'',angle:0,zoom:1,open:false,spin:false,copied:'',replay:s.replay+1});
     };
-    const query = inVolume && !guide ? 'What size barrel do you need?' : s.layer==='number' && guide ? 'Which number can you see?' : guide ? 'What do your instructions say?' : s.tipMenu ? 'Which fitting is on the syringe?' :
-      ['Where do your instructions say to inject?', isBarrel ? 'What capacity is on the pack?' : 'Which gauge and length match?', s.item==='separate'?'Which needle pack would you like?':'Which pack would you like?'][step];
     const dimensions = v => v.split(' × ');
-    const numberMode = guide && s.layer==='number';
+    const numberMode = s.lookupOpen;
     const marks = [...new Set([...products.flatMap(p=>p.sizes.flatMap(dimensions)),...capacitiesFixed])];
     const groups = [
       ['Gauge (G)', /G$/],['Needle length', /mm$|in$/],['Syringe capacity', /mL$/]
@@ -1605,8 +1786,8 @@ class Component extends DCLogic {
     const message = 'Product enquiry\n' + lines.join('\n');
     const selection = ready ? current.path + '#kit-' + token(s.size) + '--' + token(s.pack) : '/contact';
     const reset = () => {
-      this.setState({tipOnly:false,fixedCap:'',barrelStep:false,band:'',revising:false,region:'',liquid:'',spin:false,zoom:1,guidance:false,layer:'',mark:'',checkStatus:'',tipMenu:false,filter:'',fitting:'',capacity:'',sidePack:'',open:false,angle:0,replay:0,item:'',size:'',pack:'',stage:0,extraSwabs:false,extraBin:false,help:false,copied:'',counted:false});
-      this.focusNext(false);
+      this.setState({lookupOpen:false,tipOnly:false,fixedCap:'',barrelStep:false,band:'',revising:false,region:'',liquid:'',spin:false,zoom:1,guidance:false,layer:'',mark:'',checkStatus:'',tipMenu:false,filter:'',fitting:'',capacity:'',sidePack:'',open:false,angle:0,replay:0,item:'',size:'',pack:'',stage:0,extraSwabs:false,extraBin:false,help:false,copied:'',counted:false});
+      this.jump('gf-question');
     };
     const copyList = async () => {
       try {
@@ -1617,15 +1798,15 @@ class Component extends DCLogic {
       }
     };
     return {
-      fixedItem, choosingVolume:!guide && inVolume, volumeBands, fixedChoices, openVolume, skipCapacity:()=>selectCap(''),
+      fixedItem, choosingVolume:fixedItem, volumeBands, fixedChoices, openVolume, skipCapacity:()=>selectCap(''),
       volumeHelp:band?band[2]:'Choose a range to compare capacities. Select it again to clear it.',
       canCompare:!!optionsFixed.length,barrelCount:String(optionsFixed.length),
       hasPreference:!!chosen, preference:chosen?capLabel(chosen)+' barrel preference':'Barrel not specified',
       registerLabel:chosen?'Register interest in this needle size and pack':'Register interest in this pack',
       steps, reset, copyList, message, copied:s.copied, showList:!!s.copied,
-      lookup:numberMode, advice:guide && !numberMode, groups, matches, hasMark:!!s.mark,
+      lookup:numberMode, lookupIcon:numberMode?"−":"+", advice:!!helpTitle,helpTitle,uncertain:s.layer==="unsure", groups, matches, hasMark:!!s.mark,
       matchesHeading:'Catalogue labels with '+s.mark, clearMark:()=>this.setState({mark:''}),
-      findNumber:()=>{this.setState({guidance:true,layer:'number',region:'',liquid:'',spin:false,mark:'',help:false});this.focusNext(false);},
+      findNumber:()=>this.setState({lookupOpen:!numberMode,mark:''}),
       useCase:uses[device],
       liquids:liquidTypes.map(([key,label])=>({label,on:s.liquid===key,pick:()=>this.setState({liquid:s.liquid===key?'':key})})),
       liquidNote:(liquidTypes.find(q=>q[0]===s.liquid)||[])[2]||'Explore a liquid type to see what affects flow. Your pharmacist can confirm the exact specification.',
@@ -1634,14 +1815,15 @@ class Component extends DCLogic {
       areaOptions:areas.map(([key,label])=>({label,on:s.region===key,pick:()=>this.setState({region:key})})),
       region:s.region, areaTitle:region?region[1]:'Body area and route are different',
       areaNote:region?region[2]:'A body area tells you where on the body. The route tells you which tissue layer is intended.',
-      guidance:guide, selecting:!guide && !inVolume && (step===1 || s.tipMenu), query, tips, isBarrel, chooseBarrel:goToTips,
-      barrelIcon:tipArt('lock'), choosingTip:!guide && s.tipMenu,
-      ask:()=>guideMode(true), back:()=>guideMode(false), copyChecks, checkStatus:s.checkStatus,
+      guidance:s.guidance, noGuide:!s.guidance, tips, isBarrel:isBarrel||s.tipMenu, chooseBarrel:goToTips,
+      barrelIcon:tipArt('lock'), choosingTip:isBarrel||s.tipMenu,
+      ask:()=>category('unsure'), back:clearGuide, copyChecks, checkStatus:s.checkStatus,
       showFill:()=>category('fill'), filling:s.layer==='fill',
       showFat:()=>category('fat'), showMuscle:()=>category('muscle'),
       layer:s.layer, fat:s.layer==='fat', muscle:s.layer==='muscle', route:!!layerInfo,
-      layerTitle:layerInfo?layerInfo[0]:'', explanation:layerInfo?layerInfo[1]:'',
-      unsure:'Check the injection site, route or purpose',
+      layerTitle:layerInfo?layerInfo[0]:'Compare the layers',
+      explanation:layerInfo?layerInfo[1]:'Choose a phrase above to see which layer it means. The skin is at the top and muscle is at the bottom.',
+      phoneNote:penModel?'Drag to rotate. Pen not included.':'Drag to rotate. Illustration only.',
       spin:s.spin,spinLabel:s.spin?'Pause':'Spin',toggleSpin:()=>this.setState({spin:!s.spin}),
       zoom:s.zoom,zoomIn:()=>this.setState({zoom:Math.min(2,s.zoom+.25)}),zoomOut:()=>this.setState({zoom:Math.max(.75,s.zoom-.25)}),
       maxZoom:s.zoom>=2,minZoom:s.zoom<=.75,
@@ -1657,8 +1839,10 @@ class Component extends DCLogic {
       secondLink:hasPairLink ? barrel.path+'#kit-'+token(capacity)+'--'+token(s.sidePack) : '/contact',
       sizePrompt:prompts[device], finePrint, filters, visible, showFilters:!isBarrel, narrowedBarrel:isBarrel && !!s.filter, clearFilter:()=>this.setState({filter:''}),
       filterNote:s.filter ? 'Showing '+s.filter+' only. Select it again to see all sizes.':'Select a number you know to narrow the list.',
-      choosingItem:!guide && !s.tipMenu && step===0, choosingSize:!guide && !inVolume && step===1, choosingPack:!guide && step===2,
-      question:query, showingKit:!guide && !s.tipMenu,
+      choosingItem:true,hasProduct:!!current,choosingSize:!!current&&!inVolume,choosingPack:!!s.size&&!inVolume,
+      sizeHeading:fixedItem?'Which barrel is on your pack?':isBarrel?'What capacity is on the pack?':'Which gauge and length match?',
+      packHeading:s.item==='separate'?'Which needle pack would you like?':'Which pack would you like?',
+      jumpGuide:()=>this.jump('gf-question'),showingKit:true,
       hasArtwork:!!s.size || s.extraSwabs || s.extraBin,
       sizes:steps[1].options, packs:steps[2].options,
       fixed:!s.size && s.item==='fixed', pen:!s.size && s.item==='pen', separate:!s.size && s.item==='separate',
