@@ -3,7 +3,7 @@
 // No storage, submission or cart action. Manual interaction always wins.
 (function () {
   'use strict';
-  if (!/^\/shop\/syringes-needles\/(pen-needles|hypodermic-needles|u-100-insulin-syringes)(\.html)?$/.test(location.pathname)) return;
+  if (!/^\/shop\/syringes-needles\/(pen-needles|hypodermic-needles|u-100-insulin-syringes|luer-lock-syringes|luer-slip-syringes)(\.html)?$/.test(location.pathname)) return;
   var serial = 0;
   function token(label) { return label.toLowerCase().replace(/[^a-z0-9]+/g, '-'); }
   function openSelection() {

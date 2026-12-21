@@ -18,30 +18,43 @@ const products = JSON.parse(execFileSync('python3',['-B','-c', [
 function create() {
   const events = [];
   const finder = runInNewContext(src+'\nnew Component()',{
-    DCLogic: class { setState(patch) { this.state = {...this.state,...patch}; } },
+    DCLogic: class { setState(patch) {
+      this.state = {...this.state,...(typeof patch==='function' ? patch(this.state) : patch)};
+    } },
     window:{gpTrack:(...args)=>events.push(args)}
   });
   return {state:()=>finder.renderVals(),pick:(step,index)=>finder.renderVals().steps[step].options[index].pick(),events};
 }
 const token = name => name.toLowerCase().replace(/[^a-z0-9]+/g,'-');
+const choices = [
+  ['u-100-insulin-syringes','fixed'],
+  ['pen-needles','pen'],
+  ['hypodermic-needles','separate'],
+  ['luer-lock-syringes','barrel','lock'],
+  ['luer-slip-syringes','barrel','slip']
+];
 test('every kit links to its exact size and pack, with no extra answers in the link or event',()=>{
   let count = 0;
-  const labels = ['u-100-insulin-syringes','pen-needles','hypodermic-needles'];
-  assert.equal(create().state().steps[0].options.length,labels.length);
-  labels.forEach((slug,i)=>{
+  const destinations = new Set();
+  assert.equal(create().state().steps[0].options.length,choices.length);
+  choices.forEach(([slug,device,connector],i)=>{
     const {v,p} = products[slug];
     v.forEach((size,j)=>p.forEach((pack,k)=>{
       const {pick,state,events}=create();
       assert.equal(state().complete,false);
       pick(0,i);
+      assert.equal(state().device,device);
+      if (connector) assert.equal(state().connector,connector);
       assert.deepEqual(Array.from(state().sizes,o=>o.label),v);
       assert.deepEqual(Array.from(state().packs,o=>o.label),p);
       pick(1,j);
+      if (connector) assert.equal(state().capacity,size);
       assert.equal(state().complete,false);
       assert.equal(events.length,0);
       pick(2,k);
       const url = '/shop/syringes-needles/'+slug+'#kit-'+token(size)+'--'+token(pack);
       assert.equal(state().selection,url);
+      destinations.add(state().selection);
       assert.equal(state().complete,true);
       for(const action of ['toggleSwabs','toggleBin','toggleSwabs','toggleBin']) {
         state()[action]();
@@ -53,7 +66,8 @@ test('every kit links to its exact size and pack, with no extra answers in the l
       assert.deepEqual(events,[['gauge_finder_complete']]);
     }));
   });
-  assert.equal(count,104);
+  assert.equal(destinations.size,44);
+  assert.equal(count,176);
 });
 test('changing product clears the old size and pack, reset removes the optional items',()=>{
   const {pick,state,events}=create();
@@ -81,7 +95,7 @@ function svg(src) {
 }
 test('the selected profile and the illustrated pack match every option and clear on reset',()=>{
   const distinct = new Set();
-  for (let i=0;i<3;i++) {
+  for (let i=0;i<choices.length;i++) {
     const {pick,state}=create();
     pick(0,i);
     for (const [j,size] of state().sizes.entries()) {
@@ -100,13 +114,73 @@ test('the selected profile and the illustrated pack match every option and clear
         distinct.add(kit.sizeArt+kit.packArt);
       }
     }
-    pick(0,(i+1)%3);
+    pick(0,(i+1)%choices.length);
     assert.equal(state().sizeArt,'');
     assert.equal(state().packArt,'');
     pick(1,0);pick(2,0);state().reset();
     assert.equal(state().sizeArt,'');assert.equal(state().packArt,'');
   }
-  assert.equal(distinct.size,26);
+  assert.equal(distinct.size,44);
+});
+test('matching capacities never carry across different fittings',()=>{
+  const {pick,state}=create();
+  pick(0,3);pick(1,1);pick(2,0);
+  assert.equal(state().selection,'/shop/syringes-needles/luer-lock-syringes#kit-3ml--box-of-100');
+  pick(0,4);
+  assert.equal(state().connector,'slip');
+  assert.equal(state().size,'');assert.equal(state().pack,'');
+  assert.equal(state().complete,false);assert.equal(state().selection,'/contact');
+  pick(1,1);pick(2,0);
+  assert.equal(state().selection,'/shop/syringes-needles/luer-slip-syringes#kit-3ml--box-of-100');
+});
+function answers(kit) {
+  return [kit.device,kit.connector,kit.capacity,kit.size,kit.pack,kit.swabs,kit.bin,
+    kit.complete,kit.selection,kit.message];
+}
+test('rotating, separating and replaying the illustration leave the kit unchanged',()=>{
+  for (let i=0;i<choices.length;i++) {
+    const {pick,state,events}=create();
+    pick(0,i);pick(1,0);pick(2,1);
+    const before=state();
+    assert.equal(typeof before.exploded,'boolean');
+    state().toggleParts();
+    assert.equal(state().exploded,!before.exploded);
+    state().toggleParts();
+    assert.equal(state().exploded,before.exploded);
+    state().turn();
+    assert.notEqual(state().angle,before.angle);
+    const previous=state().replay;
+    state().restartView();
+    assert.equal(state().replay,previous+1);
+    assert.deepEqual(answers(state()),answers(before));
+    assert.deepEqual(events,[['gauge_finder_complete']]);
+  }
+});
+test('layer explanations never choose a product or pass answers into an event',()=>{
+  for (const progress of [0,1,2,3]) {
+    const {pick,state,events}=create();
+    if (progress>0) pick(0,1);
+    if (progress>1) pick(1,0);
+    if (progress>2) { pick(2,0);state().toggleSwabs(); }
+    const before=answers(state());
+    const unchanged=()=>{
+      assert.deepEqual(answers(state()),before);
+      assert.deepEqual(events,progress===3 ? [['gauge_finder_complete']] : []);
+    };
+    state().ask();
+    assert.equal(state().guidance,true);
+    assert.equal(state().muscle,false);assert.equal(state().fat,false);
+    unchanged();
+    state().showMuscle();
+    assert.equal(state().muscle,true);assert.equal(state().fat,false);
+    unchanged();
+    state().showFat();
+    assert.equal(state().muscle,false);assert.equal(state().fat,true);
+    unchanged();
+    state().back();
+    assert.equal(state().guidance,false);
+    unchanged();
+  }
 });
 test('needle dimensions change independently for same-length and same-gauge pairs',()=>{
   const {pick,state}=create();
@@ -122,4 +196,53 @@ test('needle dimensions change independently for same-length and same-gauge pair
   assert.equal(p[1].thickness,p[2].thickness);assert.ok(p[1].length<p[2].length);
   assert.equal(s[0].thickness,s[1].thickness);assert.equal(s[0].length,s[2].length);
   assert.ok(s[0].thickness>s[2].thickness);assert.equal(s[3].length*3,s[1].length);
+});
+
+test('a single number narrows choices but never selects a size or triggers a completion',()=>{
+  for (const [mark,expected] of [['31G',2],['13mm',1],['1in',1],['3mL',2],['10mL',1]]) {
+    const {state,events}=create();
+    state().findNumber();
+    assert.equal(state().lookup,true);
+    state().groups.flatMap(g=>Array.from(g.items)).find(i=>i.label===mark).pick();
+    const found=state();
+    assert.equal(found.matches.length,expected);
+    found.matches[0].pick();
+    assert.ok(state().choosingSize);
+    assert.ok(state().visible.length>0);
+    assert.ok(state().visible.every(o=>o.label.split(' × ').includes(mark)));
+    assert.equal(state().size,'');
+    assert.equal(state().selection,'/contact');
+    assert.equal(events.length,0);
+    state().ask();state().showSubstance();
+    assert.equal(state().matches.length,0);
+    assert.equal(state().selection,'/contact');
+    assert.equal(events.length,0);
+  }
+});
+
+test('a separate syringe needs its own explicit capacity and pack and clears on a fitting change',()=>{
+  const {state,pick,events}=create();
+  pick(0,2);pick(1,1);
+  state().fittings[0].pick();
+  state().capacities[1].pick();
+  assert.ok(state().paired);
+  assert.equal(state().hasPairLink,false);
+  state().secondPacks[1].pick();
+  assert.equal(state().secondLink,'/shop/syringes-needles/luer-lock-syringes#kit-3ml--box-of-200');
+  pick(2,1);
+  assert.ok(state().message.includes('Luer lock syringe · 3mL · Box of 200'));
+  const main=state().selection;
+  state().fittings[1].pick();
+  assert.equal(state().paired,false);
+  assert.equal(state().hasPairLink,false);
+  assert.equal(state().selection,main);
+  assert.equal(state().capacity,'');
+  state().capacities[3].pick();
+  state().secondPacks[2].pick();
+  assert.equal(state().secondLink,'/shop/syringes-needles/luer-slip-syringes#kit-10ml--carton-of-1000');
+  pick(0,1);
+  assert.equal(state().hasPairLink,false);
+  assert.equal(state().connector,'');
+  assert.equal(state().capacity,'');
+  assert.deepEqual(events,[['gauge_finder_complete']]);
 });

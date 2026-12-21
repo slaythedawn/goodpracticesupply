@@ -15,6 +15,7 @@
 <script>window.__resources={"https://unpkg.com/react@18.3.1/umd/react.production.min.js":"/vendor/react.production.min.js","https://unpkg.com/react-dom@18.3.1/umd/react-dom.production.min.js":"/vendor/react-dom.production.min.js"};</script>
 <script src="/support.js"></script>
 <script src="/search.js" defer></script>
+<script src="/assembly-render.js" defer></script>
 <script>
 (function () {
   // The utility strip wraps on narrow screens, so the header height is content
@@ -265,6 +266,71 @@
 @media(prefers-reduced-motion:no-preference){
  #finder .gf-visual img,#finder .gf-peek,#finder .gf-sizes img{animation:gf-arrive .24s ease-out both}
 }
+
+/* The model stays above the choices on a phone. Keep selection and pack summary in reading order. */
+#finder .gf-dashboard{grid-template-areas:"panel view" "panel kit";grid-template-columns:1.12fr 1fr;grid-template-rows:auto 1fr;row-gap:16px}
+#finder .gf-studio{grid-area:view;min-width:0}
+#finder .gf-dashboard[data-guide=true]{display:block;max-width:780px;margin:auto}
+#finder .gf-dashboard[data-guide=true] .gf-studio{display:none}
+#finder .gf-panel{grid-area:panel}
+#finder .gf-kit{grid-area:kit}
+#finder .gf-view{border:1px solid #c6dbce;padding:18px 20px 16px;border-radius:24px;background:radial-gradient(ellipse at 47% 30%,#fcfffa,#deeee4 78%)}
+#finder .gf-caption{display:flex;align-items:center;justify-content:space-between;gap:6px;font-size:17px;font-weight:600;letter-spacing:-.02em}
+#finder .gf-caption span:last-child{border-radius:12px;padding:5px 9px;background:#fff9;font:500 13px/1.3 'IBM Plex Mono',monospace;white-space:nowrap}
+#finder #gp-assembly{display:block;width:100%;height:auto;aspect-ratio:2.35}
+#finder .gf-tools,#finder .gf-chips{display:flex;flex-wrap:wrap;gap:6px}
+#finder .gf-tools{justify-content:center}
+#finder :is(.gf-tools,.gf-chips) button{border-radius:30px;border:1px solid #a5c3b4;background:#fff;color:#154537;font-size:14px;font-weight:600;padding:8px 14px;min-height:42px}
+#finder :is(.gf-tools,.gf-chips) button:is(:hover,[aria-pressed=true]),#finder .gf-primary{color:white;background:#195343;border-color:#195343}
+#finder .gf-key{font-size:15px;line-height:1.38;max-width:47ch;margin:15px auto 4px;text-align:center}
+#finder .gf-fine{font-size:13px;text-align:center;color:#415c50}
+#finder .gf-unsure{display:flex;justify-content:space-between;gap:12px;align-items:center;padding:12px 16px;margin:14px 0;border-radius:12px;width:100%;font-size:16px;font-weight:600;background:#d9eddf}
+#finder .gf-unsure:hover{background:#c8e4d2}
+#finder .gf-lookup,#finder .gf-result{display:flex;justify-content:space-between;align-items:center;width:100%;font-size:16px;font-weight:600;border-radius:12px;border:1px solid #bed5c8;padding:11px 16px;gap:8px}
+#finder .gf-lookup{margin-top:-6px}
+#finder .gf-result{background:white;margin-top:8px}
+#finder .gf-marks{margin:20px 0 0}
+#finder .gf-lookup:hover,#finder .gf-result:hover{border-color:#185342;background:#f2f8f3}
+#finder .gf-questions,#finder .gf-note{background:#edf4ef;border-radius:16px;padding:18px;margin:15px 0}
+#finder .gf-questions{background:#f4f1e7}
+#finder :is(.gf-guide,.gf-note) h3{font-weight:600;font-size:18px}
+#finder .gf-guide p,#finder .gf-note p{font-size:15px;margin-top:10px}
+#finder .gf-chips{margin:12px 0}
+#finder .gf-link,#finder .gf-note a{display:inline-flex;align-items:center;min-height:44px;font-size:15px;text-decoration:underline;text-underline-offset:3px;font-weight:600}
+#finder .gf-questions ol{padding-left:20px;margin:14px 0 0;line-height:1.45;font-size:15px}
+#finder .gf-questions li{margin:6px 0}
+#finder .gf-questions span{font-size:14px;margin-left:8px}
+#finder .gf-primary{border-radius:40px;padding:12px 22px;font-weight:600}
+#finder .gf-layers{display:grid;gap:3px;text-align:center;margin:15px 0;overflow:hidden;border-radius:12px;font-size:14px;font-weight:600;color:#553128}
+#finder .gf-layers span{padding:6px;background:#f0cbaf}
+#finder .gf-layers span:nth-child(2){padding:16px 6px;background:radial-gradient(#efcd83 26%,transparent 27%) 0 0/14px 14px,#ffe6a9}
+#finder .gf-layers span:last-child{padding:18px 6px;background:repeating-linear-gradient(163deg,#edb8aa 0 5px,#f3c4b7 5px 9px)}
+#finder .gf-layers[data-layer=fat] span:nth-child(2),#finder .gf-layers[data-layer=muscle] span:last-child{box-shadow:inset 0 0 0 3px #15382e;border-radius:7px}
+#finder .gf-layers[data-layer=fat] span:nth-child(2):before,#finder .gf-layers[data-layer=muscle] span:last-child:before{content:"→  "}
+#finder .gf-visual{min-height:0}
+#finder .gf-lines{padding:0}
+#finder .gf-visual+.gf-lines{padding-top:14px}
+#finder .gf-title h2{font-size:23px}
+#finder .gf-kit .gf-inline.gf-side{padding-left:0}
+#finder .gf-kit .gf-extra{margin-top:12px;padding-top:12px}
+#finder .gf-tabs{margin-bottom:18px}
+@media(max-width:860px){
+  #finder .gf-dashboard{grid-template-columns:minmax(0,1fr);grid-template-rows:auto;grid-template-areas:"view" "panel" "kit";row-gap:18px}
+  #finder .gf-view{padding:12px;border-radius:18px}
+  #finder .gf-caption{font-size:15px}
+  #finder .gf-caption span:last-child{font-size:12px}
+  #finder #gp-assembly{aspect-ratio:2.75;max-height:184px}
+  #finder .gf-key{font-size:14px;margin-top:9px}
+  #finder .gf-fine{font-size:12px}
+  #finder :is(.gf-tools,.gf-chips) button{padding:7px 11px;font-size:13px;min-height:41px}
+  #finder .gf-peek{display:none}
+  #finder .gf-unsure{font-size:15px;margin-top:12px}
+}
+@media(max-width:365px){
+  #finder .gf-view{padding:10px 8px}
+  #finder .gf-tools button{padding:7px 9px;font-size:12px}
+  #finder .gf-caption{font-size:13px}
+}
 </style>
 </helmet>
 
@@ -366,8 +432,21 @@
   <main>
     <section id="finder" aria-labelledby="gf-heading">
       <h1 id="gf-heading">Gauge Finder</h1>
-      <p class="gf-lead">Build your kit from the details on your pack or the specifications your clinician gave you. Match the product, size and pack count.</p>
-      <div class="gf-dashboard">
+      <p class="gf-lead">Start with what you recognise. Explore the parts in 3D, then match the details on your pack or your clinician’s instructions.</p>
+      <div class="gf-dashboard" data-guide="{{ guidance }}">
+        <div class="gf-studio">
+          <div class="gf-view">
+            <div class="gf-caption"><span>{{ modelTitle }}</span><span>{{ modelTag }}</span></div>
+            <canvas id="gp-assembly" role="img" aria-label="{{ modelAlt }}" data-device="{{ device }}" data-size="{{ modelSize }}" data-open="{{ exploded }}" data-angle="{{ angle }}" data-replay="{{ replay }}" data-connector="{{ connector }}" data-capacity="{{ capacity }}" width="680" height="320"></canvas>
+            <div class="gf-tools" role="group" aria-label="3D illustration controls">
+              <button type="button" onClick="{{ toggleParts }}" aria-pressed="{{ exploded }}">{{ partsLabel }}</button>
+              <button type="button" onClick="{{ turn }}"><span aria-hidden="true">↻ </span>Rotate</button>
+              <button type="button" onClick="{{ restartView }}">Replay</button>
+            </div>
+            <div class="gf-key" aria-live="polite">{{ parts }}</div>
+            <div class="gf-fine">Drag to rotate. Illustration only, not to scale.</div>
+          </div>
+        </div>
         <div class="gf-panel">
           <div class="gf-tabs" role="group" aria-label="Edit your selection">
             <sc-for list="{{ steps }}" as="s" hint-placeholder-count="3">
@@ -375,17 +454,114 @@
             </sc-for>
           </div>
           <h2 id="gf-question" tabindex="-1">{{ question }}</h2>
-          <sc-if value="{{ choosingItem }}" hint-placeholder-val="{{ true }}">
-            <div class="gf-options">
-              <button class="gf-choice" type="button" onClick="{{ steps.0.options.0.pick }}" aria-pressed="{{ steps.0.options.0.on }}"><span class="gf-picture"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 132 88" aria-hidden="true" fill="none" stroke="#193e32" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><ellipse cx="59" cy="74" rx="43" ry="3.6" opacity=".10" fill="#193e32" stroke="none"/><g transform="translate(66 43) rotate(-27)"><path fill="#d8e9dd" d="M-54-3.7h35v7.4h-35z"/><path d="M-52 0h17" stroke="#77a996" stroke-width="1.5"/><rect x="-57" y="-10" width="5" height="20" rx="1.8" fill="#99ccba"/><path fill="#f9fdf6" d="M-32-8.7H18l4 3.8h6v9.8h-6L18 8.7h-50z"/><path fill="#c4dfd2" stroke="none" d="M-31 2.8h49l3.4-2H27v3h-5.3l-4 3.8H-31z"/><path fill="#8abda9" d="M-32-4h10v8h-10z" stroke-width="1.5"/><rect x="-22" y="-7.8" width="6.5" height="15.6" rx="1.6" fill="#305c50" stroke-width="1.5"/><path d="M-11-4.6h24" stroke="#a4cabc" stroke-width="1.6"/><path d="M17-8v16" stroke-width="1.5"/><rect x="-36" y="-14" width="5.5" height="28" rx="1.8" fill="#d4e9de"/><path d="M28-5.4l26 1Q57-4.2 57-1v2q0 3.2-3 3.4l-26 1z" fill="#71bca8"/><path d="M30 1l26-.4V2q-.2 1.3-2.4 1.4L30 4.3z" fill="#469a86" stroke="none"/><path d="M34-2l18 .7" stroke="#d1f1e4" stroke-width="1.5"/><rect x="25" y="-6.7" width="5.4" height="13.4" rx="1.2" fill="#abd9ca"/></g></svg></span><span><span class="gf-name">Fixed needle syringe</span><span class="gf-detail">U-100 syringe with needle attached</span></span><span class="gf-arrow" aria-hidden="true">→</span></button>
-              <button class="gf-choice" type="button" onClick="{{ steps.0.options.1.pick }}" aria-pressed="{{ steps.0.options.1.on }}"><span class="gf-picture"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 132 88" aria-hidden="true" fill="none" stroke="#193e32" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><ellipse cx="68" cy="75" rx="31" ry="3.8" opacity=".10" fill="#193e32" stroke="none"/><g transform="translate(64 41) rotate(24)"><path d="M-21 22v-11q0-4 3-7l4-5q2-2 2-5l1-19c.5-7 21.5-7 22 0l1 19q0 3 2 5l4 5q3 3 3 7v11c0 10-42 10-42 0z" fill="#eaf5ee"/><path d="M7-28l1 23q0 4 3 7l3 5q3 4 2 17l4-2V11l-1-4-6-7q-2-3-2-6l-1-19q0-1-3-3z" fill="#b2d5c6" stroke="none"/><path fill="#71bca8" stroke-width="1.8" d="M-14 16V9l7-9 1-18c0-3 12-3 12 0L7 0l7 9v7z"/><path d="M-3-15V-2M-6 3h12" stroke="#cbeee1" stroke-width="1.8"/><path d="M-18 11c0-5 36-5 36 0v11c0 6-36 6-36 0z" fill="#b2dccb" stroke-width="1.7"/><path d="M-13 13v7m5-8v8m5-8v8m6-8v8m5-8v8m5-7v7" stroke="#467d6a" stroke-width="1.5"/><path d="M-8-24l-.8 17M-13 0l-4 6" stroke="#fffef6" stroke-width="2.5"/><path d="M-21 22c0-4 9-6 21-6 10 0 18 1.6 21 5l9-1q7 0 7 4t-7 5h-12C7 35-21 32-21 22z" fill="#fffdf1"/><path d="M-15 24q15 6 29 0" stroke="#96bfac" stroke-width="1.6"/><path d="M18 29q5-3 3-8" stroke-width="1.5"/></g></svg></span><span><span class="gf-name">Pen needle</span><span class="gf-detail">Needle for a pen device</span></span><span class="gf-arrow" aria-hidden="true">→</span></button>
-              <button class="gf-choice" type="button" onClick="{{ steps.0.options.2.pick }}" aria-pressed="{{ steps.0.options.2.on }}"><span class="gf-picture"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 132 88" aria-hidden="true" fill="none" stroke="#193e32" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><ellipse cx="61" cy="73.5" rx="40" ry="3.6" opacity=".10" fill="#193e32" stroke="none"/><g transform="translate(65 43) rotate(-26)"><path fill="#b3decf" d="M-48-9.5h19l8 4.8h8v9.4h-8L-29 9.5h-19z"/><path fill="#5eae97" stroke="none" d="M-47 2h19l7-2h6v3.5h-6l-8.4 5H-47z"/><path d="M-44-5h12l7 4M-44 2h11M-30-9v18" stroke-width="1.7"/><rect x="-51" y="-12" width="6" height="24" rx="1.7" fill="#6bb7a3"/><path fill="#eef7f0" d="M-21-9.5l69 3Q53-6 53-2v4q0 4-5 4.5l-69 3z"/><path fill="#c1ded0" stroke="none" d="M-20 3.5L52 2q0 3.3-4 3.4l-68 3z"/><path fill="#aad9c8" stroke-width="1.6" d="M-21-5h7l6 2.5v5L-14 5h-7z"/><path d="M-8 0h45l3-1" stroke-width="1.65" stroke="#537b6f"/><path d="M-7-5.7l53 2" stroke-width="1.7" stroke="#bcdbce"/><path d="M-15-9V9" stroke-width="1.5"/><rect x="-23.5" y="-11" width="5.5" height="22" rx="1.3" fill="#d8e9dd"/></g></svg></span><span><span class="gf-name">Separate needle</span><span class="gf-detail">Hypodermic needle without a syringe</span></span><span class="gf-arrow" aria-hidden="true">→</span></button>
+          <sc-if value="{{ advice }}" hint-placeholder-val="{{ false }}">
+            <div class="gf-guide">
+              <p>A substance name alone can’t tell you which needle to use. Check the task or injection route in your instructions.</p>
+              <div class="gf-chips" role="group" aria-label="Understand a task or injection route">
+                <button type="button" aria-pressed="{{ substance }}" onClick="{{ showSubstance }}">I know the substance</button>
+                <button type="button" aria-pressed="{{ filling }}" onClick="{{ showFill }}">Drawing up</button>
+                <button type="button" aria-pressed="{{ fat }}" onClick="{{ showFat }}">Under the skin</button>
+                <button type="button" aria-pressed="{{ muscle }}" onClick="{{ showMuscle }}">Into muscle</button>
+              </div>
+              <sc-if value="{{ substance }}" hint-placeholder-val="{{ false }}">
+                <div class="gf-note">
+                  <h3>Why the liquid matters</h3>
+                  <p>Thicker liquids can be harder to push through a narrow opening. Gauge describes the outside width. Two needles with the same gauge can have different openings because their walls differ in thickness.</p>
+                  <p>Show your pharmacist the original packaging. Ask them to confirm the device, gauge and length for that particular formulation.</p>
+                </div>
+              </sc-if>
+              <sc-if value="{{ filling }}" hint-placeholder-val="{{ false }}">
+                <div class="gf-note">
+                  <h3>Drawing liquid from a vial</h3>
+                  <p>The drawing up needles here are for filling a syringe only. Never use them for injecting. Match the tip on your instructions to the label. The two options here are 18G blunt fill and 21G sharp fill.</p>
+                  <a href="/shop/syringes-needles/drawing-up-needles#buy">Compare drawing up needles →</a>
+                </div>
+              </sc-if>
+              <sc-if value="{{ route }}" hint-placeholder-val="{{ false }}">
+                <div class="gf-note" aria-live="polite">
+                  <h3>{{ layerTitle }}</h3>
+                  <div class="gf-layers" data-layer="{{ layer }}">
+                    <span>Skin</span><span>Tissue beneath the skin</span><span>Muscle</span>
+                  </div>
+                  <p>{{ explanation }} It doesn’t tell you the exact spot, gauge or needle length.</p>
+                </div>
+              </sc-if>
+              <div class="gf-questions">
+                <h3>What to ask your clinician or pharmacist</h3>
+                <p>Take the packaging or written instructions with you.</p>
+                <ol><li>Which device and fitting do I need?</li><li>What gauge (G) and length should I look for?</li><li>If I need a syringe, what capacity and markings should it have?</li><li>If it’s for an injection, can you confirm the route and show me the exact site?</li></ol>
+                <button class="gf-link" type="button" onClick="{{ copyChecks }}">Copy these questions</button>
+                <span role="status">{{ checkStatus }}</span>
+              </div>
+              <button class="gf-primary" type="button" onClick="{{ back }}">Back to the Finder</button>
             </div>
           </sc-if>
+          <sc-if value="{{ selecting }}" hint-placeholder-val="{{ true }}">
+            <button class="gf-unsure" type="button" onClick="{{ ask }}"><span>{{ unsure }}</span><span aria-hidden="true">→</span></button>
+          </sc-if>
+          <sc-if value="{{ lookup }}" hint-placeholder-val="{{ false }}">
+            <div class="gf-guide">
+              <p>Choose a marking from your pack or written instructions. The same number can appear on different products.</p>
+              <sc-for list="{{ groups }}" as="g" hint-placeholder-count="3">
+                <div class="gf-marks">
+                  <h3>{{ g.label }}</h3>
+                  <div class="gf-chips">
+                    <sc-for list="{{ g.items }}" as="m" hint-placeholder-count="4">
+                      <button type="button" onClick="{{ m.pick }}" aria-pressed="{{ m.on }}">{{ m.label }}</button>
+                    </sc-for>
+                  </div>
+                </div>
+              </sc-for>
+              <sc-if value="{{ hasMark }}" hint-placeholder-val="{{ false }}">
+                <div class="gf-note" aria-live="polite">
+                  <h3>{{ matchesHeading }}</h3>
+                  <p>Only continue if the product type also matches.</p>
+                  <sc-for list="{{ matches }}" as="m" hint-placeholder-count="2">
+                    <button class="gf-result" type="button" onClick="{{ m.pick }}"><span>{{ m.label }}<span class="gf-detail">{{ m.detail }}</span></span><span aria-hidden="true">→</span></button>
+                  </sc-for>
+                  <button type="button" class="gf-link" onClick="{{ clearMark }}">Try another marking</button>
+                </div>
+              </sc-if>
+              <button class="gf-link" type="button" onClick="{{ ask }}">I’m still unsure what I need</button><br>
+              <button class="gf-primary" type="button" onClick="{{ back }}">Back to the Finder</button>
+            </div>
+          </sc-if>
+          <sc-if value="{{ choosingItem }}" hint-placeholder-val="{{ true }}">
+            <button type="button" class="gf-lookup" onClick="{{ findNumber }}">I have one number from a label <span aria-hidden="true">→</span></button>
+            <div class="gf-options">
+              <button class="gf-choice" type="button" onClick="{{ steps.0.options.1.pick }}" aria-pressed="{{ steps.0.options.1.on }}"><span class="gf-picture"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 132 88" aria-hidden="true" fill="none" stroke="#193e32" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><ellipse cx="68" cy="75" rx="31" ry="3.8" opacity=".10" fill="#193e32" stroke="none"/><g transform="translate(64 41) rotate(24)"><path d="M-21 22v-11q0-4 3-7l4-5q2-2 2-5l1-19c.5-7 21.5-7 22 0l1 19q0 3 2 5l4 5q3 3 3 7v11c0 10-42 10-42 0z" fill="#eaf5ee"/><path d="M7-28l1 23q0 4 3 7l3 5q3 4 2 17l4-2V11l-1-4-6-7q-2-3-2-6l-1-19q0-1-3-3z" fill="#b2d5c6" stroke="none"/><path fill="#71bca8" stroke-width="1.8" d="M-14 16V9l7-9 1-18c0-3 12-3 12 0L7 0l7 9v7z"/><path d="M-3-15V-2M-6 3h12" stroke="#cbeee1" stroke-width="1.8"/><path d="M-18 11c0-5 36-5 36 0v11c0 6-36 6-36 0z" fill="#b2dccb" stroke-width="1.7"/><path d="M-13 13v7m5-8v8m5-8v8m6-8v8m5-8v8m5-7v7" stroke="#467d6a" stroke-width="1.5"/><path d="M-8-24l-.8 17M-13 0l-4 6" stroke="#fffef6" stroke-width="2.5"/><path d="M-21 22c0-4 9-6 21-6 10 0 18 1.6 21 5l9-1q7 0 7 4t-7 5h-12C7 35-21 32-21 22z" fill="#fffdf1"/><path d="M-15 24q15 6 29 0" stroke="#96bfac" stroke-width="1.6"/><path d="M18 29q5-3 3-8" stroke-width="1.5"/></g></svg></span><span><span class="gf-name">I use a pen device</span><span class="gf-detail">A replaceable pen needle, without the pen</span></span><span class="gf-arrow" aria-hidden="true">→</span></button>
+              <button class="gf-choice" type="button" onClick="{{ steps.0.options.0.pick }}" aria-pressed="{{ steps.0.options.0.on }}"><span class="gf-picture"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 132 88" aria-hidden="true" fill="none" stroke="#193e32" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><ellipse cx="59" cy="74" rx="43" ry="3.6" opacity=".10" fill="#193e32" stroke="none"/><g transform="translate(66 43) rotate(-27)"><path fill="#d8e9dd" d="M-54-3.7h35v7.4h-35z"/><path d="M-52 0h17" stroke="#77a996" stroke-width="1.5"/><rect x="-57" y="-10" width="5" height="20" rx="1.8" fill="#99ccba"/><path fill="#f9fdf6" d="M-32-8.7H18l4 3.8h6v9.8h-6L18 8.7h-50z"/><path fill="#c4dfd2" stroke="none" d="M-31 2.8h49l3.4-2H27v3h-5.3l-4 3.8H-31z"/><path fill="#8abda9" d="M-32-4h10v8h-10z" stroke-width="1.5"/><rect x="-22" y="-7.8" width="6.5" height="15.6" rx="1.6" fill="#305c50" stroke-width="1.5"/><path d="M-11-4.6h24" stroke="#a4cabc" stroke-width="1.6"/><path d="M17-8v16" stroke-width="1.5"/><rect x="-36" y="-14" width="5.5" height="28" rx="1.8" fill="#d4e9de"/><path d="M28-5.4l26 1Q57-4.2 57-1v2q0 3.2-3 3.4l-26 1z" fill="#71bca8"/><path d="M30 1l26-.4V2q-.2 1.3-2.4 1.4L30 4.3z" fill="#469a86" stroke="none"/><path d="M34-2l18 .7" stroke="#d1f1e4" stroke-width="1.5"/><rect x="25" y="-6.7" width="5.4" height="13.4" rx="1.2" fill="#abd9ca"/></g></svg></span><span><span class="gf-name">I need a fixed needle syringe</span><span class="gf-detail">The pack says U-100 and the needle is built in</span></span><span class="gf-arrow" aria-hidden="true">→</span></button>
+              <button class="gf-choice" type="button" onClick="{{ steps.0.options.2.pick }}" aria-pressed="{{ steps.0.options.2.on }}"><span class="gf-picture"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 132 88" aria-hidden="true" fill="none" stroke="#193e32" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><ellipse cx="61" cy="73.5" rx="40" ry="3.6" opacity=".10" fill="#193e32" stroke="none"/><g transform="translate(65 43) rotate(-26)"><path fill="#b3decf" d="M-48-9.5h19l8 4.8h8v9.4h-8L-29 9.5h-19z"/><path fill="#5eae97" stroke="none" d="M-47 2h19l7-2h6v3.5h-6l-8.4 5H-47z"/><path d="M-44-5h12l7 4M-44 2h11M-30-9v18" stroke-width="1.7"/><rect x="-51" y="-12" width="6" height="24" rx="1.7" fill="#6bb7a3"/><path fill="#eef7f0" d="M-21-9.5l69 3Q53-6 53-2v4q0 4-5 4.5l-69 3z"/><path fill="#c1ded0" stroke="none" d="M-20 3.5L52 2q0 3.3-4 3.4l-68 3z"/><path fill="#aad9c8" stroke-width="1.6" d="M-21-5h7l6 2.5v5L-14 5h-7z"/><path d="M-8 0h45l3-1" stroke-width="1.65" stroke="#537b6f"/><path d="M-7-5.7l53 2" stroke-width="1.7" stroke="#bcdbce"/><path d="M-15-9V9" stroke-width="1.5"/><rect x="-23.5" y="-11" width="5.5" height="22" rx="1.3" fill="#d8e9dd"/></g></svg></span><span><span class="gf-name">I need a needle for a syringe</span><span class="gf-detail">Separate hypodermic needle, with an optional barrel</span></span><span class="gf-arrow" aria-hidden="true">→</span></button>
+              <button class="gf-choice" type="button" onClick="{{ chooseBarrel }}" aria-pressed="{{ isBarrel }}"><span class="gf-picture"><img src="{{ barrelIcon }}" width="120" height="88" alt=""></span><span><span class="gf-name">I need a syringe without a needle</span><span class="gf-detail">Compare Luer lock and Luer slip barrels</span></span><span class="gf-arrow" aria-hidden="true">→</span></button>
+            </div>
+          </sc-if>
+          <sc-if value="{{ choosingTip }}" hint-placeholder-val="{{ false }}">
+            <div class="gf-options">
+              <sc-for list="{{ tips }}" as="t" hint-placeholder-count="2">
+                <button class="gf-choice" type="button" onClick="{{ t.pick }}" aria-pressed="{{ t.on }}"><span class="gf-picture"><img src="{{ t.icon }}" width="120" height="88" alt=""></span><span><span class="gf-name">{{ t.label }}</span><span class="gf-detail">{{ t.detail }}</span></span><span class="gf-arrow" aria-hidden="true">→</span></button>
+              </sc-for>
+            </div>
+            <p>A 3mL syringe, for example, can come with either tip. Check the fitting printed on the pack.</p>
+            <button class="gf-link" type="button" onClick="{{ steps.0.edit }}">See all products</button>
+          </sc-if>
           <sc-if value="{{ choosingSize }}" hint-placeholder-val="{{ false }}">
-            <p class="gf-comparison">Compare the lengths and thicknesses. The drawings exaggerate differences in thickness and are not to scale.</p>
+            <p>{{ sizePrompt }}</p>
+            <p class="gf-comparison">{{ finePrint }}</p>
+            <sc-if value="{{ showFilters }}" hint-placeholder-val="{{ false }}">
+              <div>
+                <div class="gf-chips" role="group" aria-label="Filter by gauge or length">
+                  <sc-for list="{{ filters }}" as="f" hint-placeholder-count="3">
+                    <button type="button" onClick="{{ f.pick }}" aria-pressed="{{ f.on }}">{{ f.label }}</button>
+                  </sc-for>
+                </div>
+                <p class="gf-comparison" aria-live="polite">{{ filterNote }}</p>
+              </div>
+            </sc-if>
+            <sc-if value="{{ narrowedBarrel }}" hint-placeholder-val="{{ false }}">
+              <button type="button" class="gf-link" onClick="{{ clearFilter }}">See all barrel sizes</button>
+            </sc-if>
             <div class="gf-options gf-sizes">
-              <sc-for list="{{ sizes }}" as="o" hint-placeholder-count="3">
+              <sc-for list="{{ visible }}" as="o" hint-placeholder-count="3">
                 <button type="button" class="gf-choice" aria-pressed="{{ o.on }}" onClick="{{ o.pick }}">
                   <img src="{{ o.art }}" width="320" height="94" alt="">
                   <span class="gf-name">{{ o.label }}</span>
@@ -394,6 +570,38 @@
             </div>
           </sc-if>
           <sc-if value="{{ choosingPack }}" hint-placeholder-val="{{ false }}">
+            <sc-if value="{{ showBarrels }}" hint-placeholder-val="{{ false }}">
+              <div class="gf-note gf-pair">
+                <h3>Do you also need a syringe?</h3>
+                <p>Only add a barrel if you’ve confirmed the fitting and capacity. The two items are shown separately. Check compatibility with your pharmacist.</p>
+                <div class="gf-chips" role="group" aria-label="Separate syringe fitting">
+                  <sc-for list="{{ fittings }}" as="t" hint-placeholder-count="2">
+                    <button type="button" aria-pressed="{{ t.on }}" onClick="{{ t.pick }}">{{ t.label }}</button>
+                  </sc-for>
+                </div>
+                <sc-if value="{{ hasTip }}" hint-placeholder-val="{{ false }}">
+                  <div>
+                    <h3>Barrel capacity</h3>
+                    <div class="gf-chips" role="group" aria-label="Separate barrel capacity">
+                      <sc-for list="{{ capacities }}" as="v" hint-placeholder-count="3">
+                        <button type="button" aria-pressed="{{ v.on }}" onClick="{{ v.pick }}">{{ v.label }}</button>
+                      </sc-for>
+                    </div>
+                    <sc-if value="{{ paired }}" hint-placeholder-val="{{ false }}">
+                      <div>
+                        <h3>Separate syringe pack</h3>
+                        <div class="gf-chips" role="group" aria-label="Separate syringe pack">
+                          <sc-for list="{{ secondPacks }}" as="v" hint-placeholder-count="2">
+                            <button type="button" aria-pressed="{{ v.on }}" onClick="{{ v.pick }}">{{ v.label }}</button>
+                          </sc-for>
+                        </div>
+                      </div>
+                    </sc-if>
+                    <button class="gf-link" type="button" onClick="{{ clearTip }}">Remove syringe</button>
+                  </div>
+                </sc-if>
+              </div>
+            </sc-if>
             <div class="gf-peek" aria-hidden="true"><img src="{{ sizeArt }}" alt=""><span><small>{{ kitTitle }}</small>{{ size }}</span></div>
             <div class="gf-options">
               <sc-for list="{{ packs }}" as="o" hint-placeholder-count="2">
@@ -413,14 +621,12 @@
             <div class="gf-help" id="gf-missing">If the type or size is unclear, check with your clinician or pharmacist before choosing. If the label is clear but the size is missing here, include the product type, gauge, length and pack count in your enquiry.<br><a href="/contact">Ask a product question →</a></div>
           </sc-if>
         </div>
+        <sc-if value="{{ showingKit }}" hint-placeholder-val="{{ true }}">
         <aside class="gf-kit" aria-labelledby="gf-kit-heading">
           <div class="gf-title"><h2 id="gf-kit-heading">Your kit</h2><button class="gf-reset" type="button" onClick="{{ reset }}">Start again</button></div>
+          <sc-if value="{{ hasArtwork }}" hint-placeholder-val="{{ false }}">
           <div class="gf-visual" data-group="{{ visualGroup }}" aria-hidden="true">
             <div class="gf-drawing">
-              <sc-if value="{{ empty }}" hint-placeholder-val="{{ true }}"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 132 88" aria-hidden="true" fill="none" stroke="#193e32" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><ellipse cx="59" cy="74" rx="43" ry="3.6" opacity=".10" fill="#193e32" stroke="none"/><g transform="translate(66 43) rotate(-27)"><path fill="#d8e9dd" d="M-54-3.7h35v7.4h-35z"/><path d="M-52 0h17" stroke="#77a996" stroke-width="1.5"/><rect x="-57" y="-10" width="5" height="20" rx="1.8" fill="#99ccba"/><path fill="#f9fdf6" d="M-32-8.7H18l4 3.8h6v9.8h-6L18 8.7h-50z"/><path fill="#c4dfd2" stroke="none" d="M-31 2.8h49l3.4-2H27v3h-5.3l-4 3.8H-31z"/><path fill="#8abda9" d="M-32-4h10v8h-10z" stroke-width="1.5"/><rect x="-22" y="-7.8" width="6.5" height="15.6" rx="1.6" fill="#305c50" stroke-width="1.5"/><path d="M-11-4.6h24" stroke="#a4cabc" stroke-width="1.6"/><path d="M17-8v16" stroke-width="1.5"/><rect x="-36" y="-14" width="5.5" height="28" rx="1.8" fill="#d4e9de"/><path d="M28-5.4l26 1Q57-4.2 57-1v2q0 3.2-3 3.4l-26 1z" fill="#71bca8"/><path d="M30 1l26-.4V2q-.2 1.3-2.4 1.4L30 4.3z" fill="#469a86" stroke="none"/><path d="M34-2l18 .7" stroke="#d1f1e4" stroke-width="1.5"/><rect x="25" y="-6.7" width="5.4" height="13.4" rx="1.2" fill="#abd9ca"/></g></svg><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 132 88" aria-hidden="true" fill="none" stroke="#193e32" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><ellipse cx="68" cy="75" rx="31" ry="3.8" opacity=".10" fill="#193e32" stroke="none"/><g transform="translate(64 41) rotate(24)"><path d="M-21 22v-11q0-4 3-7l4-5q2-2 2-5l1-19c.5-7 21.5-7 22 0l1 19q0 3 2 5l4 5q3 3 3 7v11c0 10-42 10-42 0z" fill="#eaf5ee"/><path d="M7-28l1 23q0 4 3 7l3 5q3 4 2 17l4-2V11l-1-4-6-7q-2-3-2-6l-1-19q0-1-3-3z" fill="#b2d5c6" stroke="none"/><path fill="#71bca8" stroke-width="1.8" d="M-14 16V9l7-9 1-18c0-3 12-3 12 0L7 0l7 9v7z"/><path d="M-3-15V-2M-6 3h12" stroke="#cbeee1" stroke-width="1.8"/><path d="M-18 11c0-5 36-5 36 0v11c0 6-36 6-36 0z" fill="#b2dccb" stroke-width="1.7"/><path d="M-13 13v7m5-8v8m5-8v8m6-8v8m5-8v8m5-7v7" stroke="#467d6a" stroke-width="1.5"/><path d="M-8-24l-.8 17M-13 0l-4 6" stroke="#fffef6" stroke-width="2.5"/><path d="M-21 22c0-4 9-6 21-6 10 0 18 1.6 21 5l9-1q7 0 7 4t-7 5h-12C7 35-21 32-21 22z" fill="#fffdf1"/><path d="M-15 24q15 6 29 0" stroke="#96bfac" stroke-width="1.6"/><path d="M18 29q5-3 3-8" stroke-width="1.5"/></g></svg><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 132 88" aria-hidden="true" fill="none" stroke="#193e32" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><ellipse cx="61" cy="73.5" rx="40" ry="3.6" opacity=".10" fill="#193e32" stroke="none"/><g transform="translate(65 43) rotate(-26)"><path fill="#b3decf" d="M-48-9.5h19l8 4.8h8v9.4h-8L-29 9.5h-19z"/><path fill="#5eae97" stroke="none" d="M-47 2h19l7-2h6v3.5h-6l-8.4 5H-47z"/><path d="M-44-5h12l7 4M-44 2h11M-30-9v18" stroke-width="1.7"/><rect x="-51" y="-12" width="6" height="24" rx="1.7" fill="#6bb7a3"/><path fill="#eef7f0" d="M-21-9.5l69 3Q53-6 53-2v4q0 4-5 4.5l-69 3z"/><path fill="#c1ded0" stroke="none" d="M-20 3.5L52 2q0 3.3-4 3.4l-68 3z"/><path fill="#aad9c8" stroke-width="1.6" d="M-21-5h7l6 2.5v5L-14 5h-7z"/><path d="M-8 0h45l3-1" stroke-width="1.65" stroke="#537b6f"/><path d="M-7-5.7l53 2" stroke-width="1.7" stroke="#bcdbce"/><path d="M-15-9V9" stroke-width="1.5"/><rect x="-23.5" y="-11" width="5.5" height="22" rx="1.3" fill="#d8e9dd"/></g></svg></sc-if>
-              <sc-if value="{{ fixed }}" hint-placeholder-val="{{ false }}"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 132 88" aria-hidden="true" fill="none" stroke="#193e32" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><ellipse cx="59" cy="74" rx="43" ry="3.6" opacity=".10" fill="#193e32" stroke="none"/><g transform="translate(66 43) rotate(-27)"><path fill="#d8e9dd" d="M-54-3.7h35v7.4h-35z"/><path d="M-52 0h17" stroke="#77a996" stroke-width="1.5"/><rect x="-57" y="-10" width="5" height="20" rx="1.8" fill="#99ccba"/><path fill="#f9fdf6" d="M-32-8.7H18l4 3.8h6v9.8h-6L18 8.7h-50z"/><path fill="#c4dfd2" stroke="none" d="M-31 2.8h49l3.4-2H27v3h-5.3l-4 3.8H-31z"/><path fill="#8abda9" d="M-32-4h10v8h-10z" stroke-width="1.5"/><rect x="-22" y="-7.8" width="6.5" height="15.6" rx="1.6" fill="#305c50" stroke-width="1.5"/><path d="M-11-4.6h24" stroke="#a4cabc" stroke-width="1.6"/><path d="M17-8v16" stroke-width="1.5"/><rect x="-36" y="-14" width="5.5" height="28" rx="1.8" fill="#d4e9de"/><path d="M28-5.4l26 1Q57-4.2 57-1v2q0 3.2-3 3.4l-26 1z" fill="#71bca8"/><path d="M30 1l26-.4V2q-.2 1.3-2.4 1.4L30 4.3z" fill="#469a86" stroke="none"/><path d="M34-2l18 .7" stroke="#d1f1e4" stroke-width="1.5"/><rect x="25" y="-6.7" width="5.4" height="13.4" rx="1.2" fill="#abd9ca"/></g></svg></sc-if>
-              <sc-if value="{{ pen }}" hint-placeholder-val="{{ false }}"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 132 88" aria-hidden="true" fill="none" stroke="#193e32" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><ellipse cx="68" cy="75" rx="31" ry="3.8" opacity=".10" fill="#193e32" stroke="none"/><g transform="translate(64 41) rotate(24)"><path d="M-21 22v-11q0-4 3-7l4-5q2-2 2-5l1-19c.5-7 21.5-7 22 0l1 19q0 3 2 5l4 5q3 3 3 7v11c0 10-42 10-42 0z" fill="#eaf5ee"/><path d="M7-28l1 23q0 4 3 7l3 5q3 4 2 17l4-2V11l-1-4-6-7q-2-3-2-6l-1-19q0-1-3-3z" fill="#b2d5c6" stroke="none"/><path fill="#71bca8" stroke-width="1.8" d="M-14 16V9l7-9 1-18c0-3 12-3 12 0L7 0l7 9v7z"/><path d="M-3-15V-2M-6 3h12" stroke="#cbeee1" stroke-width="1.8"/><path d="M-18 11c0-5 36-5 36 0v11c0 6-36 6-36 0z" fill="#b2dccb" stroke-width="1.7"/><path d="M-13 13v7m5-8v8m5-8v8m6-8v8m5-8v8m5-7v7" stroke="#467d6a" stroke-width="1.5"/><path d="M-8-24l-.8 17M-13 0l-4 6" stroke="#fffef6" stroke-width="2.5"/><path d="M-21 22c0-4 9-6 21-6 10 0 18 1.6 21 5l9-1q7 0 7 4t-7 5h-12C7 35-21 32-21 22z" fill="#fffdf1"/><path d="M-15 24q15 6 29 0" stroke="#96bfac" stroke-width="1.6"/><path d="M18 29q5-3 3-8" stroke-width="1.5"/></g></svg></sc-if>
-              <sc-if value="{{ separate }}" hint-placeholder-val="{{ false }}"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 132 88" aria-hidden="true" fill="none" stroke="#193e32" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><ellipse cx="61" cy="73.5" rx="40" ry="3.6" opacity=".10" fill="#193e32" stroke="none"/><g transform="translate(65 43) rotate(-26)"><path fill="#b3decf" d="M-48-9.5h19l8 4.8h8v9.4h-8L-29 9.5h-19z"/><path fill="#5eae97" stroke="none" d="M-47 2h19l7-2h6v3.5h-6l-8.4 5H-47z"/><path d="M-44-5h12l7 4M-44 2h11M-30-9v18" stroke-width="1.7"/><rect x="-51" y="-12" width="6" height="24" rx="1.7" fill="#6bb7a3"/><path fill="#eef7f0" d="M-21-9.5l69 3Q53-6 53-2v4q0 4-5 4.5l-69 3z"/><path fill="#c1ded0" stroke="none" d="M-20 3.5L52 2q0 3.3-4 3.4l-68 3z"/><path fill="#aad9c8" stroke-width="1.6" d="M-21-5h7l6 2.5v5L-14 5h-7z"/><path d="M-8 0h45l3-1" stroke-width="1.65" stroke="#537b6f"/><path d="M-7-5.7l53 2" stroke-width="1.7" stroke="#bcdbce"/><path d="M-15-9V9" stroke-width="1.5"/><rect x="-23.5" y="-11" width="5.5" height="22" rx="1.3" fill="#d8e9dd"/></g></svg></sc-if>
               <sc-if value="{{ hasSize }}" hint-placeholder-val="{{ false }}">
                 <div class="gf-profile"><img class="gf-needle" src="{{ sizeArt }}" width="320" height="94" alt=""><b>{{ size }}</b></div>
               </sc-if>
@@ -433,12 +639,17 @@
               </div>
             </sc-if>
           </div>
+          </sc-if>
           <div class="gf-lines" aria-live="polite" aria-atomic="true">{{ kitTitle }}<small>{{ kitDetail }}</small></div>
           <sc-if value="{{ complete }}" hint-placeholder-val="{{ false }}">
             <div>
               <a id="gf-next" class="gf-cta" data-cta target="_blank" rel="noopener" href="{{ selection }}">Register interest in this pack <span aria-hidden="true">↗</span></a>
               <div class="gf-status">The product opens in a new tab with your pack selected. Ordering is not open yet.</div>
             </div>
+          </sc-if>
+          <sc-if value="{{ needPairPack }}" hint-placeholder-val="{{ false }}"><p class="gf-status" style="color:#d2e6da;margin-top:10px">Choose a separate syringe pack in the Pack step to open both product pages individually.</p></sc-if>
+          <sc-if value="{{ hasPairLink }}" hint-placeholder-val="{{ false }}">
+            <a class="gf-inline gf-side" href="{{ secondLink }}" target="_blank" rel="noopener">{{ secondLabel }} · View syringe pack ↗</a>
           </sc-if>
           <div class="gf-extra">
             <h3>Optional extras</h3>
@@ -459,17 +670,19 @@
             </div>
           </sc-if>
         </aside>
+        </sc-if>
       </div>
       <div class="gf-under">
         <div><h2>Reading a needle label</h2>
           <p>On a label marked 31G × 6mm, the gauge is 31G and the length is 6 millimetres. A higher gauge number indicates a thinner needle. Two packs can have the same gauge and different lengths.</p>
-          <a href="/learn/needle-numbers-explained">See how to read the numbers →</a>
+          <a href="/learn/needle-numbers-explained">See how to read the numbers →</a><br>
+          <a href="/learn/reading-a-syringe">Read the markings on a syringe →</a>
         </div>
         <div><h2>Check the product type first</h2>
           <p>A <a href="/shop/syringes-needles/u-100-insulin-syringes">fixed needle syringe</a> includes the barrel. A <a href="/shop/syringes-needles/pen-needles">pen needle</a> and a <a href="/shop/syringes-needles/hypodermic-needles">separate needle</a> are different products. Matching a size alone does not confirm that a part fits your device.</p>
         </div>
         <div><h2>What goes in your kit?</h2>
-          <p>The proposed pack counts refer to the main product. Swabs and sharps containers have their own sizes and packs. Add either to your list if you want to ask about it. The bars compare lengths within each product type. Each filled mark on a pack represents 100 items. The drawings are not to scale.</p>
+          <p>The proposed pack counts refer to the main product. A separate syringe has its own pack choice. Swabs and sharps containers have their own sizes and packs. Add either to your list if you want to ask about it. The bars compare needle lengths within each product type. Each filled mark on a pack represents 100 items. The drawings are not to scale.</p>
         </div>
         <div><h2>Enquire about several items</h2>
           <p>Choose a pack, add any extras and copy your kit list. Open the contact form, select Product question and paste the list into the message. Check the details before sending.</p>
@@ -645,7 +858,7 @@
 </x-dc>
 <script type="text/x-dc" data-dc-script data-props="{&quot;$preview&quot;:{&quot;width&quot;:1280,&quot;height&quot;:820}}">
 class Component extends DCLogic {
-  state = { menu: null, item: '', size: '', pack: '', stage: 0, extraSwabs: false, extraBin: false, help: false, copied: '', counted: false };
+  state = { guidance:false,layer:'',mark:'',checkStatus:'',tipMenu:false,filter:'',fitting:'',capacity:'',sidePack:'',open:false,angle:0,replay:0, menu: null, item: '', size: '', pack: '', stage: 0, extraSwabs: false, extraBin: false, help: false, copied: '', counted: false };
 
   focusNext(done) {
     if (typeof window.requestAnimationFrame !== 'function') return;
@@ -654,7 +867,8 @@ class Component extends DCLogic {
       if (!el) return;
       el.focus({preventScroll:true});
       const r = el.getBoundingClientRect();
-      const target = document.querySelector(done ? '.gf-kit' : '.gf-tabs');
+      const showModel = !this.state.guidance && !this.state.tipMenu && window.innerWidth <= 860;
+      const target = document.querySelector(done ? '.gf-kit' : showModel ? '.gf-view' : '.gf-tabs');
       const top = target ? target.getBoundingClientRect().top : r.top;
       const header = document.querySelector('[data-gp-header]');
       const padding = Math.max(110, header ? header.getBoundingClientRect().bottom + 12 : 0);
@@ -712,19 +926,27 @@ class Component extends DCLogic {
                   "Box of 100",
                   "Box of 500"
             ]
-      }
-];
+      },
+      {id:'lock', label:'Luer lock syringe',path:'/shop/syringes-needles/luer-lock-syringes',
+        sizes:['1mL','3mL','5mL'],packs:['Box of 100','Box of 200']},
+      {id:'slip', label:'Luer slip syringe',path:'/shop/syringes-needles/luer-slip-syringes',
+        sizes:['1mL','3mL','5mL','10mL'],packs:['Box of 100','Carton of 500','Carton of 1000']}
+    ];
     const current = products.find(p => p.id === s.item);
     const spec = current || products[0];
     const ready = !!(current && s.size && s.pack);
     const step = s.stage;
     const token = str => str.toLowerCase().replace(/[^a-z0-9]+/g, '-');
-    const edit = index => this.setState({stage:index,help:false,copied:''});
-    const choose = (index,value) => {
-      const next = {item:s.item, size:s.size, pack:s.pack, help:false, copied:''};
+    const edit = index => {
+      this.setState({stage:index,guidance:false,tipMenu:false,layer:'',filter:'',help:false,copied:''});
+      this.focusNext(false);
+    };
+    const choose = (index,value,narrow = '') => {
+      const next = {item:s.item, size:s.size, pack:s.pack, help:false, copied:'', tipMenu:false, guidance:false,filter:narrow,mark:'',layer:'',open:false,replay:s.replay+1};
       if (index === 0) {
-        if (next.item && next.item !== value) { next.size = ''; next.pack = ''; }
+        if (next.item && next.item !== value) { next.size = ''; next.pack = ''; next.fitting = ''; next.capacity = ''; next.sidePack = ''; next.angle=0; }
         next.item = value;
+        if (narrow) { next.size=''; next.pack=''; next.fitting=''; next.capacity=''; next.sidePack=''; }
         const p = products.find(x => x.id === value);
         if (!p.sizes.includes(next.size)) next.size = '';
         if (!p.packs.includes(next.pack)) next.pack = '';
@@ -741,7 +963,7 @@ class Component extends DCLogic {
       this.focusNext(done);
     };
     const length = val => {
-      const raw = val.split(' × ')[1];
+      const raw = val.split(' × ')[1] || val;
       return raw.startsWith('1/2') ? 0.5 : parseFloat(raw);
     };
     const longest = Math.max(...spec.sizes.map(length));
@@ -777,7 +999,25 @@ class Component extends DCLogic {
     };
     const gauges = [...new Set(spec.sizes.map(val => parseInt(val,10)))].sort((a,b)=>a-b);
     const proportion = val => length(val) / longest;
+    const tipArt = id => picture('0 0 120 88',
+      '<g transform="translate(3 59) rotate(-16)"><path d="M3 -12V12M4 0H30M25 -17V17" stroke-width="4"/>'+
+      '<rect x="27" y="-12" width="56" height="24" rx="3" fill="#f4fffd"/>'+
+      '<path d="M33 -11V9M43 -11V-3M52 -11V-5M61 -11V-3M70 -11V-5M83 -5L108 -3V3L83 5" fill="#baded0"/>'+
+      (id==='lock'?'<path d="M83 -10H102V10H83Z" fill="#8cc2ac"/><path d="M87 -9L91 9M94 -9L98 9"/>':'')+'</g>');
+    const barrelArt = val => {
+      const depth = 20+Math.round(38*Math.sqrt(proportion(val)));
+      const y = 47-depth/2;
+      const outline = 'M14 28V66M14 47H69M53 '+(y-9)+'V'+(94-y+9);
+      const marks = Array.from({length:10},(_,i)=>'M'+(83+i*10)+' '+y+'v'+(i%2?8:14)).join('');
+      return picture('0 0 320 94','<path d="'+outline+'" stroke-width="6"/>'+
+        '<rect x="56" y="'+y+'" width="134" height="'+depth+'" rx="5" fill="#dcf2ea"/>'+
+        '<path d="M69 '+y+'v'+depth+'" stroke-width="12"/><path d="'+marks+'"/>'+
+        '<path d="M190 40L228 43V51L190 54Z" fill="#a2cfbb"/>'+
+        (spec.id==='lock'?'<path d="M190 35H219V59H190Z" fill="#c6e8de"/><path d="M194 36l7 22m2-22 7 22m1-22 6 22"/>':'')+
+        '<text x="242" y="54" font-family="Arial,sans-serif" font-size="22" stroke="none" fill="#15382e">'+val+'</text>');
+    };
     const sizeArt = val => {
+      if (val.endsWith('mL')) return barrelArt(val);
       const gauge = parseInt(val,10);
       const end = 134 + Math.round(174 * proportion(val));
       const thickness = 10 - 7 * gauges.indexOf(gauge) / Math.max(1,gauges.length-1);
@@ -802,8 +1042,8 @@ class Component extends DCLogic {
       const side = carton ? '#d3b388' : '#8bc8b0';
       const band = carton ? '#e8c895' : '#c5e4d5';
       // One mark per hundred items, never a guess at the internal packaging.
-      const marks = Array.from({length:5},(_,i)=>
-        '<rect x="'+(22+i*12)+'" y="70" width="9" height="7" rx="1.5" fill="'+
+      const marks = Array.from({length:count>500?10:5},(_,i)=>
+        '<rect x="'+(22+(i%5)*12)+'" y="'+(i<5?69:77)+'" width="9" height="6" rx="1.5" fill="'+
         (i*100<count ? '#1b5946' : '#d1ded5')+'" stroke="none"/>').join('');
       return picture('0 0 120 102', `<ellipse cx="61" cy="91" rx="47" ry="5" fill="#173e32" stroke="none" opacity=".10"/>
         <path fill="${front}" d="M13 25h73v61H13z"/>
@@ -826,14 +1066,94 @@ class Component extends DCLogic {
         art:i===1 ? sizeArt(val) : i===2 ? packArt(val) : ''
       }))
     }));
+    const guide = s.guidance;
+    const isBarrel = s.item === 'lock' || s.item === 'slip';
+    const preview = s.tipMenu;
+    const device = preview || isBarrel ? 'barrel' : current ? s.item : 'fixed';
+    const barrel = products.find(p => s.item==='separate' && p.id===s.fitting);
+    const connector = preview ? 'slip' : isBarrel ? s.item : barrel ? barrel.id : '';
+    const capacity = preview ? '' : isBarrel ? s.size : barrel ? s.capacity : '';
+    const paired = !!(barrel && capacity);
+    const modelSize = preview ? '' : s.size;
+    const modelTitle = preview ? 'Example · Luer slip syringe' : current ? current.label : 'Example · Fixed needle syringe';
+    const modelTag = modelSize || '3D view';
+    const parts = {
+      fixed:'The plunger slides inside the marked barrel. The needle is fixed to the barrel.',
+      barrel:'The plunger moves inside the barrel. The tip has ' + (connector==='lock'?'a threaded collar.':'a smooth fitting.'),
+      pen:'The hub fits onto a compatible pen. The clear cover surrounds the needle.',
+      separate:paired ? barrel.label+' · '+capacity+'. Shown beside the needle. Check the fitting with your pharmacist.' : 'The wider end is the hub. The needle sits inside a clear cover. The syringe is separate.'
+    }[device];
+    const prompts = {
+      fixed:'Check for U-100 and a fixed needle. Confirm barrel capacity and markings separately. This choice only matches gauge and length.',
+      pen:'First check that the needle fits your pen model. A matching size alone can’t confirm that.',
+      separate:'Check for a separate hypodermic needle and confirm the fitting. For drawing up liquid, open the guide above.',
+      barrel:'Match the mL marking on your pack. This is the capacity of the barrel. It doesn’t tell you how much to inject.'
+    };
+    const tips = products.slice(3).map((p,i)=>({
+      label:p.label, detail:i?'Smooth push fitting':'Threaded collar', icon:tipArt(p.id),
+      pick:()=>choose(0,p.id), on:s.item===p.id
+    }));
+    const updatePair = patch => this.setState({fitting:'',capacity:'',sidePack:'',copied:'',...patch});
+    const fittings = products.slice(3).map(p=>({
+      label:p.label.replace(' syringe',''), on:p.id===s.fitting,
+      pick:()=>updatePair({fitting:s.fitting===p.id?'':p.id})
+    }));
+    const capacities = barrel ? barrel.sizes.map(v=>({
+      label:v, on:s.capacity===v, pick:()=>updatePair({fitting:s.fitting,capacity:v,replay:s.replay+1})
+    })) : [];
+    const hasPairLink = !!(paired && barrel.packs.includes(s.sidePack));
+    const secondPacks = paired ? barrel.packs.map(v=>({
+      label:v, on:s.sidePack===v, pick:()=>this.setState({sidePack:v,copied:''})
+    })) : [];
+    const guideMode = guidance => {
+      this.setState({guidance,layer:'',mark:'',checkStatus:'',help:false});
+      this.focusNext(false);
+    };
+    const copyChecks = async () => {
+      const questions = Array.from(document.querySelectorAll('.gf-questions li'), el=>el.textContent).join('\n');
+      try {
+        if (questions) await navigator.clipboard.writeText(questions);
+        this.setState({checkStatus:'Questions copied.'});
+      } catch {
+        this.setState({checkStatus:'Select the questions above and copy them.'});
+      }
+    };
+    const goToTips = () => {
+      this.setState({tipMenu:true,help:false});
+      this.focusNext(false);
+    };
+    const query = s.layer==='number' && guide ? 'Which number can you see?' : guide ? 'What do you know so far?' : s.tipMenu ? 'Which fitting is on the syringe?' :
+      ['What are you looking for?', isBarrel ? 'What capacity is on the pack?' : 'Which gauge and length match?', s.item==='separate'?'Which needle pack would you like?':'Which pack would you like?'][step];
+    const dimensions = v => v.split(' × ');
+    const numberMode = guide && s.layer==='number';
+    const marks = [...new Set(products.flatMap(p=>p.sizes.flatMap(dimensions)))];
+    const groups = [
+      ['Gauge (G)', /G$/],['Needle length', /mm$|in$/],['Syringe capacity', /mL$/]
+    ].map(([label,re])=>({
+      label, items:marks.filter(v=>re.test(v)).sort((a,b)=>a.localeCompare(b,'en',{numeric:true})).map(value=>({
+        label:value, on:s.mark===value,
+        pick:()=>this.setState({mark:s.mark===value?'':value})
+      }))
+    })).filter(g=>!s.mark || g.items.some(x=>x.on));
+    const matches = products.map(p=>{
+      const options = p.sizes.filter(v=>dimensions(v).includes(s.mark));
+      return {label:p.label,detail:options.join(' or '),pick:()=>choose(0,p.id,s.mark)};
+    }).filter(p=>p.detail);
+    const filters = isBarrel ? [] : [...new Set(spec.sizes.flatMap(dimensions))].map(value=>({
+      label:value, on:s.filter===value, pick:()=>this.setState({filter:s.filter===value?'':value})
+    }));
+    const visible = steps[1].options.filter(o=>!s.filter || dimensions(o.label).includes(s.filter));
+    const finePrint = isBarrel ? 'The drawings compare barrel capacities within this range.' :
+      'A higher gauge number means a thinner needle. The second number is length in millimetres (mm) or inches (in). The drawings exaggerate thickness.';
     const summary = [s.size,s.pack].filter(Boolean).join(' · ');
     const lines = ready ? [current.label + ' · ' + summary] : [];
+    if (paired && ready) lines.push(barrel.label+' · '+capacity+(hasPairLink?' · '+s.sidePack:' (pack to confirm)'));
     if (s.extraSwabs) lines.push('Alcohol swabs');
     if (s.extraBin) lines.push('Bench sharps container');
     const message = 'Product enquiry\n' + lines.join('\n');
     const selection = ready ? current.path + '#kit-' + token(s.size) + '--' + token(s.pack) : '/contact';
     const reset = () => {
-      this.setState({item:'',size:'',pack:'',stage:0,extraSwabs:false,extraBin:false,help:false,copied:'',counted:false});
+      this.setState({guidance:false,layer:'',mark:'',checkStatus:'',tipMenu:false,filter:'',fitting:'',capacity:'',sidePack:'',open:false,angle:0,replay:0,item:'',size:'',pack:'',stage:0,extraSwabs:false,extraBin:false,help:false,copied:'',counted:false});
       this.focusNext(false);
     };
     const copyList = async () => {
@@ -846,16 +1166,40 @@ class Component extends DCLogic {
     };
     return {
       steps, reset, copyList, message, copied:s.copied, showList:!!s.copied,
-      choosingItem:step===0, choosingSize:step===1, choosingPack:step===2,
-      question:['Which product is on your label?', 'Which size is printed on the pack?', 'Which pack would you like?'][step],
+      lookup:numberMode, advice:guide && !numberMode, groups, matches, hasMark:!!s.mark,
+      matchesHeading:'Catalogue labels with '+s.mark, clearMark:()=>this.setState({mark:''}),
+      findNumber:()=>{this.setState({guidance:true,layer:'number',mark:'',help:false});this.focusNext(false);},
+      substance:s.layer==='substance', showSubstance:()=>this.setState({layer:'substance'}),
+      guidance:guide, selecting:!guide && step!==2, query, tips, isBarrel, chooseBarrel:goToTips,
+      barrelIcon:tipArt('lock'), choosingTip:!guide && s.tipMenu,
+      ask:()=>guideMode(true), back:()=>guideMode(false), copyChecks, checkStatus:s.checkStatus,
+      showFill:()=>this.setState({layer:'fill'}), filling:s.layer==='fill',
+      showFat:()=>this.setState({layer:'fat'}), showMuscle:()=>this.setState({layer:'muscle'}),
+      layer:s.layer, fat:s.layer==='fat', muscle:s.layer==='muscle', route:s.layer==='fat'||s.layer==='muscle',
+      layerTitle:s.layer==='fat'?'Subcutaneous means under the skin':'Intramuscular means into muscle',
+      explanation:s.layer==='fat'?'The highlighted layer lies between skin and muscle.':'The highlighted layer is muscle.',
+      unsure:step===0 && !s.tipMenu ? 'Help me choose a gauge or understand the injection site' : 'I’m unsure. What should I check?',
+      device, connector, capacity, modelSize, modelTitle, modelTag, parts,
+      modelAlt:[modelTitle,modelSize,paired ? barrel.label+' '+capacity : '',parts].filter(Boolean).join('. '),
+      exploded:s.open, angle:s.angle, replay:s.replay, partsLabel:s.open?'Put together':'Show parts',
+      toggleParts:()=>this.setState({open:!s.open}),turn:()=>this.setState({angle:s.angle+60}),
+      restartView:()=>this.setState({replay:s.replay+1,open:false,angle:0}),
+      showBarrels:s.item==='separate', fittings, capacities, hasTip:!!barrel, clearTip:()=>updatePair({}),
+      paired, secondPacks, hasPairLink, needPairPack:paired && !hasPairLink, secondLabel:hasPairLink?barrel.label+' · '+capacity+' · '+s.sidePack:'',
+      secondLink:hasPairLink ? barrel.path+'#kit-'+token(capacity)+'--'+token(s.sidePack) : '/contact',
+      sizePrompt:prompts[device], finePrint, filters, visible, showFilters:!isBarrel, narrowedBarrel:isBarrel && !!s.filter, clearFilter:()=>this.setState({filter:''}),
+      filterNote:s.filter ? 'Showing '+s.filter+' only. Select it again to see all sizes.':'Select a number you know to narrow the list.',
+      choosingItem:!guide && !s.tipMenu && step===0, choosingSize:!guide && step===1, choosingPack:!guide && step===2,
+      question:query, showingKit:!guide && !s.tipMenu,
+      hasArtwork:!!s.size || s.extraSwabs || s.extraBin,
       sizes:steps[1].options, packs:steps[2].options,
       fixed:!s.size && s.item==='fixed', pen:!s.size && s.item==='pen', separate:!s.size && s.item==='separate',
       hasExtras:s.extraSwabs || s.extraBin,
       sizeArt:s.size ? sizeArt(s.size) : '', packArt:ready ? packArt(s.pack) : '',
       empty:!current, visualGroup:current ? s.item : 'all',
       size:s.size, hasSize:!!s.size, pack:s.pack,
-      kitTitle:current ? current.label : 'Your selection will appear here',
-      kitDetail:summary || (current ? 'Choose the size on your label.' : 'Start with the product on your pack.'),
+      kitTitle:current ? current.label : 'No product selected',
+      kitDetail:summary || (current ? 'Choose the size on your label.' : 'The model above is an example.'),
       complete:ready, selection, showHelp:s.help,
       toggleHelp:()=>this.setState({help:!s.help}),
       swabs:s.extraSwabs, bin:s.extraBin,
