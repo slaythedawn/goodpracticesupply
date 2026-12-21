@@ -14,7 +14,7 @@
 
 import io, os, pathlib, sys
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
-from guidecontent import PUBLISHED_GUIDES as GUIDES
+from buyingguides import PUBLISHED_GUIDES as GUIDES, write_search_index
 
 DOCS = str(pathlib.Path(__file__).resolve().parent.parent / 'docs')
 OPEN, CLOSE = '/* gen:learncards */', '/* /gen:learncards */'
@@ -23,6 +23,8 @@ OPEN, CLOSE = '/* gen:learncards */', '/* /gen:learncards */'
 # guide missing from here is a mistake rather than a choice, so the build fails
 # rather than quietly dropping a card.
 SECTIONS = [
+    ('Restocking supplies', ['blood-glucose-meter-test-strips', 'incontinence-products',
+                             'paper-towel-dispenser-refills']),
     ('Getting started', ['needle-numbers-explained', 'gauge-comparison',
                          'reading-a-syringe', 'first-injection']),
     ('Technique', ['subcutaneous-technique', 'intramuscular-technique',
@@ -147,6 +149,9 @@ def main():
     if new != s:
         io.open(path, 'w', encoding='utf-8').write(new)
     cards = sum(len(v) for _, v in SECTIONS)
+    from buyerarticles import write_buyers
+    write_buyers(DOCS)
+    write_search_index(DOCS)
     print('learn index: %d cards across %d sections%s'
           % (cards, len(SECTIONS), '' if new != s else ' (no change)'))
 

@@ -44,6 +44,41 @@ export async function mobilePaths(page, path) {
     assert.match(await row.locator('output').innerText(), /2 boxes/);
     await page.locator('[data-rs-clear]').click();
     assert.equal(await row.locator('input').first().inputValue(),'');
+  } else if (path === '/tools/stocktake-template.html') {
+    const rows = page.locator('#stocktake tbody tr');
+    assert.equal(await rows.count(), 10);
+    const first = rows.first();
+    const fields = first.locator('input');
+    await fields.nth(0).fill('2');
+    await fields.nth(1).fill('32');
+    await fields.nth(2).fill('240');
+    assert.equal(await first.locator('output').first().innerText(), '232');
+    assert.equal(await first.locator('output').last().innerText(), '-8');
+    assert.equal(await first.locator('a').getAttribute('href'), '/shop/wound-care/sterile-gauze-swabs#buy');
+    await fields.nth(1).fill('40');
+    assert.equal(await first.locator('output').last().innerText(), '0');
+  } else if (path === '/shop/wound-care.html') {
+    for (const [label, count] of [['Bandages', 3], ['Tapes', 1]]) {
+      await page.getByRole('button', {name:label,exact:true}).click();
+      const cards = page.locator('#grid [data-tag]:visible');
+      assert.equal(await cards.count(), count);
+      assert.equal(await page.locator('#grid [href$="/conforming-bandages"]:visible').count(),
+        label === 'Bandages' ? 1 : 0);
+    }
+  } else if (path === '/shop/clinic-disposal/blueys-underpads.html') {
+    const variants = page.locator('[data-gp-choice="variants"]');
+    const packs = page.locator('[data-gp-choice="packs"]');
+    assert.equal(await variants.locator('svg').count(), 2);
+    await variants.last().click();
+    await packs.last().click();
+    await page.locator('[data-gp-jump]').click();
+    assert.equal(await page.locator('#product-alert form').getAttribute('data-gp-option'), '60 × 60cm');
+    assert.match(await page.locator('#product-alert form').getAttribute('data-gp-pack'), /4/);
+  } else if (['/learn/blood-glucose-meter-test-strips.html', '/learn/incontinence-products.html',
+              '/learn/paper-towel-dispenser-refills.html'].includes(path)) {
+    const product = page.locator('main a[href^="/shop/"][href$="#buy"]').first();
+    assert.ok(await product.isVisible());
+    assert.ok(await page.locator('main a[href="/contact"]').count());
   } else if (path === '/tools/supply-list.html') {
     const gloves = page.locator('[data-sl-item="Nitrile gloves"]');
     if (!await gloves.isVisible()) {

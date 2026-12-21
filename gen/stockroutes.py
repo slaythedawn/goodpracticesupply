@@ -14,6 +14,7 @@ COTTON = '/shop/diluents-swabs/cotton-wool-balls'
 WOOL = '/shop/hygiene-cleaning/cotton-wool-rolls'
 
 TOOLS = (
+    ('Stocktake template', '/tools/stocktake-template', 'Compare shelf counts with your records and download a CSV.'),
     ('First aid kit checklist', KIT, 'Print a refill sheet and check pack counts.'),
     ('Sports tape calculator', ROLLS, 'Count rolls, boxes and cartons for your club.'),
     ('Clinic stocktake', CLINIC, 'Work out the shortfall in each room.'),
@@ -29,7 +30,7 @@ def toolbox():
         for label, url, desc in TOOLS)
     return ('<div style="margin:32px auto 40px"><h2 style="font-size:clamp(23px,3vw,32px);'
             'letter-spacing:-.03em;margin:0 0 16px">Plan a restock</h2>'
-            '<div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(min(232px,100%),1fr));'
+            '<div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(min(208px,100%),1fr));'
             'gap:12px">' + cards + '</div></div>')
 
 

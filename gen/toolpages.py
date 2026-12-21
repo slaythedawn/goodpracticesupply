@@ -2,7 +2,7 @@
 from pathlib import Path
 
 import pagemeta as meta
-import restock, supplylist, stockroutes
+import restock, supplylist, stockroutes, stocktake
 from catalogue import CATEGORIES
 from shop import (page, crumbs, H1, LEAD, SCRIPT_OPEN, HEADER_VALS,
                   LEARNCOLS, MENUCOLS, E)
@@ -39,6 +39,9 @@ EXAMPLES = {
 }
 
 
+EXAMPLES[stocktake.PATH] = stocktake.EXAMPLES
+
+
 def tool(path, category, heading, intro, body, next_links):
     art = next(c for c in CATEGORIES if c['slug'] == category)
     data = dict(meta.FIXED[path], image=art['img'])
@@ -68,6 +71,9 @@ def tool(path, category, heading, intro, body, next_links):
 
 
 def write_tools(docs):
+    countsheet = tool(stocktake.PATH, 'taping-supports', stocktake.HEADING, stocktake.INTRO,
+        stocktake.block(), [('Prepare a supply enquiry', stockroutes.ASK),
+            ('Calculate clinic refills', stockroutes.CLINIC), ('Check first aid kits', stockroutes.KIT)])
     checklist = tool(stockroutes.KIT, 'wound-care', 'First aid kit checklist',
         'Count the items in your kit, work out how many refill packs you need and print a sheet for your next check. Use your own kit list to decide what belongs in it.',
         restock.block('kit'), [('Browse bandages and dressings', '/shop/wound-care'),
@@ -77,6 +83,6 @@ def write_tools(docs):
         'Build a list for your clinic or sports club. Open a product to register interest, or copy your list into a product enquiry.',
         supplylist.block(), [('Sports tape calculator', stockroutes.ROLLS),
             ('Clinic stocktake', stockroutes.CLINIC), ('First aid kit checklist',stockroutes.KIT)])
-    for path, content in [(stockroutes.KIT, checklist), (stockroutes.ASK, enquiry)]:
+    for path, content in [(stocktake.PATH, countsheet), (stockroutes.KIT, checklist), (stockroutes.ASK, enquiry)]:
         (Path(docs) / (path[1:] + '.html')).write_text(content, encoding='utf-8')
 

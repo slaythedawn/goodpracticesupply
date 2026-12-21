@@ -11,7 +11,7 @@ import os, sys
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import seo as SEO
 from content import PAGES
-from guidecontent import PUBLISHED_GUIDES as GUIDES
+from buyingguides import PUBLISHED_GUIDES as GUIDES
 
 HERO = ('https://d8j0ntlcm91z4.cloudfront.net/user_302vtY04kC9nbtUjJJAhLoDVMFw/'
         'hf_20260914_230224_9a313bac-1e72-4681-ae86-93b0d6fd46f8.png')
@@ -66,6 +66,11 @@ FIXED = {
          'Compare outer and inner diameters in mm and see which colours repeat.'),
    kind='Article'),
 
+ '/tools/stocktake-template': dict(
+   title='Stocktake template for clinics and sports clubs',
+   desc='Count full boxes and loose supplies, compare with your stock record and download a CSV or print a stocktake sheet for a clinic or sports club.',
+   kind='WebApplication'),
+
  '/tools/first-aid-kit-checklist': dict(
    title='First aid kit checklist and refill calculator',
    desc='Print a first aid kit checklist or enter the supplies you have and the counts on your kit list. Calculate refill packs for gauze, bandages and plasters.',
@@ -95,6 +100,8 @@ CRUMBS = {
  '/clinic-portal': [('Home', '/'), ('Clinic Portal', '/clinic-portal')],
  '/learn/needle-gauge-chart': [('Home', '/'), ('Guides', '/learn'),
                                ('Needle gauge chart', '/learn/needle-gauge-chart')],
+ '/tools/stocktake-template': [('Home', '/'), ('Guides', '/learn'),
+                               ('Stocktake template', '/tools/stocktake-template')],
  '/tools/first-aid-kit-checklist': [('Home', '/'), ('Guides', '/learn'),
                                     ('First aid kit checklist', '/tools/first-aid-kit-checklist')],
  '/tools/supply-list': [('Home', '/'), ('Guides', '/learn'), ('Medical supplies enquiry list', '/tools/supply-list')],
@@ -174,8 +181,13 @@ def blocks(path, meta):
         o.append(SEO.jsonld(SEO.article(path=path, headline=meta['title'],
                                         description=meta['desc'], image=image)))
     elif kind == 'WebApplication':
-        o.append(SEO.jsonld(SEO.web_application(path=path, name=meta['title'],
-                                                description=meta['desc'], image=image)))
+        app = SEO.web_application(path=path, name=meta['title'],
+                                  description=meta['desc'], image=image)
+        if path == '/tools/stocktake-template':
+            # An inventory worksheet has no product offer or health function.
+            app.pop('offers', None)
+            app['applicationCategory'] = 'BusinessApplication'
+        o.append(SEO.jsonld(app))
     else:
         o.append(SEO.jsonld(SEO.web_page(path=path, kind=kind, name=meta['title'],
                                          description=meta['desc'], image=image)))

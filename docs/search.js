@@ -95,8 +95,8 @@
 // React tree would have to be added to all eighty-one of them. This attaches
 // itself to whatever search control it finds and owns its own markup.
 //
-// The index is docs/search-index.json, written by gen/searchindex.py. It is
-// fetched once, on first open, so it costs nothing on a page nobody searches.
+// Load the catalogue and the small buyer index in parallel on first use.
+// A missing supplementary index should never prevent a product search.
 (function () {
   'use strict';
   var FOREST = '#143026', INK = '#0E0E0E', GRAPHITE = '#59595A';
@@ -207,8 +207,16 @@
   function load() {
     if (rows || loading) return;
     loading = true;
-    fetch('/search-index.json').then(function (r) { return r.json(); }).then(function (d) {
-      rows = d; loading = false; render();
+    function readIndex(path) {
+      return fetch(path).then(function (r) {
+        if (!r.ok) throw new Error('Search index unavailable');
+        return r.json();
+      });
+    }
+    Promise.all([readIndex('/search-index.json'), readIndex('/search-buyers.json').catch(function () {
+      return [];
+    })]).then(function (indexes) {
+      rows = indexes[0].concat(indexes[1]); loading = false; render();
     }).catch(function () {
       loading = false;
       if (list) list.innerHTML = row_msg('Search is unavailable just now. Try the shop.');

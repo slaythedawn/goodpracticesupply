@@ -9,6 +9,7 @@ import json
 import re
 
 import adjacentranges
+import categorylayout
 from catalogue import CATEGORIES
 import dressingpacks
 import gaugepair
@@ -18,6 +19,7 @@ import stockroutes
 import syringepacks
 import tapestock
 import toolpages
+import visualchoices
 
 
 META = {
@@ -67,6 +69,7 @@ def metadata(html, slug):
 def category_page(file, category, path):
     slug = category['slug']
     html = metadata(file.read_text(encoding='utf-8'), slug)
+    html = categorylayout.layout(html, category)
     jump = stockroutes.jump(path)
     if jump and jump not in html:
         start = html.index('<h1', html.index('<main'))
@@ -86,9 +89,11 @@ def category_page(file, category, path):
 
 def product_page(file, product, path):
     slug = product['slug']
-    if slug == 'sterile-gauze-swabs':
-        original = file.read_text(encoding='utf-8')
-        file.write_text(gauzechoices.decorate(original, product), encoding='utf-8')
+    original = file.read_text(encoding='utf-8')
+    draw = gauzechoices if slug == 'sterile-gauze-swabs' else visualchoices
+    with_choices = draw.decorate(original, product)
+    if with_choices != original:
+        file.write_text(with_choices, encoding='utf-8')
     panels = (syringepacks.product(slug) + dressingpacks.block(path)
               + adjacentranges.block(path) + stockroutes.product(slug))
     if not panels:

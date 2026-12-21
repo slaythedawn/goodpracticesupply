@@ -15,7 +15,10 @@ const all = walk('docs').filter(SITE);
 // The seven hand-written pages each carry their own component logic, so they are
 // checked every run rather than sampled. A broken one is a broken page, not a
 // broken template.
-const ALWAYS = ['/index.html','/about.html','/contact.html','/learn.html',
+const ALWAYS = ['/tools/stocktake-template.html','/learn/blood-glucose-meter-test-strips.html',
+                '/learn/incontinence-products.html','/learn/paper-towel-dispenser-refills.html',
+                '/shop/clinic-disposal/blueys-underpads.html',
+                '/index.html','/about.html','/contact.html','/learn.html',
                 '/gauge-finder.html','/always-stocked.html','/clinic-portal.html',
                 '/shop.html','/for/glp-1-injections.html',
                 '/shop/taping-supports.html','/tools/first-aid-kit-checklist.html',
