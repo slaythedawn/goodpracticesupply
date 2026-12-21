@@ -80,3 +80,25 @@ test('the selected barrel joins the hub and can be separated and rebuilt',()=>{
     assert.deepEqual(view(),joined);
   }
 });
+
+test('fixed barrels change girth independently of the needle and keep a fixed joint',()=>{
+  for(const size of ['27G × 13mm','31G × 6mm']){
+    const barrel=capacity=>geometry({device:'fixed',size,capacity});
+    const small=barrel('0.5mL'),large=barrel('1mL');
+    assert.ok(small.radius<large.radius);
+    assert.ok(inspect(small)().height<inspect(large)().height);
+    const shaft=[];
+    for(const {buffer,count,left,right} of [small,large]){
+      const tip=[];
+      // Only the steel shaft has a full metallic finish. The cover slides.
+      for(let i=0;i<count*12;i+=12)if(buffer[i+10]===1){
+        tip.push(buffer[i],buffer[i+1],buffer[i+2]);
+        // The reference is the stationary barrel in the centred model.
+        assert.ok(Math.abs(buffer[i+11]+(left+right)/2)<1e-6);
+      }
+      assert.ok(tip.length>24);
+      shaft.push(tip);
+    }
+    assert.deepEqual(shaft[0],shaft[1]);
+  }
+});

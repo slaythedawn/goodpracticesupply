@@ -5,20 +5,24 @@
   'use strict';
   const TAU = 2*Math.PI, RAD = Math.PI/180;
   const clamp = (x,a,b)=>Math.max(a,Math.min(x,b));
-  const mint=[.17,.65,.55,1,.62], dark=[.025,.18,.17,1,.34], pine=[.025,.38,.34,1,.58];
-  const ink=[.025,.14,.135,1,.08], ivory=[.91,.98,.97,1,.42], edge=[.59,.83,.81,1,.68];
-  const glass=[.49,.81,.79,.25,.96], rim=[.55,.82,.81,.73,.88], steel=[.54,.63,.66,1,1];
-  const cover=[.62,.82,.86,.19,.96];
-  const shadow=[.035,.10,.115,1,.14];
+  const dark=[.10,.14,.20,1,.34];
+  const ink=[.06,.12,.22,1,.08], ivory=[.94,.96,1,1,.42], edge=[.63,.76,.92,1,.68];
+  const glass=[.53,.74,.99,.24,.96], rim=[.62,.79,.97,.72,.88], steel=[.61,.67,.76,1,1];
+  const cover=[.68,.79,.94,.19,.96];
+  const shadow=[.045,.065,.12,1,.14];
   function geometry({device,size,connector,capacity}) {
     const fixed=device==='fixed', pen=device==='pen', bare=device==='barrel';
+    const accent=fixed?[1,.50,.105,1,.38]:pen?[.62,.48,.93,1,.55]:bare?[.90,.57,.64,1,.42]:[.34,.57,.96,1,.55];
+    const baseColour=fixed?[.83,.29,.055,1,.38]:pen?[.33,.23,.61,1,.46]:bare?[.62,.32,.43,1,.46]:[.12,.32,.69,1,.55];
     const paired=device==='separate' && !!connector && !!capacity, body=bare||fixed||paired;
     const found=/^(\d+)G × (\d+(?:\.\d+|\/2)?)(mm|in)$/.exec(size);
     const gauge=found ? +found[1] : pen?31:fixed?29:25;
     const len=found ? found[2]==='1/2'?.5:+found[2] : pen?5:fixed?8:1;
     const shaft=pen ? len*15 : fixed ? len*6.5 : len*114;
     const radius=pen ? (gauge===32?1.65:2.55) : fixed ? 1.48+(31-gauge)*.62 : 1.72+(27-gauge)*.58;
-    const barrelRadius=fixed?21:({1:17,3:23,5:28,10:34}[parseInt(capacity,10)]||24);
+    // The fixed product has two proposed capacities. Their different
+    // silhouettes are comparative, never volume or graduation scales.
+    const barrelRadius=fixed?(capacity==='0.5mL'?12.5:capacity==='1mL'?17.5:15):({1:17,3:23,5:28,10:34}[parseInt(capacity,10)]||24);
     const start=body?-194:pen?-70:0;
     const hub=paired?94:0, tip=fixed?112:pen?0:hub+76;
     const end=bare?115:tip+shaft+13;
@@ -85,7 +89,7 @@
       travel=plungerShift;
       // Thumb rest, cruciform shaft and dark elastomer piston.
       tube(-194,-188,r*1.19,ivory);
-      tube(-193,-191,r*1.22,mint);
+      tube(-193,-191,r*1.22,accent);
       tube(-188,-181,r*.65,edge);
       tube(-182,8,4,ivory);
       for(let j=0;j<4;j++){
@@ -119,13 +123,13 @@
           strip(-78+j*5,large?1.55:.82,r+.25,offset,large?1.02:j%2?.45:.62,ink);
         }
         strip(-78,151,r+.21,offset-.05,.035,ink);
-        strip(-77,29,r+.22,offset+1.34,.19,pine);
+        strip(-77,29,r+.22,offset+1.34,.19,baseColour);
         strip(-77,18,r+.23,offset+1.65,.08,ink);
       }
       if(fixed){
         tube(90,107,8.7,edge);
-        tube(101,109,9.2,pine);
-        band(108,113,8.8,3.2,mint);
+        tube(101,109,9.2,baseColour);
+        band(108,113,8.8,3.2,accent);
       } else {
         band(91,115,7,4.5,ivory);
         band(115,115,4.5,2.5,edge);
@@ -141,28 +145,28 @@
       travel=hubShift;
       if(pen){
         band(-70,-70,36,43,edge);
-        band(-70,-27,43,43,pine);
+        band(-70,-27,43,43,baseColour);
         band(-70,-26,36,36,ivory);
         band(-26,-26,36,0,edge);
         tube(-34,-18,2.3,steel);
         strip(-68,2.9,35.7,0,6*Math.PI,edge,1.5,29);
-        ribs(-68,-29,43,36,mint);
+        ribs(-68,-29,43,36,accent);
         tube(-32,-26,44,ivory);
         band(-26,-11,43,18,ivory);
         band(-11,-3,18,11,edge);
-        tube(-6,2,11,pine);
+        tube(-6,2,11,baseColour);
       }else if(!fixed){
         // Common illustrative hub, without a claim about two products fitting.
-        band(hub,hub,8,13,mint);
-        band(hub,hub+21,12,12,pine);
+        band(hub,hub,8,13,accent);
+        band(hub,hub+21,12,12,baseColour);
         band(hub,hub+21,8,7,edge);
         if(!paired)band(hub+20,hub+20,7.8,0,shadow);
-        tube(hub+18,hub+41,17,pine);
-        ribs(hub+20,hub+40,17,16,mint);
+        tube(hub+18,hub+41,17,baseColour);
+        ribs(hub+20,hub+40,17,16,accent);
         tube(hub+39,hub+43,17.75,edge);
-        band(hub+43,hub+60,17,9,mint);
+        band(hub+43,hub+60,17,9,accent);
         tube(hub+59,hub+74,9,edge);
-        band(hub+74,hub+77,9,4,pine);
+        band(hub+74,hub+77,9,4,baseColour);
       }
       // Sloping open tube with a visibly hollow bevel.
       const p=tip+shaft-radius*1.8;
@@ -172,12 +176,12 @@
         return point(p+1.8*y,y,Math.sin(a)*rad,1,-1.8,0)};
       for(let k=0;k<24;k++) face(ring(k,radius),ring(k+1,radius),ring(k+1,radius*.68),ring(k,radius*.68),ivory);
       travel=capShift;
-      const base=tip-7, cr=pen?14:11;
-      band(base,base+5,cr+.7,cr+.7,rim);
+      const base=tip-7, cr=pen?14:fixed?9.7:11;
+      band(base,base+5,cr+.7,cr+.7,fixed?baseColour:rim);
       band(base,base,cr+.7,cr-1,edge);
-      band(base+5,end-4,cr,cr*.74,cover);
-      band(end-4,end,cr*.74,cr*.54,rim);
-      band(end,end,cr*.54,0,rim);
+      band(base+5,end-4,cr,cr*.74,fixed?[1,.49,.076,.72,.44]:cover);
+      band(end-4,end,cr*.74,cr*.54,fixed?[1,.50,.105,.92,.38]:rim);
+      band(end,end,cr*.54,0,fixed?[1,.50,.105,.92,.38]:rim);
       for(let k=0;k<4;k++)strip(base+6,Math.min(9,shaft/4),cr-.4,TAU*k/4,.14,rim,.42);
     }
     const buffer=new Float32Array(solid.length+clear.length);
@@ -234,11 +238,11 @@
         float softbox=1.-smoothstep(.025,.14,abs(R.y-.61+.14*R.x));
         float bounce=1.-smoothstep(.018,.09,abs(R.y+.63-.1*R.x));
         float shine=gloss*(.61*sparkle+.54*softbox+.29*bounce+.14*grazing);
-        c+=shine*vec3(.92,1.,.99);
+        c+=shine*vec3(.99,1.,1.);
         c+=gloss*.06*max(0.,R.y);
         float alpha=col.a;
         if(col.a<.98){
-          c=mix(c,vec3(.12,.32,.32),grazing*.78);
+          c=mix(c,vec3(.14,.22,.36),grazing*.78);
           alpha=min(1.,alpha+grazing*.58+shine*.61);
         }
         gl_FragColor=vec4(c,alpha);

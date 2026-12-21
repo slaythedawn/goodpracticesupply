@@ -285,3 +285,74 @@ test('spin, zoom, edit and reset keep the completed model and exact alert in syn
   assert.deepEqual(events,[['gauge_finder_complete']]);
   state().reset();assert.equal(state().complete,false);
 });
+
+test('volume bands compare barrel capacity without inferring a needle, pack or unit conversion',()=>{
+  const {state,pick,events}=create();
+  pick(0,0);
+  const both=['0.5 mL','1 mL'];
+  const capacities=()=>Array.from(state().fixedChoices,o=>o.label);
+  assert.equal(state().choosingVolume,true);
+  assert.deepEqual(capacities(),both);
+  for(const [index,expected] of [both,['1 mL'],[],[]].entries()){
+    const band=state().volumeBands[index];
+    band.pick();
+    const view=state();
+    assert.equal(view.volumeBands[index].on,true);
+    assert.deepEqual(capacities(),expected);
+    assert.equal(view.capacity,'');
+    assert.equal(view.size,'');assert.equal(view.pack,'');
+    assert.equal(view.complete,false);assert.equal(view.selection,'/contact');
+    assert.equal(view.message.includes(band.label),false);
+    assert.doesNotMatch(view.message,/\d+\s*units?\b/i);
+    assert.deepEqual(events,[]);
+  }
+});
+
+test('a requested fixed barrel stays in the enquiry and never becomes a registration variant',()=>{
+  for(const [index,label] of [[0,'0.5 mL'],[0,'1 mL'],[1,'1 mL']]){
+    const {state,pick,events}=create();
+    pick(0,0);
+    const band=state().volumeBands[index];
+    band.pick();
+    state().fixedChoices.find(o=>o.label===label).pick();
+    assert.equal(state().choosingSize,true);
+    assert.equal(state().capacity,label.replace(' ',''));
+    assert.equal(state().size,'');assert.equal(state().pack,'');
+    assert.deepEqual(Array.from(state().visible,o=>o.label),products['u-100-insulin-syringes'].v);
+    pick(1,3);
+    assert.equal(state().complete,false);assert.deepEqual(events,[]);
+    pick(2,2);
+    assert.equal(state().selection,'/shop/syringes-needles/u-100-insulin-syringes#kit-31g-6mm--carton-of-500');
+    assert.ok(state().message.includes(label));
+    assert.equal(state().message.includes(band.label),false);
+    assert.doesNotMatch(state().message,/\d+\s*units?\b/i);
+    assert.deepEqual(events,[['gauge_finder_complete']]);
+    pick(0,1);
+    assert.equal(state().capacity,'');
+    assert.equal(state().message.includes(label),false);
+    pick(0,0);
+    assert.equal(state().capacity,'');
+    assert.equal(state().volumeBands.some(o=>o.on),false);
+  }
+});
+
+test('a fixed capacity lookup identifies a barrel only and reset discards the preference',()=>{
+  for(const [mark,count] of [['0.5mL',1],['1mL',3]]){
+    const {state,events}=create();
+    state().findNumber();
+    state().groups.flatMap(g=>g.items).find(o=>o.label===mark).pick();
+    assert.equal(state().matches.length,count);
+    assert.equal(state().matches[0].label,'U-100 fixed needle syringe');
+    state().matches[0].pick();
+    const view=state();
+    assert.equal(view.device,'fixed');assert.equal(view.capacity,mark);
+    assert.equal(view.choosingSize,true);
+    assert.equal(view.size,'');assert.equal(view.pack,'');
+    assert.deepEqual(Array.from(view.visible,o=>o.label),products['u-100-insulin-syringes'].v);
+    assert.equal(view.selection,'/contact');assert.equal(view.complete,false);
+    state().reset();
+    assert.equal(state().capacity,'');assert.equal(state().matches.length,0);
+    assert.equal(state().message.trim(),'Product enquiry');
+    assert.deepEqual(events,[]);
+  }
+});
