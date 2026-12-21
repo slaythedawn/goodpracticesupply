@@ -597,3 +597,84 @@ test('the additional syringe is a distinct pack and cancelling its edit restores
   assert.equal(state().message,single.message);
 });
 
+
+test('the preview keeps area, layer and equipment separate through review and back',()=>{
+  const {state,pick,events}=create();
+  assert.equal(state().pairedView,false);
+  state().viewRoutes();
+  assert.equal(state().pairedView,true);
+  state().showFat();
+  state().showArea();
+  state().areaOptions[2].pick();
+  assert.equal(state().mapView,true);
+  assert.equal(state().areaName,'Thigh');
+  state().previous();
+  assert.equal(state().mapView,false);
+  assert.equal(state().anatomyName,'Subcutaneous');
+  assert.equal(state().hasProduct,false);
+  assert.equal(state().areaName,'Thigh');
+  state().startProduct();
+  pick(0,1);pick(1,1);pick(2,0);
+  state().showTip();state().turn();state().zoomIn();
+  const saved=state();
+  assert.equal(saved.objectName,'Pen needle');
+  assert.equal(saved.registerLabel,'Register for stock alerts');
+  for(const [action,key] of [['showMuscle','muscle'],['showSkin','skin'],['showFat','fat']]){
+    state()[action]();
+    const v=state();
+    assert.equal(v.page,'review');
+    assert.equal(v.previewLayer,key);
+    assert.equal(v.pairedView,true);
+    assert.equal(v.areaName,'Thigh');
+    for(const k of ['modelSize','tipOnly','zoom','angle','selection','message'])assert.equal(v[k],saved[k]);
+  }
+  state().showArea();state().areaOptions[0].pick();state().ask();
+  assert.equal(state().page,'unsure');
+  state().previous();
+  assert.equal(state().page,'area');
+  state().areaNext();
+  assert.equal(state().previewLayer,'fat');
+  assert.doesNotMatch(state().anatomyLabel,/\.\./);
+  assert.equal(state().page,'review');
+  assert.equal(state().areaName,'Upper arm');
+  assert.equal(state().selection,saved.selection);
+  state().showFat();
+  assert.equal(state().mapView,true);
+  assert.equal(state().previewLayer,'');
+  assert.equal(state().message,saved.message);
+  assert.deepEqual(events,[['gauge_finder_complete']]);
+  state().reset();
+  assert.equal(state().region,'');
+  assert.equal(state().pairedView,false);
+  assert.equal(state().selection,'/contact');
+});
+
+test('an area without a route never implies a layer or a product and alerts stay pack specific',()=>{
+  const {state,pick,events}=create();
+  state().viewRoutes();state().showArea();state().areaOptions[1].pick();state().areaNext();
+  assert.equal(state().page,'product');
+  assert.equal(state().mapView,true);
+  assert.equal(state().previewLayer,'');
+  assert.equal(state().hasProduct,false);
+  pick(0,2);pick(1,2);
+  assert.equal(state().complete,false);
+  pick(2,0);
+  const original=state().selection;
+  state().startPair();state().fittings[0].pick();state().capacities[1].pick();
+  assert.equal(state().objectName,'Needle + 3mL syringe');
+  assert.equal(state().hasPairLink,false);
+  state().secondPacks[0].pick();
+  const pair=state();
+  assert.equal(pair.registerLabel,'Register for needle alerts');
+  assert.equal(pair.selection,original);
+  assert.equal(pair.secondLink,'/shop/syringes-needles/luer-lock-syringes#kit-3ml--box-of-100');
+  state().showSkin();
+  assert.equal(state().mapView,false);
+  assert.equal(state().previewLayer,'skin');
+  assert.equal(state().secondLink,pair.secondLink);
+  assert.equal(state().message,pair.message);
+  state().removePair();
+  assert.equal(state().registerLabel,'Register for stock alerts');
+  assert.equal(state().hasPairLink,false);
+  assert.deepEqual(events,[['gauge_finder_complete']]);
+});

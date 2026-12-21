@@ -679,6 +679,68 @@
   #finder .gf-checklist,#finder .gf-pref{font-size:14px}
   #finder .gf-ready .gf-cta{padding:12px 9px;font-size:15px;min-height:48px}
 }
+/* The model and the reference drawing have separate frames in one fixed stage. */
+#finder .gf-answer .gf-cross{display:block;padding:12px 16px}
+#finder .gf-answer .gf-definition{min-height:6.5em}
+#finder .gf-answer .gf-map .gf-chips{max-width:none;display:grid;grid-template-columns:repeat(2,minmax(0,1fr))}
+#finder .gf-answer .gf-map button{min-height:44px}
+#finder .gf-stage{aspect-ratio:1.72;background:none;--inset:37%;--tag:26px}
+#finder .gf-object{position:absolute;inset:0;background:radial-gradient(ellipse 39% 6% at 48% 93%,#11111130,transparent)}
+#finder .gf-stage .gf-object #gp-assembly{display:block;width:100%;height:100%;aspect-ratio:auto}
+#finder .gf-stage .gf-anatomy{position:absolute;inset:0 auto 0 0;width:var(--inset);padding:0 8px;display:flex;flex-direction:column;justify-content:center;gap:0;border:none;border-radius:8px}
+#finder .gf-anatomy-art{width:100%;height:calc(100% - var(--tag));min-height:0;padding-top:8px;display:flex;align-items:center;justify-content:center}
+#finder .gf-stage .gf-cutaway,#finder .gf-stage .gf-map,#finder .gf-stage .gf-body{width:100%;height:100%;max-width:180px;margin:0}
+#finder .gf-stage .gf-cutaway svg,#finder .gf-stage .gf-body>svg{display:block;width:100%;height:100%}
+#finder .gf-stage .gf-body{display:grid;grid-template-rows:minmax(0,1fr) auto}
+#finder .gf-stage .gf-body>div{font-size:12px}
+#finder .gf-anatomy[data-map=true] .gf-cutaway,#finder .gf-anatomy:not([data-map=true]) .gf-map{display:none}
+#finder .gf-anatomy .gf-location{display:none}
+#finder .gf-anatomy[data-map=false][data-area=true] .gf-location{display:block;line-height:1.25;font-size:12px;color:#444;text-align:center;padding-top:3px}
+#finder .gf-stage .gf-anatomy strong,#finder .gf-stage .gf-object-name{display:flex;align-items:center;justify-content:center;font-size:13px;font-weight:600;line-height:1.1;text-align:center;min-height:var(--tag)}
+#finder .gf-stage .gf-object-name{position:absolute;inset:auto 0 calc(-1 * var(--tag));pointer-events:none}
+#finder .gf-dashboard:has(.gf-how[open]) .gf-stage,#finder .gf-view[data-compare=true] .gf-stage{--model-left:calc(var(--inset) + 6px);--model-bottom:var(--tag);--reveal:visible;--display-alpha:1}
+#finder .gf-stage .gf-object{left:var(--model-left,0);bottom:var(--model-bottom,0)}
+#finder .gf-stage :is(.gf-anatomy,.gf-object-name){visibility:var(--reveal,hidden);opacity:var(--display-alpha,0)}
+#finder .gf-how .gf-link{font-size:15px;margin-bottom:6px}
+#finder .gf-ready{margin:12px 0 16px}
+#finder .gf-ready a.gf-cta{background:#074ada;color:#fff;display:grid;grid-template-columns:26px minmax(0,1fr) auto;gap:14px;border:0;text-align:left;padding:15px 18px;border-radius:10px;text-decoration:none;line-height:1.24}
+#finder .gf-ready a.gf-cta:hover{background:#0738a2;color:#fff}
+#finder .gf-ready a.gf-cta:focus-visible{outline:3px solid #111;outline-offset:3px}
+#finder .gf-ready a.gf-cta svg{width:26px;height:26px}
+#finder .gf-ready .gf-cta strong{display:block;font-weight:600;font-size:18px;letter-spacing:-.02em}
+#finder .gf-ready .gf-cta small{display:block;margin-top:3px;font-weight:400;font-size:14px}
+#finder .gf-ready .gf-cta>span:last-child{font-size:23px;font-weight:400}
+@keyframes gf-notify{0%{transform:translateY(6px) scale(.975);opacity:0}68%{transform:translateY(-1px) scale(1.007);opacity:1}100%{transform:none;opacity:1}}
+@media(prefers-reduced-motion:no-preference){
+  #finder .gf-stage .gf-object{transition:left .25s ease,bottom .25s ease}
+  #finder .gf-stage :is(.gf-anatomy,.gf-object-name){transition:opacity .11s ease,visibility .11s ease}
+  #finder .gf-view[data-compare=true] .gf-stage :is(.gf-anatomy,.gf-object-name),#finder .gf-dashboard:has(.gf-how[open]) .gf-stage :is(.gf-anatomy,.gf-object-name){transition-delay:.21s}
+  #finder .gf-ready a.gf-cta{animation:gf-notify .35s ease-out both;transition:background .15s ease}
+  #finder .gf-ready .gf-cta.gf-second{animation-delay:.07s}
+}
+@media(max-width:860px){
+  #finder .gf-stage{height:var(--gf-preview);aspect-ratio:auto;--tag:22px}
+  #finder .gf-stage .gf-anatomy{padding:0 3px}
+  #finder .gf-stage .gf-anatomy-art{padding-top:3px}
+  #finder .gf-stage .gf-anatomy strong,#finder .gf-stage .gf-object-name{font-size:12px}
+  #finder .gf-stage .gf-label{font-size:21px}
+  #finder .gf-stage .gf-label-bg{transform:scaleX(1.25);transform-origin:center}
+  #finder .gf-anatomy[data-map=false][data-area=true] .gf-location{font-size:11px}
+  #finder .gf-stage .gf-body>div{font-size:11px}
+}
+@media(max-width:540px){
+  #finder .gf-ready a.gf-cta{padding:13px 12px;gap:9px;grid-template-columns:22px minmax(0,1fr) auto}
+  #finder .gf-ready a.gf-cta svg{width:22px;height:22px}
+  #finder .gf-ready a.gf-cta strong{font-size:16px}
+  #finder .gf-ready a.gf-cta small{font-size:13px}
+}
+@media(max-width:359px){
+  #finder .gf-stage .gf-anatomy strong,#finder .gf-stage .gf-object-name{font-size:11px}
+  #finder .gf-stage .gf-label{font-size:25px}
+  #finder .gf-stage .gf-label-bg{transform:scaleX(1.46)}
+  #finder .gf-ready a.gf-cta strong{font-size:15px}
+}
+
 </style>
 </helmet>
 
@@ -819,35 +881,6 @@
             <button type="button" aria-pressed="{{ muscle }}" onClick="{{ showMuscle }}">Into muscle</button>
           </div>
           <div class="gf-cross" data-layer="{{ layer }}">
-            <div class="gf-cutaway">
-              <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 154" width="160" height="154" aria-hidden="true" fill="none" stroke-linecap="round" stroke-linejoin="round">
-  <path fill="#777" stroke="#555" d="M1 5Q1 1 6 1H154Q159 1 159 5V10Q151 6 143 10T127 10T111 10T95 10T79 10T63 10T47 10T31 10T15 10Q8 6 1 10Z"/>
-  <path stroke="#bbb" d="M5 4H155"/>
-  <g class="gf-band gf-skin">
-    <path class="gf-base" fill="#eee" stroke="#777" d="M1 10Q8 6 15 10T31 10T47 10T63 10T79 10T95 10T111 10T127 10T143 10T159 10V51Q139 57 119 52T79 52T39 52Q20 48 1 53Z"/>
-    <path class="gf-detail-line" stroke="#999" stroke-width="1.5" d="M5 17Q13 25 23 18T44 18T65 18T86 18T107 18T128 18T155 19M5 40C15 21 24 46 32 33S47 20 56 26M4 25C12 21 15 39 25 25S47 21 50 33M5 45Q14 38 25 44T47 44T69 44T91 44T113 44T135 44Q145 37 155 46M105 30C114 22 117 38 126 29S146 21 154 34M106 39Q115 44 122 36T138 33Q148 44 155 38"/>
-    <path class="gf-detail-line" stroke="#aaa" d="M7 15Q19 17 25 34T48 40M4 31Q11 37 19 28T33 18Q38 18 43 14M29 47Q34 36 45 36M108 17C119 16 127 39 136 39S147 23 155 24M48 14Q56 23 66 15T87 16T109 15M119 47Q125 39 134 46T152 44"/>
-    <rect class="gf-label-bg" x="43" y="19" width="74" height="24" rx="5" fill="#fff"/>
-    <text class="gf-label" x="80" y="37" text-anchor="middle" font-family="Archivo, Arial, sans-serif" font-size="17" font-weight="700" fill="#111">Dermis</text>
-  </g>
-  <g class="gf-band gf-fat">
-    <path class="gf-base" fill="#ccc" stroke="#777" d="M1 53Q20 48 39 52T79 52T119 52Q139 57 159 51V106Q140 101 119 105T79 105T39 105Q20 109 1 104Z"/>
-    <path class="gf-cell" fill="#f9f9f9" stroke="#999" d="M3 56Q7 52 16 53Q22 55 20 63Q19 71 9 71Q2 69 3 56ZM24 54Q38 49 40 60Q42 69 34 72Q22 73 22 63Q22 57 24 54ZM43 56Q51 52 58 57Q65 64 57 72Q47 77 43 69Q40 63 43 56ZM63 56Q78 51 80 60Q82 68 73 70Q62 72 61 62ZM84 55Q92 50 101 54Q108 61 100 69Q92 75 84 68Q80 63 84 55ZM106 56Q115 51 124 57Q131 64 124 71Q112 77 107 68Q104 62 106 56ZM130 57Q137 54 143 58Q148 66 141 71Q134 78 128 69Q127 61 130 57ZM146 56Q155 51 157 56V70Q148 74 146 66Z"/>
-    <path class="gf-cell" fill="#eee" stroke="#999" d="M3 71Q11 74 10 83T3 91ZM12 74Q19 66 27 73Q32 81 25 87Q15 93 11 83ZM32 75Q41 69 49 77Q54 86 44 90Q34 94 30 84ZM50 76Q59 68 67 76Q73 83 65 90Q55 95 52 86ZM96 75Q106 67 114 76Q119 84 112 90Q101 94 96 84ZM119 76Q128 69 136 76Q142 83 134 90Q123 95 118 86ZM142 75Q151 68 157 73V88Q150 94 142 89Q137 84 142 75Z"/>
-    <path class="gf-cell" fill="#fff" stroke="#999" d="M3 94Q13 84 21 92Q26 100 19 104Q9 105 3 101ZM25 91Q33 84 40 94Q43 102 34 104Q24 108 24 98ZM44 93Q53 86 60 94Q65 103 54 101Q40 103 44 93ZM64 93Q73 86 81 94Q85 106 75 103Q62 104 64 93ZM85 93Q92 86 102 94Q106 105 96 105Q83 106 85 93ZM106 94Q114 86 122 94Q127 103 114 103Q104 106 106 94ZM126 94Q136 86 142 94Q146 102 135 101Q124 102 126 94ZM146 94Q154 91 157 94V103Q141 102 146 94Z"/>
-    <rect class="gf-label-bg" x="55" y="67" width="50" height="24" rx="5" fill="#fff"/>
-    <text class="gf-label" x="80" y="85" text-anchor="middle" font-family="Archivo, Arial, sans-serif" font-size="17" font-weight="700" fill="#111">Fat</text>
-  </g>
-  <g class="gf-band gf-muscle">
-    <path class="gf-base" fill="#ddd" stroke="#777" d="M1 104Q20 109 39 105T79 105T119 105Q140 101 159 106V148Q159 153 154 153H6Q1 153 1 148Z"/>
-    <path class="gf-detail-line" stroke="#888" stroke-width="2" d="M4 115L36 108M4 125L85 108M4 135L139 106M4 145L156 112M24 151L156 122M70 151L156 132M116 151L156 142"/>
-    <path class="gf-detail-line" stroke="#999" stroke-width="1.2" d="M4 120L67 106M4 130L102 109M4 140L153 108M5 150L156 117M47 151L156 127M93 151L156 137M139 151L156 147"/>
-    <path class="gf-detail-line" stroke="#aaa" stroke-width="1.1" d="M6 108L15 150M12 110L21 150M18 110L27 150M24 110L33 150M30 110L39 150M36 109L45 150M42 109L51 150M48 108L57 150M54 107L63 150M60 107L69 150M66 108L75 150M72 108L81 150M78 109L87 150M84 110L93 150M90 110L99 150M96 110L105 150M102 110L111 150M108 109L117 150M114 109L123 150M120 108L129 150M126 108L135 150M132 107L141 150M138 107L147 150M144 108L153 150M150 109L156 136"/>
-    <rect class="gf-label-bg" x="43" y="117" width="74" height="24" rx="5" fill="#fff"/>
-    <text class="gf-label" x="80" y="135" text-anchor="middle" font-family="Archivo, Arial, sans-serif" font-size="17" font-weight="700" fill="#111">Muscle</text>
-  </g>
-</svg>
-            </div>
             <div class="gf-definition" aria-live="polite" aria-atomic="true">
               <h3>{{ layerTitle }}</h3>
               <p>{{ explanation }}</p>
@@ -855,129 +888,12 @@
           </div>
           <p class="gf-scale">Diagram not to scale. A route tells you the layer. Check your pack or ask your clinician for the gauge and length.</p>
 <sc-if value="{{ route }}" hint-placeholder-val="{{ false }}"><button type="button" class="gf-next" onClick="{{ startProduct }}">Match my equipment →</button></sc-if>
-<button type="button" class="gf-link" onClick="{{ showArea }}">I only know the body area</button> <button type="button" class="gf-link" onClick="{{ ask }}">I’m not sure</button>
+<button type="button" class="gf-link" onClick="{{ showArea }}">{{ areaLink }}</button> <button type="button" class="gf-link" onClick="{{ ask }}">I’m not sure</button>
             </div>
           </sc-if>
           <sc-if value="{{ screen.area }}" hint-placeholder-val="{{ false }}">
             <div class="gf-answer" data-question="area">
                   <div class="gf-map" data-region="{{ region }}">
-                    <div class="gf-body">
-                      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 450" width="240" height="225" aria-hidden="true" focusable="false" stroke="#4e4e4e" stroke-width="1.85" stroke-linejoin="round" stroke-linecap="round">
-<g transform="translate(120 0)">
-<ellipse cx="0" cy="430" rx="53" ry="6" stroke="none" fill="#1f1f1f" opacity=".1"/>
-<g>
-<path fill="#ececec" d="M0 225C5 244 5 267 10 287L12 305Q13 311 13 315C12 325 9 340 12 356C14 372 20 385 19 406L17 420Q14 430 21 430H39C44 430 44 426 41 422L32 410L30 406C31 376 39 360 37 338Q36 326 36 317L37 305C42 284 47 251 44 213L1 209Z"/>
-<path class="area-thigh" fill="#ececec" stroke="none" d="M0 225C5 244 5 267 10 287L12 305Q13 311 13 315Q24 312 36 317L37 305C42 284 47 251 44 213L1 209Z"/>
-<path stroke="none" opacity=".12" fill="#4e4e4e" d="M44 242C41 271 35 291 32 307C29 323 35 339 31 357L26 405L30 407C31 376 39 360 37 338Q36 326 36 317L37 305C42 284 45 264 44 242Z"/>
-<path stroke="none" opacity=".45" fill="#ffffff" d="M12 262C11 276 15 290 18 300L20 263ZM18 330Q12 342 19 371L22 348Z"/>
-<path stroke="#858585" stroke-width="1.35" fill="none" d="M16 311Q24 321 32 311M22 329L24 371M21 412L28 413"/>
-<path fill="#ececec" d="M39 83C51 83 57 91 59 103C62 117 65 118 68 130L76 158Q79 166 82 171C88 184 88 202 93 215C95 220 102 225 105 231L111 241Q111 244 108 243L102 237C104 245 105 252 106 258Q105 262 101 261C95 258 92 252 90 247L84 236Q82 231 82 221C78 211 68 199 64 183L61 168L58 159C52 144 47 142 44 132L35 105Z"/>
-<path class="area-arm" stroke="none" fill="#ececec" d="M39 83C51 83 57 91 59 103C62 117 65 118 68 130L76 158Q66 155 58 159C52 144 47 142 44 132L35 105Z"/>
-<path stroke="none" opacity=".12" fill="#4e4e4e" d="M42 116L46 116C48 134 56 144 59 155C66 162 68 184 75 199L86 220Q84 225 86 233L96 255Q91 248 84 236Q82 231 82 221C78 211 68 199 64 183L61 168L58 159C52 144 47 142 44 132Z"/>
-<path stroke="none" opacity=".45" fill="#ffffff" d="M56 116L72 154Q69 134 62 119ZM75 171Q84 181 88 209Q78 194 75 171Z"/>
-<path stroke="#858585" stroke-width="1.35" fill="none" d="M61 157Q64 156 70 159M95 240L101 255M84 221L90 218"/>
-</g>
-<g transform="scale(-1 1)">
-<path fill="#ececec" d="M0 225C5 244 5 267 10 287L12 305Q13 311 13 315C12 325 9 340 12 356C14 372 20 385 19 406L17 420Q14 430 21 430H39C44 430 44 426 41 422L32 410L30 406C31 376 39 360 37 338Q36 326 36 317L37 305C42 284 47 251 44 213L1 209Z"/>
-<path class="area-thigh" fill="#ececec" stroke="none" d="M0 225C5 244 5 267 10 287L12 305Q13 311 13 315Q24 312 36 317L37 305C42 284 47 251 44 213L1 209Z"/>
-<path stroke="none" opacity=".12" fill="#4e4e4e" d="M44 242C41 271 35 291 32 307C29 323 35 339 31 357L26 405L30 407C31 376 39 360 37 338Q36 326 36 317L37 305C42 284 45 264 44 242Z"/>
-<path stroke="none" opacity=".45" fill="#ffffff" d="M12 262C11 276 15 290 18 300L20 263ZM18 330Q12 342 19 371L22 348Z"/>
-<path stroke="#858585" stroke-width="1.35" fill="none" d="M16 311Q24 321 32 311M22 329L24 371M21 412L28 413"/>
-<path fill="#ececec" d="M39 83C51 83 57 91 59 103C62 117 65 118 68 130L76 158Q79 166 82 171C88 184 88 202 93 215C95 220 102 225 105 231L111 241Q111 244 108 243L102 237C104 245 105 252 106 258Q105 262 101 261C95 258 92 252 90 247L84 236Q82 231 82 221C78 211 68 199 64 183L61 168L58 159C52 144 47 142 44 132L35 105Z"/>
-<path class="area-arm" stroke="none" fill="#ececec" d="M39 83C51 83 57 91 59 103C62 117 65 118 68 130L76 158Q66 155 58 159C52 144 47 142 44 132L35 105Z"/>
-<path stroke="none" opacity=".12" fill="#4e4e4e" d="M42 116L46 116C48 134 56 144 59 155C66 162 68 184 75 199L86 220Q84 225 86 233L96 255Q91 248 84 236Q82 231 82 221C78 211 68 199 64 183L61 168L58 159C52 144 47 142 44 132Z"/>
-<path stroke="none" opacity=".45" fill="#ffffff" d="M56 116L72 154Q69 134 62 119ZM75 171Q84 181 88 209Q78 194 75 171Z"/>
-<path stroke="#858585" stroke-width="1.35" fill="none" d="M61 157Q64 156 70 159M95 240L101 255M84 221L90 218"/>
-</g>
-<path fill="#c9c9c9" d="M-38 180Q-46 201-44 255Q-25 259-6 255L-2 230Q0 226 2 230L6 255Q25 259 44 255Q46 201 38 180Z"/>
-<g>
-<path stroke="none" opacity=".12" fill="#4e4e4e" d="M34 185L39 254H44Q46 207 38 182Z"/>
-<path stroke="#858585" stroke-width="1.35" fill="none" d="M8 248Q25 251 42 248M32 191Q38 202 38 228"/>
-</g>
-<g transform="scale(-1 1)">
-<path stroke="none" opacity=".12" fill="#4e4e4e" d="M34 185L39 254H44Q46 207 38 182Z"/>
-<path stroke="#858585" stroke-width="1.35" fill="none" d="M8 248Q25 251 42 248M32 191Q38 202 38 228"/>
-</g>
-<path fill="#ececec" d="M-12 46L-12 62Q-12 71-25 75L-22 98H22L25 75Q12 71 12 62L12 46Z"/>
-<path stroke="none" opacity=".12" fill="#4e4e4e" d="M-12 47H12V62Q10 68 0 72L-12 65Z"/>
-<path fill="#e1e1e1" d="M-19 72Q-32 78-47 82Q-57 85-60 99L-64 113L-43 121L-40 111L-35 134C-29 151-31 161-38 183Q0 188 38 183C31 161 29 151 35 134L40 111L43 121L64 113L60 99Q57 85 47 82Q32 78 19 72C14 88-14 88-19 72Z"/>
-<path class="area-abdomen" stroke="none" fill="#e1e1e1" d="M-35 134C-29 151-31 161-38 183Q0 188 38 183C31 161 29 151 35 134Q0 142-35 134Z"/>
-<g>
-<path stroke="none" opacity=".12" fill="#4e4e4e" d="M40 111Q36 116 32 113Q33 120 27 126Q31 159 26 184L38 183C31 161 29 151 35 134ZM40 111Q42 107 45 102Q44 112 51 118L43 121Z"/>
-<path stroke="none" opacity=".45" fill="#ffffff" d="M29 83Q43 87 57 104Q55 89 46 87Z"/>
-<path stroke="#858585" stroke-width="1.35" fill="none" d="M44 115L61 109M40 110Q36 98 42 89M21 181L34 180"/>
-</g>
-<g transform="scale(-1 1)">
-<path stroke="none" opacity=".12" fill="#4e4e4e" d="M40 111Q36 116 32 113Q33 120 27 126Q31 159 26 184L38 183C31 161 29 151 35 134ZM40 111Q42 107 45 102Q44 112 51 118L43 121Z"/>
-<path stroke="none" opacity=".45" fill="#ffffff" d="M29 83Q43 87 57 104Q55 89 46 87Z"/>
-<path stroke="#858585" stroke-width="1.35" fill="none" d="M44 115L61 109M40 110Q36 98 42 89M21 181L34 180"/>
-</g>
-<path stroke="#858585" stroke-width="1.35" fill="none" d="M-23 75C-18 94 18 94 23 75M-28 129Q-22 134-17 134M17 134Q22 134 28 129"/>
-<path stroke="none" opacity=".45" fill="#ffffff" d="M-26 99Q-9 96-1 100L-24 116ZM-24 141L-23 169Q-17 154-16 141Z"/>
-<path fill="#ececec" d="M-20 35Q-24 32-21 41L-18 46Q-15 54-7 60Q0 65 7 60Q15 54 18 46L21 41Q24 32 20 35C21 17 13 12 0 12C-13 12-21 17-20 35Z"/>
-<path stroke="none" opacity=".12" fill="#4e4e4e" d="M17 26Q18 52 0 62Q9 63 18 46L20 35Z"/>
-<path stroke="#858585" stroke-width="1.35" fill="none" d="M-12 34Q-8 32-5 34M5 34Q8 32 12 34M0 37L-2 44L1 45M-5 50Q0 53 5 50"/>
-<path fill="#787878" d="M-19 37Q-24 18-14 13Q-7 7 4 10Q14 10 16 17Q23 20 19 37L15 33L13 24Q3 29-12 25L-15 34Z"/>
-<path stroke="#858585" stroke-width="1.35" fill="none" d="M-14 21Q-9 13 2 14"/>
-</g>
-<g transform="translate(360 0)">
-<ellipse cx="0" cy="430" rx="53" ry="6" stroke="none" fill="#1f1f1f" opacity=".1"/>
-<g>
-<path fill="#ececec" d="M0 225C5 244 5 267 10 287L12 305Q13 311 13 315C12 325 9 340 12 356C14 372 20 385 19 406L18 417L18 426Q18 430 23 430H33Q40 430 39 425L30 410L30 406C31 376 39 360 37 338Q36 326 36 317L37 305C42 284 47 251 44 213L1 209Z"/>
-<path class="area-thigh" fill="#ececec" stroke="none" d="M0 225C5 244 5 267 10 287L12 305Q13 311 13 315Q24 312 36 317L37 305C42 284 47 251 44 213L1 209Z"/>
-<path stroke="none" opacity=".12" fill="#4e4e4e" d="M44 242C41 271 35 291 32 307C29 323 35 339 31 357L26 405L30 407C31 376 39 360 37 338Q36 326 36 317L37 305C42 284 45 264 44 242Z"/>
-<path stroke="none" opacity=".45" fill="#ffffff" d="M12 262C11 276 15 290 18 300L20 263ZM18 330Q12 342 19 371L22 348Z"/>
-<path stroke="#858585" stroke-width="1.35" fill="none" d="M15 316Q24 311 33 316M26 330Q20 343 25 358M19 418Q24 411 31 418"/>
-<path fill="#ececec" d="M39 83C51 83 57 91 59 103C62 117 65 118 68 130L76 158Q79 166 82 171C88 184 88 202 93 215C95 220 102 225 105 231L111 241Q111 244 108 243L102 237C104 245 105 252 106 258Q105 262 101 261C95 258 92 252 90 247L84 236Q82 231 82 221C78 211 68 199 64 183L61 168L58 159C52 144 47 142 44 132L35 105Z"/>
-<path class="area-arm" stroke="none" fill="#ececec" d="M39 83C51 83 57 91 59 103C62 117 65 118 68 130L76 158Q66 155 58 159C52 144 47 142 44 132L35 105Z"/>
-<path stroke="none" opacity=".12" fill="#4e4e4e" d="M42 116L46 116C48 134 56 144 59 155C66 162 68 184 75 199L86 220Q84 225 86 233L96 255Q91 248 84 236Q82 231 82 221C78 211 68 199 64 183L61 168L58 159C52 144 47 142 44 132Z"/>
-<path stroke="none" opacity=".45" fill="#ffffff" d="M56 116L72 154Q69 134 62 119ZM75 171Q84 181 88 209Q78 194 75 171Z"/>
-<path stroke="#858585" stroke-width="1.35" fill="none" d="M63 156Q71 154 73 160M97 239L102 254M83 219L90 216"/>
-</g>
-<g transform="scale(-1 1)">
-<path fill="#ececec" d="M0 225C5 244 5 267 10 287L12 305Q13 311 13 315C12 325 9 340 12 356C14 372 20 385 19 406L18 417L18 426Q18 430 23 430H33Q40 430 39 425L30 410L30 406C31 376 39 360 37 338Q36 326 36 317L37 305C42 284 47 251 44 213L1 209Z"/>
-<path class="area-thigh" fill="#ececec" stroke="none" d="M0 225C5 244 5 267 10 287L12 305Q13 311 13 315Q24 312 36 317L37 305C42 284 47 251 44 213L1 209Z"/>
-<path stroke="none" opacity=".12" fill="#4e4e4e" d="M44 242C41 271 35 291 32 307C29 323 35 339 31 357L26 405L30 407C31 376 39 360 37 338Q36 326 36 317L37 305C42 284 45 264 44 242Z"/>
-<path stroke="none" opacity=".45" fill="#ffffff" d="M12 262C11 276 15 290 18 300L20 263ZM18 330Q12 342 19 371L22 348Z"/>
-<path stroke="#858585" stroke-width="1.35" fill="none" d="M15 316Q24 311 33 316M26 330Q20 343 25 358M19 418Q24 411 31 418"/>
-<path fill="#ececec" d="M39 83C51 83 57 91 59 103C62 117 65 118 68 130L76 158Q79 166 82 171C88 184 88 202 93 215C95 220 102 225 105 231L111 241Q111 244 108 243L102 237C104 245 105 252 106 258Q105 262 101 261C95 258 92 252 90 247L84 236Q82 231 82 221C78 211 68 199 64 183L61 168L58 159C52 144 47 142 44 132L35 105Z"/>
-<path class="area-arm" stroke="none" fill="#ececec" d="M39 83C51 83 57 91 59 103C62 117 65 118 68 130L76 158Q66 155 58 159C52 144 47 142 44 132L35 105Z"/>
-<path stroke="none" opacity=".12" fill="#4e4e4e" d="M42 116L46 116C48 134 56 144 59 155C66 162 68 184 75 199L86 220Q84 225 86 233L96 255Q91 248 84 236Q82 231 82 221C78 211 68 199 64 183L61 168L58 159C52 144 47 142 44 132Z"/>
-<path stroke="none" opacity=".45" fill="#ffffff" d="M56 116L72 154Q69 134 62 119ZM75 171Q84 181 88 209Q78 194 75 171Z"/>
-<path stroke="#858585" stroke-width="1.35" fill="none" d="M63 156Q71 154 73 160M97 239L102 254M83 219L90 216"/>
-</g>
-<path fill="#c9c9c9" d="M-38 180Q-46 201-44 255Q-25 259-6 255L-2 230Q0 226 2 230L6 255Q25 259 44 255Q46 201 38 180Z"/>
-<path class="area-hip" stroke="none" fill="#c9c9c9" d="M-38 182C-40 189-44 199-44 213L-44 226Q0 232 44 226L44 213C44 199 40 189 38 182Z"/>
-<g>
-<path stroke="none" opacity=".12" fill="#4e4e4e" d="M34 185L39 254H44Q46 207 38 182Z"/>
-<path stroke="#858585" stroke-width="1.35" fill="none" d="M8 248Q25 251 42 248M32 191Q38 202 38 228"/>
-</g>
-<g transform="scale(-1 1)">
-<path stroke="none" opacity=".12" fill="#4e4e4e" d="M34 185L39 254H44Q46 207 38 182Z"/>
-<path stroke="#858585" stroke-width="1.35" fill="none" d="M8 248Q25 251 42 248M32 191Q38 202 38 228"/>
-</g>
-<path fill="#ececec" d="M-12 46L-12 62Q-12 71-25 75L-22 98H22L25 75Q12 71 12 62L12 46Z"/>
-<path stroke="none" opacity=".12" fill="#4e4e4e" d="M-12 47H12V62Q10 68 0 72L-12 65Z"/>
-<path fill="#e1e1e1" d="M-19 72Q-32 78-47 82Q-57 85-60 99L-64 113L-43 121L-40 111L-35 134C-29 151-31 161-38 183Q0 188 38 183C31 161 29 151 35 134L40 111L43 121L64 113L60 99Q57 85 47 82Q32 78 19 72Q0 78-19 72Z"/>
-<g>
-<path stroke="none" opacity=".12" fill="#4e4e4e" d="M40 111Q36 116 32 113Q33 120 27 126Q31 159 26 184L38 183C31 161 29 151 35 134ZM40 111Q42 107 45 102Q44 112 51 118L43 121Z"/>
-<path stroke="none" opacity=".45" fill="#ffffff" d="M29 83Q43 87 57 104Q55 89 46 87Z"/>
-<path stroke="#858585" stroke-width="1.35" fill="none" d="M44 115L61 109M40 110Q36 98 42 89M21 181L34 180"/>
-</g>
-<g transform="scale(-1 1)">
-<path stroke="none" opacity=".12" fill="#4e4e4e" d="M40 111Q36 116 32 113Q33 120 27 126Q31 159 26 184L38 183C31 161 29 151 35 134ZM40 111Q42 107 45 102Q44 112 51 118L43 121Z"/>
-<path stroke="none" opacity=".45" fill="#ffffff" d="M29 83Q43 87 57 104Q55 89 46 87Z"/>
-<path stroke="#858585" stroke-width="1.35" fill="none" d="M44 115L61 109M40 110Q36 98 42 89M21 181L34 180"/>
-</g>
-<path stroke="#858585" stroke-width="1.35" fill="none" d="M-23 75Q0 84 23 75M-30 96Q-15 97-8 116M30 96Q15 97 8 116M0 89V121"/>
-<path stroke="none" opacity=".45" fill="#ffffff" d="M-26 99Q-9 96-1 100L-24 116ZM-24 141L-23 169Q-17 154-16 141Z"/>
-<path fill="#ececec" d="M-20 35Q-24 32-21 41L-18 46Q-15 54-7 60Q0 65 7 60Q15 54 18 46L21 41Q24 32 20 35C21 17 13 12 0 12C-13 12-21 17-20 35Z"/>
-<path fill="#787878" d="M-19 37Q-24 18-14 13Q-7 7 4 10Q14 10 16 17Q23 20 19 37L15 43Q11 48 11 54Q0 50-11 54Q-11 48-15 43Z"/>
-<path stroke="#858585" stroke-width="1.35" fill="none" d="M-14 21Q-9 13 2 14"/>
-</g>
-</svg>
-                      <div><span>Front</span><span>Back</span></div>
-                    </div>
                     <div class="gf-chips" role="group" aria-label="Body area in your instructions">
                       <sc-for list="{{ areaOptions }}" as="a" hint-placeholder-count="5">
                         <button type="button" onClick="{{ a.pick }}" aria-pressed="{{ a.on }}">{{ a.label }}</button>
@@ -986,7 +902,9 @@
                   </div>
                   <div aria-live="polite"><strong>{{ areaTitle }}</strong><p>{{ areaNote }}</p></div>
                   <p>The shading shows a broad area only. Ask your clinician to show you the exact spot and confirm the tissue layer, gauge and length.</p>
-<button type="button" class="gf-next" onClick="{{ startProduct }}">Match my equipment →</button> <button type="button" class="gf-link" onClick="{{ ask }}">What should I ask?</button>
+<button type="button" class="gf-next" onClick="{{ areaNext }}">{{ areaAction }}</button>
+<sc-if value="{{ fromRoutes }}" hint-placeholder-val="{{ false }}"><button type="button" class="gf-link" onClick="{{ previous }}">Compare tissue layers</button></sc-if>
+<button type="button" class="gf-link" onClick="{{ ask }}">What should I ask?</button>
             </div>
           </sc-if>
           <sc-if value="{{ screen.unsure }}" hint-placeholder-val="{{ false }}">
@@ -1191,6 +1109,24 @@
               <sc-if value="{{ hasExtras }}" hint-placeholder-val="{{ false }}">
                 <p class="gf-checklist">Separate enquiries · {{ extraNames }}</p>
               </sc-if>
+              <div class="gf-ready">
+                <a id="gf-next" class="gf-cta" data-cta target="_blank" rel="noopener" href="{{ selection }}">
+                    <svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true"><path d="M5.5 10a6.5 6.5 0 0 1 13 0c0 5 2.5 5.5 2.5 7.5H3c0-2 2.5-2.5 2.5-7.5ZM9.5 20a3 3 0 0 0 5 0M12 2v1"/></svg>
+                    <span><strong>{{ registerLabel }}</strong><small>{{ size }} · {{ pack }}</small></span>
+                    <span aria-hidden="true">↗</span>
+                  </a>
+                <sc-if value="{{ hasPairLink }}" hint-placeholder-val="{{ false }}">
+                  <a class="gf-cta gf-second" href="{{ secondLink }}" target="_blank" rel="noopener">
+                    <svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true"><path d="M5.5 10a6.5 6.5 0 0 1 13 0c0 5 2.5 5.5 2.5 7.5H3c0-2 2.5-2.5 2.5-7.5ZM9.5 20a3 3 0 0 0 5 0M12 2v1"/></svg>
+                    <span><strong>Register for syringe alerts</strong><small>{{ pairCapacity }} · {{ secondPack }}</small></span>
+                    <span aria-hidden="true">↗</span>
+                  </a>
+                </sc-if>
+                <div class="gf-status">Ordering is not open yet. Each link opens the selected pack in a new tab.</div>
+                <sc-if value="{{ hasPreference }}" hint-placeholder-val="{{ false }}">
+                  <div class="gf-pref">Registration covers the needle size and pack only. <a href="/contact" target="_blank" rel="noopener">Ask about the barrel ↗</a></div>
+                </sc-if>
+              </div>
               <details class="gf-how">
                 <summary>Where and how do I inject?</summary>
                 <p>Follow the instructions for your medicine and device. Ask your prescriber or pharmacist to show you the exact spot and technique. {{ deviceCheck }}</p>
@@ -1206,22 +1142,13 @@
                     <p>{{ explanation }}</p>
                   </div>
                 </sc-if>
+                <button type="button" class="gf-link" onClick="{{ showArea }}">{{ areaLink }}</button>
                 <p>The route describes a layer. It can’t confirm the exact spot or whether this kit is suitable.</p>
                 <a href="https://www.tga.gov.au/products/regulations-all-products/about-australian-register-therapeutic-goods-artg/consumer-medicine-information-cmi" target="_blank" rel="noopener noreferrer">Find a medicine leaflet on the TGA website ↗</a>
                 <sc-if value="{{ needleGuide }}" hint-placeholder-val="{{ false }}"><a href="/learn/needle-numbers-explained" target="_blank" rel="noopener">Check the needle label ↗</a></sc-if>
                 <sc-if value="{{ barrelGuide }}" hint-placeholder-val="{{ false }}"><a href="/learn/reading-a-syringe" target="_blank" rel="noopener">Read the syringe markings ↗</a></sc-if>
                 <a href="/learn/sharps-disposal-australia" target="_blank" rel="noopener">Find a sharps disposal point ↗</a>
               </details>
-              <div class="gf-ready">
-                <a id="gf-next" class="gf-cta" data-cta target="_blank" rel="noopener" href="{{ selection }}">{{ registerLabel }} <span aria-hidden="true">↗</span></a>
-                <sc-if value="{{ hasPairLink }}" hint-placeholder-val="{{ false }}">
-                  <a class="gf-cta gf-second" href="{{ secondLink }}" target="_blank" rel="noopener">Register interest in the syringes ↗</a>
-                </sc-if>
-                <div class="gf-status">Ordering is not open yet. Each link opens the selected pack in a new tab.</div>
-                <sc-if value="{{ hasPreference }}" hint-placeholder-val="{{ false }}">
-                  <div class="gf-pref">Registration covers the needle size and pack only. <a href="/contact" target="_blank" rel="noopener">Ask about the barrel ↗</a></div>
-                </sc-if>
-              </div>
               <div class="gf-edits"><button type="button" class="gf-link" onClick="{{ steps.0.edit }}">Edit product</button><sc-if value="{{ fixedItem }}" hint-placeholder-val="{{ false }}"><button type="button" class="gf-link" onClick="{{ openVolume }}">Edit barrel</button></sc-if><button type="button" class="gf-link" onClick="{{ steps.1.edit }}">Edit size</button><button type="button" class="gf-link" onClick="{{ steps.2.edit }}">Edit pack</button></div>
               <sc-if value="{{ showBarrels }}" hint-placeholder-val="{{ false }}"><button type="button" class="gf-link" onClick="{{ startPair }}">{{ pairButton }}</button><sc-if value="{{ hasPairLink }}" hint-placeholder-val="{{ false }}"><button type="button" class="gf-link" onClick="{{ removePair }}">Remove syringe</button></sc-if></sc-if>
               <div class="gf-kit">
@@ -1248,7 +1175,7 @@
         </div>
         <div class="gf-right">
         <div class="gf-studio">
-          <div class="gf-view" data-kind="{{ device }}" data-tools="{{ tools }}" data-diagram="{{ diagramType }}">
+          <div class="gf-view" data-kind="{{ device }}" data-compare="{{ pairedView }}" data-tools="{{ tools }}" data-diagram="{{ diagramType }}">
             <div class="gf-caption"><span>{{ modelTitle }}</span><span>{{ modelTag }}</span></div>
             <sc-if value="{{ penModel }}" hint-placeholder-val="{{ false }}">
               <div class="gf-pen-views" role="group" aria-label="Pen view">
@@ -1257,11 +1184,168 @@
               </div>
             </sc-if>
             <div class="gf-stage">
+              <div class="gf-anatomy gf-cross" data-layer="{{ previewLayer }}" data-map="{{ mapView }}" data-area="{{ hasArea }}" role="img" aria-label="{{ anatomyLabel }}">
+                <span class="gf-location">{{ areaName }}</span>
+                <div class="gf-anatomy-art">
+            <div class="gf-cutaway">
+              <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 154" width="160" height="154" aria-hidden="true" fill="none" stroke-linecap="round" stroke-linejoin="round">
+  <path fill="#777" stroke="#555" d="M1 5Q1 1 6 1H154Q159 1 159 5V10Q151 6 143 10T127 10T111 10T95 10T79 10T63 10T47 10T31 10T15 10Q8 6 1 10Z"/>
+  <path stroke="#bbb" d="M5 4H155"/>
+  <g class="gf-band gf-skin">
+    <path class="gf-base" fill="#eee" stroke="#777" d="M1 10Q8 6 15 10T31 10T47 10T63 10T79 10T95 10T111 10T127 10T143 10T159 10V51Q139 57 119 52T79 52T39 52Q20 48 1 53Z"/>
+    <path class="gf-detail-line" stroke="#999" stroke-width="1.5" d="M5 17Q13 25 23 18T44 18T65 18T86 18T107 18T128 18T155 19M5 40C15 21 24 46 32 33S47 20 56 26M4 25C12 21 15 39 25 25S47 21 50 33M5 45Q14 38 25 44T47 44T69 44T91 44T113 44T135 44Q145 37 155 46M105 30C114 22 117 38 126 29S146 21 154 34M106 39Q115 44 122 36T138 33Q148 44 155 38"/>
+    <path class="gf-detail-line" stroke="#aaa" d="M7 15Q19 17 25 34T48 40M4 31Q11 37 19 28T33 18Q38 18 43 14M29 47Q34 36 45 36M108 17C119 16 127 39 136 39S147 23 155 24M48 14Q56 23 66 15T87 16T109 15M119 47Q125 39 134 46T152 44"/>
+    <rect class="gf-label-bg" x="43" y="19" width="74" height="24" rx="5" fill="#fff"/>
+    <text class="gf-label" x="80" y="37" text-anchor="middle" font-family="Archivo, Arial, sans-serif" font-size="17" font-weight="700" fill="#111">Dermis</text>
+  </g>
+  <g class="gf-band gf-fat">
+    <path class="gf-base" fill="#ccc" stroke="#777" d="M1 53Q20 48 39 52T79 52T119 52Q139 57 159 51V106Q140 101 119 105T79 105T39 105Q20 109 1 104Z"/>
+    <path class="gf-cell" fill="#f9f9f9" stroke="#999" d="M3 56Q7 52 16 53Q22 55 20 63Q19 71 9 71Q2 69 3 56ZM24 54Q38 49 40 60Q42 69 34 72Q22 73 22 63Q22 57 24 54ZM43 56Q51 52 58 57Q65 64 57 72Q47 77 43 69Q40 63 43 56ZM63 56Q78 51 80 60Q82 68 73 70Q62 72 61 62ZM84 55Q92 50 101 54Q108 61 100 69Q92 75 84 68Q80 63 84 55ZM106 56Q115 51 124 57Q131 64 124 71Q112 77 107 68Q104 62 106 56ZM130 57Q137 54 143 58Q148 66 141 71Q134 78 128 69Q127 61 130 57ZM146 56Q155 51 157 56V70Q148 74 146 66Z"/>
+    <path class="gf-cell" fill="#eee" stroke="#999" d="M3 71Q11 74 10 83T3 91ZM12 74Q19 66 27 73Q32 81 25 87Q15 93 11 83ZM32 75Q41 69 49 77Q54 86 44 90Q34 94 30 84ZM50 76Q59 68 67 76Q73 83 65 90Q55 95 52 86ZM96 75Q106 67 114 76Q119 84 112 90Q101 94 96 84ZM119 76Q128 69 136 76Q142 83 134 90Q123 95 118 86ZM142 75Q151 68 157 73V88Q150 94 142 89Q137 84 142 75Z"/>
+    <path class="gf-cell" fill="#fff" stroke="#999" d="M3 94Q13 84 21 92Q26 100 19 104Q9 105 3 101ZM25 91Q33 84 40 94Q43 102 34 104Q24 108 24 98ZM44 93Q53 86 60 94Q65 103 54 101Q40 103 44 93ZM64 93Q73 86 81 94Q85 106 75 103Q62 104 64 93ZM85 93Q92 86 102 94Q106 105 96 105Q83 106 85 93ZM106 94Q114 86 122 94Q127 103 114 103Q104 106 106 94ZM126 94Q136 86 142 94Q146 102 135 101Q124 102 126 94ZM146 94Q154 91 157 94V103Q141 102 146 94Z"/>
+    <rect class="gf-label-bg" x="55" y="67" width="50" height="24" rx="5" fill="#fff"/>
+    <text class="gf-label" x="80" y="85" text-anchor="middle" font-family="Archivo, Arial, sans-serif" font-size="17" font-weight="700" fill="#111">Fat</text>
+  </g>
+  <g class="gf-band gf-muscle">
+    <path class="gf-base" fill="#ddd" stroke="#777" d="M1 104Q20 109 39 105T79 105T119 105Q140 101 159 106V148Q159 153 154 153H6Q1 153 1 148Z"/>
+    <path class="gf-detail-line" stroke="#888" stroke-width="2" d="M4 115L36 108M4 125L85 108M4 135L139 106M4 145L156 112M24 151L156 122M70 151L156 132M116 151L156 142"/>
+    <path class="gf-detail-line" stroke="#999" stroke-width="1.2" d="M4 120L67 106M4 130L102 109M4 140L153 108M5 150L156 117M47 151L156 127M93 151L156 137M139 151L156 147"/>
+    <path class="gf-detail-line" stroke="#aaa" stroke-width="1.1" d="M6 108L15 150M12 110L21 150M18 110L27 150M24 110L33 150M30 110L39 150M36 109L45 150M42 109L51 150M48 108L57 150M54 107L63 150M60 107L69 150M66 108L75 150M72 108L81 150M78 109L87 150M84 110L93 150M90 110L99 150M96 110L105 150M102 110L111 150M108 109L117 150M114 109L123 150M120 108L129 150M126 108L135 150M132 107L141 150M138 107L147 150M144 108L153 150M150 109L156 136"/>
+    <rect class="gf-label-bg" x="43" y="117" width="74" height="24" rx="5" fill="#fff"/>
+    <text class="gf-label" x="80" y="135" text-anchor="middle" font-family="Archivo, Arial, sans-serif" font-size="17" font-weight="700" fill="#111">Muscle</text>
+  </g>
+</svg>
+            </div>
+                  <div class="gf-map" data-region="{{ region }}">
+                    <div class="gf-body">
+                      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 450" width="240" height="225" aria-hidden="true" focusable="false" stroke="#4e4e4e" stroke-width="1.85" stroke-linejoin="round" stroke-linecap="round">
+<g transform="translate(120 0)">
+<ellipse cx="0" cy="430" rx="53" ry="6" stroke="none" fill="#1f1f1f" opacity=".1"/>
+<g>
+<path fill="#ececec" d="M0 225C5 244 5 267 10 287L12 305Q13 311 13 315C12 325 9 340 12 356C14 372 20 385 19 406L17 420Q14 430 21 430H39C44 430 44 426 41 422L32 410L30 406C31 376 39 360 37 338Q36 326 36 317L37 305C42 284 47 251 44 213L1 209Z"/>
+<path class="area-thigh" fill="#ececec" stroke="none" d="M0 225C5 244 5 267 10 287L12 305Q13 311 13 315Q24 312 36 317L37 305C42 284 47 251 44 213L1 209Z"/>
+<path stroke="none" opacity=".12" fill="#4e4e4e" d="M44 242C41 271 35 291 32 307C29 323 35 339 31 357L26 405L30 407C31 376 39 360 37 338Q36 326 36 317L37 305C42 284 45 264 44 242Z"/>
+<path stroke="none" opacity=".45" fill="#ffffff" d="M12 262C11 276 15 290 18 300L20 263ZM18 330Q12 342 19 371L22 348Z"/>
+<path stroke="#858585" stroke-width="1.35" fill="none" d="M16 311Q24 321 32 311M22 329L24 371M21 412L28 413"/>
+<path fill="#ececec" d="M39 83C51 83 57 91 59 103C62 117 65 118 68 130L76 158Q79 166 82 171C88 184 88 202 93 215C95 220 102 225 105 231L111 241Q111 244 108 243L102 237C104 245 105 252 106 258Q105 262 101 261C95 258 92 252 90 247L84 236Q82 231 82 221C78 211 68 199 64 183L61 168L58 159C52 144 47 142 44 132L35 105Z"/>
+<path class="area-arm" stroke="none" fill="#ececec" d="M39 83C51 83 57 91 59 103C62 117 65 118 68 130L76 158Q66 155 58 159C52 144 47 142 44 132L35 105Z"/>
+<path stroke="none" opacity=".12" fill="#4e4e4e" d="M42 116L46 116C48 134 56 144 59 155C66 162 68 184 75 199L86 220Q84 225 86 233L96 255Q91 248 84 236Q82 231 82 221C78 211 68 199 64 183L61 168L58 159C52 144 47 142 44 132Z"/>
+<path stroke="none" opacity=".45" fill="#ffffff" d="M56 116L72 154Q69 134 62 119ZM75 171Q84 181 88 209Q78 194 75 171Z"/>
+<path stroke="#858585" stroke-width="1.35" fill="none" d="M61 157Q64 156 70 159M95 240L101 255M84 221L90 218"/>
+</g>
+<g transform="scale(-1 1)">
+<path fill="#ececec" d="M0 225C5 244 5 267 10 287L12 305Q13 311 13 315C12 325 9 340 12 356C14 372 20 385 19 406L17 420Q14 430 21 430H39C44 430 44 426 41 422L32 410L30 406C31 376 39 360 37 338Q36 326 36 317L37 305C42 284 47 251 44 213L1 209Z"/>
+<path class="area-thigh" fill="#ececec" stroke="none" d="M0 225C5 244 5 267 10 287L12 305Q13 311 13 315Q24 312 36 317L37 305C42 284 47 251 44 213L1 209Z"/>
+<path stroke="none" opacity=".12" fill="#4e4e4e" d="M44 242C41 271 35 291 32 307C29 323 35 339 31 357L26 405L30 407C31 376 39 360 37 338Q36 326 36 317L37 305C42 284 45 264 44 242Z"/>
+<path stroke="none" opacity=".45" fill="#ffffff" d="M12 262C11 276 15 290 18 300L20 263ZM18 330Q12 342 19 371L22 348Z"/>
+<path stroke="#858585" stroke-width="1.35" fill="none" d="M16 311Q24 321 32 311M22 329L24 371M21 412L28 413"/>
+<path fill="#ececec" d="M39 83C51 83 57 91 59 103C62 117 65 118 68 130L76 158Q79 166 82 171C88 184 88 202 93 215C95 220 102 225 105 231L111 241Q111 244 108 243L102 237C104 245 105 252 106 258Q105 262 101 261C95 258 92 252 90 247L84 236Q82 231 82 221C78 211 68 199 64 183L61 168L58 159C52 144 47 142 44 132L35 105Z"/>
+<path class="area-arm" stroke="none" fill="#ececec" d="M39 83C51 83 57 91 59 103C62 117 65 118 68 130L76 158Q66 155 58 159C52 144 47 142 44 132L35 105Z"/>
+<path stroke="none" opacity=".12" fill="#4e4e4e" d="M42 116L46 116C48 134 56 144 59 155C66 162 68 184 75 199L86 220Q84 225 86 233L96 255Q91 248 84 236Q82 231 82 221C78 211 68 199 64 183L61 168L58 159C52 144 47 142 44 132Z"/>
+<path stroke="none" opacity=".45" fill="#ffffff" d="M56 116L72 154Q69 134 62 119ZM75 171Q84 181 88 209Q78 194 75 171Z"/>
+<path stroke="#858585" stroke-width="1.35" fill="none" d="M61 157Q64 156 70 159M95 240L101 255M84 221L90 218"/>
+</g>
+<path fill="#c9c9c9" d="M-38 180Q-46 201-44 255Q-25 259-6 255L-2 230Q0 226 2 230L6 255Q25 259 44 255Q46 201 38 180Z"/>
+<g>
+<path stroke="none" opacity=".12" fill="#4e4e4e" d="M34 185L39 254H44Q46 207 38 182Z"/>
+<path stroke="#858585" stroke-width="1.35" fill="none" d="M8 248Q25 251 42 248M32 191Q38 202 38 228"/>
+</g>
+<g transform="scale(-1 1)">
+<path stroke="none" opacity=".12" fill="#4e4e4e" d="M34 185L39 254H44Q46 207 38 182Z"/>
+<path stroke="#858585" stroke-width="1.35" fill="none" d="M8 248Q25 251 42 248M32 191Q38 202 38 228"/>
+</g>
+<path fill="#ececec" d="M-12 46L-12 62Q-12 71-25 75L-22 98H22L25 75Q12 71 12 62L12 46Z"/>
+<path stroke="none" opacity=".12" fill="#4e4e4e" d="M-12 47H12V62Q10 68 0 72L-12 65Z"/>
+<path fill="#e1e1e1" d="M-19 72Q-32 78-47 82Q-57 85-60 99L-64 113L-43 121L-40 111L-35 134C-29 151-31 161-38 183Q0 188 38 183C31 161 29 151 35 134L40 111L43 121L64 113L60 99Q57 85 47 82Q32 78 19 72C14 88-14 88-19 72Z"/>
+<path class="area-abdomen" stroke="none" fill="#e1e1e1" d="M-35 134C-29 151-31 161-38 183Q0 188 38 183C31 161 29 151 35 134Q0 142-35 134Z"/>
+<g>
+<path stroke="none" opacity=".12" fill="#4e4e4e" d="M40 111Q36 116 32 113Q33 120 27 126Q31 159 26 184L38 183C31 161 29 151 35 134ZM40 111Q42 107 45 102Q44 112 51 118L43 121Z"/>
+<path stroke="none" opacity=".45" fill="#ffffff" d="M29 83Q43 87 57 104Q55 89 46 87Z"/>
+<path stroke="#858585" stroke-width="1.35" fill="none" d="M44 115L61 109M40 110Q36 98 42 89M21 181L34 180"/>
+</g>
+<g transform="scale(-1 1)">
+<path stroke="none" opacity=".12" fill="#4e4e4e" d="M40 111Q36 116 32 113Q33 120 27 126Q31 159 26 184L38 183C31 161 29 151 35 134ZM40 111Q42 107 45 102Q44 112 51 118L43 121Z"/>
+<path stroke="none" opacity=".45" fill="#ffffff" d="M29 83Q43 87 57 104Q55 89 46 87Z"/>
+<path stroke="#858585" stroke-width="1.35" fill="none" d="M44 115L61 109M40 110Q36 98 42 89M21 181L34 180"/>
+</g>
+<path stroke="#858585" stroke-width="1.35" fill="none" d="M-23 75C-18 94 18 94 23 75M-28 129Q-22 134-17 134M17 134Q22 134 28 129"/>
+<path stroke="none" opacity=".45" fill="#ffffff" d="M-26 99Q-9 96-1 100L-24 116ZM-24 141L-23 169Q-17 154-16 141Z"/>
+<path fill="#ececec" d="M-20 35Q-24 32-21 41L-18 46Q-15 54-7 60Q0 65 7 60Q15 54 18 46L21 41Q24 32 20 35C21 17 13 12 0 12C-13 12-21 17-20 35Z"/>
+<path stroke="none" opacity=".12" fill="#4e4e4e" d="M17 26Q18 52 0 62Q9 63 18 46L20 35Z"/>
+<path stroke="#858585" stroke-width="1.35" fill="none" d="M-12 34Q-8 32-5 34M5 34Q8 32 12 34M0 37L-2 44L1 45M-5 50Q0 53 5 50"/>
+<path fill="#787878" d="M-19 37Q-24 18-14 13Q-7 7 4 10Q14 10 16 17Q23 20 19 37L15 33L13 24Q3 29-12 25L-15 34Z"/>
+<path stroke="#858585" stroke-width="1.35" fill="none" d="M-14 21Q-9 13 2 14"/>
+</g>
+<g transform="translate(360 0)">
+<ellipse cx="0" cy="430" rx="53" ry="6" stroke="none" fill="#1f1f1f" opacity=".1"/>
+<g>
+<path fill="#ececec" d="M0 225C5 244 5 267 10 287L12 305Q13 311 13 315C12 325 9 340 12 356C14 372 20 385 19 406L18 417L18 426Q18 430 23 430H33Q40 430 39 425L30 410L30 406C31 376 39 360 37 338Q36 326 36 317L37 305C42 284 47 251 44 213L1 209Z"/>
+<path class="area-thigh" fill="#ececec" stroke="none" d="M0 225C5 244 5 267 10 287L12 305Q13 311 13 315Q24 312 36 317L37 305C42 284 47 251 44 213L1 209Z"/>
+<path stroke="none" opacity=".12" fill="#4e4e4e" d="M44 242C41 271 35 291 32 307C29 323 35 339 31 357L26 405L30 407C31 376 39 360 37 338Q36 326 36 317L37 305C42 284 45 264 44 242Z"/>
+<path stroke="none" opacity=".45" fill="#ffffff" d="M12 262C11 276 15 290 18 300L20 263ZM18 330Q12 342 19 371L22 348Z"/>
+<path stroke="#858585" stroke-width="1.35" fill="none" d="M15 316Q24 311 33 316M26 330Q20 343 25 358M19 418Q24 411 31 418"/>
+<path fill="#ececec" d="M39 83C51 83 57 91 59 103C62 117 65 118 68 130L76 158Q79 166 82 171C88 184 88 202 93 215C95 220 102 225 105 231L111 241Q111 244 108 243L102 237C104 245 105 252 106 258Q105 262 101 261C95 258 92 252 90 247L84 236Q82 231 82 221C78 211 68 199 64 183L61 168L58 159C52 144 47 142 44 132L35 105Z"/>
+<path class="area-arm" stroke="none" fill="#ececec" d="M39 83C51 83 57 91 59 103C62 117 65 118 68 130L76 158Q66 155 58 159C52 144 47 142 44 132L35 105Z"/>
+<path stroke="none" opacity=".12" fill="#4e4e4e" d="M42 116L46 116C48 134 56 144 59 155C66 162 68 184 75 199L86 220Q84 225 86 233L96 255Q91 248 84 236Q82 231 82 221C78 211 68 199 64 183L61 168L58 159C52 144 47 142 44 132Z"/>
+<path stroke="none" opacity=".45" fill="#ffffff" d="M56 116L72 154Q69 134 62 119ZM75 171Q84 181 88 209Q78 194 75 171Z"/>
+<path stroke="#858585" stroke-width="1.35" fill="none" d="M63 156Q71 154 73 160M97 239L102 254M83 219L90 216"/>
+</g>
+<g transform="scale(-1 1)">
+<path fill="#ececec" d="M0 225C5 244 5 267 10 287L12 305Q13 311 13 315C12 325 9 340 12 356C14 372 20 385 19 406L18 417L18 426Q18 430 23 430H33Q40 430 39 425L30 410L30 406C31 376 39 360 37 338Q36 326 36 317L37 305C42 284 47 251 44 213L1 209Z"/>
+<path class="area-thigh" fill="#ececec" stroke="none" d="M0 225C5 244 5 267 10 287L12 305Q13 311 13 315Q24 312 36 317L37 305C42 284 47 251 44 213L1 209Z"/>
+<path stroke="none" opacity=".12" fill="#4e4e4e" d="M44 242C41 271 35 291 32 307C29 323 35 339 31 357L26 405L30 407C31 376 39 360 37 338Q36 326 36 317L37 305C42 284 45 264 44 242Z"/>
+<path stroke="none" opacity=".45" fill="#ffffff" d="M12 262C11 276 15 290 18 300L20 263ZM18 330Q12 342 19 371L22 348Z"/>
+<path stroke="#858585" stroke-width="1.35" fill="none" d="M15 316Q24 311 33 316M26 330Q20 343 25 358M19 418Q24 411 31 418"/>
+<path fill="#ececec" d="M39 83C51 83 57 91 59 103C62 117 65 118 68 130L76 158Q79 166 82 171C88 184 88 202 93 215C95 220 102 225 105 231L111 241Q111 244 108 243L102 237C104 245 105 252 106 258Q105 262 101 261C95 258 92 252 90 247L84 236Q82 231 82 221C78 211 68 199 64 183L61 168L58 159C52 144 47 142 44 132L35 105Z"/>
+<path class="area-arm" stroke="none" fill="#ececec" d="M39 83C51 83 57 91 59 103C62 117 65 118 68 130L76 158Q66 155 58 159C52 144 47 142 44 132L35 105Z"/>
+<path stroke="none" opacity=".12" fill="#4e4e4e" d="M42 116L46 116C48 134 56 144 59 155C66 162 68 184 75 199L86 220Q84 225 86 233L96 255Q91 248 84 236Q82 231 82 221C78 211 68 199 64 183L61 168L58 159C52 144 47 142 44 132Z"/>
+<path stroke="none" opacity=".45" fill="#ffffff" d="M56 116L72 154Q69 134 62 119ZM75 171Q84 181 88 209Q78 194 75 171Z"/>
+<path stroke="#858585" stroke-width="1.35" fill="none" d="M63 156Q71 154 73 160M97 239L102 254M83 219L90 216"/>
+</g>
+<path fill="#c9c9c9" d="M-38 180Q-46 201-44 255Q-25 259-6 255L-2 230Q0 226 2 230L6 255Q25 259 44 255Q46 201 38 180Z"/>
+<path class="area-hip" stroke="none" fill="#c9c9c9" d="M-38 182C-40 189-44 199-44 213L-44 226Q0 232 44 226L44 213C44 199 40 189 38 182Z"/>
+<g>
+<path stroke="none" opacity=".12" fill="#4e4e4e" d="M34 185L39 254H44Q46 207 38 182Z"/>
+<path stroke="#858585" stroke-width="1.35" fill="none" d="M8 248Q25 251 42 248M32 191Q38 202 38 228"/>
+</g>
+<g transform="scale(-1 1)">
+<path stroke="none" opacity=".12" fill="#4e4e4e" d="M34 185L39 254H44Q46 207 38 182Z"/>
+<path stroke="#858585" stroke-width="1.35" fill="none" d="M8 248Q25 251 42 248M32 191Q38 202 38 228"/>
+</g>
+<path fill="#ececec" d="M-12 46L-12 62Q-12 71-25 75L-22 98H22L25 75Q12 71 12 62L12 46Z"/>
+<path stroke="none" opacity=".12" fill="#4e4e4e" d="M-12 47H12V62Q10 68 0 72L-12 65Z"/>
+<path fill="#e1e1e1" d="M-19 72Q-32 78-47 82Q-57 85-60 99L-64 113L-43 121L-40 111L-35 134C-29 151-31 161-38 183Q0 188 38 183C31 161 29 151 35 134L40 111L43 121L64 113L60 99Q57 85 47 82Q32 78 19 72Q0 78-19 72Z"/>
+<g>
+<path stroke="none" opacity=".12" fill="#4e4e4e" d="M40 111Q36 116 32 113Q33 120 27 126Q31 159 26 184L38 183C31 161 29 151 35 134ZM40 111Q42 107 45 102Q44 112 51 118L43 121Z"/>
+<path stroke="none" opacity=".45" fill="#ffffff" d="M29 83Q43 87 57 104Q55 89 46 87Z"/>
+<path stroke="#858585" stroke-width="1.35" fill="none" d="M44 115L61 109M40 110Q36 98 42 89M21 181L34 180"/>
+</g>
+<g transform="scale(-1 1)">
+<path stroke="none" opacity=".12" fill="#4e4e4e" d="M40 111Q36 116 32 113Q33 120 27 126Q31 159 26 184L38 183C31 161 29 151 35 134ZM40 111Q42 107 45 102Q44 112 51 118L43 121Z"/>
+<path stroke="none" opacity=".45" fill="#ffffff" d="M29 83Q43 87 57 104Q55 89 46 87Z"/>
+<path stroke="#858585" stroke-width="1.35" fill="none" d="M44 115L61 109M40 110Q36 98 42 89M21 181L34 180"/>
+</g>
+<path stroke="#858585" stroke-width="1.35" fill="none" d="M-23 75Q0 84 23 75M-30 96Q-15 97-8 116M30 96Q15 97 8 116M0 89V121"/>
+<path stroke="none" opacity=".45" fill="#ffffff" d="M-26 99Q-9 96-1 100L-24 116ZM-24 141L-23 169Q-17 154-16 141Z"/>
+<path fill="#ececec" d="M-20 35Q-24 32-21 41L-18 46Q-15 54-7 60Q0 65 7 60Q15 54 18 46L21 41Q24 32 20 35C21 17 13 12 0 12C-13 12-21 17-20 35Z"/>
+<path fill="#787878" d="M-19 37Q-24 18-14 13Q-7 7 4 10Q14 10 16 17Q23 20 19 37L15 43Q11 48 11 54Q0 50-11 54Q-11 48-15 43Z"/>
+<path stroke="#858585" stroke-width="1.35" fill="none" d="M-14 21Q-9 13 2 14"/>
+</g>
+</svg>
+                      <div><span>Front</span><span>Back</span></div>
+                    </div>
+                  </div>
+                </div>
+                <strong>{{ anatomyName }}</strong>
+              </div>
+              <div class="gf-object">
               <canvas id="gp-assembly" tabindex="0" role="img" aria-label="{{ modelAlt }}" aria-describedby="gf-interact" data-device="{{ device }}" data-tip-only="{{ tipOnly }}" data-size="{{ modelSize }}" data-open="{{ exploded }}" data-angle="{{ angle }}" data-replay="{{ replay }}" data-connector="{{ connector }}" data-capacity="{{ capacity }}" data-zoom="{{ zoom }}" data-spin="{{ spin }}" width="760" height="430"></canvas>
 <sc-if value="{{ tools }}" hint-placeholder-val="{{ false }}">              <div class="gf-zoom">
                 <button type="button" onClick="{{ zoomIn }}" disabled="{{ maxZoom }}" aria-label="Zoom in">+</button>
                 <button type="button" onClick="{{ zoomOut }}" disabled="{{ minZoom }}" aria-label="Zoom out">−</button>
               </div></sc-if>
+                <span class="gf-object-name">{{ objectName }}</span>
+              </div>
             </div>
             <div class="gf-dock">
               <div id="gf-interact">{{ phoneNote }}</div>
@@ -1595,7 +1679,7 @@ class Component extends DCLogic {
       // A changed product or an invalidated volume cannot return to an old review.
       if(to==='review' && !ready) to='product';
       const patch={revising:to!=='review',lookupOpen:['number','mark','matches'].includes(to)};
-      if(to==='routes' && !['skin','fat','muscle'].includes(s.layer))Object.assign(patch,{guidance:!!s.lastRoute,region:'',layer:s.lastRoute||''});
+      if(to==='routes' && !['skin','fat','muscle'].includes(s.layer))Object.assign(patch,{guidance:!!(s.lastRoute||s.region),layer:s.lastRoute||''});
       if (to==='review' && s.originalPair)Object.assign(patch,s.originalPair,{originalPair:null});
       if(to==='matches')patch.mark=s.lastMark;
       if(to==='mark')patch.mark='';
@@ -1752,8 +1836,8 @@ class Component extends DCLogic {
     const category = key => {
       const info={guidance:true,layer:key,region:'',checkStatus:''};
       if (['skin','fat','muscle'].includes(key)) {
-        if(s.layer===key && s.guidance) return clearGuide();
-        return this.setState({...info,lastRoute:key});
+        const next=s.layer===key ? '' : key;
+        return this.setState({layer:next,lastRoute:next,guidance:!!(next||s.region),checkStatus:''});
       }
       go(key==='substance'?'liquid':key,info);
     };
@@ -1855,7 +1939,7 @@ class Component extends DCLogic {
       this.setState({tipOnly:close,open:false,angle:0,zoom:1,spin:false,replay:s.replay+1});
     };
     const modelSize = preview ? '' : s.size;
-    const modelTitle = preview ? 'Example · Luer slip syringe' : current ? current.label : 'Example only';
+    const modelTitle = preview ? 'Example · Luer slip syringe' : paired ? 'Needle + syringe' : current ? current.label : 'Example only';
     const modelTag = [chosen?capLabel(chosen):'',modelSize].filter(Boolean).join(' · ') || '3D view';
     const parts = {
       fixed:chosen ? capLabel(chosen)+' barrel preview. The needle is built in. Check the capacity, scale and needle label separately.' : 'The slim barrel and needle come as one piece. The plunger slides inside the barrel.',
@@ -1981,9 +2065,26 @@ class Component extends DCLogic {
       separate:'Ask them to check the syringe fitting and which needle is for each task.',
       barrel:'Ask them to check the barrel scale and fitting on your syringe.'
     }[device];
+    // An area and a layer are independent notes from the shopper's instructions.
+    // Neither validates the device, changes a pack or leaves the Finder.
+    const areaName=region && s.region!=='other' ? region[1] : '';
+    const fromReview=page==='area' && s.trail[s.trail.length-1]==='review';
+    const previewLayer=layerInfo ? s.layer : '';
+    const mapView=page==='area'||(!previewLayer && !!areaName && page!=='routes');
+    const pairedView=page==='routes'||page==='area'||(!!(previewLayer||areaName) &&
+      (page==='product'||!!current) && !diagram && page!=='start' && page!=='unsure');
+    const anatomyName=mapView ? areaName||'Body area' : layerInfo ? layerInfo[0] : 'Tissue layers';
+    const anatomyLabel=mapView ? anatomyName+' · Broad area only' :
+      [areaName,anatomyName,layerInfo?layerInfo[1]:'Dermis, fat and muscle.'].filter(Boolean).join('. ')+' Diagram not to scale.';
+    const objectName=!current ? 'Example syringe' : paired ? 'Needle + '+capacity+' syringe' : penModel ? 'Pen needle' :
+      fixedItem ? 'Fixed needle syringe' : device==='separate' ? 'Separate needle' : modelTitle;
     const sectionNames=['Start','Product','Size','Pack','Review'];
     const sectionIndex=({product:1,tip:1,matches:1,barrel:2,volume:2,volumeHelp:2,size:2,pack:3,review:4,pairTip:4,pairSize:4,pairPack:4})[page]||0;
     return {
+      pairedView,previewLayer,mapView,anatomyName,anatomyLabel,objectName,areaName,hasArea:!!areaName,
+      areaLink:areaName?'Body area · '+areaName:'Check a body area',
+      fromRoutes:page==='area'&&!fromReview,areaNext:fromReview?previous:startProduct,
+      areaAction:fromReview?'Back to my list →':'Match my equipment →',
       page,screen:{[page]:true},previous,startProduct,diagram:!!diagram,
       reviewProduct,includes,deviceCheck,needleGuide:!isBarrel,barrelGuide:fixedItem||isBarrel||hasPairLink,
       secondName:barrel?reviewProductFor(barrel.id):'',secondPack:s.sidePack,secondArt:hasPairLink?packArt(s.sidePack):'',
@@ -2001,7 +2102,7 @@ class Component extends DCLogic {
       volumeHelp:band?band[2]:'',
       canCompare:!!optionsFixed.length,barrelCount:String(optionsFixed.length),
       hasPreference:!!chosen, preference:chosen?capLabel(chosen)+' barrel preference':'Barrel not specified',
-      registerLabel:hasPairLink?'Register interest in the needles':fixedItem?'Register interest in this needle size and pack':'Register interest in this pack',
+      registerLabel:hasPairLink?'Register for needle alerts':'Register for stock alerts',
       steps, reset, copyList, message, copied:s.copied, showList:!!s.copied,
       lookup:numberMode, groups, matches, hasMark:!!s.mark,
       numbers:(groups.find(g=>g.label===s.group)||{}).items||[],narrowed:!!s.filter,
@@ -2013,13 +2114,13 @@ class Component extends DCLogic {
       liquidCheck:liquid?liquid[4]:'Can you confirm the formulation and the equipment specified for it?',
       liquidKnown:!!liquid,unknownLiquid:()=>go('unsure',{liquid:'',guidance:true,layer:'unsure'}),
       substance:s.layer==='substance', showSubstance:()=>category('substance'),
-      byArea:s.layer==='area',showArea:()=>category('area'),skin:s.layer==='skin',showSkin:()=>category('skin'),
+      byArea:page==='area',showArea:()=>go('area',{guidance:true}),skin:s.layer==='skin',showSkin:()=>category('skin'),
       areaOptions:areas.map(([key,label])=>({label,on:s.region===key,pick:()=>this.setState({region:key})})),
       region:s.region, areaTitle:region?region[1]:'Body area and route are different',
       areaNote:region?region[2]:'A body area tells you where on the body. The route tells you which tissue layer is intended.',
       guidance:s.guidance, noGuide:!s.guidance, tips, isBarrel:isBarrel||s.tipMenu, chooseBarrel:goToTips,
       barrelIcon:tipArt('lock'), choosingTip:isBarrel||s.tipMenu,
-      ask:()=>category('unsure'), back:clearGuide, copyChecks, checkStatus:s.checkStatus,
+      ask:()=>go('unsure',{guidance:true,checkStatus:''}), back:clearGuide, copyChecks, checkStatus:s.checkStatus,
       showFill:()=>category('fill'), filling:s.layer==='fill',
       showFat:()=>category('fat'), showMuscle:()=>category('muscle'),
       layer:s.layer, fat:s.layer==='fat', muscle:s.layer==='muscle', route:!!layerInfo,
