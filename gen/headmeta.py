@@ -25,6 +25,17 @@ FILES = {
 }
 
 
+def finder_metadata(path):
+    """Describe the label matcher. There is no offer to purchase a kit."""
+    title = META.FIXED[path]['title']
+    desc = ('Match a needle or syringe to the gauge and length on your pack. Build a kit, '
+            'compare proposed pack counts and register interest in your selection.')
+    app = SEO.web_application(path=path, name=title, description=desc)
+    app.pop('offers', None)
+    return '\n'.join([SEO.head_tags(path=path, title=title, description=desc),
+                      SEO.jsonld(app), SEO.jsonld(SEO.breadcrumbs(META.CRUMBS[path]))])
+
+
 def main():
     # Keep forms on the hand-written pages in sync with the shared capture code.
     signup.main()
@@ -35,7 +46,8 @@ def main():
         p = os.path.join(DOCS, f)
         s = (homepage.refresh(p) if path == '/' else io.open(p, encoding='utf-8').read())
         s = SEO.strip_headmeta(s)
-        block = '%s\n%s\n%s\n' % (OPEN, META.blocks(path, META.FIXED[path]), CLOSE)
+        tags = finder_metadata(path) if path == '/gauge-finder' else META.blocks(path, META.FIXED[path])
+        block = '%s\n%s\n%s\n' % (OPEN, tags, CLOSE)
         assert '</head>' in s, f
         s = s.replace('</head>', block + '</head>', 1)
         s = SEO.set_robots(s, path)

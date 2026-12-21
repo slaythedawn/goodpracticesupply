@@ -1,3 +1,63 @@
+// A Gauge Finder link identifies catalogue labels, never personal answers.
+// Only select a pair when BOTH labels exist on the registration form's page.
+// No storage, submission or cart action. Manual interaction always wins.
+(function () {
+  'use strict';
+  if (!/^\/shop\/syringes-needles\/(pen-needles|hypodermic-needles|u-100-insulin-syringes)(\.html)?$/.test(location.pathname)) return;
+  var serial = 0;
+  function token(label) { return label.toLowerCase().replace(/[^a-z0-9]+/g, '-'); }
+  function openSelection() {
+    var run = ++serial;
+    var match = /^#kit-([a-z0-9-]{1,40})--([a-z0-9-]{1,36})$/.exec(location.hash);
+    if (!match) return;
+    var attempts = 0;
+    function visit() {
+      if (serial !== run) return;
+      var section = document.querySelector('#dc-root #buy');
+      var form = section && section.querySelector('#product-alert form[data-gp-product]');
+      var pending = !form || !form.getAttribute('data-gp-option');
+      if (pending) {
+        if (++attempts < 40) window.setTimeout(visit,75);
+        return;
+      }
+      function find(group, key) {
+        var matches = Array.from(section.querySelectorAll('[data-gp-choice="' + group + '"]')).filter(function (el) {
+          var name = el.querySelector('span');
+          return name && el.type === 'button' && !el.disabled && token(name.textContent.trim()) === key;
+        });
+        return matches.length === 1 ? matches[0] : null;
+      }
+      var option = find('variants', match[1]), pack = find('packs', match[2]);
+      function show(el) {
+        var head = document.querySelector('[data-gp-header]');
+        var margin = Math.max(108,head ? head.offsetHeight + 12 : 0);
+        window.scrollBy(0,el.getBoundingClientRect().top - margin);
+        if (el.hasAttribute('tabindex')) el.focus({preventScroll:true});
+      }
+      if (!option || !pack) { show(section); return; }
+      if (option.getAttribute('aria-pressed') !== 'true') option.click();
+      window.requestAnimationFrame(function () {
+        if (serial !== run) return;
+        var button = find('packs', match[2]);
+        if (button && button.getAttribute('aria-pressed') !== 'true') button.click();
+        window.requestAnimationFrame(function () {
+          if (serial !== run) return;
+          var ok = token(form.getAttribute('data-gp-option') || '') === match[1] &&
+                   token(form.getAttribute('data-gp-pack') || '') === match[2];
+          show(ok ? section.querySelector('#product-alert') : section);
+        });
+      });
+    }
+    visit();
+  }
+  ['pointerdown','keydown','wheel','touchstart'].forEach(function (event) {
+    window.addEventListener(event, function () { serial++; }, {passive:true});
+  });
+  window.addEventListener('hashchange',openSelection);
+  if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded',openSelection,{once:true});
+  else openSelection();
+})();
+
 // Tool and pack links can open before the destination has mounted.
 // Only handle the initial visit to a named shopping section. Native
 // navigation handles subsequent links and the chart handles its own rows.
