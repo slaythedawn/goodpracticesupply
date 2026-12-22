@@ -196,7 +196,7 @@
  "/learn/artg-explained": "98591a032d7975da",
  "/learn/bandage-types": "206bc683e1e08f5c",
  "/learn/first-injection": "d279ec6388376abf",
- "/learn/gauge-comparison": "db0164be8ab4bcc0",
+ "/learn/gauge-comparison": "36e1bee3e6489935",
  "/learn/gauze-swabs-explained": "7fff6bdf31bb1871",
  "/learn/intramuscular-technique": "fa719f00013db51e",
  "/learn/medical-tape-types": "290225467aff8cd9",
@@ -249,8 +249,8 @@
  "/shop/syringes-needles/drawing-up-needles": "0183805fa70fede8",
  "/shop/syringes-needles/hypodermic-needles": "9e2f73b44e669787",
  "/shop/syringes-needles/luer-lock-syringes": "f4049bea11ff64ed",
- "/shop/syringes-needles/luer-slip-syringes": "a14bea30d172b5c4",
- "/shop/syringes-needles/pen-needles": "b1fd2aeba012c99d",
+ "/shop/syringes-needles/luer-slip-syringes": "addd6cfd8a305b0e",
+ "/shop/syringes-needles/pen-needles": "de7144c80e54a374",
  "/shop/syringes-needles/u-100-insulin-syringes": "e2490c296dee386a",
  "/shop/syringes-needles/vial-access-devices": "4f857a8eb7a98053",
  "/shop/taping-supports": "b070427918e14d73",
@@ -273,5 +273,5 @@
  "/shop/wound-care/sutures": "ac4af64e44ac7e52",
  "/tools/first-aid-kit-checklist": "c46a3e19bf8133fa",
  "/tools/reconstitution-calculator": "27e86ef79fbffcda",
- "/tools/supply-list": "17c4cc82050e9017"
+ "/tools/supply-list": "d4d100d8a2d7851e"
 }
