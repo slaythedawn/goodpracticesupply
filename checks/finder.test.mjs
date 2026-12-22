@@ -769,3 +769,44 @@ test('contextual Finder buttons precede the chart and link directly from matchin
     if (path.endsWith('reading-a-syringe')) assert.ok(body.includes('Compare syringe tips'));
   }
 });
+
+test('size checks are visible at the decision point, with one clean link per page',()=>{
+  const check = (name, before) => {
+    const main = readFileSync('docs/'+name+'.html','utf8').split('<main')[1].split('</main>')[0];
+    const links = [...main.matchAll(/<a [^>]*href="\/gauge-finder[^"]*"[^>]*>[^<]*/g)];
+    assert.equal(links.length,1,name);
+    assert.match(links[0][0],/href="\/gauge-finder"/);
+    assert.match(links[0][0],/Gauge Finder/);
+    assert.ok(links[0].index < main.indexOf(before),name);
+    return links[0][0];
+  };
+  for (const slug of ['pen-needles','luer-slip-syringes','luer-lock-syringes']) {
+    assert.ok(choices.some(([product])=>product===slug));
+    check('shop/syringes-needles/'+slug,'data-gp-choice="variants"');
+  }
+  check('learn/gauge-comparison','How wide is each needle?');
+  const list = check('tools/supply-list','data-sl-item="Luer lock syringes"');
+  assert.match(list,/target="_blank" rel="noopener"/);
+  const source = readFileSync('docs/tools/supply-list.html','utf8');
+  assert.ok(source.indexOf('class="sl-finder"') > source.indexOf('<summary><span>Syringes and needles'));
+});
+
+test('search surfaces the Finder for catalogue markings without displacing an exact product',()=>{
+  const rows = ['search-index','search-buyers'].flatMap(name=>
+    JSON.parse(readFileSync('docs/'+name+'.json','utf8')));
+  const source = readFileSync('docs/search.js','utf8');
+  const search = runInNewContext(source.slice(source.indexOf('  function norm('),source.indexOf('  function esc('))+'\nsearch',{rows});
+  const results = term => Array.from(search(term), row=>row.u);
+  for(const term of ['pen needles','hypodermic needles','syringe size','needle length','fixed needle',
+    '3mL syringe','luer slip','needle gauge','syringes','needles',...choices.flatMap(([slug])=>products[slug].v)]) {
+    const hits = results(term);
+    assert.equal(hits.filter(h=>h==='/gauge-finder').length,1,term);
+    assert.ok(hits.indexOf('/gauge-finder')<2,term);
+  }
+  for(const slug of ['pen-needles','luer-lock-syringes','luer-slip-syringes','hypodermic-needles']) {
+    assert.equal(results(slug.replaceAll('-',' '))[0],'/shop/syringes-needles/'+slug);
+  }
+  for(const term of ['gauze','needle disposal','tape','nitrile gloves']) {
+    assert.ok(!results(term).includes('/gauge-finder'));
+  }
+});

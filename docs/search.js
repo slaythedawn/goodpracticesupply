@@ -139,6 +139,10 @@
     return 0;
   }
 
+  function equipmentQuery(q) {
+    return /\b(?:needles?|syringes?|gauge|luer|[0-9]{2}g)\b/.test(q);
+  }
+
   function search(raw) {
     var q = norm(raw).trim();
     if (!q || !rows) return [];
@@ -156,6 +160,12 @@
       if (all) out.push({ row: rows[i], s: best + (rows[i].g === 'Category' ? 5 : 0) });
     }
     out.sort(function (a, b) { return b.s - a.s || a.row.t.length - b.row.t.length; });
+    // Keep an exact product first, but do not bury the matching tool
+    // under every guide that happens to contain the word "needle".
+    var index = out.findIndex(function (hit) { return hit.row.u === '/gauge-finder'; });
+    if (index > 1 && equipmentQuery(q)) {
+      out.splice(1, 0, out.splice(index, 1)[0]);
+    }
     return out.slice(0, 8).map(function (o) { return o.row; });
   }
 
@@ -178,10 +188,14 @@
     }
     results = search(q);
     if (!results.length) {
-      list.innerHTML = row_msg('Nothing matches “' + esc(q) + '”.')
-        + item({ t: 'Gauge Finder', s: 'Not sure what you need? Answer three questions.', u: '/gauge-finder', g: 'Tools' })
-        + item({ t: 'Contact us', s: 'Ask a person. We answer seven days.', u: '/contact', g: 'Company' });
-      results = [{ u: '/gauge-finder' }, { u: '/contact' }];
+      // Offer size help only for equipment searches. Use the same list for
+      // the visible results and keyboard navigation.
+      var finder = find('/gauge-finder');
+      if (finder && equipmentQuery(norm(q))) {
+        results.push(finder);
+      }
+      results.push({ t: 'Contact us', s: 'Ask about a product.', u: '/contact', g: 'Company' });
+      list.innerHTML = row_msg('Nothing matches “' + esc(q) + '”.') + results.map(item).join('');
       // The message is not selectable, so the first real row is index 0.
       cursor = 0; paint(); return;
     }
@@ -292,9 +306,9 @@
     lastFocus = document.activeElement;
     el.style.display = 'block';
     document.documentElement.style.overflow = 'hidden';
+    input.value = '';
     load();
     render();
-    input.value = '';
     input.focus();
   }
 
@@ -312,7 +326,9 @@
   // binding to the node.
   document.addEventListener('click', function (e) {
     var t = e.target.closest ? e.target.closest('[data-gp-search], [aria-label="Search"]') : null;
-    if (!t) return;
+    // The dialog itself is labelled Search. A click inside it must not
+    // reopen the overlay and cancel navigation to the chosen result.
+    if (!t || t === el) return;
     e.preventDefault();
     open();
   });

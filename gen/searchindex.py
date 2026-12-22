@@ -61,6 +61,14 @@ SYNONYMS = {
     'ecg-electrodes':           'ecg dots electrodes stickers',
 }
 
+# Make the Finder searchable by the markings on supported equipment.
+# These are catalogue labels, never a visitor's selections.
+FINDER_PRODUCTS = {'u-100-insulin-syringes', 'pen-needles', 'hypodermic-needles',
+                   'luer-lock-syringes', 'luer-slip-syringes'}
+FINDER_LABELS = sorted({word.lower() for c in CATEGORIES if c['slug'] == 'syringes-needles'
+                        for p in c['products'] if p['slug'] in FINDER_PRODUCTS
+                        for label, _ in p['variants'] for word in label.split() if word != '×'})
+
 PAGES = [
     ('First aid kit checklist', 'Print a refill sheet and calculate full packs',
      '/tools/first-aid-kit-checklist', 'Tools', 'first aid kit refills stocktake checklist dressings bandages'),
@@ -70,8 +78,9 @@ PAGES = [
      '/shop/taping-supports#sports-tape-calculator', 'Tools', 'sports tape bulk strapping tape kinesiology tape calculator'),
     ('Clinic stocktake', 'Count the packs needed in a treatment room',
      '/for/clinic-fit-out#restock', 'Tools', 'clinic stock check refill calculator medical consumables'),
-    ('Gauge Finder', 'Explore needle gauges and lengths in three questions',
-     '/gauge-finder', 'Tools', 'needle gauge which needle size picker help choose'),
+    ('Gauge Finder', 'Match a needle or syringe label and compare pack sizes',
+     '/gauge-finder', 'Tools', 'needle needles gauge length syringe syringes size capacity barrel '
+     'pen tips hypodermic fixed luer lock slip fitting match label pack sizes compare which picker help choose ' + ' '.join(FINDER_LABELS)),
     ('Peptide reconstitution calculator', 'Work out the dose on the barrel from the vial and the water',
      '/tools/reconstitution-calculator', 'Tools', 'reconstitution calculator mixing bac water units dose maths'),
     ('Needle gauge chart', '10G to 34G, hub colours and diameters in mm',
@@ -141,7 +150,10 @@ def build():
                                         c['name'].lower(),
                                         SYNONYMS.get(p['slug'], '')]).strip()})
     for t, s, u, g, k in PAGES:
-        rows.append({'t': t, 's': s, 'u': u, 'g': g, 'k': (t + ' ' + s + ' ' + k).lower()})
+        # The title is already searched. Use only size and label terms
+        # for the Finder, avoiding incidental matches on its description.
+        terms = k if u == '/gauge-finder' else ' '.join([t, s, k])
+        rows.append({'t': t, 's': s, 'u': u, 'g': g, 'k': terms.lower()})
     # The guides were never in here. A search for "sharps" found the two
     # containers and not the page that says what to do with a full one.
     for gd in GUIDES:

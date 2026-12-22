@@ -985,9 +985,9 @@
   "hash": "d279ec6388376abf"
  },
  "/learn/gauge-comparison": {
-  "content_hash": "db0164be8ab4bcc0",
-  "date": "2026-12-20",
-  "hash": "db0164be8ab4bcc0"
+  "content_hash": "36e1bee3e6489935",
+  "date": "2026-12-22",
+  "hash": "36e1bee3e6489935"
  },
  "/learn/gauze-swabs-explained": {
   "content_hash": "7fff6bdf31bb1871",
@@ -1250,14 +1250,14 @@
   "hash": "f4049bea11ff64ed"
  },
  "/shop/syringes-needles/luer-slip-syringes": {
-  "content_hash": "a14bea30d172b5c4",
-  "date": "2026-12-21",
-  "hash": "a14bea30d172b5c4"
+  "content_hash": "addd6cfd8a305b0e",
+  "date": "2026-12-22",
+  "hash": "addd6cfd8a305b0e"
  },
  "/shop/syringes-needles/pen-needles": {
-  "content_hash": "b1fd2aeba012c99d",
-  "date": "2026-12-21",
-  "hash": "b1fd2aeba012c99d"
+  "content_hash": "de7144c80e54a374",
+  "date": "2026-12-22",
+  "hash": "de7144c80e54a374"
  },
  "/shop/syringes-needles/u-100-insulin-syringes": {
   "content_hash": "e2490c296dee386a",
@@ -1370,8 +1370,8 @@
   "hash": "27e86ef79fbffcda"
  },
  "/tools/supply-list": {
-  "content_hash": "17c4cc82050e9017",
-  "date": "2026-12-21",
-  "hash": "17c4cc82050e9017"
+  "content_hash": "d4d100d8a2d7851e",
+  "date": "2026-12-22",
+  "hash": "d4d100d8a2d7851e"
  }
 }

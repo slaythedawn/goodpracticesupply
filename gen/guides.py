@@ -213,6 +213,16 @@ def build_main(g):
     a('          </div>\n')
     a('          <p style="margin:18px 0 0;font-size:14.5px;line-height:1.6;color:#59595A">%s</p>\n'
       % E(A_NOTE))
+    # Offer the comparison tool while the reader has the sizes in view.
+    finder = feature.for_page(path_of(g)) == 'tool:gauge-finder'
+    if finder:
+        title, href, detail = feature.TOOLS['gauge-finder']
+        a('          <a href="%s" data-cta style="display:inline-flex;align-items:center;'
+          'gap:12px;min-height:44px;padding:13px 18px;margin-top:18px;border-radius:24px;'
+          'background:#171717;color:#fff;font-weight:600;line-height:1.35" '
+          'style-hover="background:#343434">Open %s <span aria-hidden="true">&rarr;</span></a>\n'
+          '          <p style="margin:10px 0 0;font-size:15px;line-height:1.45;color:#474747">%s</p>\n'
+          % (E(href), E(title), E(detail)))
     a(guide_action(g['slug']))
     a(stockroutes.jump(path_of(g)))
     a('        </div>\n      </div>\n    </section>\n\n')
@@ -233,7 +243,8 @@ def build_main(g):
     # The one thing this reader reaches for next, then the ask. In that order:
     # a sign-up box before the reader has been given anything useful is a
     # sign-up box that gets scrolled past.
-    a(feature.block(path_of(g)))
+    if not finder:
+        a(feature.block(path_of(g)))
     a(faq_block('Questions about this', g['faq']))
     a(capture.block(path_of(g), feature.interest_for(path_of(g))))
 

@@ -95,7 +95,7 @@ PRODUCTS = {
 
 TOOLS = {
  'gauge-finder': ('Gauge Finder', '/gauge-finder',
-                  'Three questions and it picks a thickness and a length.'),
+                  'Match the gauge and length on your label, then compare pack sizes.'),
  'reconstitution-calculator': ('Reconstitution calculator', '/tools/reconstitution-calculator',
                                'Volume in, concentration out, and the mark on the barrel '
                                'that corresponds to it.'),

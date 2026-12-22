@@ -89,6 +89,10 @@ def _row(label, slug):
 
 def _group(n, title, items):
     rows = ''.join(_row(label, slug) for label, slug in items)
+    if title == 'Syringes and needles':
+        rows = ('<a class="sl-finder" href="/gauge-finder" target="_blank" rel="noopener" '
+                'aria-label="Check a size in Gauge Finder in a new tab">'
+                'Check a size in Gauge Finder <span aria-hidden="true">↗</span></a>' + rows)
     expanded = ' open' if n == 0 else ''
     return f'''<details{expanded}>
       <summary><span>{escape(title)}</span><span data-sl-count=""></span></summary>
@@ -155,6 +159,9 @@ STYLE = '''<style>
   text-decoration:underline;text-decoration-color:#8fbfa6;text-underline-offset:4px;
   display:inline-flex;gap:5px;align-items:center;min-height:44px}
 #supply-list .sl-row a {flex:none;font-size:14px}
+#supply-list .sl-finder {padding:10px 16px;margin:0 0 14px;border-radius:24px;
+  text-decoration:none;background:#171717;color:#fff;gap:10px}
+#supply-list .sl-finder:hover {background:#343434}
 #supply-list a:hover {text-decoration-color:currentColor}
 #supply-list :focus-visible {outline:3px solid #39795b;outline-offset:3px}
 #supply-list .sl-side {border-radius:24px;background:#183e31;color:#fff;padding:clamp(20px,3vw,35px)}

@@ -270,6 +270,9 @@
   text-decoration:underline;text-decoration-color:#8fbfa6;text-underline-offset:4px;
   display:inline-flex;gap:5px;align-items:center;min-height:44px}
 #supply-list .sl-row a {flex:none;font-size:14px}
+#supply-list .sl-finder {padding:10px 16px;margin:0 0 14px;border-radius:24px;
+  text-decoration:none;background:#171717;color:#fff;gap:10px}
+#supply-list .sl-finder:hover {background:#343434}
 #supply-list a:hover {text-decoration-color:currentColor}
 #supply-list :focus-visible {outline:3px solid #39795b;outline-offset:3px}
 #supply-list .sl-side {border-radius:24px;background:#183e31;color:#fff;padding:clamp(20px,3vw,35px)}
@@ -436,7 +439,7 @@
     </div>
     </details><details>
       <summary><span>Syringes and needles</span><span data-sl-count=""></span></summary>
-      <div class="sl-row" data-kind="listed">
+      <a class="sl-finder" href="/gauge-finder" target="_blank" rel="noopener" aria-label="Check a size in Gauge Finder in a new tab">Check a size in Gauge Finder <span aria-hidden="true">↗</span></a><div class="sl-row" data-kind="listed">
       <label><input type="checkbox" autocomplete="off" data-sl-item="Luer lock syringes" data-sl-type="listed">
         <span>Luer lock syringes<small>Being sourced</small></span>
       </label><a href="/shop/syringes-needles/luer-lock-syringes#buy" target="_blank" rel="noopener" aria-label="View Luer lock syringes in a new tab">View item <span aria-hidden="true">↗</span></a>

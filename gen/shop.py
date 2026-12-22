@@ -155,6 +155,12 @@ USE_WITH = {
  'hygiene-cleaning': [CLINIC, STORAGE, ('/shop/gloves-ppe','Gloves and PPE','Compare glove materials, sizes and pack counts.')],
  'taping-supports': [TAPE, ('/learn/bandage-types','Bandage types','Compare crepe, conforming and cohesive bandages.'), DRESSINGS],
 }
+# Put the size check before the options, away from the registration form.
+FINDER_ACTIONS = {
+    'pen-needles': 'Compare pen needles in Gauge Finder',
+    'luer-lock-syringes': 'Check my label in Gauge Finder',
+    'luer-slip-syringes': 'Compare barrels in Gauge Finder',
+}
 PRODUCT_GUIDE = {
     'sterile-gauze-swabs': ('/learn/gauze-swabs-explained', 'Gauze swab sizes and ply',
                             'Compare square sizes and calculate the number of swabs in a box.'),
@@ -401,12 +407,12 @@ def build_product(cat, p, idx):
     a('            </div>\n')
     a('            <h1 style="font-family:\'Archivo\',sans-serif;font-weight:600;font-size:clamp(30px,3.4vw,46px);letter-spacing:-.035em;line-height:1.04;margin:0 0 14px">%s</h1>\n'%E(p['name']))
     a('            <p style="margin:0 0 26px;font-size:17px;line-height:1.55;color:#3A3A38;max-width:46ch">%s</p>\n'%E(p['blurb']))
-    if cat['slug'] == 'syringes-needles' and p['slug'] == 'luer-lock-syringes':
+    if cat['slug'] == 'syringes-needles' and p['slug'] in FINDER_ACTIONS:
         a('            <a href="/gauge-finder" data-cta style="display:inline-flex;align-items:center;'
           'gap:10px;min-height:44px;padding:11px 16px;border-radius:24px;border:1px solid #202020;'
           'color:#171717;font-weight:600;font-size:15px;line-height:1.35;margin:0 12px 18px 0" '
-          'style-hover="background:#171717;color:#fff">Check my label in Gauge Finder'
-          ' <span aria-hidden="true">&rarr;</span></a>\n')
+          'style-hover="background:#171717;color:#fff">%s'
+          ' <span aria-hidden="true">&rarr;</span></a>\n' % E(FINDER_ACTIONS[p['slug']]))
     guide=PRODUCT_GUIDE.get(p['slug'])
     if guide:
         a('            <a href="%s" data-link style="display:inline-block;color:#1C4034;font-weight:600;text-decoration:underline;text-underline-offset:4px;margin-bottom:24px">%s <span aria-hidden="true">&rarr;</span></a>\n'%(guide[0],E(guide[1])))
@@ -448,7 +454,15 @@ def build_product(cat, p, idx):
         a('            <div style="%s;font-size:11.5px;color:#59595A;margin-top:14px;line-height:1.7">%s</div>\n'%(MONO,ship))
     a('          </div>\n        </div>\n      </div>\n    </section>\n\n')
     ps=SEO.compose(cat,p)
-    a(prose(ps['body']))
+    sections = ps['body']
+    if not SEO.SHOW_PRICES and p['slug'] in ('pen-needles', 'luer-slip-syringes'):
+        # The Finder compares proposed counts. No manufacturer confirmation
+        # is recorded for these two packs.
+        provisional = 'Pack sizes are confirmed with the manufacturer, so they can change before ordering opens.'
+        sections = [(title, [line.replace(provisional, 'Pack sizes may change before ordering opens.')
+                             for line in lines] if title == 'Pack sizes' else lines)
+                    for title, lines in sections]
+    a(prose(sections))
     # Only show supplier details that have actually been entered in REGULATORY.
     specs=[('Brand','Good Practice Supply'), *p['extra'],
            ('Pack sizes', ', '.join(label for label,_ in p['packs'])),
