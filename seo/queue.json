@@ -1,12 +1,12 @@
 {
- "date": "2026-12-20",
+ "date": "2026-12-22",
  "evidence": {
-  "Keywords": "2026-12-01 (19 days old)",
-  "Competitor gaps": "2026-09-28 (83 days old)",
-  "Weights": "2026-12-18 (2 days old)",
-  "Search Console period ending": "2026-12-15 (5 days old)",
-  "Search Console pull": "2026-12-18 (2 days old)",
-  "URL inspections": "2026-12-20 (0 days old)"
+  "Keywords": "2026-12-01 (21 days old)",
+  "Competitor gaps": "2026-09-28 (85 days old)",
+  "Weights": "2026-12-18 (4 days old)",
+  "Search Console period ending": "2026-12-15 (7 days old)",
+  "Search Console pull": "2026-12-18 (4 days old)",
+  "URL inspections": "2026-12-20 (2 days old)"
  },
  "inspections_needed": [
   {
@@ -23,7 +23,7 @@
   },
   {
    "page": "/shop/syringes-needles/u-100-insulin-syringes",
-   "reason": "check invalid or future crawl and modification dates"
+   "reason": "last recorded crawl 2026-12-20, latest edit 2026-12-21"
   },
   {
    "page": "/shop/wound-care/crepe-bandages",
@@ -79,7 +79,7 @@
   },
   {
    "page": "/shop/syringes-needles/luer-lock-syringes",
-   "reason": "inspect the URL to confirm a crawl after 2026-12-21"
+   "reason": "inspect the URL to confirm a crawl after 2026-12-22"
   },
   {
    "page": "/shop/taping-supports/elastic-adhesive-bandage",
