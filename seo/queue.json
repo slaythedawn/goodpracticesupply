@@ -1,14 +1,22 @@
 {
- "date": "2026-12-22",
+ "date": "2026-12-23",
  "evidence": {
-  "Keywords": "2026-12-01 (21 days old)",
-  "Competitor gaps": "2026-09-28 (85 days old)",
-  "Weights": "2026-12-18 (4 days old)",
-  "Search Console period ending": "2026-12-15 (7 days old)",
-  "Search Console pull": "2026-12-18 (4 days old)",
-  "URL inspections": "2026-12-20 (2 days old)"
+  "Keywords": "2026-12-01 (22 days old)",
+  "Competitor gaps": "2026-09-28 (86 days old)",
+  "Weights": "2026-12-18 (5 days old)",
+  "Search Console period ending": "2026-12-15 (8 days old)",
+  "Search Console pull": "2026-12-18 (5 days old)",
+  "URL inspections": "2026-12-20 (3 days old)"
  },
  "inspections_needed": [
+  {
+   "page": "/learn/alcohol-swabs-and-wipes",
+   "reason": "inspect the URL to confirm a crawl after 2026-12-21"
+  },
+  {
+   "page": "/shop/syringes-needles",
+   "reason": "last recorded crawl 2026-12-02, latest edit 2026-12-21"
+  },
   {
    "page": "/shop/clinic-disposal/sharps-container-bench",
    "reason": "last recorded crawl 2026-12-20, latest edit 2026-12-20"
