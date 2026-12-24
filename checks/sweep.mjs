@@ -30,6 +30,8 @@ const ALWAYS = ['/tools/stocktake-template.html','/learn/blood-glucose-meter-tes
                 '/learn/gauze-swabs-explained.html',
                 '/learn/needle-gauge-chart.html','/shop/syringes-needles/u-100-insulin-syringes.html',
                 '/directory.html','/directory/sharps-disposal-sydney.html',
+                '/directory/sharps-disposal-darwin.html',
+                '/directory/sharps-disposal-newcastle/maitland.html',
                 '/directory/sharps-disposal-sydney/ryde.html',
                 '/directory/sharps-disposal-perth/rockingham.html'];
 const pages = all.filter((_,i)=> i%6===0).concat(ALWAYS);
@@ -67,6 +69,17 @@ for (const [w,h] of [[390,844],[950,700],[1024,800],[1440,900]]) {
     if (w === 390) {
       try { await mobilePaths(pg, p); }
       catch (err) { fails++; console.log('FAIL mobile journey', p, err.message); }
+    }
+    // The source check rejects unresolved URLs. Confirm the real links appear
+    // when the dropdowns open, even on a nested directory page.
+    if (w === 1440 && p === '/directory/sharps-disposal-darwin.html') {
+      const header = pg.locator('#dc-root header');
+      for (const [name, href] of [['Shop', '/shop/wound-care'], ['Learn', '/learn/needle-gauge-chart']]) {
+        try {
+          await header.getByRole('button', {name, exact:true}).click({timeout:5000});
+          await header.locator('a[href="' + href + '"]').first().waitFor({state:'visible', timeout:5000});
+        } catch (err) { fails++; console.log('FAIL menu', name, p, err.message); }
+      }
     }
     await pg.close();
   }

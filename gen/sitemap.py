@@ -91,10 +91,14 @@ class PageContent(HTMLParser):
             if name in ('description', 'robots') or name.startswith(('og:', 'twitter:')):
                 self.meta.append((name, a.get('content')))
         elif self.in_main:
-            if tag == 'a' and a.get('href'):
-                self.links.append(a['href'])
+            # The component renderer resolves these bindings into normal URLs.
+            # Moving an existing binding must not reset the page's lastmod.
+            if tag == 'a':
+                href = a.get('href') or a.get('sc-camel-href')
+                if href:
+                    self.links.append(href)
             elif tag == 'img':
-                src = a.get('src') or ''
+                src = a.get('src') or a.get('sc-camel-src') or ''
                 # A resize or a change of compression does not change the photo.
                 if src.startswith('/_vercel/image?'):
                     src = parse_qs(urlsplit(src).query).get('url', [src])[0]

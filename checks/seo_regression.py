@@ -20,6 +20,13 @@ PAGE = b'''<title>Sample</title><meta name="description" content="Details">
 
 
 class Sitemap(unittest.TestCase):
+    def test_deferred_url_bindings_keep_their_fingerprint(self):
+        raw = PAGE.replace(b'/learn', b'{{ link }}').replace(b'/_vercel/image?url=%2Fphoto.jpg&w=800', b'{{ art }}')
+        deferred = raw.replace(b' href=', b' sc-camel-href=').replace(b' src=', b' sc-camel-src=')
+        self.assertEqual(sitemap.content_hash(raw), sitemap.content_hash(deferred))
+        for binding in (b'{{ link }}', b'{{ art }}'):
+            self.assertNotEqual(sitemap.content_hash(raw), sitemap.content_hash(deferred.replace(binding, b'{{ other }}')))
+
     def test_only_meaningful_changes_advance_dates(self):
         original = sitemap.content_hash(PAGE)
         for part in (b'Menu', b'Links', b'x = 0', b'w=800'):

@@ -28,6 +28,23 @@ test('count source headings independently of scripts and comments', () => {
   assert.equal(sourceHeadingCount('<h1 id="title">Title</h1><H1>Other</H1>'), 2);
 });
 
+test('reject unresolved URLs before rendering, but allow deferred component bindings', t => {
+  const cwd = mkdtempSync(join(tmpdir(), 'gp-templates-'));
+  t.after(() => rmSync(cwd, { recursive: true, force: true }));
+  mkdirSync(join(cwd, 'docs'));
+  const script = fileURLToPath(new URL('./linkcheck.mjs', import.meta.url));
+  function check(markup) {
+    writeFileSync(join(cwd, 'docs', 'index.html'), markup);
+    return spawnSync(process.execPath, [script], { cwd, encoding: 'utf8' });
+  }
+  for (const html of ['<a href="{{ l.href }}">Link</a>', "<img src='{{ art }}'>"]) {
+    const bad = check(html);
+    assert.equal(bad.status, 1);
+    assert.match(bad.stdout, /UNRESOLVED.*index\.html/);
+  }
+  assert.equal(check('<a sc-camel-href="{{ l.href }}"><img sc-camel-src="{{ art }}"></a>').status, 0);
+});
+
 test('missing query links and pages linked only to themselves fail the build', t => {
   const cwd = mkdtempSync(join(tmpdir(), 'gp-links-'));
   t.after(() => rmSync(cwd, { recursive: true, force: true }));

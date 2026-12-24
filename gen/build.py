@@ -133,7 +133,7 @@ def kit_panel(p):
     a('              <span style="%s;font-size:11px;color:#B7CFC3">{{ itemCount }}</span>\n            </div>\n'%MONO)
     a('            <div style="padding:8px 24px 4px">\n')
     a('              <sc-for list="{{ rows }}" as="r" hint-placeholder-count="%d">\n'%len(p['kit']))
-    a('                <a href="{{ r.href }}" style="display:flex;justify-content:space-between;gap:20px;padding:16px 0;border-bottom:1px solid #2A5245;align-items:baseline;color:inherit" style-hover="background:rgba(143,191,166,.07)">\n')
+    a('                <a sc-camel-href="{{ r.href }}" style="display:flex;justify-content:space-between;gap:20px;padding:16px 0;border-bottom:1px solid #2A5245;align-items:baseline;color:inherit" style-hover="background:rgba(143,191,166,.07)">\n')
     a('                  <span style="flex:1 1 auto">\n')
     a('                    <span style="display:block;font-size:15.5px;color:#FAFAFA;margin-bottom:4px">{{ r.name }}</span>\n')
     a('                    <span style="display:block;font-size:14px;line-height:1.5;color:#B7CFC3">{{ r.spec }}</span>\n')

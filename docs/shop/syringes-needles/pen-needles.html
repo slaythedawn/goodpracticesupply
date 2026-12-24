@@ -27,7 +27,8 @@
     var scrolled = window.scrollY > 8;
     // Measure only at the top, where the strip is always shown. The spacer must
     // keep reserving the full height or the page would jump when the strip goes.
-    if (!scrolled) document.documentElement.style.setProperty('--gp-header-h', h.offsetHeight + 'px');
+    // The unmounted header has no height. Keep the CSS fallback for deep links.
+    if (!scrolled && h.offsetHeight) document.documentElement.style.setProperty('--gp-header-h', h.offsetHeight + 'px');
     // Off the top of the page, content would otherwise scroll through the gap
     // between the utility strip and the floating nav pill.
     h.toggleAttribute('data-gp-scrolled', scrolled);
@@ -204,7 +205,7 @@
             <div style="display:flex;flex-direction:column;gap:11px">
               <div style="font-family:'IBM Plex Mono',monospace;font-weight:500;font-size:11px;letter-spacing:.16em;text-transform:uppercase;color:#8FBFA6;margin-bottom:4px">{{ c.title }}</div>
               <sc-for list="{{ c.links }}" as="l" hint-placeholder-count="4">
-                <a href="{{ l.href }}" style="color:rgba(250,250,250,.84);font-size:15px" style-hover="color:#FAFAFA">{{ l.label }}</a>
+                <a sc-camel-href="{{ l.href }}" style="color:rgba(250,250,250,.84);font-size:15px" style-hover="color:#FAFAFA">{{ l.label }}</a>
               </sc-for>
             </div>
           </sc-for>
@@ -216,7 +217,7 @@
             <div style="display:flex;flex-direction:column;gap:11px">
               <div style="font-family:'IBM Plex Mono',monospace;font-weight:500;font-size:11px;letter-spacing:.16em;text-transform:uppercase;color:#8FBFA6;margin-bottom:4px">{{ c.title }}</div>
               <sc-for list="{{ c.links }}" as="l" hint-placeholder-count="4">
-                <a href="{{ l.href }}" style="color:rgba(250,250,250,.84);font-size:15px" style-hover="color:#FAFAFA">{{ l.label }}</a>
+                <a sc-camel-href="{{ l.href }}" style="color:rgba(250,250,250,.84);font-size:15px" style-hover="color:#FAFAFA">{{ l.label }}</a>
               </sc-for>
             </div>
           </sc-for>

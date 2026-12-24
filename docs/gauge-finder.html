@@ -29,7 +29,8 @@
     var scrolled = window.scrollY > 8;
     // Measure only at the top, where the strip is always shown. The spacer must
     // keep reserving the full height or the page would jump when the strip goes.
-    if (!scrolled) document.documentElement.style.setProperty('--gp-header-h', h.offsetHeight + 'px');
+    // The unmounted header has no height. Keep the CSS fallback for deep links.
+    if (!scrolled && h.offsetHeight) document.documentElement.style.setProperty('--gp-header-h', h.offsetHeight + 'px');
     // Off the top of the page, content would otherwise scroll through the gap
     // between the utility strip and the floating nav pill.
     h.toggleAttribute('data-gp-scrolled', scrolled);
@@ -809,7 +810,7 @@
             <div style="display:flex;flex-direction:column;gap:11px">
               <div style="font-family:'IBM Plex Mono',monospace;font-weight:500;font-size:11px;letter-spacing:.16em;text-transform:uppercase;color:#8FBFA6;margin-bottom:4px">{{ c.title }}</div>
               <sc-for list="{{ c.links }}" as="l" hint-placeholder-count="4">
-                <a href="{{ l.href }}" style="color:rgba(250,250,250,.84);font-size:15px" style-hover="color:#FAFAFA">{{ l.label }}</a>
+                <a sc-camel-href="{{ l.href }}" style="color:rgba(250,250,250,.84);font-size:15px" style-hover="color:#FAFAFA">{{ l.label }}</a>
               </sc-for>
             </div>
           </sc-for>
@@ -821,7 +822,7 @@
             <div style="display:flex;flex-direction:column;gap:11px">
               <div style="font-family:'IBM Plex Mono',monospace;font-weight:500;font-size:11px;letter-spacing:.16em;text-transform:uppercase;color:#8FBFA6;margin-bottom:4px">{{ c.title }}</div>
               <sc-for list="{{ c.links }}" as="l" hint-placeholder-count="4">
-                <a href="{{ l.href }}" style="color:rgba(250,250,250,.84);font-size:15px" style-hover="color:#FAFAFA">{{ l.label }}</a>
+                <a sc-camel-href="{{ l.href }}" style="color:rgba(250,250,250,.84);font-size:15px" style-hover="color:#FAFAFA">{{ l.label }}</a>
               </sc-for>
             </div>
           </sc-for>
@@ -985,7 +986,7 @@
   </g>
 </svg></span><span><span class="gf-name">Pen needle</span><span class="gf-detail">Replaceable tip only. Pen not included.</span></span><span class="gf-arrow" aria-hidden="true">→</span></button>
               <button class="gf-choice" data-item="separate" type="button" onClick="{{ steps.0.options.2.pick }}" aria-pressed="{{ steps.0.options.2.on }}"><span class="gf-picture"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 132 88" aria-hidden="true" fill="none" stroke="#232323" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><ellipse cx="61" cy="73.5" rx="40" ry="3.6" opacity=".10" fill="#232323" stroke="none"/><g transform="translate(65 43) rotate(-26)"><path fill="#c7c7c7" d="M-48-9.5h19l8 4.8h8v9.4h-8L-29 9.5h-19z"/><path fill="#8b8b8b" stroke="none" d="M-47 2h19l7-2h6v3.5h-6l-8.4 5H-47z"/><path d="M-44-5h12l7 4M-44 2h11M-30-9v18" stroke-width="1.7"/><rect x="-51" y="-12" width="6" height="24" rx="1.7" fill="#a9a9a9"/><path fill="#f6f6f6" d="M-21-9.5l69 3Q53-6 53-2v4q0 4-5 4.5l-69 3z"/><path fill="#e4e4e4" stroke="none" d="M-20 3.5L52 2q0 3.3-4 3.4l-68 3z"/><path fill="#d8d8d8" stroke-width="1.6" d="M-21-5h7l6 2.5v5L-14 5h-7z"/><path d="M-8 0h45l3-1" stroke-width="1.65" stroke="#636363"/><path d="M-7-5.7l53 2" stroke-width="1.7" stroke="#dddddd"/><path d="M-15-9V9" stroke-width="1.5"/><rect x="-23.5" y="-11" width="5.5" height="22" rx="1.3" fill="#e6e6e6"/></g></svg></span><span><span class="gf-name">Separate needle</span><span class="gf-detail">Add a syringe later if needed</span></span><span class="gf-arrow" aria-hidden="true">→</span></button>
-              <button class="gf-choice" data-item="barrel" type="button" onClick="{{ chooseBarrel }}" aria-pressed="{{ isBarrel }}"><span class="gf-picture"><img loading="lazy" src="{{ barrelIcon }}" width="120" height="88" alt=""></span><span><span class="gf-name">Syringe without a needle</span><span class="gf-detail">Luer lock or Luer slip</span></span><span class="gf-arrow" aria-hidden="true">→</span></button>
+              <button class="gf-choice" data-item="barrel" type="button" onClick="{{ chooseBarrel }}" aria-pressed="{{ isBarrel }}"><span class="gf-picture"><img loading="lazy" sc-camel-src="{{ barrelIcon }}" width="120" height="88" alt=""></span><span><span class="gf-name">Syringe without a needle</span><span class="gf-detail">Luer lock or Luer slip</span></span><span class="gf-arrow" aria-hidden="true">→</span></button>
             </div>
 <button type="button" class="gf-link" onClick="{{ showFill }}">Drawing up only</button> <button type="button" class="gf-link" onClick="{{ ask }}">I’m not sure</button>
             </div>
@@ -994,7 +995,7 @@
             <div class="gf-answer" data-question="tip">
             <div class="gf-options">
               <sc-for list="{{ tips }}" as="t" hint-placeholder-count="2">
-                <button class="gf-choice" type="button" onClick="{{ t.pick }}" aria-pressed="{{ t.on }}"><span class="gf-picture"><img loading="lazy" src="{{ t.icon }}" width="120" height="88" alt=""></span><span><span class="gf-name">{{ t.label }}</span><span class="gf-detail">{{ t.detail }}</span></span><span class="gf-arrow" aria-hidden="true">→</span></button>
+                <button class="gf-choice" type="button" onClick="{{ t.pick }}" aria-pressed="{{ t.on }}"><span class="gf-picture"><img loading="lazy" sc-camel-src="{{ t.icon }}" width="120" height="88" alt=""></span><span><span class="gf-name">{{ t.label }}</span><span class="gf-detail">{{ t.detail }}</span></span><span class="gf-arrow" aria-hidden="true">→</span></button>
               </sc-for>
             </div>
             <p>A 3mL syringe, for example, can come with either tip. Check the fitting printed on the pack.</p><div class="gf-helper"><button type="button" class="gf-link" onClick="{{ toggleHelp }}">Can’t find a match?</button></div>
@@ -1011,7 +1012,7 @@
                   <div class="gf-barrels" data-count="{{ barrelCount }}">
                     <sc-for list="{{ fixedChoices }}" as="c" hint-placeholder-count="2">
                       <button class="gf-barrel" type="button" onClick="{{ c.pick }}" aria-pressed="{{ c.on }}">
-                        <img loading="lazy" src="{{ c.art }}" width="212" height="60" alt="">
+                        <img loading="lazy" sc-camel-src="{{ c.art }}" width="212" height="60" alt="">
                         <span>{{ c.label }}</span>
                         <span class="gf-bar" aria-hidden="true" data-half="{{ c.half }}"><span></span></span>
                       </button>
@@ -1041,7 +1042,7 @@
 <p>{{ sizePrompt }}</p><sc-if value="{{ narrowed }}" hint-placeholder-val="{{ false }}"><button type="button" class="gf-link" onClick="{{ clearFilter }}">Show all sizes</button></sc-if>            <div class="gf-options gf-sizes" role="group" aria-label="Sizes on your pack">
               <sc-for list="{{ visible }}" as="o" hint-placeholder-count="3">
                 <button type="button" class="gf-choice" aria-pressed="{{ o.on }}" onClick="{{ o.pick }}">
-                  <img loading="lazy" src="{{ o.art }}" width="320" height="94" alt="">
+                  <img loading="lazy" sc-camel-src="{{ o.art }}" width="320" height="94" alt="">
                   <span class="gf-name">{{ o.label }}</span>
                   <sc-if value="{{ o.detail }}" hint-placeholder-val="{{ false }}"><span class="gf-detail">{{ o.detail }}</span></sc-if>
                 </button>
@@ -1063,7 +1064,7 @@
 <p>{{ kitTitle }} · {{ size }}</p>            <div class="gf-options">
               <sc-for list="{{ packs }}" as="o" hint-placeholder-count="2">
                 <button type="button" class="gf-choice" aria-pressed="{{ o.on }}" onClick="{{ o.pick }}">
-                  <span class="gf-picture"><img loading="lazy" src="{{ o.art }}" width="120" height="102" alt=""></span>
+                  <span class="gf-picture"><img loading="lazy" sc-camel-src="{{ o.art }}" width="120" height="102" alt=""></span>
                   <span class="gf-name">{{ o.label }}</span>
                   <span class="gf-arrow" aria-hidden="true">→</span>
                 </button>
@@ -1078,7 +1079,7 @@
             <div class="gf-answer" data-question="pairTip">
                 <p>Only add a barrel if you’ve confirmed the fitting and capacity. The model shows how the parts meet. It can’t confirm compatibility.</p>            <div class="gf-options">
               <sc-for list="{{ fittings }}" as="t" hint-placeholder-count="2">
-                <button class="gf-choice" type="button" onClick="{{ t.pick }}" aria-pressed="{{ t.on }}"><span class="gf-picture"><img loading="lazy" src="{{ t.icon }}" width="120" height="88" alt=""></span><span><span class="gf-name">{{ t.label }}</span><span class="gf-detail">{{ t.detail }}</span></span><span class="gf-arrow" aria-hidden="true">→</span></button>
+                <button class="gf-choice" type="button" onClick="{{ t.pick }}" aria-pressed="{{ t.on }}"><span class="gf-picture"><img loading="lazy" sc-camel-src="{{ t.icon }}" width="120" height="88" alt=""></span><span><span class="gf-name">{{ t.label }}</span><span class="gf-detail">{{ t.detail }}</span></span><span class="gf-arrow" aria-hidden="true">→</span></button>
               </sc-for>
             </div><div class="gf-helper"><button type="button" class="gf-link" onClick="{{ toggleHelp }}">Can’t find a match?</button></div>
           <sc-if value="{{ showHelp }}" hint-placeholder-val="{{ false }}">
@@ -1099,7 +1100,7 @@
 <p>{{ pairName }} · {{ pairCapacity }}</p>            <div class="gf-options">
               <sc-for list="{{ secondPacks }}" as="o" hint-placeholder-count="2">
                 <button type="button" class="gf-choice" aria-pressed="{{ o.on }}" onClick="{{ o.pick }}">
-                  <span class="gf-picture"><img loading="lazy" src="{{ o.art }}" width="120" height="102" alt=""></span>
+                  <span class="gf-picture"><img loading="lazy" sc-camel-src="{{ o.art }}" width="120" height="102" alt=""></span>
                   <span class="gf-name">{{ o.label }}</span>
                   <span class="gf-arrow" aria-hidden="true">→</span>
                 </button>
@@ -1114,12 +1115,12 @@
             <div class="gf-answer" data-question="{{ page }}">
               <sc-if value="{{ screen.review }}" hint-placeholder-val="{{ false }}">
               <div class="gf-recap">
-                <img loading="lazy" src="{{ packArt }}" alt="" width="80" height="68">
+                <img loading="lazy" sc-camel-src="{{ packArt }}" alt="" width="80" height="68">
                 <div><strong>{{ reviewProduct }}</strong><p>{{ size }} · {{ pack }}</p></div>
               </div>
               <sc-if value="{{ hasPairLink }}" hint-placeholder-val="{{ false }}">
                 <div class="gf-recap">
-                  <img loading="lazy" src="{{ secondArt }}" alt="" width="80" height="68">
+                  <img loading="lazy" sc-camel-src="{{ secondArt }}" alt="" width="80" height="68">
                   <div><strong>{{ secondName }}</strong><p>{{ pairCapacity }} · {{ secondPack }}</p></div>
                 </div>
               </sc-if>
@@ -1172,13 +1173,13 @@
                 </div>
               </sc-if>
               <div class="gf-ready">
-                <a id="gf-next" class="gf-cta" data-cta target="_blank" rel="noopener" href="{{ selection }}">
+                <a id="gf-next" class="gf-cta" data-cta target="_blank" rel="noopener" sc-camel-href="{{ selection }}">
                     <svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true"><path d="M5.5 10a6.5 6.5 0 0 1 13 0c0 5 2.5 5.5 2.5 7.5H3c0-2 2.5-2.5 2.5-7.5ZM9.5 20a3 3 0 0 0 5 0M12 2v1"/></svg>
                     <span><strong>{{ registerLabel }}</strong><small>{{ size }} · {{ pack }}</small></span>
                     <span aria-hidden="true">↗</span>
                   </a>
                 <sc-if value="{{ hasPairLink }}" hint-placeholder-val="{{ false }}">
-                  <a class="gf-cta gf-second" href="{{ secondLink }}" target="_blank" rel="noopener">
+                  <a class="gf-cta gf-second" sc-camel-href="{{ secondLink }}" target="_blank" rel="noopener">
                     <svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true"><path d="M5.5 10a6.5 6.5 0 0 1 13 0c0 5 2.5 5.5 2.5 7.5H3c0-2 2.5-2.5 2.5-7.5ZM9.5 20a3 3 0 0 0 5 0M12 2v1"/></svg>
                     <span><strong>Register for syringe alerts</strong><small>{{ pairCapacity }} · {{ secondPack }}</small></span>
                     <span aria-hidden="true">↗</span>

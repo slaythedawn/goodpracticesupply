@@ -11,8 +11,16 @@ const pages = walk('docs').filter(SITE);
 const have = new Set(pages.map(p=>p.replace(/\.html$/,'').replace(/\/index$/,'/')));
 have.add('/');
 const targets = new Map();
+const unresolved = new Map();
 for (const p of pages) {
   const html = readFileSync('docs'+p,'utf8');
+  // Crawlers can follow literal URL attributes before the component runs.
+  // sc-camel-href and sc-camel-src are inert until the renderer resolves them.
+  const markup = html.replace(/<!--[\s\S]*?-->|<(script|style)\b[^>]*>[\s\S]*?<\/\1>/gi, '');
+  for (const m of markup.matchAll(/\s(?:href|src)\s*=\s*(["'])([^"']*\{\{[^"']*)\1/gi)) {
+    if (!unresolved.has(m[2])) unresolved.set(m[2], new Set());
+    unresolved.get(m[2]).add(p);
+  }
   for (const m of html.matchAll(/\bhref\s*=\s*(["'])(\/(?!\/)[^"']*)\1/gi)) {
     const h = m[2].split(/[?#]/)[0].replace(/\.html$/, '').replace(/\/index$/, '/');
     if (/\.(png|jpg|svg|ico|xml|txt|js|css|webmanifest)$/.test(h)) continue;
@@ -20,7 +28,9 @@ for (const p of pages) {
     targets.get(h).add(p);
   }
 }
-let broken = 0;
+for (const [url, from] of unresolved)
+  console.log('UNRESOLVED', url, '<- e.g.', [...from][0], '(' + from.size + ' pages)');
+let broken = unresolved.size;
 for (const [h, from] of [...targets].sort()) {
   const file = 'docs'+h;
   const ok = have.has(h) || have.has(h.replace(/\/$/,''))
