@@ -228,5 +228,43 @@ Australian keyword file from 1 December and Google query data through 15 Decembe
 Neither exact gauze query appeared in those rows. The entries remain subject
 to the same review and crawl checks as the rest of the range.
 
+## 25 December 2026, publish attempted by the schedule, nothing published
+
+The run drafted `luer-lock-and-luer-slip` and discarded it. The backlog item
+stays open. Every build check was green and a second rebuild changed nothing,
+but the copy review failed twice with separate reviewers, each reading two
+built pages (the guide and the Learn index). The first returned findings on 8
+of 22 lines and the second on 6 of 22.
+
+Findings in the draft's own copy were all on the facts question and are
+fixable: do not call the lock a collar when the source lists a thread, a
+threaded sleeve or a rotating collar; keep the source's "primarily" when
+saying friction holds a slip fitting; do not say the cone fit holds a lock
+connection; do not say the two tips sit on the same kind of barrel; do not say
+a fixed needle syringe has no Luer fitting; do not name a medicine in a
+question heading. Sources read were Wikipedia's Luer taper article (revision
+of 8 September 2026) and BD United Kingdom's Plastipak syringe page. The ISO
+catalogue pages refused the request and were not used.
+
+The findings that stop the page are not in the draft. Both reviewers, working
+apart, marked wording that is the same on every page: the header menu "Shop by
+protocol" with its three protocol links (supplying a medicine, unsure), the
+sign-up block's "Restock notices" and "what has come in" (capability, unsure),
+and the Learn index heading "Still not sure what to buy?" (capability, unsure).
+The rules exempt only the footer and the author may not argue with a finding,
+so no new or changed page can pass until the owner either rewords those blocks
+or adds them to the exemption in `seo/copy-review.md`. Publishing runs will
+keep failing on the same lines until then.
+
+Also seen and not changed: the top bar on every page carries the undisplayed
+attribute values "Free delivery over $99" and "Dispatched from Sydney" in the
+page source.
+
+Keyword data was refreshed through Ahrefs, four calls and 6,384 units: 152
+terms, total monthly volume 102,260, luer lock 300 at difficulty 0. Search
+Console showed no existing page earning the term. The committed Search Console
+snapshot was not replaced, because raw queries are to stay out of this
+repository.
+
 For subsequent runs, use the private outcome review in seo/README.md before
 selecting a page. Keep raw queries and analytics exports out of this repository.
