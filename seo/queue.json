@@ -1,12 +1,12 @@
 {
- "date": "2026-12-24",
+ "date": "2026-12-25",
  "evidence": {
-  "Keywords": "2026-12-01 (23 days old)",
-  "Competitor gaps": "2026-09-28 (87 days old)",
-  "Weights": "2026-12-18 (6 days old)",
-  "Search Console period ending": "2026-12-15 (9 days old)",
-  "Search Console pull": "2026-12-18 (6 days old)",
-  "URL inspections": "2026-12-20 (4 days old)"
+  "Keywords": "2026-12-25 (0 days old)",
+  "Competitor gaps": "2026-09-28 (88 days old)",
+  "Weights": "2026-12-18 (7 days old)",
+  "Search Console period ending": "2026-12-15 (10 days old)",
+  "Search Console pull": "2026-12-18 (7 days old)",
+  "URL inspections": "2026-12-20 (5 days old)"
  },
  "inspections_needed": [
   {
@@ -22,16 +22,16 @@
    "reason": "last recorded crawl 2026-12-20, latest edit 2026-12-20"
   },
   {
+   "page": "/shop/syringes-needles/u-100-insulin-syringes",
+   "reason": "last recorded crawl 2026-12-20, latest edit 2026-12-21"
+  },
+  {
    "page": "/shop/wound-care/hydrocolloid-foam-dressings",
    "reason": "inspect the URL to confirm a crawl after 2026-12-21"
   },
   {
    "page": "/shop/taping-supports/kinesiology-tape",
    "reason": "inspect the URL to confirm a crawl after 2026-12-21"
-  },
-  {
-   "page": "/shop/syringes-needles/u-100-insulin-syringes",
-   "reason": "last recorded crawl 2026-12-20, latest edit 2026-12-21"
   },
   {
    "page": "/shop/wound-care/crepe-bandages",
@@ -46,11 +46,11 @@
    "reason": "inspect the URL to confirm a crawl after 2026-12-20"
   },
   {
-   "page": "/shop/gloves-ppe/surgical-masks-level-2",
+   "page": "/shop/wound-care/island-dressings",
    "reason": "inspect the URL to confirm a crawl after 2026-12-21"
   },
   {
-   "page": "/shop/wound-care/island-dressings",
+   "page": "/shop/gloves-ppe/surgical-masks-level-2",
    "reason": "inspect the URL to confirm a crawl after 2026-12-21"
   },
   {
@@ -78,12 +78,12 @@
    "reason": "inspect the URL to confirm a crawl after 2026-12-21"
   },
   {
-   "page": "/tools/first-aid-kit-checklist",
-   "reason": "inspect the URL to confirm a crawl after 2026-12-21"
-  },
-  {
    "page": "/shop/syringes-needles/luer-slip-syringes",
    "reason": "inspect the URL to confirm a crawl after 2026-12-22"
+  },
+  {
+   "page": "/tools/first-aid-kit-checklist",
+   "reason": "inspect the URL to confirm a crawl after 2026-12-21"
   },
   {
    "page": "/shop/syringes-needles/luer-lock-syringes",
