@@ -26,14 +26,12 @@ FIXED = {
 
  '/about': dict(
    title='About Good Practice Supply',
-   desc=('Why we put every price on the page when nobody else in Australian medical '
-         'consumables does, and what we will and will not supply.'),
+   desc='Learn about Good Practice Supply and our proposed Australian medical consumables range for clinics and home use. Ordering is not open yet.',
    kind='AboutPage'),
 
  '/contact': dict(
    title='Contact us',
-   desc=('How to reach a person about an order, delivery or a clinic account. '
-         'Consumables questions answered seven days, from Sydney.'),
+   desc='Use the contact form for a Good Practice Supply product enquiry or questions about the proposed medical consumables range.',
    kind='ContactPage'),
 
  '/learn': dict(
@@ -44,20 +42,17 @@ FIXED = {
 
  '/gauge-finder': dict(
    title='Gauge Finder',
-   desc=('Three plain questions and you have the needle gauge and length that suit '
-         'you. We never ask what you inject, and your prescriber has the final say.'),
+   desc='Match the needle gauge, length or syringe specifications on your existing equipment label and compare proposed pack options.',
    kind='WebApplication'),
 
  '/always-stocked': dict(
    title='Always Stocked',
-   desc=('A standing order that arrives before you run out. Set the cadence, change '
-         'or skip any delivery, and stop paying attention to the boring things.'),
+   desc='Read about the planned Always Stocked service for medical consumables. Ordering and automatic deliveries are not available yet.',
    kind='WebPage'),
 
  '/clinic-portal': dict(
    title='Clinic Portal',
-   desc=('Tiered pricing, one login for the whole practice and order support seven '
-         'days. Apply with an ABN and we set your pricing from there.'),
+   desc='Find information about the planned Clinic Portal and the clinic registration form. Ordering is not open yet.',
    kind='WebPage'),
 
  '/learn/needle-gauge-chart': dict(
@@ -82,9 +77,8 @@ FIXED = {
    kind='WebApplication'),
 
  '/tools/reconstitution-calculator': dict(
-   title='Peptide reconstitution calculator',
-   desc=('Enter the vial strength and the water you added, and read the dose off the '
-         'barrel in units. Works for any U-100 syringe, with the working shown.'),
+   title='Syringe scale calculator',
+   desc='Compare millilitres with the numbered markings on a U-100 syringe scale. See example volumes and compare the planned equipment range.',
    kind='WebApplication'),
 }
 
@@ -106,7 +100,7 @@ CRUMBS = {
                                     ('First aid kit checklist', '/tools/first-aid-kit-checklist')],
  '/tools/supply-list': [('Home', '/'), ('Guides', '/learn'), ('Medical supplies enquiry list', '/tools/supply-list')],
  '/tools/reconstitution-calculator': [('Home', '/'), ('Guides', '/learn'),
-                                      ('Reconstitution calculator',
+                                      ('Syringe scale calculator',
                                        '/tools/reconstitution-calculator')],
 }
 
@@ -115,18 +109,13 @@ CRUMBS = {
 # first full stop reads like a description cut at the first full stop.
 GUIDE_DESC = {
  'glp-1-injections':
-   'Pen needles or syringes, swabs and a sharps container, and how to tell which '
-   'you need. The medicine comes from your pharmacy; this is everything else.',
+   'Compare the connector, needle gauge, length and pack counts on proposed pen needles, syringes and sharps containers.',
  'trt-injections':
-   'TRT supplies in one list: drawing-up needles, injecting needles, luer-lock '
-   'syringes, swabs and a sharps container. Why you draw with one needle and '
-   'inject with another.',
+   'Compare proposed luer-lock and luer-slip syringe fittings, barrel capacities, needle dimensions and pack sizes.',
  'peptide-reconstitution':
-   'Mixing, storing and drawing up, including how much water to add and what the '
-   'number on the barrel means afterwards. With a calculator that does the maths.',
+   'Compare vial access devices, drawing-up needles, syringe barrel markings and pack quantities using existing equipment labels.',
  'diabetes-at-home':
-   'Testing and injecting day to day: strips and lancets that match your meter, '
-   'U-100 syringes or pen needles, and where the used ones are meant to go.',
+   'Compare meter and test strip model names, lancet labels, needle and syringe specifications and pack counts.',
  'wound-care-at-home':
    'Compare wound care supplies for home. Read dressing dimensions, check the '
    'pad and border, and match pack labels to your clinician’s list.',

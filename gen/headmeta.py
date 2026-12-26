@@ -40,9 +40,6 @@ def main():
     # Keep forms on the hand-written pages in sync with the shared capture code.
     signup.main()
     for f, path in sorted(FILES.items()):
-        # Leave enquiry and registration pages intact, including their existing tag order.
-        if f in ('contact.html', 'clinic-portal.html'):
-            continue
         p = os.path.join(DOCS, f)
         s = (homepage.refresh(p) if path == '/' else io.open(p, encoding='utf-8').read())
         s = SEO.strip_headmeta(s)

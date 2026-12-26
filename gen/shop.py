@@ -123,7 +123,7 @@ def faq_block(title, pairs, bg='background:#F2F2F1;'):
     a('          <div>\n            <h2 style="%s">%s</h2>\n'%(H2,E(title)))
     if not SEO.PURCHASABLE and 'Ordering is closed' not in title and any('prescription' in q for q, _ in pairs):
         a('            <p style="%s">Ordering is closed. These answers describe the proposed range.</p>\n' % LEAD)
-    a('            <p style="%s">If yours is not here, the contact form routes to the person who can answer it.</p>\n          </div>\n'%LEAD.replace('0 0 16px','0'))
+    a('            <p style="%s">If your question is not listed, use the contact form to make an enquiry.</p>\n          </div>\n'%LEAD.replace('0 0 16px','0'))
     a('          <div style="border-top:1px solid #E3E3E1">\n')
     for q,ans in pairs:
         a('            <div style="padding:22px 0;border-bottom:1px solid #E3E3E1">\n')
@@ -614,14 +614,14 @@ def build_shop():
     # by protocol
     a('    <section style="background:#F2F2F1;border-bottom:1px solid #E3E3E1">\n      <div style="%s">\n'%WRAP)
     a('        <div style="max-width:48ch;margin-bottom:clamp(28px,4vw,40px)">\n')
-    a('          <span style="display:inline-block;%s;font-size:12px;letter-spacing:.16em;text-transform:uppercase;color:#1C4034;border:1px solid rgba(28,64,52,.3);border-radius:1000px;padding:7px 13px;margin-bottom:20px">By protocol</span>\n'%MONO)
+    a('          <span style="display:inline-block;%s;font-size:12px;letter-spacing:.16em;text-transform:uppercase;color:#1C4034;border:1px solid rgba(28,64,52,.3);border-radius:1000px;padding:7px 13px;margin-bottom:20px">Equipment guides</span>\n'%MONO)
     a('          <h2 style="%s">Or start from what you are doing.</h2>\n'%H2)
-    a('          <p style="%s">If you know the protocol but not the part numbers, these pages list what you need and why%s.</p>\n        </div>\n'%(LEAD, ', with the whole kit priced' if SEO.SHOW_PRICES else ', item by item'))
+    a('          <p style="%s">These guides describe consumables and equipment choices%s.</p>\n        </div>\n'%(LEAD, ', with the whole kit priced' if SEO.SHOW_PRICES else ', item by item'))
     a('        <div data-reveal style="display:grid;grid-template-columns:repeat(auto-fit,minmax(min(260px,100%),1fr));gap:14px">\n')
     for slug,name,blurb in [
-        ('glp-1-injections','GLP-1 and weight loss','What you need to inject a GLP-1 at home.'),
-        ('trt-injections','TRT and hormone therapy','Two needles per injection, and why.'),
-        ('peptide-reconstitution','Peptide reconstitution','The equipment, and the part that goes wrong.'),
+        ('glp-1-injections','Injection consumables at home','Compare equipment descriptions and pack choices.'),
+        ('trt-injections','Needles and syringes','Compare needle and syringe specifications.'),
+        ('peptide-reconstitution','Reconstitution equipment','Equipment and pack descriptions.'),
         ('diabetes-at-home','Diabetes at home','Syringes, lancets and what the NDSS covers.'),
         ('wound-care-at-home','Wound care at home','What a treatment room does differently.'),
         ('clinic-fit-out','Clinic fit-out',SEO.unprice('The consumables list, per room, priced.'))]:
@@ -640,7 +640,7 @@ def build_shop():
       ]),
     ] if SEO.SHOW_PRICES else [
       ('How the shop is organised', [
-       'Eight categories, and a product only ever sits in one of them, so there is no hunting through three places for the same box. If you know what you want, the category is the fastest route. If you know the job but not the part number, the protocol pages below list a whole kit, item by item.',
+       'Eight categories, and a product only ever sits in one of them, so there is no hunting through three places for the same box. If you know what you want, the category is the fastest route. If you know the job but not the part number, the equipment guides list consumables, item by item.',
        'Every product carries one of two labels. Being sourced marks the products we have gone to manufacturers for first. Samples are checked before anything is ordered, so a product can still drop out. Not in our first range marks the rest, which we may add later. A product page takes an email address either way, and the requests are one of the things we look at when deciding what to add.',
        'No prices are shown yet, because none is final. When ordering opens, every price will be on the page without an account, including to search engines. Having to apply to see a price is the main thing we are trying to change about buying consumables in Australia.',
       ]),
@@ -662,9 +662,9 @@ def build_shop():
       ('Will there be a minimum order?',
        'No. One box is fine.'),
       ('Do I need a prescription for any of this?',
-       'No. Everything here is a consumable. We do not stock peptides, hormones or any prescription medicine, and anything that needs a script comes from your pharmacy.'),
+       'Ordering is not open yet. Ask your pharmacist about requirements for a specific product. We do not stock peptides, hormones or any prescription medicine.'),
       ('Where will orders ship from?',
-       '%s It goes in a plain unmarked box.' % SEO.FULFILMENT_LINE),
+       ('%s It goes in a plain unmarked box.' % SEO.FULFILMENT_LINE if SEO.PURCHASABLE else 'Ordering is not open yet.')),
     ]
     heading = 'Questions about ordering' if SEO.PURCHASABLE else 'Plans for launch. Ordering is closed.'
     a(faq_block(heading, SHOP_FAQ, bg=''))

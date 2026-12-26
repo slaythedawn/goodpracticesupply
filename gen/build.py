@@ -28,7 +28,7 @@ else:
 # and the rule reported exactly that on all six of these pages.
 KIT_STATE = (
     'No prices are shown yet and there is no checkout. Each product page takes '
-    'an email address, and we tell you when that product can be ordered.'
+    'an email address, to register interest in the proposed option.'
     if not SEO.SHOW_PRICES else
     'These are indicative prices while the range is being finalised, and there is '
     'no checkout yet. Each product page takes a pre-order, which is an email '
@@ -68,11 +68,32 @@ CARDB="font-size:15.5px;line-height:1.55;color:#3A3A38"
 WRAP='max-width:1440px;margin:0 auto;padding:clamp(48px,7vw,96px) clamp(20px,5vw,72px)'
 
 KIT_CAT = {'glp-1-injections':'syringes-needles','trt-injections':'syringes-needles',
-           'peptide-reconstitution':'diluents-swabs','diabetes-at-home':'diagnostics',
+           'peptide-reconstitution':'syringes-needles','diabetes-at-home':'diagnostics',
            'wound-care-at-home':'wound-care','clinic-fit-out':'clinic-disposal'}
 
 # Pages without a needle choice link to their own guides and range.
 RELATED_GUIDES = {
+    'glp-1-injections': [
+        ('/learn/needle-gauge-chart', 'Guide', 'Needle gauge chart', 'Compare needle dimensions and hub colours.'),
+        ('/learn/needle-numbers-explained', 'Guide', 'Needle label numbers', 'Compare gauge and length separately.'),
+        ('/directory', 'Directory', 'Local sharps disposal', 'Find council information and collection points.'),
+    ],
+    'trt-injections': [
+        ('/learn/needle-gauge-chart', 'Guide', 'Needle gauge chart', 'Compare needle dimensions and hub colours.'),
+        ('/learn/reading-a-syringe', 'Guide', 'Syringe barrel markings', 'Read capacity and graduations.'),
+        ('/gauge-finder', 'Tool', 'Gauge Finder', 'Match equipment specifications.'),
+    ],
+    'peptide-reconstitution': [
+        ('/learn/reconstitution-basics', 'Guide', 'Equipment labels', 'Compare vial access devices and measuring syringes.'),
+        ('/learn/reading-a-syringe', 'Guide', 'Syringe barrel markings', 'Read capacity and graduations.'),
+        ('/learn/storing-supplies', 'Guide', 'Storing supplies', 'Check the storage instructions on the packaging.'),
+    ],
+    'diabetes-at-home': [
+        ('/learn/blood-glucose-meter-test-strips', 'Guide', 'Meter and test strip labels', 'Match the exact model names.'),
+        ('/learn/reading-a-syringe', 'Guide', 'Syringe barrel markings', 'Read capacity and graduations.'),
+        ('/directory', 'Directory', 'Local sharps disposal', 'Find council information and collection points.'),
+    ],
+
     'wound-care-at-home': [
         ('/learn/wound-dressing-types', 'Guide', 'Wound dressing types', 'Compare materials, sizes and borders.'),
         ('/learn/medical-tape-types', 'Guide', 'Medical tape types', 'Read the labels on fixation tape and strapping.'),
@@ -85,6 +106,10 @@ RELATED_GUIDES = {
     ],
 }
 RELATED_RANGE = {
+    'glp-1-injections': ('Compare the planned needle range', 'Check the equipment name, dimensions and proposed packs.', 'Browse needles and syringes'),
+    'trt-injections': ('Compare syringes and needles', 'Check the fittings and dimensions on the proposed listings.', 'Browse needles and syringes'),
+    'peptide-reconstitution': ('Compare equipment', 'Check fittings, barrel capacity and pack counts.', 'Browse needles and syringes'),
+    'diabetes-at-home': ('Compare diagnostic supplies', 'Browse meter, test strip and lancet listings.', 'Browse diagnostics'),
     'wound-care-at-home': ('Compare dressings and bandages', 'Find dressing materials, dimensions and pack counts in the wound care range.', 'Browse wound care'),
     'clinic-fit-out': ('Compare clinic supplies', 'Find bench and wall mounted sharps containers, couch roll and underpads.', 'Browse clinic supplies'),
 }
@@ -218,7 +243,7 @@ def build_main(p):
     a('    <section style="border-bottom:1px solid #E3E3E1">\n      <div style="%s">\n'%WRAP)
     a('        <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(min(320px,100%),1fr));gap:clamp(28px,4vw,64px);align-items:start">\n')
     a('          <div>\n            %s\n            <h2 style="%s">Questions people actually ask.</h2>\n'%(eyebrow('FAQ'),H2))
-    faq_intro = 'If yours is not here, the contact form routes straight to the team that can answer it.'
+    faq_intro = 'If your question is not listed, use the contact form to make an enquiry.'
     if p.get('compare'):
         faq_intro = ('Browse the planned range and register interest on a product page. Ordering is not open yet.'
                      if not SEO.PURCHASABLE else 'Compare the options on each product page.')

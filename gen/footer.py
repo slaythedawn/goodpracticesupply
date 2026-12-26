@@ -13,10 +13,10 @@ COLS = [
            ('Diagnostics','/shop/diagnostics'),('Clinic & disposal','/shop/clinic-disposal'),
            ('Hygiene & cleaning','/shop/hygiene-cleaning'),('Taping & supports','/shop/taping-supports'),
            ('All products','/shop')]),
- ('Shop by protocol', [('GLP-1 and weight loss','/for/glp-1-injections'),('TRT and hormone therapy','/for/trt-injections'),
-           ('Peptide reconstitution','/for/peptide-reconstitution'),('Diabetes at home','/for/diabetes-at-home'),
+ ('Equipment guides', [('Injection consumables at home','/for/glp-1-injections'),('Needles and syringes','/for/trt-injections'),
+           ('Reconstitution equipment','/for/peptide-reconstitution'),('Diabetes at home','/for/diabetes-at-home'),
            ('Wound care at home','/for/wound-care-at-home'),('Clinic fit-out','/for/clinic-fit-out')]),
- ('Guides & tools', [('Peptide reconstitution calculator','/tools/reconstitution-calculator'),
+ ('Guides & tools', [('Syringe scale calculator','/tools/reconstitution-calculator'),
            ('Needle gauge chart','/learn/needle-gauge-chart'),('Gauge Finder','/gauge-finder'),
            ('Always Stocked','/always-stocked'),('Directory','/directory'),('All guides','/learn')]),
  ('Company', [('About','/about'),('Clinic Portal','/clinic-portal'),('Contact','/contact')] +

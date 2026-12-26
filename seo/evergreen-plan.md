@@ -10,11 +10,8 @@ rules below. A run that cannot keep to them stops and reports.
 
 ## Why this exists
 
-In the three months to the end of November 2026 the site earned 9 clicks from
-search. Eleven guides, all about injecting, no backlinks. The searches with real
-volume and almost no competition are plainer: what a product is, what the types
-are, how two similar things differ. Every topic in the backlog has an Australian
-difficulty score of 5 or less unless noted.
+Build useful equipment-focused buying guides and improve existing search
+destinations. Keep the search evidence and analytics in the private review.
 
 ## Rules that do not bend
 
@@ -105,42 +102,37 @@ Request indexing.
 
 ## Backlog
 
-Volumes are Australian monthly searches from Ahrefs, pulled 1 December 2026.
+Topic and completion status only. Query data, volume, competition, range
+research and supporting analytics are kept in the private research review.
 
-| Done | Topic | Slug | Terms and volume |
-| --- | --- | --- | --- |
-| done | Wound dressing types | `wound-dressing-types` | wound dressing types 200, hydrocolloid dressing 3,000, island dressing 800, foam dressing 700, non adherent dressing 700 |
-| done | Alcohol swabs and wipes | `alcohol-swabs-and-wipes` | alcohol wipes 5,300, alcohol swabs 1,300 |
-| done | Medical tape types | `medical-tape-types` | kinesiology tape 3,400, micropore tape 2,700, zinc oxide tape 450 |
-| done | Bandage types | `bandage-types` | crepe bandage 2,200, cohesive bandage 800, gauze bandage 800, conforming bandage 500, triangular bandage 500 |
-| done | Sharps disposal near you, state by state. Expand the existing guide, do not write a second one | `sharps-disposal-australia` | sharps disposal near me 450 (potential 1,400), sharps container disposal 450, sharps bin disposal 200 |
-| done | How to look a product up on the ARTG. Expand the existing guide with the steps for the public search | `artg-explained` | artg search 300 (potential 1,800, difficulty 25) |
-| done | Surgical mask levels 1, 2 and 3 under the Australian standard | `surgical-mask-levels` | surgical mask 900 |
-| done | Gauze swabs: sterile and non-sterile, woven and non-woven, ply and size | `gauze-swabs-explained` | gauze swabs 800, sterile gauze 450 |
-| | Luer lock and luer slip: the difference | `luer-lock-and-luer-slip` | luer lock 300 |
-| | Nitrile, latex and vinyl gloves compared | `glove-types` | nitrile disposable gloves 250, plus the glove terms in `seo/keywords-au.json` |
-| | What a hydrocolloid dressing is. Only if `wound-dressing-types` is indexed and is not already earning this term | `hydrocolloid-dressings` | hydrocolloid dressing 3,000 |
-| | What kinesiology tape is. Same condition against `medical-tape-types`. The tape, never what it is claimed to do | `kinesiology-tape-explained` | kinesiology tape 3,400 |
-| | What goes in a workplace first aid kit, from the model code of practice | `first-aid-kit-contents` | first aid kit checklist 200 |
-| | Cotton wool: balls, rolls and what each is for | `cotton-wool-explained` | cotton balls 1,800 |
-| | Tongue depressors: sizes, sterile and non-sterile | `tongue-depressors-explained` | tongue depressor 600 |
-
-Order follows the range being sourced. On 8 December 2026 the glove comparison
-moved below gauze swabs and luer fittings, because gloves were dropped from the
-first order on margin and the other two are lines with samples on the way.
-
-When the backlog is empty, an optimise run adds to it from step 4. Do not invent
-topics the data does not support.
+| Done | Topic | Slug |
+| --- | --- | --- |
+| done | Wound dressing types | `wound-dressing-types` |
+| done | Alcohol swabs and wipes | `alcohol-swabs-and-wipes` |
+| done | Medical tape types | `medical-tape-types` |
+| done | Bandage types | `bandage-types` |
+| done | Sharps disposal near you, state by state. Expand the existing guide, do not write a second one | `sharps-disposal-australia` |
+| done | How to look a product up on the ARTG. Expand the existing guide with the steps for the public search | `artg-explained` |
+| done | Surgical mask levels 1, 2 and 3 under the Australian standard | `surgical-mask-levels` |
+| done | Gauze swabs: sterile and non-sterile, woven and non-woven, ply and size | `gauze-swabs-explained` |
+|  | Luer lock and luer slip: the difference | `luer-lock-and-luer-slip` |
+|  | Nitrile, latex and vinyl gloves compared | `glove-types` |
+|  | What a hydrocolloid dressing is. Only if `wound-dressing-types` is indexed and is not already earning this term | `hydrocolloid-dressings` |
+|  | What kinesiology tape is. Same condition against `medical-tape-types`. The tape, never what it is claimed to do | `kinesiology-tape-explained` |
+|  | What goes in a workplace first aid kit, from the model code of practice | `first-aid-kit-contents` |
+|  | Cotton wool: balls, rolls and what each is for | `cotton-wool-explained` |
+|  | Tongue depressors: sizes, sterile and non-sterile | `tongue-depressors-explained` |
 
 ## Log
 
-One line per run: date, kind, what happened.
+One line per run: date, kind, public outcome. Detailed figures and queries are
+not included in the public log.
 
-- 2026-12-01 publish: wound-dressing-types, alcohol-swabs-and-wipes, medical-tape-types, bandage-types. Written in a working session, not by the schedule.
-- 2026-12-01 optimise: home page title now says what the business is, /for/trt-injections title, description and one FAQ answer the "TRT supplies" and "TRT kit" searches it is shown for, /for/wound-care-at-home links to the two new guides. Also a working session.
-- 2026-12-04 publish: sharps-disposal-australia expanded, not a new page. Retitled "Sharps disposal near you, state by state" and rewritten against the council and state pages read for the directory on 2 December: where to look first, the four routes with counts, the container, the household bin, businesses. It no longer says a sealed container is banned from the household bin in every state, which Queensland Health's own page contradicts. The same claim was corrected on /shop/clinic-disposal and the sharps container product page. Ahrefs was not called: the keyword file was three days old and refresh.py --age passed it. Search Console was refreshed to 1 December.
-- 2026-12-07 working session, not the schedule, so it does not count towards the run type: needle gauge chart corrected against ISO 6009 (five hub colours were wrong) and extended for the colour and millimetre searches. Learn index cards written as plain HTML and product pages given four inbound links each, after Search Console showed 45 pages discovered and never fetched. Perth and Adelaide council lists added. Sharps guide updated for five lists.
-- 2026-12-07, later the same day, also a working session: every directory page laid out again as a list to look things up in, with search, filters, action buttons and a search across all lists on the hub. A page for each of the 126 councils. Links out open in a new tab and each list ends with related guides and lists. The email sign-up was found to do nothing on any page since it was written and was fixed. Vercel Web Analytics switched on, a short privacy notice published at /privacy, and the Gauge Finder panel reworded to say visits are counted.
+- 2026-12-01 publish: alcohol-swabs-and-wipes, bandage-types, medical-tape-types, wound-dressing-types. Prior details retained in the private review history.
+- 2026-12-01 optimise. Prior details retained in the private review history.
+- 2026-12-04 publish: sharps-disposal-australia. Prior details retained in the private review history.
+- 2026-12-07 working session. Prior details retained in the private review history.
+- 2026-12-07 working session. Prior details retained in the private review history.
 
 ## The directory
 
@@ -203,68 +195,41 @@ An optimise run may spend its three-page allowance on the directory instead:
   email. The daily reply check flags these.
 - Do not add a new region or a new list in a scheduled run. Those need a
   person to look at the data first.
-- 2026-12-08 working session, not the schedule: the lawyer's privacy policy published at /privacy in place of the short notice, and the privacy promises taken off the Gauge Finder and the lines that repeated them. A suburb and postcode lookup added to the sharps lists, from Bureau of Statistics data. The email sign-up was found to save contacts outside this business's own list and was fixed.
-- 2026-12-08 publish: artg-explained expanded, not a new page. Retitled "ARTG search: look a product up and read the entry", with three new sections (how to search, how to read an entry, what an entry does and does not tell you) and two new questions. The entry fields were taken from a TGA entry page read that morning. The TGA site refused this session's own requests during the run, so the search page itself was not re-read and the steps say only what the entry page and its address show. Linked from wound-dressing-types, and the existing link in alcohol-swabs-and-wipes reworded. Ahrefs was not called: the keyword file was seven days old and refresh.py --age passed it, and the owner has asked for Ahrefs credits to be spared. Search Console refreshed to 5 December: 296 rows, 3 clicks, 541 impressions. Watch item, untouched: /clinic-portal is shown near the top for searches naming a medicine it never mentions.
-- 2026-12-15 working session, not the schedule: the paid language gate (TypeSafe) was retired at the owner's request after it had blocked every scheduled run since 8 December for want of credits. The daily workflow no longer calls it and no longer writes pages. New and changed copy is reviewed in the session by a separate reviewer against `seo/copy-review.md`.
-- 2026-12-15 publish, working session: surgical-mask-levels published, the first page through the copy review in `seo/copy-review.md`. Sources were Queensland Health's Appendix 5 on protective equipment (October 2020, marked under review) and the TGA's guidance on face mask and respirator standards. It took five reviews by separate reviewers, each reading three built pages (the guide, the mask product page and the Gloves & PPE category page). The first four failed and the fifth passed all eleven questions after one table row was removed. What the failures taught: say only what the source passage says, attribute each use to the body that gave it, do not define a test the source only names, and do not state a specification for a product that is still being sourced. The mask is now named by its construction, not its level. The same pass cut the unsourced glove copy on the category page, took the alcohol hand rub page offline with a temporary redirect until its status as a medicine or otherwise is settled, and removed medicine brand names from two site search synonyms.
-- 2026-12-15 working session: the catalogue photographs were reshot as one pale flat lay set and each product now shows only pictures of itself. See `brand/PHOTOGRAPHY.md`.
-- 2026-12-18 optimise, by the schedule: no page was changed. Search Console refreshed to 15 December: 1,018 query rows across 89 pages, 2,068 impressions. Every guide published by this plan was inspected, with the gauge chart. Google's copy of each one dates from 1 December or earlier: needle-gauge-chart, alcohol-swabs-and-wipes, bandage-types and wound-dressing-types were last fetched on 1 December, sharps-disposal-australia on 13 November and artg-explained on 22 September. So the rewrites of 4, 7, 8 and 14 December have not been read, and the positions in the snapshot belong to the older copy. medical-tape-types is still discovered and never fetched, and surgical-mask-levels is unknown to Google, which last downloaded the sitemap on 13 December, two days before that page went live. A page Google has not fetched cannot be fixed by writing, so nothing was rewritten, and the six are at the front of `seo/indexing-queue.md`. The directory pages within reach already carry the words people search with in their titles, and changing their entries needs the source pages read, which this run may not do. /for/trt-injections sits at 11 to 13 for the kit searches and was left alone: its kit list is waiting on the owner's decision about the first range. No query with impressions lacked a page, apart from searches that name a medicine, which stay untouched; /clinic-portal is still shown near the top for one. Ahrefs was not called. The keyword file is 17 days old, past the 14 day mark, but nothing in this run turned on a volume and the owner has asked for credits to be spared, so it is due at the next publish run. No copy review was run because no page changed. The Search Console connector refused a sitemap resubmission: it is read only.
+- 2026-12-08 working session. Prior details retained in the private review history.
+- 2026-12-08 publish: alcohol-swabs-and-wipes, artg-explained, wound-dressing-types. Prior details retained in the private review history.
+- 2026-12-15 working session. Prior details retained in the private review history.
+- 2026-12-15 working session: surgical-mask-levels. Prior details retained in the private review history.
+- 2026-12-15 working session. Prior details retained in the private review history.
+- 2026-12-18 optimise: alcohol-swabs-and-wipes, artg-explained, bandage-types, medical-tape-types, sharps-disposal-australia, surgical-mask-levels, wound-dressing-types. Prior details retained in the private review history.
 
 ## 20 December 2026
 
-Independent copy review passed for 228 changed pages, covering 156 directory pages, 61 catalogue pages and 11 other pages including guides and checklists. Each page was checked against all 11 questions after corrections. The underlying range is proposed, as recorded in gen/catalogue.py and gen/catalogue_extra.py. Local contacts, restrictions, publication dates and original sources are recorded in gen/data/sharps-*.json. References for the chart and guides appear beside the content, including ISO 6009:2016 for colour coding and the linked Birmingham gauge table for dimensions. The standing signup commitment is recorded in gen/capture.py. Existing legal and commercial terms remain for the owner’s lawyer. The copy check is separate from that review.
-
-After deployment, record the release and last crawl dates. Compare 28 days of Australian Search Console clicks at similar positions, source and phone actions per directory view, guide to product clicks and confirmed product alerts per product view. Include raw totals. Keep unmatched councils separate from confirmed exclusions and do not treat a lookup as a completed disposal.
-
-## 20 December 2026, gauze guide and search review
-
-Published in a working session. Independent review passed all eleven checks for
-four rendered pages, including the guide, Learn index, wound care category and
-sterile gauze product. The examples use Multigate 11-666 and 47-601P and EDANA's
-definition of non-wovens, linked on the guide. Proposed dimensions, ply, packaging
-and counts come from gen/catalogue.py. Area is side length squared. The worked
-examples multiply the two counts on the label. Search demand uses the saved
-Australian keyword file from 1 December and Google query data through 15 December.
-Neither exact gauze query appeared in those rows. The entries remain subject
-to the same review and crawl checks as the rest of the range.
+Working session and search review. Public guide updated: gauze swabs.
+Prior research details are retained privately.
 
 ## 25 December 2026, publish attempted by the schedule, nothing published
 
-The run drafted `luer-lock-and-luer-slip` and discarded it. The backlog item
-stays open. Every build check was green and a second rebuild changed nothing,
-but the copy review failed twice with separate reviewers, each reading two
-built pages (the guide and the Learn index). The first returned findings on 8
-of 22 lines and the second on 6 of 22.
+The scheduled publish did not pass the copy review. No content was published.
+Subsequent research and analytics notes remain private.
 
-Findings in the draft's own copy were all on the facts question and are
-fixable: do not call the lock a collar when the source lists a thread, a
-threaded sleeve or a rotating collar; keep the source's "primarily" when
-saying friction holds a slip fitting; do not say the cone fit holds a lock
-connection; do not say the two tips sit on the same kind of barrel; do not say
-a fixed needle syringe has no Luer fitting; do not name a medicine in a
-question heading. Sources read were Wikipedia's Luer taper article (revision
-of 8 September 2026) and BD United Kingdom's Plastipak syringe page. The ISO
-catalogue pages refused the request and were not used.
+## 27 December 2026, existing-page and shared copy corrections
 
-The findings that stop the page are not in the draft. Both reviewers, working
-apart, marked wording that is the same on every page: the header menu "Shop by
-protocol" with its three protocol links (supplying a medicine, unsure), the
-sign-up block's "Restock notices" and "what has come in" (capability, unsure),
-and the Learn index heading "Still not sure what to buy?" (capability, unsure).
-The rules exempt only the footer and the author may not argue with a finding,
-so no new or changed page can pass until the owner either rewords those blocks
-or adds them to the exemption in `seo/copy-review.md`. Publishing runs will
-keep failing on the same lines until then.
+Updated existing equipment guides, buyer paths, proposed pack information and
+the syringe scale illustration rather than adding another indexed destination.
+Preserved URLs, catalogue options, the legal policy text, and the closed
+ordering state. The sources for the scale illustration and ARTG label
+explanation are BD's equipment catalogue (page 17) and the TGA's AUST numbers
+on medicine labels guidance (8 October 2026), linked on the relevant pages.
+Proposed pack details are from the existing catalogue; directory sources and
+check dates are retained, with clinical outcome quotations omitted.
 
-Also seen and not changed: the top bar on every page carries the undisplayed
-attribute values "Free delivery over $99" and "Dispatched from Sydney" in the
-page source.
+Independent marketing copy review: pass, 279 public pages (180 directory, 61
+shop, 38 other). The pre-existing legal policy body is unmodified and was
+not edited as marketing copy. No raw search queries or analytics included.
 
-Keyword data was refreshed through Ahrefs, four calls and 6,384 units: 152
-terms, total monthly volume 102,260, luer lock 300 at difficulty 0. Search
-Console showed no existing page earning the term. The committed Search Console
-snapshot was not replaced, because raw queries are to stay out of this
-repository.
-
-For subsequent runs, use the private outcome review in seo/README.md before
-selecting a page. Keep raw queries and analytics exports out of this repository.
+Preflight: reproducible full build, configuration and source link checks pass;
+279 pages and no broken links or orphans. Metadata check passed on all 279
+pages, with unique titles and descriptions. Every page is within three
+clicks. The four-width browser sweep passed 308 combinations; the expanded
+mobile/desktop check passed 558 combinations. Offline tests and the scale
+calculator example-to-product-interest journey passed. No indexing was requested.

@@ -55,8 +55,7 @@ PRODUCTS = {
                         'than pushes on.'),
  'alcohol-swabs': ('Alcohol swabs, 70% isopropyl', '/shop/diluents-swabs/alcohol-swabs',
                    'vial_swabs',
-                   'Seventy per cent isopropyl in a foil sachet, which is the standard '
-                   'because it dries at the right speed.'),
+                   'Seventy per cent isopropyl in a foil sachet.'),
  'alcohol-swab-packs': ('Alcohol swab packs', '/shop/diluents-swabs/alcohol-swabs',
                         'vial_swabs',
                         'Compare the proposed packs of individually wrapped swabs and register your interest.'),
@@ -89,16 +88,14 @@ PRODUCTS = {
  'crepe-bandages': ('Crepe bandages, 7.5cm', '/shop/wound-care/crepe-bandages', 'crepe',
                     'Cotton crepe in 5 cm, 7.5 cm, 10 cm and 15 cm widths.'),
  'safety-lancets': ('Safety lancets, 28G', '/shop/diagnostics/safety-lancets', 'lancets',
-                    'The needle retracts once it has fired, so the used end is never '
-                    'exposed.'),
+                    'Compare the proposed safety lancet pack.'),
 }
 
 TOOLS = {
  'gauge-finder': ('Gauge Finder', '/gauge-finder',
                   'Match the gauge and length on your label, then compare pack sizes.'),
- 'reconstitution-calculator': ('Reconstitution calculator', '/tools/reconstitution-calculator',
-                               'Volume in, concentration out, and the mark on the barrel '
-                               'that corresponds to it.'),
+ 'reconstitution-calculator': ('Syringe scale calculator', '/tools/reconstitution-calculator',
+                               'Compare example volumes with U-100 barrel markings.'),
  'gauge-chart': ('Needle gauge chart', '/learn/needle-gauge-chart',
                  'Look up hub colours and compare needle diameters in millimetres.'),
 }

@@ -62,9 +62,9 @@ EXTRA_PRODUCTS = {
    extra=[('Packaging','Individual pouches'),('Hydrocolloid','10 x 10cm'),('Foam','10 x 10cm'),('Foam with adhesive border','Size to be confirmed')]),
 
  P('Silicone scar gel','silicone-scar-gel','dressings','Medical silicone, 15g tube',
-   'Medical grade silicone in a tube, for closed and fully healed skin. It is not a dressing and it is not for open wounds. Follow the directions from whoever is managing the scar.',
+   'The proposed silicone gel format is a tube. Compare the labelled pack sizes and follow the manufacturer instructions and your clinician’s advice.',
    'scar',
-   [('15g tube','The standard'),('30g tube','Larger areas')],
+   [('15g tube',''),('30g tube','')],
    [('Each',2990),('Box of 6',16400),('Box of 12',30800)],
    extra=[('Active','Medical grade silicone'),('Format','Self drying gel'),('Use','Closed, healed skin only')]),
 

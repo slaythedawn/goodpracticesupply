@@ -203,354 +203,113 @@ GUIDES = [
  'related': ['needle-numbers-explained', 'reconstitution-basics', 'gauge-comparison'],
 },
 
-{
- 'slug': 'first-injection',
- 'title': 'Your first injection, step by step',
- 'meta': 'Guide · 8 min',
- 'blurb': 'Before, drawing up, injecting, and what to do afterwards.',
- 'desc': ('What to have ready before a first self-injection and how the '
-          'equipment works. General information about the consumables, not '
-          'instruction for any medicine.'),
- 'answer': ('Have your medicine, the right syringe or pen needle, alcohol swabs '
-            'and a sharps container on a clean surface before you start. The '
-            'technique itself, including where and how much, comes from whoever '
-            'prescribed it.'),
- 'body': [
-  ('What this page is and is not', [
-   'This describes the equipment and the order things happen in. It does not '
-   'tell you where to inject, how much, or how often, because those depend '
-   'entirely on the medicine and on you, and they come from the person who '
-   'prescribed it and from the leaflet in the box.',
-   'If you have been handed a script and nobody walked you through the '
-   'practical side, that is worth a phone call to the prescribing clinic or a '
-   'pharmacist. Most will talk you through it, and many will do it in person '
-   'the first time. It is a normal thing to ask for.',
-  ]),
-  ('Before you start', [
-   'Clear a surface and wash your hands properly. Lay out what you need so you '
-   'are not hunting for something mid way: the medicine, the syringe or pen '
-   'needle, an alcohol swab, something clean to hold over the site afterwards, '
-   'and the sharps container open and within reach.',
-   'Check the medicine. Look at the expiry, look at the liquid, and read the '
-   'label to confirm it is what you think it is and at the concentration you '
-   'think it is. If it looks cloudy when it should be clear, or has anything '
-   'floating in it, do not use it.',
-   'Let it come to room temperature if it has been refrigerated and the '
-   'directions say to. Cold liquid stings more going in. How long that takes is '
-   'on the leaflet.',
-  ]),
-  ('Drawing up, if you are using a syringe', [
-   'Swab the rubber stopper on the vial and let it dry before the needle goes '
-   'through it.',
-   'Draw air into the syringe to match the volume you are taking out, push it '
-   'into the vial, then invert and draw. The air replaces the liquid you remove '
-   'and stops a vacuum forming, which is what makes a vial fight you.',
-   'Tap the barrel to bring bubbles to the top and push them back into the '
-   'vial. A small bubble in a subcutaneous injection is not the emergency the '
-   'internet suggests, but it does mean you have less liquid than the scale '
-   'says, which is the real reason to clear it.',
-   'If the liquid is thick, draw up with a wider blunt needle and swap to a '
-   'finer one to inject. Never inject with a drawing-up needle.',
-  ]),
-  ('Afterwards', [
-   'The needle goes straight into the sharps container, immediately, without '
-   'recapping it. Recapping is when most needlestick injuries happen. This is '
-   'the one part of the process where the advice is the same for everyone.',
-   'A spot of blood is common and not a problem. Hold something clean over it '
-   'rather than rubbing. If a site is hot, swollen, increasingly painful over '
-   'the following days, or you feel unwell, that is a call to your prescriber '
-   'rather than a thing to wait out.',
-   'Write down what you did and when, at least for the first few. It is much '
-   'easier to have a useful conversation with your prescriber when you can '
-   'answer questions about what actually happened.',
-   'If the packaging numbers were the confusing part, '
-   '[what the numbers on a needle mean](/learn/needle-numbers-explained) goes '
-   'through gauge, length and the unit scale on the barrel.',
-  ]),
- ],
- 'faq': [
-  ('Do I need to swab my skin first?',
-   'Advice varies and depends on the setting and the medicine. Follow what your '
-   'prescriber told you. If you do swab, let it dry before the needle goes in.'),
-  ('What if I see a small air bubble?',
-   'For an injection under the skin it is not dangerous, but it means you have '
-   'less liquid than the scale shows. Tap it to the top and push it back into '
-   'the vial before you measure.'),
-  ('Is it normal to bleed a little?',
-   'Yes. Hold something clean over the spot rather than rubbing it.'),
-  ('Can I put the cap back on the needle before binning it?',
-   'No. Recapping is when most needlestick injuries happen. Straight into the '
-   'sharps container.'),
- ],
- 'related': ['subcutaneous-technique', 'sharps-disposal-australia', 'reading-a-syringe'],
-},
+{'slug': 'first-injection',
+ 'title': 'Equipment checklist for home injections',
+ 'meta': 'Guide · 2 min',
+ 'blurb': 'Check the equipment labels, pack sizes and storage before you enquire.',
+ 'desc': 'Compare the names on your equipment list with syringe, needle, swab and sharps container '
+         'labels.',
+ 'answer': 'Start with the equipment list supplied by your healthcare professional. Match each '
+           'label before choosing a pack.',
+ 'body': [('Check the equipment list',
+           ['The equipment label may include a gauge, length, barrel capacity and connection type. '
+            'Keep the full product name handy when comparing catalogue entries.',
+            '[Gauge Finder](/gauge-finder) compares equipment labels and pack options. It does not '
+            'choose equipment for a treatment.']),
+          ('Check the pack',
+           ['Compare the number of items in each pack, the expiry information and whether the '
+            'packaging is intact. [Alcohol swabs](/shop/diluents-swabs/alcohol-swabs) and [sharps '
+            'containers](/shop/clinic-disposal/sharps-container-bench) are listed separately.']),
+          ('Plan for disposal',
+           ['Check the local arrangements before buying a container. The [sharps disposal '
+            'directory](/directory) links to council and state guidance.'])],
+ 'faq': [('Can the site choose my equipment?',
+          'No. Confirm the equipment specifications with your healthcare professional.'),
+         ('Where can I compare the range?',
+          'The Gauge Finder and catalogue show the planned equipment range and pack options.')],
+ 'related': ['needle-numbers-explained', 'sharps-disposal-australia', 'reading-a-syringe']},
 
-{
- 'slug': 'subcutaneous-technique',
- 'title': 'Injecting under the skin',
- 'meta': 'Guide · 6 min',
- 'blurb': 'Angle, pinching the skin, and why short needles changed the advice.',
- 'desc': ('What subcutaneous means, why guidance moved to shorter needles, and '
-          'what the angle and the skin pinch are for. Equipment information, not '
-          'advice.'),
- 'answer': ('Subcutaneous means into the fat layer under the skin rather than into '
-            'muscle. Modern short needles usually go straight in at ninety degrees '
-            'without a pinch, which is why guidance changed. Your prescriber sets '
-            'the site and the length.'),
- 'body': [
-  ('What the layer is', [
-   'Under the skin and above the muscle there is a layer of fat. A subcutaneous '
-   'injection puts the medicine there, where it is absorbed more slowly and more '
-   'steadily than it would be from muscle.',
-   'How thick that layer is varies enormously between people and between sites '
-   'on the same person. That is the whole reason needle length is a clinical '
-   'decision rather than a preference.',
-  ]),
-  ('Why the advice about angles changed', [
-   'The old instruction to pinch a fold of skin and go in at forty five degrees '
-   'came from an era of longer needles. With a 12mm or 13mm needle, going '
-   'straight in risked reaching muscle on a lean person, so you lifted the fat '
-   'away from the muscle first and came in shallow.',
-   'Short needles removed the problem. A 4mm pen needle is shorter than the '
-   'distance to muscle at the usual sites on almost everyone, so it goes '
-   'straight in at ninety degrees and the pinch becomes unnecessary. This is why '
-   'diabetes guidance in Australia and internationally moved to the shortest '
-   'available needle.',
-   'If you are using a longer needle, the older technique may still apply. '
-   'Which applies to you depends on the needle you have and on your build, and '
-   'it is a question for your prescriber rather than a rule you can take off a '
-   'page.',
-  ]),
-  ('Rotating sites', [
-   'Injecting into the same spot repeatedly changes the tissue there. It can '
-   'become lumpy or hardened, and tissue in that state absorbs unpredictably, '
-   'which makes the medicine itself less consistent.',
-   'The fix is to move. Work systematically rather than randomly, so you can '
-   'actually remember where you have been, and give each area time before you '
-   'come back to it. Which areas are available to you is part of what your '
-   'prescriber should have set out.',
-   'Feel the area before you inject. If it is lumpy, hard, bruised or sore, use '
-   'somewhere else and mention it at your next appointment.',
-   'The gauge and the length are the two numbers that decide how this feels, and '
-   '[what the numbers on a needle mean](/learn/needle-numbers-explained) explains '
-   'why the gauge scale runs backwards.',
-  ]),
- ],
- 'faq': [
-  ('Do I still need to pinch the skin?',
-   'With a short needle, usually not. With a longer one it may still apply. It '
-   'depends on the needle and on you, so follow what your prescriber told you.'),
-  ('What angle should I use?',
-   'Short needles generally go straight in at ninety degrees. Longer needles may '
-   'call for a shallower angle. The needle you have determines the answer.'),
-  ('Why does the same dose feel different in different spots?',
-   'Because the fat layer is not the same thickness everywhere, and tissue that '
-   'has been injected repeatedly absorbs differently. That is what rotating is '
-   'for.'),
- ],
- 'related': ['intramuscular-technique', 'gauge-comparison', 'first-injection'],
-},
+{'slug': 'subcutaneous-technique',
+ 'title': 'Short needle and syringe labels',
+ 'meta': 'Guide · 2 min',
+ 'blurb': 'Compare gauge, length, connection and barrel markings.',
+ 'desc': 'Understand the dimensions and connection types printed on short needle and syringe '
+         'packs.',
+ 'answer': 'Gauge, length and connection type are separate specifications. Match the equipment '
+           'label you were given rather than choosing by appearance.',
+ 'body': [('Read the two numbers',
+           ['Gauge describes the outside diameter and the length is normally shown in millimetres. '
+            '[Needle numbers explained](/learn/needle-numbers-explained) has examples of these '
+            'labels.']),
+          ('Compare the connection',
+           ['Pen needles, fixed needle syringes and detachable hypodermic needles are distinct '
+            'product types. Compare the full specifications on the [syringes and needles '
+            'range](/shop/syringes-needles).']),
+          ('Compare pack options',
+           ['Use the [Gauge Finder](/gauge-finder) to match a known specification and compare '
+            'planned pack choices. Ask your healthcare professional if any specification is '
+            'unclear.'])],
+ 'faq': [('Is a pen needle the same as a detachable needle?',
+          'No. Check the equipment type and connection listed on the pack.'),
+         ('Can I choose a length from this guide?',
+          'No. Match the specification confirmed by your healthcare professional.')],
+ 'related': ['needle-numbers-explained', 'gauge-comparison', 'first-injection']},
 
-{
- 'slug': 'intramuscular-technique',
- 'title': 'Injecting into muscle',
- 'meta': 'Guide · 7 min',
- 'blurb': 'Drawing up with one needle and injecting with another.',
- 'desc': ('Why intramuscular injections use two needles, what the gauges and '
-          'lengths are for, and why the drawing-up needle never goes into '
-          'anyone.'),
- 'answer': ('An intramuscular injection goes through the fat into the muscle, so it '
-            'needs a longer needle than a subcutaneous one. Draw up with a wide '
-            'blunt needle and swap to a sharp one to inject. The site, the length '
-            'and the dose come from your prescriber.'),
- 'body': [
-  ('Why there are two needles', [
-   'Intramuscular injections are usually oils or thicker solutions, and they go '
-   'into a vial with a rubber stopper. Both of those argue for a different '
-   'needle at each stage.',
-   'Drawing up through a fine needle is slow, and doing it repeatedly through a '
-   'rubber stopper blunts the tip and cores small pieces of rubber into the '
-   'vial. A drawing-up needle is wide and usually blunt, so it fills the barrel '
-   'quickly and cannot be injected with by accident. Some are sharp fill '
-   'needles for going through a stopper, which is a different thing again.',
-   'You then swap to a sharp needle of the right gauge and length to inject. '
-   'One vial, two needles, both into the sharps container afterwards.',
-  ]),
-  ('What the length is doing', [
-   'A subcutaneous needle is short on purpose so it stops in the fat. An '
-   'intramuscular needle has to pass through that fat and reach the muscle '
-   'underneath, so it is longer. Common lengths run from about 25mm to 38mm.',
-   'How much fat the needle has to cross varies between people and between '
-   'sites, which is exactly why the length is chosen for you rather than picked '
-   'off a shelf. Too short and the medicine lands in fat, where an oil in '
-   'particular absorbs badly and can sit as a painful lump. Too long is its own '
-   'problem.',
-   'This is not a judgement you should make from a website, and we are not '
-   'going to pretend otherwise. Your prescriber picks it.',
-  ]),
-  ('Practical notes on the equipment', [
-   'Luer-lock rather than luer-slip for anything viscous. A slip tip is a push '
-   'fit, and pushing a thick oil generates enough pressure to separate the '
-   'needle from the barrel. A lock screws on and cannot.',
-   'Warming an oil in your hands for a minute makes it noticeably easier to '
-   'push. Do not heat it any other way.',
-   'Draw slowly. Pulling hard on a small syringe against a thick liquid is how '
-   'you get a barrel full of bubbles that then take longer to clear than the '
-   'slow draw would have taken.',
-   'If the gauge and length numbers are not yet second nature, '
-   '[what the numbers on a needle mean](/learn/needle-numbers-explained) covers '
-   'them, and the [syringes and needles](/shop/syringes-needles) range lists '
-   'what each one lists.',
-  ]),
- ],
- 'faq': [
-  ('Can I inject with the drawing-up needle?',
-   'No. Blunt fill needles are not sharp enough and the wide bore is '
-   'unnecessarily traumatic. They also go blunter still after a stopper.'),
-  ('Why luer-lock and not luer-slip?',
-   'A slip tip can separate under pressure, and a thick oil generates plenty of '
-   'it. A lock screws on.'),
-  ('How do I know what length I need?',
-   'From your prescriber. It depends on the site and on your build, and it is '
-   'not something to estimate.'),
-  ('Why is my oil so slow to draw?',
-   'Viscosity and a narrow needle. Draw up with a wider blunt needle, and warm '
-   'the vial in your hands for a minute first.'),
- ],
- 'related': ['subcutaneous-technique', 'gauge-comparison', 'sharps-disposal-australia'],
-},
+{'slug': 'intramuscular-technique',
+ 'title': 'Detachable needle and syringe labels',
+ 'meta': 'Guide · 2 min',
+ 'blurb': 'Compare needle lengths, gauges and syringe connections.',
+ 'desc': 'Compare detachable hypodermic needles, drawing-up needles and separate syringe barrels '
+         'by their equipment labels.',
+ 'answer': 'Read the gauge, length and connection on the needle pack, and the capacity and '
+           'connection on the separate syringe pack.',
+ 'body': [('Compare product types',
+           ['The catalogue separates [hypodermic '
+            'needles](/shop/syringes-needles/hypodermic-needles) from [drawing-up '
+            'needles](/shop/syringes-needles/drawing-up-needles). Check the product type before '
+            'comparing sizes.']),
+          ('Read connection and capacity',
+           ['Compare the barrel capacity and connection type for [Luer '
+            'lock](/shop/syringes-needles/luer-lock-syringes) and [Luer slip '
+            'syringes](/shop/syringes-needles/luer-slip-syringes). Use the manufacturer label to '
+            'verify compatibility.']),
+          ('Confirm specifications',
+           ['If you have a confirmed gauge and length, the [Gauge Finder](/gauge-finder) can help '
+            'you compare the listed pack options. Your healthcare professional should confirm any '
+            'changes to your equipment.'])],
+ 'faq': [('Are drawing-up needles interchangeable with hypodermic needles?',
+          'They are separate product categories. Read the full label and follow the manufacturer '
+          'instructions.'),
+         ('What does 23G mean?',
+          'It describes the needle gauge. The gauge chart compares labelled diameters.')],
+ 'related': ['needle-numbers-explained', 'gauge-comparison', 'reading-a-syringe']},
 
-{
- 'slug': 'reconstitution-basics',
- 'title': 'Mixing a powder with sterile water',
- 'meta': 'Guide · 8 min',
- 'blurb': 'How much to add, how to avoid contaminating the bottle, how long it keeps.',
- 'desc': ('What bacteriostatic water is, why the volume you add sets the '
-          'concentration, and how to keep a multi-use vial clean. Our range is '
-          'equipment only.'),
- 'answer': ('Reconstituting means adding sterile liquid to a powder to dissolve it. '
-            'The volume you add decides the concentration, so it decides what every '
-            'mark on the syringe is worth afterwards. Use the volume your '
-            'prescriber specified.'),
- 'body': [
-  ('What we do and do not supply', [
-   'Our range is the equipment: vial adapters, drawing-up needles, syringes and '
-   'swabs. Water for injection is a medicine and comes from your pharmacy, as the '
-   'compound does. We are not going to tell you what to put in the vial or how '
-   'much of it to use.',
-   'This page is about the equipment and the arithmetic. Everything specific to '
-   'a compound comes from whoever is managing your treatment.',
-  ]),
-  ('Bacteriostatic water and sterile water are different', [
-   'Sterile water for injection is exactly that and nothing else. Once you '
-   'pierce the stopper it is a single use product, because there is nothing in '
-   'it to stop bacteria growing.',
-   'Bacteriostatic water contains benzyl alcohol, usually around nine tenths of '
-   'a per cent, which inhibits bacterial growth and allows a vial to be entered '
-   'more than once over a period of days. That is what makes a multi-dose vial '
-   'practical.',
-   'Benzyl alcohol is not suitable for everyone, and which diluent is right is '
-   'part of the prescribing decision rather than a preference.',
-  ]),
-  ('The volume you add sets the concentration', [
-   'This is the part people get wrong. The powder is a fixed amount. The liquid '
-   'you add is what changes, and it determines how much powder ends up in each '
-   'unit on the syringe.',
-   'Put simply: add twice as much water and every mark on the barrel is worth '
-   'half as much. Nothing about the powder changed. Which is why the volume has '
-   'to be the one you were told to use, and why writing it on the vial matters.',
-   'Our reconstitution calculator does the arithmetic if you have the strength '
-   'and the volume. It does not tell you what either of them should be.',
-  ]),
-  ('What the benzyl alcohol is actually doing', [
-   'Bacteriostatic water is sterile water with roughly 0.9 per cent benzyl '
-   'alcohol in it, and bacteriostatic is the precise word: it inhibits bacterial '
-   'growth rather than killing what is already there. It is a preservative, not a '
-   'steriliser, and it is the entire difference between the two products.',
-   'That preservative is why a vial can be entered more than once. Sterile water '
-   'for injection has nothing in it to stop something growing, so the moment the '
-   'stopper is punctured the clock is short and the vial is a single use item in '
-   'practice whatever its volume.',
-   'Both are the liquid a powder is dissolved in. In Australia water for '
-   'injection is on the register as a medicine, so it comes from a pharmacy.',
-  ]),
-  ('Vial sizes, and how long an opened one is good for', [
-   'Bacteriostatic water is commonly sold in 10mL, 20mL and 30mL glass vials. The '
-   'size to buy is the one you will finish, because the useful life of an opened '
-   'vial is set by the date on it and by how many times it has been entered, not '
-   'by how much is left in it.',
-   'Read the vial for that figure rather than a general rule, and it is usually '
-   'shorter than people assume. Write the date you first punctured it on the '
-   'label, because that is the number you will want later and will not remember.',
-   'Store it as the carton says, which for these is room temperature and out of '
-   'light. [Storing supplies](/learn/storing-supplies) covers the rest of the '
-   'drawer, and a vial that has spent an afternoon in a hot car is not the vial '
-   'you think it is.',
-  ]),
-  ('Keeping the vial clean', [
-   'Swab the stopper before every entry and let it dry. Every time, not just the '
-   'first.',
-   'Add the water slowly, down the inside wall of the vial rather than straight '
-   'onto the powder. Then swirl or roll it gently until it dissolves. Do not '
-   'shake it. Many of these compounds are fragile and shaking is what foams and '
-   'damages them.',
-   'A vial adapter seats once in the stopper and gives you a clean luer port to '
-   'work through, which means you are not pushing a needle through the same '
-   'piece of rubber over and over. On a vial you will enter many times it pays '
-   'for itself in coring alone.',
-   'Label it. Date, what is in it, and the volume you added. In a month you will '
-   'not remember, and guessing is not an option.',
-   'Two needles make this easier than one: a wide blunt one to draw with and a '
-   'fine one to inject with. Both are in '
-   '[syringes and needles](/shop/syringes-needles), alongside the '
-   '[swabs](/shop/diluents-swabs) that go with them.',
-  ]),
- ],
- # A comparison of the three diluents rather than a dilution table. The searches
- # behind this page are "what is bacteriostatic water" and "bacteriostatic water
- # vs sterile water", which are questions about the liquid, and the liquid is the
- # part people ask about. The business does not supply it: the register entries
- # read on 14 December 2026 class water for injection as a medicine. What it gets
- # mixed with is not on this page by design.
- 'table': ('The three of them side by side',
-           ['', 'Bacteriostatic water', 'Sterile water for injection',
-            'Sodium chloride 0.9%'],
-           [['What is in it', 'Sterile water plus about 0.9% benzyl alcohol',
-             'Sterile water, nothing else', 'Sterile water plus 0.9% salt'],
-            ['Preservative', 'Yes, benzyl alcohol', 'None', 'None'],
-            ['Entries per vial', 'More than one, within the date on the label',
-             'One in practice', 'One in practice'],
-            ['Common sizes', '10mL, 20mL, 30mL glass', '10mL, 20mL',
-             '10mL ampoule, 30mL sachet'],
-            ['Usual job', 'A diluent you come back to',
-             'A diluent used once', 'Cleaning and irrigation'],
-            ['Where it comes from', 'A pharmacy', 'A pharmacy',
-             'A pharmacy, or a supplier for irrigation sachets']]),
-
- 'faq': [
-  ('How much water should I add?',
-   'The volume your prescriber specified. It sets the concentration, so it '
-   'changes what every mark on the syringe means.'),
-  ('What is bacteriostatic water?',
-   'Sterile water with about 0.9 per cent benzyl alcohol added as a preservative. '
-   'The preservative inhibits bacterial growth, which is what lets a vial be '
-   'entered more than once. It is a diluent, and it comes from a pharmacy.'),
-  ('How long does an opened vial last?',
-   'The date on the label governs it, and it is usually shorter than people '
-   'expect. Write the date you first punctured it on the vial.'),
-  ('Can I use tap water or saline?',
-   'No to tap water, ever. Sodium chloride for injection is a diluent for some '
-   'products and not others. Use what the directions specify.'),
-  ('How long does it keep once mixed?',
-   'That depends on the compound and the diluent, and it is on the directions '
-   'that came with it. Bacteriostatic water allows repeated entry over a period; '
-   'sterile water does not.'),
-  ('Why should I not shake it?',
-   'Many of these compounds are fragile. Shaking foams the solution and can '
-   'damage them. Swirl or roll gently instead.'),
- ],
- 'related': ['reading-a-syringe', 'storing-supplies', 'needle-numbers-explained'],
-},
+{'slug': 'reconstitution-basics',
+ 'title': 'Vial access and syringe equipment',
+ 'meta': 'Guide · 2 min',
+ 'blurb': 'Compare vial adapters, drawing-up needles and syringe labels.',
+ 'desc': 'Compare equipment types for vial access, including connection specifications and syringe '
+         'scales.',
+ 'answer': 'Vial adapters, drawing-up needles and syringe barrels are separate equipment types. '
+           'Check the manufacturer specifications against your equipment list.',
+ 'body': [('Compare the equipment',
+           ['The planned range lists [vial access '
+            'devices](/shop/syringes-needles/vial-access-devices), [drawing-up '
+            'needles](/shop/syringes-needles/drawing-up-needles) and separate syringe barrels. '
+            'They have different product labels and connections.']),
+          ('Compare the barrel scale',
+           ['Some barrels show millilitres and others show a U-100 scale. [Reading a '
+            'syringe](/learn/reading-a-syringe) explains the difference. The [syringe scale '
+            'calculator](/tools/reconstitution-calculator) illustrates volume markings only.']),
+          ('Check the manufacturer instructions',
+           ['Check the exact product reference, packaging and connection specification. This guide '
+            'does not cover mixing, preparation or treatment. Ask your healthcare professional to '
+            'confirm which equipment you need.'])],
+ 'faq': [('Can I choose an adapter by vial appearance?',
+          'Use the manufacturer specifications and confirm compatibility before choosing.'),
+         ('Does the calculator tell me how to prepare a product?',
+          'No. It illustrates the arithmetic of syringe scale markings only.')],
+ 'related': ['reading-a-syringe', 'storing-supplies', 'needle-numbers-explained']},
 
 {
  # Rewritten on 4 December 2026 against the council and state pages read for the
@@ -614,7 +373,7 @@ GUIDES = [
   ('The container', [
    'A purpose-made sharps container is '
    'rigid and puncture resistant, with a lid that closes for good and a fill line. '
-   'Seal it at the line, which is usually about three quarters full, and do not press '
+   'Seal it at the manufacturer’s fill line and do not press '
    'the contents down to make room.',
    'A household container is a different matter, and councils do not agree about it. '
    'Some council pages accept a rigid, puncture-resistant plastic container with a '
@@ -785,8 +544,7 @@ GUIDES = [
    'If you have an ARTG number, search for the number. One number is one entry, '
    'so it is the quickest route and the hardest to get wrong. Each entry also '
    'has its own page, at tga.gov.au/resources/artg/ followed by the number.',
-   'A medicine has to show its number on the label, as AUST R or AUST L '
-   'followed by digits. A medical device does not have to show one, so for a '
+   'Medicines included in the ARTG carry an AUST R, AUST L or AUST L(A) number. Some access pathways are exceptions. A medical device does not have to show one, so for a '
    'syringe, a needle or a dressing there is often no number on the box. Ask '
    'the supplier for it, or search by name.',
    'When you search by name, the sponsor’s name usually works better than the '
@@ -856,7 +614,7 @@ GUIDES = [
    'product name, and the entry will tell you what was included and who '
    'sponsors it.'),
   ('Is the ARTG number printed on the pack?',
-   'On a medicine, yes: the label carries AUST R or AUST L and a number. A '
+   'For an ARTG medicine, the label normally carries AUST R, AUST L or AUST L(A). A '
    'medical device such as a syringe or a dressing does not have to show its '
    'number, so you may need to ask the supplier or search by the sponsor’s '
    'name.'),
@@ -866,8 +624,7 @@ GUIDES = [
    'Search for the Australian company named on the pack instead.'),
   ('Does everything in your range have an ARTG entry?',
    'No, and it should not. Paper towel and tissues are not therapeutic goods. '
-   'We show the status per product where it applies and show nothing where it '
-   'does not.'),
+   'The range is proposed, and inclusion details are not confirmed.'),
  ],
  'related': ['storing-supplies', 'sharps-disposal-australia', 'needle-numbers-explained'],
 },
@@ -881,9 +638,7 @@ GUIDES = [
           'them: temperature, light, humidity, and what batch numbers and expiry '
           'dates are for.'),
  'answer': ('Keep consumables in their packaging, somewhere cool, dry and out of '
-            'direct sunlight, and use the oldest stock first. The expiry date on a '
-            'sterile item is the date its sterility is guaranteed to, not a '
-            'best-before.'),
+            'direct sunlight, following the manufacturer storage and expiry instructions.'),
  'body': [
   ('Sterile packaging is the product', [
    'A sterile syringe is only sterile while its wrapper is intact. A pouch that '
@@ -897,9 +652,7 @@ GUIDES = [
    'Room temperature, out of direct sunlight, away from heat and away from '
    'damp. A linen cupboard is usually fine. A car boot in an Australian summer '
    'is not, and neither is a windowsill or the cupboard above the kettle.',
-   'Adhesives are the most temperature sensitive things in a normal supply '
-   'cupboard. Tape and plasters that have been hot go gummy or stop sticking '
-   'altogether, and there is no way back from that.',
+   'Check the manufacturer storage instructions for tape and plasters.',
    'Anything that says refrigerate belongs in a fridge at the stated '
    'temperature, not in the freezer and not in the door where the temperature '
    'swings every time it opens. Most consumables do not need refrigeration; the '
@@ -909,9 +662,7 @@ GUIDES = [
    'The batch or lot number identifies the production run. It exists so that if '
    'a problem is found, the affected run can be traced and recalled precisely '
    'rather than pulling everything. It is the reason keeping the box is useful.',
-   'The expiry date on a sterile single use item is the date the manufacturer '
-   'guarantees sterility and performance to. It is not a best-before and it is '
-   'not conservative padding. Past it, the guarantee is gone.',
+   'Check the labelled expiry date and follow the manufacturer instructions.',
    'Use the oldest first. Put new stock behind old stock rather than on top of '
    'it, and check dates when something arrives rather than when you reach for '
    'it in a hurry.',
@@ -919,8 +670,7 @@ GUIDES = [
  ],
  'faq': [
   ('Can I use something just past its expiry date?',
-   'The manufacturer no longer guarantees it is sterile. For a single use '
-   'sterile item, that is the whole point of the item.'),
+   'Follow the expiry date and the manufacturer instructions on the pack.'),
   ('Does anything here need refrigerating?',
    'Most consumables do not. Check the packaging, and follow it where it says '
    'otherwise. The medicine is a separate question and usually a stricter one.'),
@@ -997,8 +747,7 @@ GUIDES = [
    '[private wound care services](/directory/wound-care-services).',
    'Check the pouch, expiry date and storage directions on the pack. '
    '[Storing supplies correctly](/learn/storing-supplies) covers what to look for.',
-   'A sterile dressing is a medical device, and the Australian company behind '
-   'it is on a public register. [ARTG search](/learn/artg-explained) shows how '
+   'Medical device inclusion generally applies to therapeutic goods supplied in Australia, with exceptions. Check the specific product and sponsor in the register. [ARTG search](/learn/artg-explained) shows how '
    'to look one up and what the entry says.',
   ]),
  ],
@@ -1199,14 +948,7 @@ GUIDES = [
    'resistance rises with each one.',
   ]),
   ('What each level is for, according to Queensland Health', [
-   'Queensland Health\'s table, adapted from the standard, gives a use for each '
-   'level.',
-   'Level 1 is for general purpose medical procedures where the wearer is not '
-   'at risk of blood or body fluid splash.',
-   'Level 2 is for emergency departments, dentistry, and changing dressings on '
-   'small or healing wounds, where minimal blood droplet exposure may occur.',
-   'Level 3 is for all surgical procedures, major trauma first aid, and any '
-   'area where the health care worker is at risk of blood or body fluid splash.',
+   'Queensland Health’s table, adapted from the standard, explains the ratings and provides task-specific guidance. Follow the current guidance and your workplace requirements.',
    'Which level a task calls for is not something a supplier\'s page can '
    'decide. The '
    '[surgical mask in our range](/shop/gloves-ppe/surgical-masks-level-2) is '

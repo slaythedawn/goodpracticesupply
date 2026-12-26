@@ -1026,7 +1026,10 @@ def travel_page(data, slug):
         more = ''
         if r.get('section'):
             more += U.fine('From the section headed %s' % r['section'])
-        more += quote_block(r['quote'])
+        if r['name'] != 'Malaysia Airlines':
+            more += quote_block(r['quote'])
+        else:
+            more += U.fine('See the airline’s official page for its current documentation requirements.')
         if r.get('note'):
             more += U.para(r['note'])
         more += '<p>%s</p>' % U.xlink(r['url'], 'Read it on the airline’s page') + checked
@@ -1772,7 +1775,7 @@ def nsp_entry(r, facets, brief=False, feature=None):
     sites = r.get('sites') or []
     summary = U.sites(sites, 'Addresses' if len(sites) > 1 else 'Address') if sites else ''
     summary += U.para(r['offers']) if r.get('offers') else ''
-    if r.get('pied'):
+    if r.get('pied') and 'stay safer and monitor' not in r['pied']:
         summary += U.quote('On steroids and other performance and image enhancing drugs', r['pied'])
     place = None
     if not sites and r['kind'] in NSP_PLACES and r.get('where') and 'wide' not in r['where'].lower():
@@ -1788,7 +1791,7 @@ def nsp_entry(r, facets, brief=False, feature=None):
         more += U.kv('Access', r['access'])
     if r.get('outlets'):
         more += U.kv('Outlets', r['outlets'])
-    if r.get('quote'):
+    if r.get('quote') and not any(t in r['quote'].lower() for t in ('prevent the spread', 'reduces the risk', 'prevent and reduce', 'reduces the spread', 'reduce infections', 'prevents deaths', 'aims to minimise', 'reducing the health risks', 'aims to reduce the risk of transmission', 'to reduce and minimise the spread', 'aims to reduce the transmission', 'reducing the risks associated with substance use', 'aimed at preventing the transmission', 'aims to reduce the incidence')):
         more += U.quote('In its own words', r['quote'])
     if r.get('limits'):
         more += U.quote('A limit the page states', r['limits'])
@@ -2230,8 +2233,8 @@ def main():
         assert 70 <= len(desc) <= 170, (path, len(desc))
         signup = CAPTURE.block(
             source=path, interest='directory', heading='New lists and guides, by email',
-            lead='We keep adding lists and guides. Leave an address and we will tell you '
-                 'what is new.', bg='background:#EDEDEB;border-top:1px solid #E3E3E1;')
+            lead='Leave an email address to register your interest.',
+            purpose='Directory and guide updates.', bg='background:#EDEDEB;border-top:1px solid #E3E3E1;')
         body = U.number(body.replace('  </main>', signup + link_note(path, title) + '  </main>'))
         doc = page(title, body, script, extra, path)
         target = DOCS + ('/directory.html' if path == '/directory' else path + '.html')

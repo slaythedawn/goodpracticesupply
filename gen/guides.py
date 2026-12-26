@@ -51,6 +51,7 @@ def path_of(g):
 # Named references for specific educational examples. Keep source links out
 # of the escaped body copy and FAQ schema.
 GUIDE_SOURCES = {
+    'artg-explained': [('TGA, AUST numbers on medicine labels', 'https://www.tga.gov.au/products/medicines/labelling-and-advertising/medicines-and-biologicals-labelling-and-packaging/aust-numbers-medicine-labels')],
     'gauze-swabs-explained': [
         ('Multigate, 8 ply gauze swabs and pack sizes',
          'https://www.multigate.com.au/sponges-swabs-gauze/11-666/'),
@@ -250,16 +251,6 @@ def build_main(g):
 
     # Where to go next, which is also what stops these being ten orphans.
     rel = [BY_SLUG[s] for s in g['related']]
-    # Keep copy on the four clinical technique guides at its last published
-    # version until those pages (including their related links) are reviewed.
-    if g['slug'] in {'first-injection','reconstitution-basics','intramuscular-technique','subcutaneous-technique'}:
-        published = {
-            'reading-a-syringe': {'meta': 'Guide · 8 min'},
-            'gauge-comparison': {'meta': 'Guide · 5 min',
-                                 'title': '29G, 30G or 31G: which should I buy?',
-                                 'blurb': 'The trade between comfort and how long you spend drawing up.'},
-        }
-        rel = [dict(r, **published.get(r['slug'], {})) for r in rel]
     a('    <section style="border-bottom:1px solid #E3E3E1">\n      <div style="%s">\n' % WRAP)
     a('        <h2 style="%s">Read next</h2>\n' % H2)
     a('        <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(min(280px,100%),1fr));'

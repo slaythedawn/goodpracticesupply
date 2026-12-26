@@ -10,19 +10,9 @@
   "anchor": "Test strips"
  },
  {
-  "source": "/for/trt-injections.html",
-  "target": "/shop/clinic-disposal/sharps-container-wall-mount.html",
-  "anchor": "sharps container"
- },
- {
   "source": "/shop/syringes-needles/drawing-up-needles.html",
   "target": "/shop/syringes-needles/vial-access-devices.html",
   "anchor": "vial access"
- },
- {
-  "source": "/for/trt-injections.html",
-  "target": "/learn/subcutaneous-technique.html",
-  "anchor": "under the skin"
  },
  {
   "source": "/for/diabetes-at-home.html",
@@ -130,16 +120,6 @@
   "anchor": "examination gloves"
  },
  {
-  "source": "/for/glp-1-injections.html",
-  "target": "/learn/first-injection.html",
-  "anchor": "first injection"
- },
- {
-  "source": "/for/glp-1-injections.html",
-  "target": "/learn/sharps-disposal-australia.html",
-  "anchor": "sharps disposal"
- },
- {
   "source": "/for/clinic-fit-out.html",
   "target": "/shop/clinic-disposal/sharps-container-wall-mount.html",
   "anchor": "sharps container"
@@ -148,5 +128,15 @@
   "source": "/learn/bandage-types.html",
   "target": "/shop/wound-care/cohesive-bandage.html",
   "anchor": "Cohesive bandage"
+ },
+ {
+  "source": "/for/peptide-reconstitution.html",
+  "target": "/shop/syringes-needles/u-100-insulin-syringes.html",
+  "anchor": "100 insulin syringes"
+ },
+ {
+  "source": "/for/trt-injections.html",
+  "target": "/shop/clinic-disposal/sharps-container-bench.html",
+  "anchor": "sharps container"
  }
 ]

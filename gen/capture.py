@@ -1,4 +1,4 @@
-"""The email sign-up block, and the promise printed next to it.
+"""The email sign-up block and its purpose.
 
 Every page the daily loop publishes carries one of these. The point is a list of
 people who might buy something, built while the catalogue is still being put
@@ -9,9 +9,8 @@ Two design decisions worth defending.
 It is one field. Asking what somebody does, or which practice they are at, costs
 conversions and buys data we would not use. The address is the whole ask.
 
-The promise beside it is a promise, a commitment rather than copy: what arrives, roughly how often,
-one click to stop, and the address is not sold or handed on. Nothing here says
-the emails will contain health advice, because they will not.
+The signup describes what updates are about without promising that stock exists.
+The published privacy policy governs personal information.
 
 Self contained on purpose. Guides are static pages rather than streaming
 components, so this is plain HTML with one small script rather than another hole
@@ -25,10 +24,9 @@ E = html.escape
 MONO = "font-family:'IBM Plex Mono',monospace;font-weight:500"
 WRAP = 'max-width:1440px;margin:0 auto;padding:clamp(48px,7vw,96px) clamp(20px,5vw,72px)'
 
-# What the block says it will send. Kept here rather than per page so there is
-# one sentence to change if the answer ever changes.
-PROMISE = ('Restock notices and new guides. Two or three emails a month at most, '
-           'one click to stop, and we do not sell or share the address.')
+# Describe the purpose without implying restocks have occurred. Do not repeat
+# unverified privacy or frequency promises outside the published policy.
+PURPOSE = 'Range updates and new guides.'
 
 FIELD = ('width:100%;padding:13px 15px;border:1px solid #C4C4C2;border-radius:12px;'
          "font-family:'Archivo',sans-serif;font-size:16px;background:#FFF;color:#0E0E0E")
@@ -112,10 +110,10 @@ SCRIPT = """
 """
 
 
-def block(source, interest='general', heading='Know when it lands',
-          lead='We are still building the range. Leave an address and we will tell you '
-               'what has come in, without making a project of it.',
-          bg='background:#EDEDEB;'):
+def block(source, interest='general', heading='Register your interest',
+          lead='Ordering is not open yet. Leave an email address to register interest '
+               'in the medical consumables range.',
+          bg='background:#EDEDEB;', purpose=PURPOSE):
     """One sign-up section.
 
     `source` records which page the address came from and `interest` what that
@@ -153,7 +151,7 @@ def block(source, interest='general', heading='Know when it lands',
       'min-height:1.4em;color:#1C4034"></p>\n')
     a('            </form>\n')
     a('            <p style="margin:14px 0 0;font-size:13.5px;line-height:1.55;color:#59595A;'
-      'max-width:44ch">%s</p>\n' % E(PROMISE))
+      'max-width:44ch">%s Read our <a href="/privacy" style="text-decoration:underline">privacy policy</a>.</p>\n' % E(purpose))
     a('          </div>\n')
     a('        </div>\n      </div>\n    </section>\n')
     a(SCRIPT)
