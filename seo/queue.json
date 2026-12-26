@@ -1,85 +1,85 @@
 {
- "date": "2026-12-25",
+ "date": "2026-12-26",
  "evidence": {
-  "Keywords": "2026-12-25 (0 days old)",
-  "Competitor gaps": "2026-09-28 (88 days old)",
-  "Weights": "2026-12-18 (7 days old)",
-  "Search Console period ending": "2026-12-15 (10 days old)",
-  "Search Console pull": "2026-12-18 (7 days old)",
-  "URL inspections": "2026-12-20 (5 days old)"
+  "Keywords": "2026-12-25 (1 days old)",
+  "Competitor gaps": "2026-09-28 (89 days old)",
+  "Weights": "2026-12-18 (8 days old)",
+  "Search Console period ending": "2026-12-15 (11 days old)",
+  "Search Console pull": "2026-12-18 (8 days old)",
+  "URL inspections": "2026-12-20 (6 days old)"
  },
  "inspections_needed": [
   {
    "page": "/learn/alcohol-swabs-and-wipes",
-   "reason": "inspect the URL to confirm a crawl after 2026-12-21"
+   "reason": "inspect the URL to confirm a crawl after 2026-12-27"
   },
   {
    "page": "/shop/syringes-needles",
-   "reason": "last recorded crawl 2026-12-02, latest edit 2026-12-21"
+   "reason": "check invalid or future crawl and modification dates"
   },
   {
    "page": "/shop/clinic-disposal/sharps-container-bench",
-   "reason": "last recorded crawl 2026-12-20, latest edit 2026-12-20"
+   "reason": "check invalid or future crawl and modification dates"
   },
   {
    "page": "/shop/syringes-needles/u-100-insulin-syringes",
-   "reason": "last recorded crawl 2026-12-20, latest edit 2026-12-21"
+   "reason": "check invalid or future crawl and modification dates"
   },
   {
    "page": "/shop/wound-care/hydrocolloid-foam-dressings",
-   "reason": "inspect the URL to confirm a crawl after 2026-12-21"
+   "reason": "inspect the URL to confirm a crawl after 2026-12-27"
   },
   {
    "page": "/shop/taping-supports/kinesiology-tape",
-   "reason": "inspect the URL to confirm a crawl after 2026-12-21"
+   "reason": "inspect the URL to confirm a crawl after 2026-12-27"
   },
   {
    "page": "/shop/wound-care/crepe-bandages",
-   "reason": "inspect the URL to confirm a crawl after 2026-12-21"
+   "reason": "inspect the URL to confirm a crawl after 2026-12-27"
   },
   {
    "page": "/shop/diluents-swabs/cotton-wool-balls",
-   "reason": "inspect the URL to confirm a crawl after 2026-12-21"
+   "reason": "inspect the URL to confirm a crawl after 2026-12-27"
   },
   {
    "page": "/shop/wound-care/sterile-gauze-swabs",
-   "reason": "inspect the URL to confirm a crawl after 2026-12-20"
+   "reason": "inspect the URL to confirm a crawl after 2026-12-27"
   },
   {
    "page": "/shop/wound-care/island-dressings",
-   "reason": "inspect the URL to confirm a crawl after 2026-12-21"
+   "reason": "inspect the URL to confirm a crawl after 2026-12-27"
   },
   {
    "page": "/shop/gloves-ppe/surgical-masks-level-2",
-   "reason": "inspect the URL to confirm a crawl after 2026-12-21"
+   "reason": "inspect the URL to confirm a crawl after 2026-12-27"
   },
   {
    "page": "/shop/wound-care/cohesive-bandage",
-   "reason": "inspect the URL to confirm a crawl after 2026-12-21"
+   "reason": "inspect the URL to confirm a crawl after 2026-12-27"
   },
   {
    "page": "/shop/wound-care/non-adherent-dressings",
-   "reason": "inspect the URL to confirm a crawl after 2026-12-20"
+   "reason": "inspect the URL to confirm a crawl after 2026-12-27"
   },
   {
    "page": "/shop/diagnostics/tongue-depressors",
-   "reason": "inspect the URL to confirm a crawl after 2026-12-20"
+   "reason": "inspect the URL to confirm a crawl after 2026-12-27"
   },
   {
    "page": "/shop/syringes-needles/pen-needles",
-   "reason": "inspect the URL to confirm a crawl after 2026-12-22"
+   "reason": "inspect the URL to confirm a crawl after 2026-12-27"
   },
   {
    "page": "/shop/wound-care/conforming-bandages",
-   "reason": "inspect the URL to confirm a crawl after 2026-12-20"
+   "reason": "inspect the URL to confirm a crawl after 2026-12-27"
   },
   {
    "page": "/shop/taping-supports/rigid-strapping-tape",
-   "reason": "inspect the URL to confirm a crawl after 2026-12-21"
+   "reason": "inspect the URL to confirm a crawl after 2026-12-27"
   },
   {
    "page": "/shop/syringes-needles/luer-slip-syringes",
-   "reason": "inspect the URL to confirm a crawl after 2026-12-22"
+   "reason": "inspect the URL to confirm a crawl after 2026-12-27"
   },
   {
    "page": "/tools/first-aid-kit-checklist",
@@ -87,27 +87,31 @@
   },
   {
    "page": "/shop/syringes-needles/luer-lock-syringes",
-   "reason": "inspect the URL to confirm a crawl after 2026-12-22"
+   "reason": "inspect the URL to confirm a crawl after 2026-12-27"
   },
   {
    "page": "/shop/taping-supports/elastic-adhesive-bandage",
-   "reason": "inspect the URL to confirm a crawl after 2026-12-21"
+   "reason": "inspect the URL to confirm a crawl after 2026-12-27"
+  },
+  {
+   "page": "/learn/reading-a-syringe",
+   "reason": "inspect the URL to confirm a crawl after 2026-12-27"
   },
   {
    "page": "/directory/sharps-disposal-melbourne",
-   "reason": "inspect the URL to confirm a crawl after 2026-12-20"
+   "reason": "inspect the URL to confirm a crawl after 2026-12-27"
   },
   {
    "page": "/directory/sharps-disposal-brisbane",
-   "reason": "inspect the URL to confirm a crawl after 2026-12-20"
+   "reason": "inspect the URL to confirm a crawl after 2026-12-27"
   },
   {
    "page": "/directory/sharps-disposal-canberra",
-   "reason": "inspect the URL to confirm a crawl after 2026-12-20"
+   "reason": "inspect the URL to confirm a crawl after 2026-12-27"
   },
   {
    "page": "/shop/gloves-ppe/isolation-gowns",
-   "reason": "inspect the URL to confirm a crawl after 2026-12-20"
+   "reason": "inspect the URL to confirm a crawl after 2026-12-27"
   }
  ],
  "actionable": []
