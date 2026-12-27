@@ -1,12 +1,12 @@
 {
- "date": "2026-12-26",
+ "date": "2026-12-27",
  "evidence": {
-  "Keywords": "2026-12-25 (1 days old)",
-  "Competitor gaps": "2026-09-28 (89 days old)",
-  "Weights": "2026-12-18 (8 days old)",
-  "Search Console period ending": "2026-12-15 (11 days old)",
-  "Search Console pull": "2026-12-18 (8 days old)",
-  "URL inspections": "2026-12-20 (6 days old)"
+  "Keywords": "2026-12-25 (2 days old)",
+  "Competitor gaps": "2026-09-28 (90 days old)",
+  "Weights": "2026-12-18 (9 days old)",
+  "Search Console period ending": "2026-12-15 (12 days old)",
+  "Search Console pull": "2026-12-18 (9 days old)",
+  "URL inspections": "2026-12-20 (7 days old)"
  },
  "inspections_needed": [
   {
@@ -15,15 +15,15 @@
   },
   {
    "page": "/shop/syringes-needles",
-   "reason": "check invalid or future crawl and modification dates"
+   "reason": "last recorded crawl 2026-12-02, latest edit 2026-12-27"
   },
   {
    "page": "/shop/clinic-disposal/sharps-container-bench",
-   "reason": "check invalid or future crawl and modification dates"
+   "reason": "last recorded crawl 2026-12-20, latest edit 2026-12-27"
   },
   {
    "page": "/shop/syringes-needles/u-100-insulin-syringes",
-   "reason": "check invalid or future crawl and modification dates"
+   "reason": "last recorded crawl 2026-12-20, latest edit 2026-12-27"
   },
   {
    "page": "/shop/wound-care/hydrocolloid-foam-dressings",
