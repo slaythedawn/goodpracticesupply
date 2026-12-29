@@ -233,3 +233,8 @@ pages, with unique titles and descriptions. Every page is within three
 clicks. The four-width browser sweep passed 308 combinations; the expanded
 mobile/desktop check passed 558 combinations. Offline tests and the scale
 calculator example-to-product-interest journey passed. No indexing was requested.
+
+## 29 December 2026, publish attempted by the schedule, nothing published
+
+The scheduled publish did not pass the copy review. No content was published
+and no page was changed. Research and review notes remain private.
