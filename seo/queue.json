@@ -1,12 +1,12 @@
 {
- "date": "2026-12-31",
+ "date": "2027-01-01",
  "evidence": {
-  "Keywords": "2026-12-25 (6 days old)",
-  "Competitor gaps": "2026-09-28 (94 days old)",
-  "Weights": "2026-12-18 (13 days old)",
-  "Search Console period ending": "2026-12-15 (16 days old)",
-  "Search Console pull": "2026-12-18 (13 days old)",
-  "URL inspections": "2026-12-20 (11 days old)"
+  "Keywords": "2026-12-25 (7 days old)",
+  "Competitor gaps": "2026-09-28 (95 days old)",
+  "Weights": "2026-12-18 (14 days old)",
+  "Search Console period ending": "2026-12-15 (17 days old)",
+  "Search Console pull": "2026-12-18 (14 days old)",
+  "URL inspections": "2026-12-20 (12 days old)"
  },
  "inspections_needed": [
   {
